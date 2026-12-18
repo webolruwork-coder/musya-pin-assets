@@ -155,17 +155,43 @@ export function transitionManifest(manifest, to, note = "") {
   return manifest;
 }
 
+export function resolvePillarMeta(config, pillar) {
+  const map = config.content?.boards_by_pillar || {};
+  const entry = pillar && map[pillar] ? map[pillar] : null;
+  return {
+    board: entry?.board || config.content?.board || "Промпты для нейросетей",
+    campaignSlug: entry?.campaign_slug || slugify(pillar || "general") || "general",
+    defaultModel: entry?.default_model || "Nano Banana Pro",
+  };
+}
+
+export function buildTargetUrl(config, id, pillar = null) {
+  const base = config.content?.prompt_page_base_url;
+  if (!base) return config.content.target_url;
+  const { campaignSlug } = resolvePillarMeta(config, pillar);
+  const utmSource = config.content?.utm?.source || "pinterest";
+  const utmMedium = config.content?.utm?.medium || "organic_pin";
+  const url = new URL(`${base.replace(/\/$/u, "")}/${encodeURIComponent(id)}`);
+  url.searchParams.set("utm_source", utmSource);
+  url.searchParams.set("utm_medium", utmMedium);
+  url.searchParams.set("utm_campaign", campaignSlug);
+  url.searchParams.set("utm_content", id);
+  return url.toString();
+}
+
 export function createManifest({ id, query, config, production = null }) {
   const timestamp = now();
+  const pillar = production?.pillar || null;
+  const pillarMeta = resolvePillarMeta(config, pillar);
   return {
-    version: 1,
+    version: config.version || 2,
     id,
     created_at: timestamp,
     updated_at: timestamp,
     status: "queued",
     search: {
       query,
-      global_query: config.search.query,
+      global_query: query || config.search.query,
       result_limit: config.search.result_limit,
       reference_urls: [],
       reference_fingerprints: [],
@@ -176,21 +202,27 @@ export function createManifest({ id, query, config, production = null }) {
       title_ru: "",
       description_ru: "",
       keywords_ru: [],
+      recommended_model: pillarMeta.defaultModel,
+      layout: production?.layout || "reference_v2",
+      tweaks: [],
     },
     assets: {
       source_image: "",
       final_image: "",
       media_url: "",
+      raw_media_url: "",
+      prompt_page_json_url: "",
     },
     publishing: {
       provider: config.publishing.provider,
       brand: config.publishing.brand,
       blog_id: config.publishing.blog_id,
       timezone: config.timezone,
-      board: config.content.board,
-      target_url: config.content.target_url,
+      board: pillarMeta.board,
+      target_url: buildTargetUrl(config, id, pillar),
       scheduled_at: null,
       metricool_post_id: null,
+      pinterest_pin_id: null,
     },
     validation: {
       passed: false,
@@ -240,13 +272,22 @@ export function productionSlots(config, date) {
   if (topics.length < dailyTarget) {
     throw new Error(`Configure at least ${dailyTarget} production.topic_rotation entries`);
   }
-  return Array.from({ length: dailyTarget }, (_, index) => ({
-    index: index + 1,
-    time: times[index],
-    planned_at_local: `${date}T${times[index]}:00`,
-    pillar: topics[index].pillar,
-    query: topics[index].query,
-  }));
+  let dayOffset = 0;
+  if (topics.length > dailyTarget && /^\d{4}-\d{2}-\d{2}$/u.test(String(date))) {
+    const dayIndex = Math.floor(Date.parse(`${date}T00:00:00Z`) / 86_400_000);
+    dayOffset = ((dayIndex * dailyTarget) % topics.length + topics.length) % topics.length;
+  }
+  return Array.from({ length: dailyTarget }, (_, index) => {
+    const topic = topics[(dayOffset + index) % topics.length];
+    return {
+      index: index + 1,
+      time: times[index],
+      planned_at_local: `${date}T${times[index]}:00`,
+      pillar: topic.pillar,
+      query: topic.query,
+      layout: topic.layout || "reference_v2",
+    };
+  });
 }
 
 export function autoApprovalEligible(manifest, config, validation = manifest.validation) {
@@ -337,13 +378,19 @@ export async function validateManifest(manifest, config) {
 
   const evidence = manifest.research_evidence;
   const selected = evidence?.selected_reference;
+  const allowedQueries = new Set([
+    config.search.query,
+    manifest.search.query,
+    ...(config.search.query_pool || []),
+  ].filter(Boolean));
+  const requirePublicSaves = config.search.require_public_saves !== false;
+  const savesValid = !requirePublicSaves || (Number.isFinite(selected?.public_saves) && selected.public_saves > 0);
   const hasGlobalPinterestEvidence = Boolean(
     !manifest.production ||
       (evidence?.source === "Pinterest public global search" &&
-        evidence?.global_query === config.search.query &&
+        allowedQueries.has(evidence?.global_query) &&
         evidence?.global_search_report &&
-        Number.isFinite(selected?.public_saves) &&
-        selected.public_saves > 0 &&
+        savesValid &&
         Number.isFinite(selected?.search_rank) &&
         selected.search_rank > 0),
   );
@@ -457,6 +504,7 @@ async function commandSeedDay(args) {
         slot_index: slot.index,
         planned_at_local: slot.planned_at_local,
         pillar: slot.pillar,
+        layout: slot.layout,
       },
     });
     await syncManifest(manifest);

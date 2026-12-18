@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "musya-taste-v1",
+  "status": "initial_user_positive_examples",
+  "user_clarification": "Не обязательно бьюти и т.д., просто красивые. Примеры задают уровень визуального качества, а не ограничения по темам.",
+  "selection_scope": "Любые сюжеты, объекты и стили. Не требовать сходства с тематикой примеров и не снижать оценку за новую тему.",
+  "examples": [
+    {
+      "id": "glass-folder",
+      "image_path": "19-glass-folder-pin.png",
+      "user_label": "good",
+      "direction": "liquid_glass_3d",
+      "must_preserve": ["Чистый студийный свет и радужная каустика", "Один крупный тактильный 3D-объект", "Воздух сверху/снизу под типографику"]
+    },
+    {
+      "id": "clean-bun",
+      "image_path": "37-clean-bun-beauty-pin.png",
+      "user_label": "good",
+      "direction": "clean_beauty",
+      "must_preserve": ["Лицо и взгляд — главный фокус", "Чистота кадра без лишнего реквизита", "Естественная микрофактура кожи"]
+    },
+    {
+      "id": "flower-runway",
+      "image_path": "36-flower-runway-couture-pin.png",
+      "user_label": "good",
+      "direction": "couture_scale",
+      "must_preserve": ["Монументальный силуэт и разница масштаба", "Физически убедительная тонкая ткань"]
+    },
+    {
+      "id": "angel-staircase",
+      "image_path": "35-angel-staircase-fashion-pin.png",
+      "user_label": "good",
+      "direction": "cinematic_fashion",
+      "must_preserve": ["Контраст светящихся деталей и тёмной архитектуры", "Фактура настоящей fashion-фотографии"]
+    },
+    {
+      "id": "pearl-couture",
+      "image_path": "34-pearl-couture-portrait-pin.png",
+      "user_label": "good",
+      "direction": "material_couture",
+      "must_preserve": ["Один материал как цельная идея образа", "Графичность профиля и убедительная фактура"]
+    },
+    {
+      "id": "water-glasses",
+      "image_path": "33-water-glasses-beauty-pin.png",
+      "user_label": "good",
+      "direction": "beauty_effect",
+      "must_preserve": ["Рекламная динамика и тесное кадрирование", "Лицо остаётся читаемым сквозь воду и очки"]
+    },
+    {
+      "id": "scorpion-fashion",
+      "image_path": "32-scorpion-fashion-portrait-pin.png",
+      "user_label": "good",
+      "direction": "avant_garde_portrait",
+      "must_preserve": ["Рекламный характер лица и напряжение позы", "Чёрный глянец против светлого фона"]
+    },
+    {
+      "id": "lime-avatar",
+      "image_path": "29-lime-hat-3d-avatar-pin.png",
+      "user_label": "good",
+      "direction": "stylized_character",
+      "must_preserve": ["Выразительная эмоция 3D-персонажа", "Тактильный контраст меха и глянцевой кожи"]
+    },
+    {
+      "id": "golden-eye",
+      "image_path": "28-golden-eye-macro-pin.png",
+      "user_label": "good",
+      "direction": "beauty_macro",
+      "must_preserve": ["Смелое макрокадрирование", "Тёплый свет, поры и влажные блики"]
+    },
+    {
+      "id": "y2k-perfume",
+      "image_path": "24-y2k-perfume-campaign-pin.png",
+      "user_label": "good",
+      "direction": "product_fashion_campaign",
+      "must_preserve": ["Глянцевый рекламный свет со вспышкой", "Чистая демонстрация флакона/продукта в руке"]
+    }
+  ]
+}

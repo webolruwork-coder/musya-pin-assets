@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "slug": "2026-10-13-slot-04-fashion-campaign-ai-prompt",
+  "title": "Промпт для модной кампании в Musya",
+  "description": "Сохраните идею для AI fashion-кампании: скульптурное кобальтовое пальто, тёплая студия и чистый силуэт. Скопируйте промпт и создайте свою версию в Musya: https://musya.app/image-generation",
+  "prompt": "Модная кампания: модель в кобальтовом плиссированном пальто и светлых сапогах на круглом подиуме; тёплая студия, мягкий боковой свет.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Промпты для нейросетей",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-13-slot-04-fashion-campaign-ai-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-13-slot-04-fashion-campaign-ai-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "промпт для нейросети",
+    "модная кампания",
+    "AI fashion",
+    "нейрофотосессия",
+    "fashion editorial",
+    "генерация изображений",
+    "плиссированное пальто",
+    "студийная съёмка"
+  ],
+  "tweaks": [
+    {
+      "slot": "light",
+      "label": "Прямая вспышка",
+      "append": " Снято со встроенной прямой вспышкой в эстетике глянцевого кампейна."
+    },
+    {
+      "slot": "bg",
+      "label": "Городская улица",
+      "append": " Фон: вечерняя улица мегаполиса с мягким размытием огней."
+    },
+    {
+      "slot": "photo",
+      "label": "+ По своему фото",
+      "append": " Сохрани внешность модели или одежду с загруженного фото."
+    }
+  ],
+  "targetUrl": "https://musya.app/image-generation",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-10-13-slot-04-fashion-campaign-ai-prompt.json",
+  "publishedAt": "2026-10-13T21:45:00+03:00"
+}

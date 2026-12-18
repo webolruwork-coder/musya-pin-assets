@@ -1,28 +1,41 @@
-# Pinterest factory MVP
+# Pinterest Content Factory v2 (`musya-pin-assets`)
 
-Локальная машина состояний для производства пинов. ИИ отвечает за research, концепцию, изображение и текст; CLI хранит состояние, запрещает перескакивать стадии и проверяет финальный файл перед публикацией.
+Локальный контент-завод пинов для `@musya_gpt` (`https://www.pinterest.com/musya_gpt/`) с индивидуальной мини-страницей промпта `https://musya.app/p/<slug>` под каждый пин.
+
+## Что изменилось в Factory v2
+- **Каденс без спам-фильтра**: старт с **3 пинов/день** (`10:15`, `15:20`, `20:25` МСК) с готовыми пресетами масштабирования `3 → 5 → 8` в `factory/config.json` (`scale_presets`).
+- **Вкусовой фильтр ручных хитов (`factory/taste-profile.json`)**: отбор тем и визуалов по паттернам лучших ручных пинов Наталии (кинематографичный свет, тактильное макро/стекло, живая текстура кожи, fashion-кампейн, предметная съёмка) + ротация 12 поисковых запросов вместо одного слова `"промпт"`.
+- **Устойчивость к скрытым счётчикам Pinterest**: `require_public_saves = false` — завод не падает в `needs_review`, когда Pinterest скрывает `pinterestapp:repins` за `e1_`-идентификаторами.
+- **Обложка пина v2 (`1000×1500`)**: интригующий тизер начала промпта (3–4 строки в стиле рынка RU-Pinterest) + заметная плашка-кнопка `Подстроить и повторить → musya.app`.
+- **Связка «Пин → Мини-страница → Генератор Муси»**:
+  - каждый пин ведёт на `https://musya.app/p/<id>?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=<pillar>&utm_content=<id>` (строго строчные `utm_*`);
+  - `npm run factory:export-pages` собирает `prompts/<id>.json`, `prompts/index.json` и чистый кадр `pins/raw/<id>.png` без текстовой плашки для ISR-маршрута `musya.app/p/[slug]`.
+- **Публикация без лимита Metricool Free (50 постов/мес)**: `npm run factory:publish-pinterest` поддерживает прямой **Pinterest API v5** (`--mode api`, `dry-run` по умолчанию) и экспорт **Pinterest Bulk CSV** (`--mode csv`, до 200 строк + одиночные CSV по дням) с распределением по 6 SEO-доскам.
 
 ## Быстрый старт
 
 ```bash
+npm test
 npm run factory:init
-npm run factory:create -- --slug glass-apple --query "промпт для нейросети"
-npm run factory:seed-day -- --date 2026-10-10
-npm run factory:day-plan -- --date 2026-10-10
-npm run factory:next
-node factory/cli.mjs set-status 2026-09-21-glass-apple research_ready
-npm run factory:render -- 2026-09-21-glass-apple
-npm run factory:validate -- 2026-09-21-glass-apple
+
+# 1. Засеять день (3 слота: 10:15, 15:20, 20:25 МСК)
+npm run factory:seed-day -- --date 2026-12-19
+npm run factory:day-plan -- --date 2026-12-19
+
+# 2. Отрендерить обложку 1000x1500 и прогнать quality gate
+npm run factory:render -- <run-id>
+npm run factory:validate -- <run-id>
+
+# 3. Экспортировать JSON мини-страниц (/p/<slug>) и чистые исходники (pins/raw/)
+npm run factory:export-pages
+
+# 4. Обновить визуальную витрину и подготовить очередь публикации (CSV или API dry-run)
 npm run factory:review
-# После визуальной проверки:
-node factory/cli.mjs approve 2026-09-21-glass-apple
-npm run factory:prepare-host -- 2026-09-21-glass-apple
-# После commit + push и появления файла на GitHub Pages:
-npm run factory:confirm-host -- 2026-09-21-glass-apple
-npm run factory:report
+npm run factory:publish-pinterest -- --mode csv --date 2026-12-19
+npm run factory:publish-pinterest -- --mode api --date 2026-12-19
 ```
 
-## Статусы
+## Статусы manifest
 
 ```text
 queued → research_ready → concept_ready → generated → rendered
@@ -31,38 +44,10 @@ queued → research_ready → concept_ready → generated → rendered
 
 `needs_review` и `failed` — боковые состояния. Команда перехода разрешает только следующий линейный статус; повтор того же статуса идемпотентен.
 
-## Где что хранится
-
-- `config.json` — постоянные настройки поиска, формата и публикации;
-- `research-pinterest.mjs` — собирает публичные метаданные верхних результатов глобального поиска Pinterest;
-- `state.json` — короткий индекс всех запусков;
-- `runs/<id>/manifest.json` — источник правды по конкретному пину;
-- `ROUTINE_PROMPT.md` — инструкция для ежедневной Claude Routine;
-- `REVIEW_QUEUE.md` и `review/index.html` — очередь визуального предпросмотра;
-- `manifest.schema.json` — контракт данных.
-
-`config.json` также хранит подтверждённые параметры Metricool: бренд `musya_gpt`, `blog_id` `6880455`, таймзону `Europe/Moscow` и точное имя Pinterest-доски `Промпты для нейросетей`. Числовой `boardId` для планирования не нужен.
-
-## Режим 15 пинов в день
-
-`factory:seed-day` идемпотентно создаёт дневную партию из 15 manifests. У каждого есть своя тема, рубрика и московский слот с 02:30 до 23:30. Повторный запуск не создаёт дубли.
-
-Производитель обрабатывает только один manifest за запуск и вызывается 15 раз в день. Он создаёт пины на следующий день. После успешной проверки исследования, изображения, размеров и полей публикации manifest автоматически получает `approval.status = approved`. Галерея `factory/review/index.html` остаётся для контроля и истории.
-
-Издатель запускается отдельно. Он берёт только manifests, прошедшие автоматический quality gate, размещает изображения и ставит их в Metricool на подготовленные слоты. Если проверку прошло меньше 15 пинов, оставшиеся слоты пропускаются; некачественный или незаконченный контент автоматически не публикуется.
-
-Готовые инструкции для Codex Scheduled tasks лежат в `ROUTINE_PRODUCER.md` и `ROUTINE_PUBLISHER.md`. Для локального проекта компьютер должен быть включён, а ChatGPT desktop app — запущено. Это ограничение описано в официальной документации Scheduled tasks.
-
-`render.mjs` берёт исходную картинку и `prompt_ru` из manifest, создаёт SVG-карточку в текущем стиле и рендерит `1000×1500` через локальные Playwright и Google Chrome. Пути задаются в `config.json`; сейчас используется уже установленный Playwright из `~/tailwind-rebuild`.
-
-## Как посмотреть будущие пины
-
-Выполнить `npm run factory:review`, затем открыть `factory/review/index.html`. Там показаны финальный визуал, статус, целевая ссылка, основной референс и его метрики. Markdown-версия очереди лежит в `factory/REVIEW_QUEUE.md` и открывается прямо в Codex или GitHub.
-
-Каждый production-пин после всех проверок получает статус `validated` и автоматическое `approval.status = approved`. Команда `factory:prepare-host` остаётся заблокированной для непройденных, pending и rejected manifests.
-
-Новая целевая ссылка для создаваемых пинов: `https://musya.app/image-generation`. Старые опубликованные manifests сохраняют фактическую историческую ссылку.
-
-Автоматическая публикация и автоматическое одобрение включены для дневных production manifests. Любая ошибка проверки оставляет пин вне публикации.
-
-Главный источник идей — глобальная публичная выдача Pinterest по запросу `промпт`. Фабрика ежедневно сохраняет первые 25 результатов и ранжирует их по публичным сохранениям, затем по позиции в выдаче и повторяемости визуального паттерна. Pinterest не даёт стабильный публичный счётчик лайков для обычных пинов, поэтому фабрика использует `pinterestapp:repins` и сохраняет недоступные значения как `null`. Аналитика собственного аккаунта из Metricool служит вторичной проверкой.
+## 6 SEO-досок Pinterest (`config.json → boards_by_pillar`)
+- `photo_prompts` → `Промпты для фото и ИИ-фотосессий`
+- `tryon_outfit_beauty` → `Бьюти, макияж и образы — промпты ИИ`
+- `cards_stickers` → `3D, стекло и стикеры — промпты для нейросетей`
+- `marketing_smm` → `Предметная съёмка и визуал для брендов в ИИ`
+- `video_prompts` → `Кинематографичные кадры и ИИ-видео`
+- fallback → `Промпты для нейросетей`

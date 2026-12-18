@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "slug": "2026-10-25-slot-06-beauty-cosmetic-photography-prompt",
+  "title": "Промпт для beauty-макро: кобальтовая подводка — Musya",
+  "description": "Фактура кожи, кобальтовая подводка и драматичный боковой свет: промпт для выразительного beauty-макро. Сохраните идею и создайте свою версию в Musya: https://musya.app/image-generation",
+  "prompt": "Beauty-макро закрытого глаза и скулы на тёплой тёмной коже. Кобальтовая графичная подводка, тонкий серебристый акцент. Диагональный ракурс, бордовый фон, боковой свет и глубокие тени. Видимые поры, естественная текстура, точные ресницы. Без надписей.",
+  "category": "beauty_macro",
+  "categoryLabel": "Beauty",
+  "model": "Nano Banana Pro",
+  "board": "Промпты для нейросетей",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-25-slot-06-beauty-cosmetic-photography-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-25-slot-06-beauty-cosmetic-photography-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "промпт",
+    "beauty",
+    "подводка",
+    "макросъёмка",
+    "нейросеть",
+    "генерация изображений",
+    "Musya"
+  ],
+  "tweaks": [
+    {
+      "slot": "light",
+      "label": "Золотой час",
+      "append": " Тёплый закатный боковой свет подчёркивает сияние и микрорельеф кожи."
+    },
+    {
+      "slot": "bg",
+      "label": "Молочный фон",
+      "append": " Чистый молочно-бежевый студийный фон в тон кожи."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": " Сохрани черты лица с загруженного фото-референса."
+    }
+  ],
+  "targetUrl": "https://musya.app/image-generation",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-10-25-slot-06-beauty-cosmetic-photography-prompt.json",
+  "publishedAt": "2026-11-10T13:00:00+03:00"
+}

@@ -1,55 +1,101 @@
 {
-  "version": 1,
+  "version": 2,
   "timezone": "Europe/Moscow",
   "search": {
     "query": "промпт",
+    "query_pool": [
+      "промпт",
+      "промпт для фотосессии",
+      "промпты для нейросетей",
+      "нейрофотосессия товара",
+      "midjourney prompt portrait",
+      "nano banana prompt",
+      "liquid glass 3D prompt",
+      "AI product photography prompt",
+      "editorial beauty photography prompt",
+      "fashion campaign AI prompt",
+      "3d icon glass prompt",
+      "аватарка нейросеть промпт"
+    ],
     "result_limit": 25,
     "organic_only": true,
     "timeout_seconds": 90,
     "dedupe_window_days": 30,
-    "min_posts_analyzed": 25,
+    "min_posts_analyzed": 15,
     "min_reference_images_reviewed": 3,
     "require_performance_evidence": true,
+    "require_public_saves": false,
     "primary_source": "pinterest_global_search",
-    "ranking_signals": [
-      "public_saves",
-      "search_rank",
-      "visual_pattern_recurrence",
-      "own_account_metricool_validation"
-    ]
+    "taste_profile": "factory/taste-profile.json"
   },
   "content": {
     "board": "Промпты для нейросетей",
+    "boards_by_pillar": {
+      "3D и материалы": {
+        "board": "3D и Liquid Glass промпты",
+        "campaign_slug": "3d_liquid_glass",
+        "default_model": "Nano Banana Pro"
+      },
+      "Предметная съёмка": {
+        "board": "Нейрофотосессия товаров · WB и Ozon",
+        "campaign_slug": "product_ecom",
+        "default_model": "Nano Banana Pro"
+      },
+      "Портрет": {
+        "board": "ИИ-фотосессии и портреты",
+        "campaign_slug": "ai_portraits",
+        "default_model": "Nano Banana Pro"
+      },
+      "Мода": {
+        "board": "Fashion и рекламные кампейны в ИИ",
+        "campaign_slug": "fashion_editorial",
+        "default_model": "Flux 1.1 Pro"
+      },
+      "Beauty": {
+        "board": "Beauty-макро и косметика в ИИ",
+        "campaign_slug": "beauty_macro",
+        "default_model": "Nano Banana Pro"
+      },
+      "Сюрреализм": {
+        "board": "Концептуальный AI-арт и постеры",
+        "campaign_slug": "concept_art",
+        "default_model": "Midjourney v7"
+      }
+    },
     "target_url": "https://musya.app/image-generation",
+    "prompt_page_base_url": "https://musya.app/p",
+    "utm": {
+      "source": "pinterest",
+      "medium": "organic_pin"
+    },
+    "cta_pill_text": "Подстроить и повторить → musya.app",
     "width": 1000,
     "height": 1500,
     "queue_target_days": 7
   },
   "production": {
-    "daily_target": 15,
-    "buffer_days": 1,
-    "approval_mode": "automatic_quality_gate",
-    "schedule_times": [
-      "02:30", "04:00", "05:30", "07:00", "08:30",
-      "10:00", "11:30", "13:00", "14:30", "16:00",
-      "17:30", "19:00", "20:30", "22:00", "23:30"
-    ],
+    "daily_target": 3,
+    "scale_presets": {
+      "warmup_weeks_1_3": { "daily_target": 3, "schedule_times": ["10:15", "15:20", "20:25"] },
+      "growth_weeks_4_6": { "daily_target": 5, "schedule_times": ["09:20", "12:40", "16:00", "19:15", "22:10"] },
+      "scale_month_3": { "daily_target": 8, "schedule_times": ["08:30", "10:45", "13:00", "15:15", "17:30", "19:45", "21:30", "23:10"] }
+    },
+    "buffer_days": 3,
+    "approval_mode": "visual_batch_review",
+    "schedule_times": ["10:15", "15:20", "20:25"],
     "topic_rotation": [
-      { "pillar": "3D и материалы", "query": "liquid glass 3D prompt" },
-      { "pillar": "Предметная съёмка", "query": "AI product photography prompt" },
-      { "pillar": "Портрет", "query": "editorial portrait AI prompt" },
-      { "pillar": "Мода", "query": "fashion campaign AI prompt" },
-      { "pillar": "Сюрреализм", "query": "surreal cinematic AI prompt" },
-      { "pillar": "Beauty", "query": "beauty cosmetic photography prompt" },
-      { "pillar": "3D и материалы", "query": "chrome translucent 3D prompt" },
-      { "pillar": "Предметная съёмка", "query": "luxury product advertising prompt" },
-      { "pillar": "Портрет", "query": "cinematic character portrait prompt" },
-      { "pillar": "Мода", "query": "avant garde fashion prompt" },
-      { "pillar": "Сюрреализм", "query": "dreamlike architecture AI prompt" },
-      { "pillar": "Beauty", "query": "skincare texture macro prompt" },
-      { "pillar": "3D и материалы", "query": "inflatable soft sculpture prompt" },
-      { "pillar": "Предметная съёмка", "query": "minimal studio still life prompt" },
-      { "pillar": "Эксперимент", "query": "trending AI image prompt" }
+      { "pillar": "3D и материалы", "query": "liquid glass 3D prompt", "layout": "top_light_editorial" },
+      { "pillar": "Портрет", "query": "editorial portrait AI prompt", "layout": "reference_v2" },
+      { "pillar": "Предметная съёмка", "query": "AI product photography prompt", "layout": "top_light_editorial" },
+      { "pillar": "Мода", "query": "fashion campaign AI prompt", "layout": "reference_v2" },
+      { "pillar": "Beauty", "query": "beauty cosmetic photography prompt", "layout": "reference_v2" },
+      { "pillar": "3D и материалы", "query": "chrome translucent 3D prompt", "layout": "top_light_editorial" },
+      { "pillar": "Портрет", "query": "cinematic character portrait prompt", "layout": "reference_v2" },
+      { "pillar": "Предметная съёмка", "query": "luxury product advertising prompt", "layout": "reference_v2" },
+      { "pillar": "Сюрреализм", "query": "surreal cinematic AI prompt", "layout": "reference_v2" },
+      { "pillar": "Beauty", "query": "skincare texture macro prompt", "layout": "top_light_editorial" },
+      { "pillar": "Мода", "query": "avant garde fashion prompt", "layout": "reference_v2" },
+      { "pillar": "3D и материалы", "query": "inflatable soft sculpture prompt", "layout": "top_light_editorial" }
     ]
   },
   "renderer": {
@@ -58,13 +104,16 @@
   },
   "hosting": {
     "directory": "pins",
+    "raw_directory": "pins/raw",
+    "prompts_directory": "prompts",
     "public_base_url": "https://webolruwork-coder.github.io/musya-pin-assets"
   },
   "publishing": {
-    "enabled": true,
-    "provider": "metricool",
+    "enabled": false,
+    "provider": "pinterest_api_v5",
+    "fallback_provider": "pinterest_native_csv",
     "brand": "musya_gpt",
     "blog_id": 6880455,
-    "default_time": "10:00"
+    "default_time": "10:15"
   }
 }

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "slug": "2026-10-10-slot-04-fashion-campaign-ai-prompt",
+  "title": "Промпт: 9 кадров модной кампании",
+  "description": "Создайте модную кампанию из девяти кадров: один образ, разные ракурсы и цельный свет. Откройте генератор и сделайте свою серию: https://musya.app/image-generation",
+  "prompt": "Создай модный фотосториборд 3×3: одна модель в кобальтовом кейпе на янтарной станции метро. Девять ракурсов от общего плана до фактуры ткани, единый свет и движение прохожих.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Промпты для нейросетей",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-10-slot-04-fashion-campaign-ai-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-10-slot-04-fashion-campaign-ai-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "промпт для нейросети",
+    "модная кампания",
+    "fashion storyboard",
+    "AI-фотография",
+    "фотосториборд 3×3",
+    "серия кадров",
+    "съёмка одежды",
+    "кинематографичный свет",
+    "генерация изображений"
+  ],
+  "tweaks": [
+    {
+      "slot": "light",
+      "label": "Прямая вспышка",
+      "append": " Снято со встроенной прямой вспышкой в эстетике глянцевого кампейна."
+    },
+    {
+      "slot": "bg",
+      "label": "Городская улица",
+      "append": " Фон: вечерняя улица мегаполиса с мягким размытием огней."
+    },
+    {
+      "slot": "photo",
+      "label": "+ По своему фото",
+      "append": " Сохрани внешность модели или одежду с загруженного фото."
+    }
+  ],
+  "targetUrl": "https://musya.app/image-generation",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-10-10-slot-04-fashion-campaign-ai-prompt.json",
+  "publishedAt": "2026-11-02T05:00:00+03:00"
+}

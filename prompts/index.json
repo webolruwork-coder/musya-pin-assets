@@ -1,0 +1,476 @@
+{
+  "version": 1,
+  "count": 47,
+  "items": [
+    {
+      "slug": "2026-11-04-slot-02-ai-product-photography-prompt",
+      "title": "Промпт для портрета с питомцем — создай в Musya",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная съёмка",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-11-04-slot-02-ai-product-photography-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-11-04-slot-02-ai-product-photography-prompt.png",
+      "publishedAt": "2026-11-10T14:30:00+03:00"
+    },
+    {
+      "slug": "2026-10-25-slot-06-beauty-cosmetic-photography-prompt",
+      "title": "Промпт для beauty-макро: кобальтовая подводка — Musya",
+      "category": "beauty_macro",
+      "categoryLabel": "Beauty",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-25-slot-06-beauty-cosmetic-photography-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-25-slot-06-beauty-cosmetic-photography-prompt.png",
+      "publishedAt": "2026-11-10T13:00:00+03:00"
+    },
+    {
+      "slug": "2026-10-25-slot-05-surreal-cinematic-ai-prompt",
+      "title": "Промпт: терракотовый сон среди облаков — Musya",
+      "category": "concept_art",
+      "categoryLabel": "Сюрреализм",
+      "model": "Midjourney v7",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-25-slot-05-surreal-cinematic-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-25-slot-05-surreal-cinematic-ai-prompt.png",
+      "publishedAt": "2026-11-03T10:00:00+03:00"
+    },
+    {
+      "slug": "2026-10-25-slot-04-fashion-campaign-ai-prompt",
+      "title": "Промпт для fashion-съёмки с солнечным светом — Musya",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-25-slot-04-fashion-campaign-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-25-slot-04-fashion-campaign-ai-prompt.png",
+      "publishedAt": "2026-11-03T08:30:00+03:00"
+    },
+    {
+      "slug": "2026-10-25-slot-03-editorial-portrait-ai-prompt",
+      "title": "Промпт для портрета с жемчугом — создай в Musya",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-25-slot-03-editorial-portrait-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-25-slot-03-editorial-portrait-ai-prompt.png",
+      "publishedAt": "2026-11-03T07:00:00+03:00"
+    },
+    {
+      "slug": "2026-10-25-slot-02-ai-product-photography-prompt",
+      "title": "Промпт для предметной съёмки мыла — создай в Musya",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная съёмка",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-25-slot-02-ai-product-photography-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-25-slot-02-ai-product-photography-prompt.png",
+      "publishedAt": "2026-11-03T05:30:00+03:00"
+    },
+    {
+      "slug": "2026-10-25-slot-01-liquid-glass-3d-prompt",
+      "title": "Скат из жидкого стекла — 3D-промпт для Musya",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-25-slot-01-liquid-glass-3d-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-25-slot-01-liquid-glass-3d-prompt.png",
+      "publishedAt": "2026-11-03T04:00:00+03:00"
+    },
+    {
+      "slug": "2026-10-23-slot-03-editorial-portrait-ai-prompt",
+      "title": "Промпт: портрет с серебристыми кудрями — создай в Musya",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-23-slot-03-editorial-portrait-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-23-slot-03-editorial-portrait-ai-prompt.png",
+      "publishedAt": "2026-11-03T02:30:00+03:00"
+    },
+    {
+      "slug": "2026-10-23-slot-02-ai-product-photography-prompt",
+      "title": "Промпт для предметной съёмки: наушники в каплях — Musya",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная съёмка",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-23-slot-02-ai-product-photography-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-23-slot-02-ai-product-photography-prompt.png",
+      "publishedAt": "2026-11-02T23:30:00+03:00"
+    },
+    {
+      "slug": "2026-10-23-slot-01-liquid-glass-3d-prompt",
+      "title": "Промпт для 3D: лист гинкго из жидкого стекла — Musya",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-23-slot-01-liquid-glass-3d-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-23-slot-01-liquid-glass-3d-prompt.png",
+      "publishedAt": "2026-11-02T22:00:00+03:00"
+    },
+    {
+      "slug": "2026-10-17-slot-02-ai-product-photography-prompt",
+      "title": "Промпт для премиальной предметной съёмки",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная съёмка",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-17-slot-02-ai-product-photography-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-17-slot-02-ai-product-photography-prompt.png",
+      "publishedAt": "2026-11-02T20:30:00+03:00"
+    },
+    {
+      "slug": "2026-10-16-slot-05-surreal-cinematic-ai-prompt",
+      "title": "Промпт: стеклянный кит в ночной оранжерее — создай в Musya",
+      "category": "concept_art",
+      "categoryLabel": "Сюрреализм",
+      "model": "Midjourney v7",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-16-slot-05-surreal-cinematic-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-16-slot-05-surreal-cinematic-ai-prompt.png",
+      "publishedAt": "2026-11-02T19:00:00+03:00"
+    },
+    {
+      "slug": "2026-10-16-slot-04-fashion-campaign-ai-prompt",
+      "title": "Промпт для fashion-кампании в архитектурном пространстве",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-16-slot-04-fashion-campaign-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-16-slot-04-fashion-campaign-ai-prompt.png",
+      "publishedAt": "2026-11-02T17:30:00+03:00"
+    },
+    {
+      "slug": "2026-10-16-slot-03-editorial-portrait-ai-prompt",
+      "title": "Промпт для editorial-портрета в движении",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-16-slot-03-editorial-portrait-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-16-slot-03-editorial-portrait-ai-prompt.png",
+      "publishedAt": "2026-11-02T16:00:00+03:00"
+    },
+    {
+      "slug": "2026-10-16-slot-02-ai-product-photography-prompt",
+      "title": "Промпт для предметной съёмки: янтарный флакон",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная съёмка",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-16-slot-02-ai-product-photography-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-16-slot-02-ai-product-photography-prompt.png",
+      "publishedAt": "2026-11-02T14:30:00+03:00"
+    },
+    {
+      "slug": "2026-10-16-slot-01-liquid-glass-3d-prompt",
+      "title": "Промпт: раковина из жидкого стекла — создать в Musya",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-16-slot-01-liquid-glass-3d-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-16-slot-01-liquid-glass-3d-prompt.png",
+      "publishedAt": "2026-11-02T13:00:00+03:00"
+    },
+    {
+      "slug": "2026-10-15-slot-05-surreal-cinematic-ai-prompt",
+      "title": "Промпт: груша в невесомости — создай в Musya",
+      "category": "concept_art",
+      "categoryLabel": "Сюрреализм",
+      "model": "Midjourney v7",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-15-slot-05-surreal-cinematic-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-15-slot-05-surreal-cinematic-ai-prompt.png",
+      "publishedAt": "2026-11-02T11:30:00+03:00"
+    },
+    {
+      "slug": "2026-10-15-slot-04-fashion-campaign-ai-prompt",
+      "title": "Промпт: яркая fashion-кампания — создай в Musya",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-15-slot-04-fashion-campaign-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-15-slot-04-fashion-campaign-ai-prompt.png",
+      "publishedAt": "2026-11-02T10:00:00+03:00"
+    },
+    {
+      "slug": "2026-10-15-slot-03-editorial-portrait-ai-prompt",
+      "title": "Промпт: портрет в движении — создай в Musya",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-15-slot-03-editorial-portrait-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-15-slot-03-editorial-portrait-ai-prompt.png",
+      "publishedAt": "2026-11-02T08:30:00+03:00"
+    },
+    {
+      "slug": "2026-10-15-slot-02-ai-product-photography-prompt",
+      "title": "Промпт для предметной съёмки чайника — создай в Musya",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная съёмка",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-15-slot-02-ai-product-photography-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-15-slot-02-ai-product-photography-prompt.png",
+      "publishedAt": "2026-11-02T07:00:00+03:00"
+    },
+    {
+      "slug": "2026-10-14-slot-02-ai-product-photography-prompt",
+      "title": "Промпт для предметной съёмки очков — создать в Musya",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная съёмка",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-14-slot-02-ai-product-photography-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-14-slot-02-ai-product-photography-prompt.png",
+      "publishedAt": "2026-11-02T05:30:00+03:00"
+    },
+    {
+      "slug": "2026-10-10-slot-04-fashion-campaign-ai-prompt",
+      "title": "Промпт: 9 кадров модной кампании",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-10-slot-04-fashion-campaign-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-10-slot-04-fashion-campaign-ai-prompt.png",
+      "publishedAt": "2026-11-02T05:00:00+03:00"
+    },
+    {
+      "slug": "2026-10-10-slot-03-editorial-portrait-ai-prompt",
+      "title": "Промпт для ночного editorial-портрета",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-10-slot-03-editorial-portrait-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-10-slot-03-editorial-portrait-ai-prompt.png",
+      "publishedAt": "2026-11-02T04:45:00+03:00"
+    },
+    {
+      "slug": "2026-10-10-slot-02-ai-product-photography-prompt",
+      "title": "Промпт для предметной AI-съёмки",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная съёмка",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-10-slot-02-ai-product-photography-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-10-slot-02-ai-product-photography-prompt.png",
+      "publishedAt": "2026-10-13T22:30:00+03:00"
+    },
+    {
+      "slug": "2026-10-10-slot-01-liquid-glass-3d-prompt",
+      "title": "Промпт: скульптура из жидкого стекла",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-10-slot-01-liquid-glass-3d-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-10-slot-01-liquid-glass-3d-prompt.png",
+      "publishedAt": "2026-10-13T22:15:00+03:00"
+    },
+    {
+      "slug": "2026-10-13-slot-05-surreal-cinematic-ai-prompt",
+      "title": "Промпт: город внутри времени — создать в Musya",
+      "category": "concept_art",
+      "categoryLabel": "Сюрреализм",
+      "model": "Midjourney v7",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-13-slot-05-surreal-cinematic-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-13-slot-05-surreal-cinematic-ai-prompt.png",
+      "publishedAt": "2026-10-13T22:00:00+03:00"
+    },
+    {
+      "slug": "2026-10-13-slot-04-fashion-campaign-ai-prompt",
+      "title": "Промпт для модной кампании в Musya",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-13-slot-04-fashion-campaign-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-13-slot-04-fashion-campaign-ai-prompt.png",
+      "publishedAt": "2026-10-13T21:45:00+03:00"
+    },
+    {
+      "slug": "2026-10-13-slot-03-editorial-portrait-ai-prompt",
+      "title": "Промпт: солнечный editorial-портрет в Musya",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-13-slot-03-editorial-portrait-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-13-slot-03-editorial-portrait-ai-prompt.png",
+      "publishedAt": "2026-10-13T21:30:00+03:00"
+    },
+    {
+      "slug": "2026-10-13-slot-02-ai-product-photography-prompt",
+      "title": "Промпт: создай рекламный кадр в Musya",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная съёмка",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-13-slot-02-ai-product-photography-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-13-slot-02-ai-product-photography-prompt.png",
+      "publishedAt": "2026-10-13T21:15:00+03:00"
+    },
+    {
+      "slug": "2026-10-13-slot-01-liquid-glass-3d-prompt",
+      "title": "Промпт: стеклянная орхидея в 3D",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-13-slot-01-liquid-glass-3d-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-13-slot-01-liquid-glass-3d-prompt.png",
+      "publishedAt": "2026-10-13T21:00:00+03:00"
+    },
+    {
+      "slug": "2026-10-09-slot-15-trending-ai-image-prompt",
+      "title": "Промпт для сюрреалистичного food still life",
+      "category": "food-still-life",
+      "categoryLabel": "Food still life",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-09-slot-15-trending-ai-image-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-09-slot-15-trending-ai-image-prompt.png",
+      "publishedAt": "2026-10-09T23:50:00+03:00"
+    },
+    {
+      "slug": "2026-10-09-slot-14-minimal-studio-still-life-prompt",
+      "title": "Промпт для дорогой женской аватарки",
+      "category": "luxury-avatar",
+      "categoryLabel": "Luxury avatar",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-09-slot-14-minimal-studio-still-life-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-09-slot-14-minimal-studio-still-life-prompt.png",
+      "publishedAt": "2026-10-09T22:25:00+03:00"
+    },
+    {
+      "slug": "2026-10-09-slot-13-inflatable-soft-sculpture-prompt",
+      "title": "Промпт для портрета с бликами воды",
+      "category": "general",
+      "categoryLabel": "Вода и свет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-09-slot-13-inflatable-soft-sculpture-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-09-slot-13-inflatable-soft-sculpture-prompt.png",
+      "publishedAt": "2026-10-09T21:00:00+03:00"
+    },
+    {
+      "slug": "2026-10-09-slot-12-skincare-texture-macro-prompt",
+      "title": "Промпт для портрета наполовину рисунок",
+      "category": "mixed-media",
+      "categoryLabel": "Mixed media",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-09-slot-12-skincare-texture-macro-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-09-slot-12-skincare-texture-macro-prompt.png",
+      "publishedAt": "2026-10-09T19:35:00+03:00"
+    },
+    {
+      "slug": "2026-10-09-slot-11-dreamlike-architecture-ai-prompt",
+      "title": "Промпт для яркого fisheye-портрета",
+      "category": "fisheye",
+      "categoryLabel": "Fisheye",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-09-slot-11-dreamlike-architecture-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-09-slot-11-dreamlike-architecture-ai-prompt.png",
+      "publishedAt": "2026-10-09T18:10:00+03:00"
+    },
+    {
+      "slug": "2026-10-09-slot-10-avant-garde-fashion-prompt",
+      "title": "Промпт для рекламы сыворотки",
+      "category": "skincare-macro",
+      "categoryLabel": "Skincare macro",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-09-slot-10-avant-garde-fashion-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-09-slot-10-avant-garde-fashion-prompt.png",
+      "publishedAt": "2026-10-09T16:45:00+03:00"
+    },
+    {
+      "slug": "2026-10-09-slot-09-cinematic-character-portrait-prompt",
+      "title": "Промпт для кинематографичного мужского портрета",
+      "category": "general",
+      "categoryLabel": "Кинопортрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-09-slot-09-cinematic-character-portrait-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-09-slot-09-cinematic-character-portrait-prompt.png",
+      "publishedAt": "2026-10-09T15:20:00+03:00"
+    },
+    {
+      "slug": "2026-10-09-slot-08-luxury-product-advertising-prompt",
+      "title": "Промпт для двойного концептуального портрета",
+      "category": "concept-portrait",
+      "categoryLabel": "Concept portrait",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-09-slot-08-luxury-product-advertising-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-09-slot-08-luxury-product-advertising-prompt.png",
+      "publishedAt": "2026-10-09T13:55:00+03:00"
+    },
+    {
+      "slug": "2026-10-09-slot-07-chrome-translucent-3d-prompt",
+      "title": "Промпт для мужского fashion-портрета",
+      "category": "general",
+      "categoryLabel": "Мужской портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-09-slot-07-chrome-translucent-3d-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-09-slot-07-chrome-translucent-3d-prompt.png",
+      "publishedAt": "2026-10-09T12:30:00+03:00"
+    },
+    {
+      "slug": "2026-10-09-slot-06-beauty-cosmetic-photography-prompt",
+      "title": "Промпт для карточки косметического продукта",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная съёмка",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-09-slot-06-beauty-cosmetic-photography-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-09-slot-06-beauty-cosmetic-photography-prompt.png",
+      "publishedAt": "2026-10-09T11:05:00+03:00"
+    },
+    {
+      "slug": "2026-10-09-slot-05-surreal-cinematic-ai-prompt",
+      "title": "Промпт для модного beauty-портрета",
+      "category": "editorial-makeup",
+      "categoryLabel": "Editorial makeup",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-09-slot-05-surreal-cinematic-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-09-slot-05-surreal-cinematic-ai-prompt.png",
+      "publishedAt": "2026-10-09T09:40:00+03:00"
+    },
+    {
+      "slug": "2026-10-09-slot-04-fashion-campaign-ai-prompt",
+      "title": "Промпт для outdoor-рекламы одежды",
+      "category": "outdoor-fashion",
+      "categoryLabel": "Outdoor fashion",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-09-slot-04-fashion-campaign-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-09-slot-04-fashion-campaign-ai-prompt.png",
+      "publishedAt": "2026-10-09T08:15:00+03:00"
+    },
+    {
+      "slug": "2026-10-09-slot-03-editorial-portrait-ai-prompt",
+      "title": "Промпт для живого крупного портрета",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-09-slot-03-editorial-portrait-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-09-slot-03-editorial-portrait-ai-prompt.png",
+      "publishedAt": "2026-10-09T06:50:00+03:00"
+    },
+    {
+      "slug": "2026-10-09-slot-02-ai-product-photography-prompt",
+      "title": "Промпт для beauty-кампании на природе",
+      "category": "beauty-product",
+      "categoryLabel": "Beauty product",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-09-slot-02-ai-product-photography-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-09-slot-02-ai-product-photography-prompt.png",
+      "publishedAt": "2026-10-09T05:25:00+03:00"
+    },
+    {
+      "slug": "2026-10-09-slot-01-liquid-glass-3d-prompt",
+      "title": "Промпт для рекламной съёмки косметики",
+      "category": "general",
+      "categoryLabel": "Косметика",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-09-slot-01-liquid-glass-3d-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-09-slot-01-liquid-glass-3d-prompt.png",
+      "publishedAt": "2026-10-09T04:00:00+03:00"
+    },
+    {
+      "slug": "2026-09-22-liquid-glass-bookmark",
+      "title": "Промпт: 3D-закладка из жидкого стекла",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-09-22-liquid-glass-bookmark.png",
+      "pinImageUrl": "https://raw.githubusercontent.com/webolruwork-coder/musya-pin-assets/4673b65992363172ae672ce6a4e1806f1ad887f2/pins/2026-09-22-liquid-glass-bookmark.png",
+      "publishedAt": "2026-10-08T23:45:00+03:00"
+    },
+    {
+      "slug": "2026-09-21-prompt-trends",
+      "title": "Промпт для эффектной предметной съёмки с нейросетью",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-09-21-prompt-trends.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-09-21-prompt-trends.png",
+      "publishedAt": "2026-09-22T16:40:00+03:00"
+    }
+  ]
+}

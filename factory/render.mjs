@@ -47,31 +47,66 @@ export function wrapText(value, maxCharacters = 64, maxLines = 7) {
   return lines;
 }
 
-export function makeSvg({ sourceImage, prompt, layout = "bottom_dark_editorial" }) {
+export function makeSvg({
+  sourceImage,
+  prompt,
+  layout = "bottom_dark_editorial",
+  ctaText = "Подстроить и повторить → musya.app",
+}) {
   const imageUrl = pathToFileURL(sourceImage).href;
+  const safeCta = escapeXml(ctaText);
   if (layout === "top_light_editorial") {
-    const lines = wrapText(prompt, 76, 4)
-      .map((line, index) => `<tspan x="1" dy="${index === 0 ? 0 : 23}">${escapeXml(line)}</tspan>`)
+    const lines = wrapText(prompt, 72, 4)
+      .map((line, index) => `<tspan x="1" dy="${index === 0 ? 0 : 24}">${escapeXml(line)}</tspan>`)
       .join("");
     return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1500" viewBox="0 0 1000 1500">
   <defs>
     <linearGradient id="top-light" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.72" stop-color="#ffffff" stop-opacity="0.65"/>
       <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <image x="0" y="0" width="1000" height="1500" preserveAspectRatio="xMidYMid slice" href="${escapeXml(imageUrl)}" xlink:href="${escapeXml(imageUrl)}"/>
-  <rect x="0" y="0" width="1000" height="460" fill="url(#top-light)"/>
+  <rect x="0" y="0" width="1000" height="470" fill="url(#top-light)"/>
   <g transform="translate(52 62)" fill="#171717">
-    <text x="1" y="21" font-family="Avenir Next, Avenir, Helvetica Neue, sans-serif" font-size="18" font-weight="600" letter-spacing="0.8">@musya_gpt</text>
-    <text x="-1" y="135" font-family="Avenir Next Demi Bold, Avenir Next, Helvetica Neue, sans-serif" font-size="116" font-weight="600" letter-spacing="1.4">ПРОМПТ</text>
-    <text x="1" y="179" font-family="Avenir Next, Avenir, Helvetica Neue, sans-serif" font-size="18" font-weight="500" letter-spacing="0.1" opacity="0.96">${lines}</text>
+    <text x="1" y="21" font-family="Avenir Next, Avenir, Helvetica Neue, sans-serif" font-size="18" font-weight="600" letter-spacing="0.6">@musya_gpt</text>
+    <text x="-1" y="135" font-family="Avenir Next Demi Bold, Avenir Next, Helvetica Neue, sans-serif" font-size="112" font-weight="600" letter-spacing="1.2">ПРОМПТ</text>
+    <text x="1" y="180" font-family="Avenir Next, Avenir, Helvetica Neue, sans-serif" font-size="18.5" font-weight="500" letter-spacing="0.1" opacity="0.95">${lines}</text>
+  </g>
+  <g transform="translate(52 1344)">
+    <rect x="0" y="0" width="388" height="48" rx="24" fill="#111417" fill-opacity="0.88"/>
+    <text x="194" y="30" fill="#ffffff" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="0.2">${safeCta}</text>
   </g>
 </svg>`;
   }
 
-  const lines = wrapText(prompt)
+  if (layout === "reference_v2") {
+    const lines = wrapText(prompt, 56, 4)
+      .map((line, index) => `<tspan x="500" dy="${index === 0 ? 0 : 28}">${escapeXml(line)}</tspan>`)
+      .join("");
+    return `<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1500" viewBox="0 0 1000 1500">
+  <defs>
+    <linearGradient id="ref-scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#121016" stop-opacity="0"/>
+      <stop offset="0.48" stop-color="#121016" stop-opacity="0.52"/>
+      <stop offset="1" stop-color="#121016" stop-opacity="0.90"/>
+    </linearGradient>
+  </defs>
+  <image x="0" y="0" width="1000" height="1500" preserveAspectRatio="xMidYMid slice" href="${escapeXml(imageUrl)}" xlink:href="${escapeXml(imageUrl)}"/>
+  <rect x="0" y="830" width="1000" height="670" fill="url(#ref-scrim)"/>
+  <text x="500" y="1148" fill="#ffffff" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="78" font-weight="500" letter-spacing="1.5">ПРОМПТ</text>
+  <text x="500" y="1202" fill="#ffffff" fill-opacity="0.93" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="400">${lines}</text>
+  <g transform="translate(302 1344)">
+    <rect x="0" y="0" width="396" height="48" rx="24" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="198" y="30" fill="#0B0D0F" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="0.1">${safeCta}</text>
+  </g>
+</svg>`;
+  }
+
+  const lines = wrapText(prompt, 60, 4)
     .map((line, index) => `<tspan x="500" dy="${index === 0 ? 0 : 28}">${escapeXml(line)}</tspan>`)
     .join("");
 
@@ -86,10 +121,13 @@ export function makeSvg({ sourceImage, prompt, layout = "bottom_dark_editorial" 
   </defs>
   <image x="0" y="0" width="1000" height="1500" preserveAspectRatio="xMidYMid slice" href="${escapeXml(imageUrl)}" xlink:href="${escapeXml(imageUrl)}"/>
   <rect x="0" y="760" width="1000" height="740" fill="url(#bottom-scrim)"/>
-  <text x="500" y="52" fill="#ffffff" fill-opacity="0.82" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" letter-spacing="0.4">больше про нейросети → @musya_gpt</text>
-  <text x="500" y="1150" fill="#ffffff" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="76" font-weight="700" letter-spacing="1">ПРОМПТ</text>
-  <line x1="154" y1="1185" x2="846" y2="1185" stroke="#ffffff" stroke-opacity="0.48" stroke-width="1"/>
-  <text x="500" y="1235" fill="#ffffff" fill-opacity="0.96" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="400">${lines}</text>
+  <text x="500" y="1138" fill="#ffffff" text-anchor="middle" font-family="Avenir Next Demi Bold, Avenir Next, Helvetica Neue, sans-serif" font-size="76" font-weight="600" letter-spacing="1">ПРОМПТ</text>
+  <line x1="184" y1="1172" x2="816" y2="1172" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1"/>
+  <text x="500" y="1214" fill="#ffffff" fill-opacity="0.95" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="20.5" font-weight="400">${lines}</text>
+  <g transform="translate(302 1348)">
+    <rect x="0" y="0" width="396" height="46" rx="23" fill="#ffffff" fill-opacity="0.90"/>
+    <text x="198" y="29" fill="#0B0D0F" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="600">${safeCta}</text>
+  </g>
 </svg>`;
 }
 

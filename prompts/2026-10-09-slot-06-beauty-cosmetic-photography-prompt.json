@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "slug": "2026-10-09-slot-06-beauty-cosmetic-photography-prompt",
+  "title": "Промпт для карточки косметического продукта",
+  "description": "Поставь матовый голубой тюбик на широкий мазок крема: мягкий серо-голубой фон, аккуратная тень, чистый каталог и ощущение свежести. Скопируйте промпт и создайте собственную вариацию в генераторе Musya: https://musya.app/image-generation",
+  "prompt": "Поставь матовый голубой тюбик на широкий мазок крема: мягкий серо-голубой фон, аккуратная тень, чистый каталог и ощущение свежести.",
+  "category": "product_ecom",
+  "categoryLabel": "Предметная съёмка",
+  "model": "Nano Banana Pro",
+  "board": "Промпты для нейросетей",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-09-slot-06-beauty-cosmetic-photography-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-09-slot-06-beauty-cosmetic-photography-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "промпт",
+    "нейросеть",
+    "генерация изображений",
+    "AI фото",
+    "предметная съёмка",
+    "Musya"
+  ],
+  "tweaks": [
+    {
+      "slot": "addon",
+      "label": "Банка крема",
+      "append": " В центре кадра минималистичная матовая банка крема без логотипов."
+    },
+    {
+      "slot": "bg",
+      "label": "Капли воды",
+      "append": " Добавь реалистичные капли воды и влажные блики на поверхности."
+    },
+    {
+      "slot": "light",
+      "label": "Утренний свет",
+      "append": " Освещение: мягкий утренний солнечный луч сбоку и длинные тени."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Свой товар по фото",
+      "append": " Сохрани форму и упаковку товара с загруженного фото."
+    }
+  ],
+  "targetUrl": "https://musya.app/image-generation",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-10-09-slot-06-beauty-cosmetic-photography-prompt.json",
+  "publishedAt": "2026-10-09T11:05:00+03:00"
+}

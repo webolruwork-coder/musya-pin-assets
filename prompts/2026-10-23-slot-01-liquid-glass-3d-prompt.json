@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "slug": "2026-10-23-slot-01-liquid-glass-3d-prompt",
+  "title": "Промпт для 3D: лист гинкго из жидкого стекла — Musya",
+  "description": "Дымчато-оливковое стекло, янтарные прожилки и мягкие каустики: промпт для скульптурного листа гинкго в редакционной предметной съёмке. Сохраните идею и создайте свой вариант в Musya: https://musya.app/image-generation",
+  "prompt": "Лист гинкго из жидкого стекла на бордовом постаменте. Дымчато-оливковые преломления, янтарные прожилки, фон слоновой кости, боковой студийный свет и мягкие каустики. Вертикальный 3D-рендер, без надписей.",
+  "category": "3d_liquid_glass",
+  "categoryLabel": "3D и материалы",
+  "model": "Nano Banana Pro",
+  "board": "Промпты для нейросетей",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-23-slot-01-liquid-glass-3d-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-23-slot-01-liquid-glass-3d-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "промпт",
+    "жидкое стекло",
+    "3D рендер",
+    "гинкго",
+    "генерация изображений",
+    "Musya"
+  ],
+  "tweaks": [
+    {
+      "slot": "addon",
+      "label": "Флакон духов",
+      "append": " Замени главный объект на прозрачный флакон духов без надписей."
+    },
+    {
+      "slot": "addon",
+      "label": "3D-логотип",
+      "append": " Сделай объект в форме объёмного стеклянного значка логотипа."
+    },
+    {
+      "slot": "bg",
+      "label": "Тёмный стол",
+      "append": " Поставь объект на тёмно-графитовый матовый стол."
+    },
+    {
+      "slot": "photo",
+      "label": "+ По своему фото",
+      "append": " Возьми форму предмета с прикреплённого фото."
+    }
+  ],
+  "targetUrl": "https://musya.app/image-generation",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-10-23-slot-01-liquid-glass-3d-prompt.json",
+  "publishedAt": "2026-11-02T22:00:00+03:00"
+}

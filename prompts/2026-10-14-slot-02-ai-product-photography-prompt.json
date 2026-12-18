@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "slug": "2026-10-14-slot-02-ai-product-photography-prompt",
+  "title": "Промпт для предметной съёмки очков — создать в Musya",
+  "description": "Создайте предметный кадр с чёрными очками, розовым сатином и мягким студийным светом. Скопируйте промпт с пина и попробуйте его в Musya: https://musya.app/image-generation. Меняйте цвет ткани и форму оправы под свою идею.",
+  "prompt": "Чёрные ацетатные очки на складке розового сатина. Молочный фон, мягкий боковой свет, диагональный ракурс, естественные тени и тонкие блики на линзах. Предметная съёмка, 85 мм, без логотипов.",
+  "category": "product_ecom",
+  "categoryLabel": "Предметная съёмка",
+  "model": "Nano Banana Pro",
+  "board": "Промпты для нейросетей",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-14-slot-02-ai-product-photography-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-14-slot-02-ai-product-photography-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "промпт",
+    "предметная съёмка",
+    "очки",
+    "нейросеть",
+    "генерация изображений"
+  ],
+  "tweaks": [
+    {
+      "slot": "addon",
+      "label": "Банка крема",
+      "append": " В центре кадра минималистичная матовая банка крема без логотипов."
+    },
+    {
+      "slot": "bg",
+      "label": "Капли воды",
+      "append": " Добавь реалистичные капли воды и влажные блики на поверхности."
+    },
+    {
+      "slot": "light",
+      "label": "Утренний свет",
+      "append": " Освещение: мягкий утренний солнечный луч сбоку и длинные тени."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Свой товар по фото",
+      "append": " Сохрани форму и упаковку товара с загруженного фото."
+    }
+  ],
+  "targetUrl": "https://musya.app/image-generation",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-10-14-slot-02-ai-product-photography-prompt.json",
+  "publishedAt": "2026-11-02T05:30:00+03:00"
+}

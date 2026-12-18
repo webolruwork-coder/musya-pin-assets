@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "slug": "2026-10-13-slot-02-ai-product-photography-prompt",
+  "title": "Промпт: создай рекламный кадр в Musya",
+  "description": "Превратите обычное фото продукта в выразительную предметную съёмку: сравните чистый каталог и тёплую рекламную сцену. Скопируйте промпт и создайте свой кадр в Musya: https://musya.app/image-generation",
+  "prompt": "Один янтарный флакон аромата в двух кадрах: слева светлая каталожная съёмка, справа тёплая рекламная сцена с боковым солнцем и цитрусовой цедрой. Форма флакона одинакова, без логотипа.",
+  "category": "product_ecom",
+  "categoryLabel": "Предметная съёмка",
+  "model": "Nano Banana Pro",
+  "board": "Промпты для нейросетей",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-13-slot-02-ai-product-photography-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-13-slot-02-ai-product-photography-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "промпт для нейросети",
+    "предметная съёмка",
+    "AI product photography",
+    "рекламный кадр",
+    "фото продукта",
+    "генерация изображений",
+    "парфюмерия"
+  ],
+  "tweaks": [
+    {
+      "slot": "addon",
+      "label": "Банка крема",
+      "append": " В центре кадра минималистичная матовая банка крема без логотипов."
+    },
+    {
+      "slot": "bg",
+      "label": "Капли воды",
+      "append": " Добавь реалистичные капли воды и влажные блики на поверхности."
+    },
+    {
+      "slot": "light",
+      "label": "Утренний свет",
+      "append": " Освещение: мягкий утренний солнечный луч сбоку и длинные тени."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Свой товар по фото",
+      "append": " Сохрани форму и упаковку товара с загруженного фото."
+    }
+  ],
+  "targetUrl": "https://musya.app/image-generation",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-10-13-slot-02-ai-product-photography-prompt.json",
+  "publishedAt": "2026-10-13T21:15:00+03:00"
+}

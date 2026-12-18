@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "slug": "2026-10-16-slot-02-ai-product-photography-prompt",
+  "title": "Промпт для предметной съёмки: янтарный флакон",
+  "description": "Сохраните промпт для чистой editorial-предметной съёмки с архитектурной композицией и тёплым светом. Создайте свой визуал в Musya: https://musya.app/image-generation",
+  "prompt": "Арочный флакон янтарного парфюма на известняковом пьедестале, тёплый боковой свет, длинная тень, редакционная предметная съёмка, фотореализм",
+  "category": "product_ecom",
+  "categoryLabel": "Предметная съёмка",
+  "model": "Nano Banana Pro",
+  "board": "Промпты для нейросетей",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-16-slot-02-ai-product-photography-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-16-slot-02-ai-product-photography-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "промпт для нейросети",
+    "предметная съёмка",
+    "product photography",
+    "AI изображение",
+    "парфюмерия",
+    "визуал для Pinterest"
+  ],
+  "tweaks": [
+    {
+      "slot": "addon",
+      "label": "Банка крема",
+      "append": " В центре кадра минималистичная матовая банка крема без логотипов."
+    },
+    {
+      "slot": "bg",
+      "label": "Капли воды",
+      "append": " Добавь реалистичные капли воды и влажные блики на поверхности."
+    },
+    {
+      "slot": "light",
+      "label": "Утренний свет",
+      "append": " Освещение: мягкий утренний солнечный луч сбоку и длинные тени."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Свой товар по фото",
+      "append": " Сохрани форму и упаковку товара с загруженного фото."
+    }
+  ],
+  "targetUrl": "https://musya.app/image-generation",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-10-16-slot-02-ai-product-photography-prompt.json",
+  "publishedAt": "2026-11-02T14:30:00+03:00"
+}

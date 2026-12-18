@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "slug": "2026-10-13-slot-01-liquid-glass-3d-prompt",
+  "title": "Промпт: стеклянная орхидея в 3D",
+  "description": "Создайте свою прозрачную 3D-орхидею с жидкими лепестками, каустиками и мягким студийным светом. Откройте Musya и запустите генерацию по промпту: https://musya.app/image-generation",
+  "prompt": "Стеклянная орхидея из текучих прозрачных лепестков на коралловом фоне; косой макроракурс, мягкий свет и радужные каустики.",
+  "category": "3d_liquid_glass",
+  "categoryLabel": "3D и материалы",
+  "model": "Nano Banana Pro",
+  "board": "Промпты для нейросетей",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-13-slot-01-liquid-glass-3d-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-13-slot-01-liquid-glass-3d-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "промпт для нейросети",
+    "жидкое стекло",
+    "3D-арт",
+    "стеклянная орхидея",
+    "генерация изображений",
+    "AI-арт",
+    "каустики",
+    "студийный рендер"
+  ],
+  "tweaks": [
+    {
+      "slot": "addon",
+      "label": "Флакон духов",
+      "append": " Замени главный объект на прозрачный флакон духов без надписей."
+    },
+    {
+      "slot": "addon",
+      "label": "3D-логотип",
+      "append": " Сделай объект в форме объёмного стеклянного значка логотипа."
+    },
+    {
+      "slot": "bg",
+      "label": "Тёмный стол",
+      "append": " Поставь объект на тёмно-графитовый матовый стол."
+    },
+    {
+      "slot": "photo",
+      "label": "+ По своему фото",
+      "append": " Возьми форму предмета с прикреплённого фото."
+    }
+  ],
+  "targetUrl": "https://musya.app/image-generation",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-10-13-slot-01-liquid-glass-3d-prompt.json",
+  "publishedAt": "2026-10-13T21:00:00+03:00"
+}

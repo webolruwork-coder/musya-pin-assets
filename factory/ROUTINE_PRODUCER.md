@@ -1,38 +1,23 @@
-# Routine: Musya Pinterest Producer
+# Routine: Musya Pinterest Producer (Factory v2)
 
-Работай в локальном основном checkout репозитория `musya-pin-assets`, не в отдельном worktree. За один запуск создавай или продолжай ровно один пин для завтрашней даты в `Europe/Moscow`.
+Работай в локальном checkout репозитория `musya-pin-assets`. Создавай партию на целевую дату в `Europe/Moscow` из расчёта **3 пина/день** (`10:15`, `15:20`, `20:25` МСК; при масштабировании — 5 или 8 слотов из `config.json → scale_presets`).
 
 ## Каждый запуск
 
-1. Прочитай `factory/config.json`, `factory/state.json` и эту инструкцию. Выполни `npm run factory:init`.
-2. Вычисли завтрашнюю дату в `Europe/Moscow` и выполни:
+1. Прочитай `factory/config.json`, `factory/taste-profile.json`, `factory/state.json` и эту инструкцию. Выполни `npm run factory:init`.
+2. Вычисли целевую дату в `Europe/Moscow` и выполни:
 
    ```bash
    npm run factory:seed-day -- --date <YYYY-MM-DD>
    node factory/cli.mjs next --date <YYYY-MM-DD> --lane production
    ```
 
-3. Если активного production manifest нет, обнови `npm run factory:review`, сообщи, что партия готова к проверке, и остановись.
-4. Обработай только полученный manifest:
-   - один раз за день открой **глобальную публичную выдачу Pinterest** по точному запросу `промпт`, сохрани первые 25 organic pin ID и изображения через ответ `BaseSearchResource` в `factory/research/<YYYY-MM-DD>/global-prompt-response.json`, затем выполни `npm run factory:research-pinterest -- --input <response> --output factory/research/<YYYY-MM-DD>/global-prompt-search.json --query "промпт"`;
-   - ранжируй кандидатов по публичным сохранениям (`pinterestapp:repins`), если счётчик доступен, затем по позиции в выдаче и повторяемости визуального паттерна; не выдумывай лайки или сохранения;
-   - один раз за день получи через Metricool MCP аналитику собственных Pinterest-пинов за последние 30 дней и используй её только как дополнительную проверку выбранного паттерна;
-   - визуально открой минимум три изображения из верхней части глобального рейтинга и выбери один измеренный сильный паттерн;
-   - не повторяй reference URL или почти одинаковую композицию из других manifests;
-   - запиши 25 проанализированных результатов, глобальный rank, публичные сохранения, выбранный референс, переносимые признаки и намеренные изменения;
-   - создай через ImageGen оригинальную вертикальную основу, затем отрендери пин 1000×1500;
-   - заголовок, описание и CTA должны вести на `https://musya.app/image-generation`;
-   - пройди последовательные стадии до `rendered`, затем выполни `npm run factory:validate -- <run-id>`.
-5. После успешной проверки CLI автоматически запишет `approval.status = approved`. Выполни `npm run factory:review`. Не публикуй из producer-задачи: публикацией занимается отдельный Publisher.
-
-## Ограничения
-
-- Максимум один пин за запуск и 15 manifests на целевую дату.
-- Не обходи автоматический quality gate, не хости и не публикуй пины из producer-задачи.
-- Не копируй чужие изображения и не делай концепт по одним текстовым ссылкам.
-- Если глобальную выдачу Pinterest или публичные метрики выбранного референса получить не удалось, запиши причину в manifest и не переходи к следующему пину.
-- Если в рабочем каталоге есть чужие незакоммиченные изменения, не удаляй и не перезаписывай их.
-
-Рекомендуемое расписание: каждый час с 07:00 до 21:00 по Москве, 15 запусков:
-
-`RRULE:FREQ=DAILY;BYHOUR=7,8,9,10,11,12,13,14,15,16,17,18,19,20,21;BYMINUTE=0`
+3. Если активного `production` manifest нет, выполни `npm run factory:export-pages` и `npm run factory:review`, сообщи о готовности партии и остановись.
+4. Обработай полученный manifest:
+   - опирайся на `factory/taste-profile.json` и ротацию поисковых запросов `config.json → research.query_pool` (портрет, бьюти-макро, жидкое стекло/3D, fashion-кампейн, предметка);
+   - публичный счётчик сохранений Pinterest (`pinterestapp:repins`) фиксируй, если он отдан в ответе, но **не блокируй** пин при `null` (`require_public_saves = false`);
+   - сгенерируй чистый вертикальный исходник `2:3` без текста и водяных знаков, сохрани в `factory/runs/<id>/source.png`;
+   - напиши живой русский `content.prompt_ru` (первая фраза уходит в 3–4 строки тизера на обложке пина, полный текст — в редактируемое поле на `https://musya.app/p/<id>`), уникальный `title_ru`, `description_ru` с призывом подстроить промпт под себя на `musya.app`, `keywords_ru` и при необходимости массив чипов `content.tweaks`;
+   - убедись, что `publishing.target_url` построен со строчными `utm_source=pinterest&utm_medium=organic_pin&utm_campaign=<pillar>&utm_content=<id>` на `https://musya.app/p/<id>`, а `publishing.board` соответствует рубрике из `boards_by_pillar`;
+   - отрендери карточку `1000×1500` (`npm run factory:render -- <run-id>`) с плашкой `Подстроить и повторить → musya.app` и прогони `npm run factory:validate -- <run-id>`.
+5. После валидации выполни `npm run factory:export-pages` и `npm run factory:review`. Публикацию во внешние сервисы без подтверждения не запускай.
