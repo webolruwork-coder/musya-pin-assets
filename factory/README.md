@@ -45,9 +45,9 @@ queued → research_ready → concept_ready → generated → rendered
 `needs_review` и `failed` — боковые состояния. Команда перехода разрешает только следующий линейный статус; повтор того же статуса идемпотентен.
 
 ## 6 SEO-досок Pinterest (`config.json → boards_by_pillar`)
-- `photo_prompts` → `Промпты для фото и ИИ-фотосессий`
-- `tryon_outfit_beauty` → `Бьюти, макияж и образы — промпты ИИ`
-- `cards_stickers` → `3D, стекло и стикеры — промпты для нейросетей`
-- `marketing_smm` → `Предметная съёмка и визуал для брендов в ИИ`
-- `video_prompts` → `Кинематографичные кадры и ИИ-видео`
-- fallback → `Промпты для нейросетей`
+- `Портрет` → `ИИ-фотосессии и портреты` (`utm_campaign=ai_portraits`)
+- `Предметная съёмка` → `Нейрофотосессия товаров · WB и Ozon` (`utm_campaign=product_ecom`)
+- `3D и материалы` → `3D и Liquid Glass промпты` (`utm_campaign=3d_liquid_glass`)
+- `Beauty` → `Beauty-макро и косметика в ИИ` (`utm_campaign=beauty_macro`)
+- `Мода` → `Fashion и рекламные кампейны в ИИ` (`utm_campaign=fashion_editorial`)
+- `Сюрреализм` → `Концептуальный AI-арт и постеры` (`utm_campaign=concept_art`)

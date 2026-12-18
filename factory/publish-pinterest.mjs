@@ -84,14 +84,16 @@ export function buildPinterestApiPinPayload(manifest, config, boardId) {
 async function exportCsvBatch({ date = null, outDir = null }) {
   const config = await readJson(CONFIG_PATH);
   const state = await readJson(STATE_PATH);
+  const datePrefixes = date ? date.split(",").map((d) => d.trim()).filter(Boolean) : null;
+  const folderLabel = datePrefixes ? (datePrefixes.length === 1 ? datePrefixes[0] : `${datePrefixes[0]}_to_${datePrefixes[datePrefixes.length - 1]}`) : "ready";
   const targetDir = outDir
     ? path.resolve(ROOT_DIR, outDir)
-    : path.join(FACTORY_DIR, "exports", date || "ready");
+    : path.join(FACTORY_DIR, "exports", folderLabel);
   const singlesDir = path.join(targetDir, "singles");
   await fs.mkdir(singlesDir, { recursive: true });
 
   const candidates = state.runs.filter((run) => {
-    if (date && !run.id.startsWith(`${date}-`)) return false;
+    if (datePrefixes && !datePrefixes.some((prefix) => run.id.startsWith(`${prefix}-`))) return false;
     return ["hosted", "validated"].includes(run.status);
   });
 

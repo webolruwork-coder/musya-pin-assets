@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "slug": "2026-12-21-slot-02-editorial-portrait-ai-prompt",
+  "title": "Портрет через стекло с каплями дождя в тёплом свете — промпт для ИИ",
+  "description": "Кинематографичный портретный промпт с эффектом съёмки через мокрое стекло. Подставьте свою внешность или поменяйте свет в один клик на странице промпта и сгенерируйте в Musya GPT.",
+  "prompt": "Атмосферный крупный портрет девушки в чёрном свитере крупной вязки, снятый сквозь оконное стекло с резкими каплями вечернего дождя: фокус на выразительных ореховых глазах и естественных веснушках, мягкий янтарный свет из комнаты, живая влажная кожа без ретуши, формат 2:3.",
+  "category": "ai_portraits",
+  "categoryLabel": "Портрет",
+  "model": "Nano Banana Pro",
+  "board": "ИИ-фотосессии и портреты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-21-slot-02-editorial-portrait-ai-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-21-slot-02-editorial-portrait-ai-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "портрет через стекло промпт",
+    "ии фотосессия дождь",
+    "красивый промпт портрет",
+    "нейрофото по фото",
+    "musya"
+  ],
+  "tweaks": [
+    {
+      "slot": "subject",
+      "label": "Мужской образ",
+      "find": "девушки в чёрном свитере крупной вязки",
+      "replace": "мужчины в тёмно-синем шерстяном свитере"
+    },
+    {
+      "slot": "surface",
+      "label": "Утренний туман",
+      "find": "вечернего дождя: фокус на выразительных ореховых глазах и естественных веснушках, мягкий янтарный свет из комнаты",
+      "replace": "конденсата: фокус на взгляде, мягкий холодный утренний свет"
+    },
+    {
+      "slot": "photo",
+      "label": "Со своим селфи",
+      "append": " Сохрани черты лица человека с прикреплённого фото."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-21-slot-02-editorial-portrait-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2026-12-21-slot-02-editorial-portrait-ai-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-21-slot-02-editorial-portrait-ai-prompt.json",
+  "publishedAt": "2026-12-21T15:20:00"
+}

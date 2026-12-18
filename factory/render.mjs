@@ -82,6 +82,33 @@ export function makeSvg({
 </svg>`;
   }
 
+  if (layout === "top_dark_editorial") {
+    const lines = wrapText(prompt, 72, 4)
+      .map((line, index) => `<tspan x="1" dy="${index === 0 ? 0 : 24}">${escapeXml(line)}</tspan>`)
+      .join("");
+    return `<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1500" viewBox="0 0 1000 1500">
+  <defs>
+    <linearGradient id="top-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B0D0F" stop-opacity="0.88"/>
+      <stop offset="0.72" stop-color="#0B0D0F" stop-opacity="0.48"/>
+      <stop offset="1" stop-color="#0B0D0F" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <image x="0" y="0" width="1000" height="1500" preserveAspectRatio="xMidYMid slice" href="${escapeXml(imageUrl)}" xlink:href="${escapeXml(imageUrl)}"/>
+  <rect x="0" y="0" width="1000" height="450" fill="url(#top-dark)"/>
+  <g transform="translate(52 62)" fill="#ffffff">
+    <text x="1" y="21" font-family="Avenir Next, Avenir, Helvetica Neue, sans-serif" font-size="18" font-weight="600" letter-spacing="0.6" opacity="0.88">@musya_gpt</text>
+    <text x="-1" y="135" font-family="Avenir Next Demi Bold, Avenir Next, Helvetica Neue, sans-serif" font-size="112" font-weight="600" letter-spacing="1.2">ПРОМПТ</text>
+    <text x="1" y="180" font-family="Avenir Next, Avenir, Helvetica Neue, sans-serif" font-size="18.5" font-weight="400" letter-spacing="0.1" opacity="0.93">${lines}</text>
+  </g>
+  <g transform="translate(52 1344)">
+    <rect x="0" y="0" width="396" height="48" rx="24" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="198" y="30" fill="#0B0D0F" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="0.1">${safeCta}</text>
+  </g>
+</svg>`;
+  }
+
   if (layout === "reference_v2") {
     const lines = wrapText(prompt, 56, 4)
       .map((line, index) => `<tspan x="500" dy="${index === 0 ? 0 : 28}">${escapeXml(line)}</tspan>`)

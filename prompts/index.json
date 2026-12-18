@@ -1,7 +1,97 @@
 {
   "version": 1,
-  "count": 47,
+  "count": 56,
   "items": [
+    {
+      "slug": "2026-12-21-slot-03-ai-product-photography-prompt",
+      "title": "Динамичный всплеск эспрессо в янтарном стекле — промпт для рекламы",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная съёмка",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-21-slot-03-ai-product-photography-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-21-slot-03-ai-product-photography-prompt.png",
+      "publishedAt": "2026-12-21T20:25:00"
+    },
+    {
+      "slug": "2026-12-21-slot-02-editorial-portrait-ai-prompt",
+      "title": "Портрет через стекло с каплями дождя в тёплом свете — промпт для ИИ",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-21-slot-02-editorial-portrait-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-21-slot-02-editorial-portrait-ai-prompt.png",
+      "publishedAt": "2026-12-21T15:20:00"
+    },
+    {
+      "slug": "2026-12-21-slot-01-liquid-glass-3d-prompt",
+      "title": "Объёмный замок-сердце из жидкого стекла с каустикой — 3D-промпт",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-21-slot-01-liquid-glass-3d-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-21-slot-01-liquid-glass-3d-prompt.png",
+      "publishedAt": "2026-12-21T10:15:00"
+    },
+    {
+      "slug": "2026-12-20-slot-03-inflatable-soft-sculpture-prompt",
+      "title": "Полупрозрачный 3D-кот из мятного желейного стекла — промпт для маскота",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-20-slot-03-inflatable-soft-sculpture-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-20-slot-03-inflatable-soft-sculpture-prompt.png",
+      "publishedAt": "2026-12-20T20:25:00"
+    },
+    {
+      "slug": "2026-12-20-slot-02-avant-garde-fashion-prompt",
+      "title": "Кутюрный профиль с высоким воротником из барочного жемчуга — fashion-промпт",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-20-slot-02-avant-garde-fashion-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-20-slot-02-avant-garde-fashion-prompt.png",
+      "publishedAt": "2026-12-20T15:20:00"
+    },
+    {
+      "slug": "2026-12-20-slot-01-skincare-texture-macro-prompt",
+      "title": "Макротекстура гелевой сыворотки с пипеткой — beauty-промпт для бренда",
+      "category": "beauty_macro",
+      "categoryLabel": "Beauty",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-20-slot-01-skincare-texture-macro-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-20-slot-01-skincare-texture-macro-prompt.png",
+      "publishedAt": "2026-12-20T10:15:00"
+    },
+    {
+      "slug": "2026-12-19-slot-03-surreal-cinematic-ai-prompt",
+      "title": "Стеклянные светящиеся бабочки над чёрной лестницей — кино-промпт",
+      "category": "concept_art",
+      "categoryLabel": "Сюрреализм",
+      "model": "Midjourney v7",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-19-slot-03-surreal-cinematic-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-19-slot-03-surreal-cinematic-ai-prompt.png",
+      "publishedAt": "2026-12-19T20:25:00"
+    },
+    {
+      "slug": "2026-12-19-slot-02-luxury-product-advertising-prompt",
+      "title": "Предметная съёмка парфюма на камне с каплями воды — промпт для товара",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная съёмка",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-19-slot-02-luxury-product-advertising-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-19-slot-02-luxury-product-advertising-prompt.png",
+      "publishedAt": "2026-12-19T15:20:00"
+    },
+    {
+      "slug": "2026-12-19-slot-01-cinematic-character-portrait-prompt",
+      "title": "Кинематографичный портрет в закатном контровом свете — промпт для ИИ",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-19-slot-01-cinematic-character-portrait-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-19-slot-01-cinematic-character-portrait-prompt.png",
+      "publishedAt": "2026-12-19T10:15:00"
+    },
     {
       "slug": "2026-11-04-slot-02-ai-product-photography-prompt",
       "title": "Промпт для портрета с питомцем — создай в Musya",

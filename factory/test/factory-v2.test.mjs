@@ -146,6 +146,17 @@ test("reference_v2 SVG includes actionable CTA pill", () => {
   assert.match(svg, /id="ref-scrim"/);
 });
 
+test("top_dark_editorial SVG places white editorial header at top and CTA pill at bottom", () => {
+  const svg = makeSvg({
+    sourceImage: "/tmp/source.png",
+    prompt: "Редакционный fashion-портрет модели в профиль на глубоком матово-угольном фоне.",
+    layout: "top_dark_editorial",
+  });
+  assert.match(svg, /id="top-dark"/);
+  assert.match(svg, /@musya_gpt/);
+  assert.match(svg, /Подстроить и повторить → musya\.app/);
+});
+
 test("buildPromptPagePayload and Pinterest export produce clean JSON, CSV, and API v5 payload", () => {
   const manifest = createManifest({
     id: "2026-12-19-slot-01-glass",

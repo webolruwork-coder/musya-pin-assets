@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1500" viewBox="0 0 1000 1500">
+  <defs>
+    <linearGradient id="ref-scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#121016" stop-opacity="0"/>
+      <stop offset="0.48" stop-color="#121016" stop-opacity="0.52"/>
+      <stop offset="1" stop-color="#121016" stop-opacity="0.90"/>
+    </linearGradient>
+  </defs>
+  <image x="0" y="0" width="1000" height="1500" preserveAspectRatio="xMidYMid slice" href="file:///Users/nataliakorcagina/projects/musya-pin-assets/factory/runs/2026-12-19-slot-01-cinematic-character-portrait-prompt/source.png" xlink:href="file:///Users/nataliakorcagina/projects/musya-pin-assets/factory/runs/2026-12-19-slot-01-cinematic-character-portrait-prompt/source.png"/>
+  <rect x="0" y="830" width="1000" height="670" fill="url(#ref-scrim)"/>
+  <text x="500" y="1148" fill="#ffffff" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="78" font-weight="500" letter-spacing="1.5">ПРОМПТ</text>
+  <text x="500" y="1202" fill="#ffffff" fill-opacity="0.93" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="400"><tspan x="500" dy="0">Крупный кинематографичный портрет девушки в чёрном</tspan><tspan x="500" dy="28">шерстяном пальто на тёмном архитектурном фоне: тёплый</tspan><tspan x="500" dy="28">золотой контровой луч заката подсвечивает пряди волос на</tspan><tspan x="500" dy="28">ветру, живая текстура кожи без пластиковой ретуши…</tspan></text>
+  <g transform="translate(302 1344)">
+    <rect x="0" y="0" width="396" height="48" rx="24" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="198" y="30" fill="#0B0D0F" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="0.1">Подстроить и повторить → musya.app</text>
+  </g>
+</svg>

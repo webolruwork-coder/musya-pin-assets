@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-12T13:11:18.084954+00:00",
+  "updated_at": "2026-12-18T17:28:47.964Z",
   "runs": [
     {
       "id": "2026-09-21-prompt-trends",
@@ -545,6 +545,78 @@
       "scheduled_at": "2026-11-10T14:30:00+03:00",
       "metricool_post_id": "422900240",
       "updated_at": "2026-11-10T09:25:19.257979+00:00"
+    },
+    {
+      "id": "2026-12-19-slot-01-cinematic-character-portrait-prompt",
+      "manifest": "factory/runs/2026-12-19-slot-01-cinematic-character-portrait-prompt/manifest.json",
+      "status": "validated",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-18T17:28:47.375Z"
+    },
+    {
+      "id": "2026-12-19-slot-02-luxury-product-advertising-prompt",
+      "manifest": "factory/runs/2026-12-19-slot-02-luxury-product-advertising-prompt/manifest.json",
+      "status": "validated",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-18T17:28:47.538Z"
+    },
+    {
+      "id": "2026-12-19-slot-03-surreal-cinematic-ai-prompt",
+      "manifest": "factory/runs/2026-12-19-slot-03-surreal-cinematic-ai-prompt/manifest.json",
+      "status": "validated",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-18T17:28:47.587Z"
+    },
+    {
+      "id": "2026-12-20-slot-01-skincare-texture-macro-prompt",
+      "manifest": "factory/runs/2026-12-20-slot-01-skincare-texture-macro-prompt/manifest.json",
+      "status": "validated",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-18T17:28:47.644Z"
+    },
+    {
+      "id": "2026-12-20-slot-02-avant-garde-fashion-prompt",
+      "manifest": "factory/runs/2026-12-20-slot-02-avant-garde-fashion-prompt/manifest.json",
+      "status": "validated",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-18T17:28:47.702Z"
+    },
+    {
+      "id": "2026-12-20-slot-03-inflatable-soft-sculpture-prompt",
+      "manifest": "factory/runs/2026-12-20-slot-03-inflatable-soft-sculpture-prompt/manifest.json",
+      "status": "validated",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-18T17:28:47.767Z"
+    },
+    {
+      "id": "2026-12-21-slot-01-liquid-glass-3d-prompt",
+      "manifest": "factory/runs/2026-12-21-slot-01-liquid-glass-3d-prompt/manifest.json",
+      "status": "validated",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-18T17:28:47.823Z"
+    },
+    {
+      "id": "2026-12-21-slot-02-editorial-portrait-ai-prompt",
+      "manifest": "factory/runs/2026-12-21-slot-02-editorial-portrait-ai-prompt/manifest.json",
+      "status": "validated",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-18T17:28:47.880Z"
+    },
+    {
+      "id": "2026-12-21-slot-03-ai-product-photography-prompt",
+      "manifest": "factory/runs/2026-12-21-slot-03-ai-product-photography-prompt/manifest.json",
+      "status": "validated",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-18T17:28:47.958Z"
     }
   ],
   "publisher_check": {

@@ -15,15 +15,15 @@
 3. Выбери канал публикации (оба обходят лимит Metricool Free в 50 постов/мес):
    - **Вариант А — нативный Pinterest Bulk CSV** (без токенов, сразу с расписанием по слотам `10:15 / 15:20 / 20:25` МСК и 6 SEO-досками):
      ```bash
-     npm run factory:publish-pinterest -- --mode csv --date <YYYY-MM-DD>
+     npm run factory:publish-pinterest -- --mode csv --date 2026-12-19,2026-12-20,2026-12-21
      ```
-     Загрузи `factory/export/pinterest-bulk.csv` в `Pinterest Business → Создать → Массовое создание пинов`.
+     Загрузи `factory/exports/<период>/pinterest.csv` в `Pinterest Business → Создать → Массовое создание пинов`.
    - **Вариант Б — прямой Pinterest API v5**:
      ```bash
      # Сначала всегда dry-run:
-     npm run factory:publish-pinterest -- --mode api --date <YYYY-MM-DD>
-     # Боевой запуск только при наличии PINTEREST_ACCESS_TOKEN и PINTEREST_BOARD_IDS_JSON:
-     PINTEREST_ACCESS_TOKEN=... npm run factory:publish-pinterest -- --mode api --execute --date <YYYY-MM-DD>
+     npm run factory:publish-pinterest -- --mode api --id <run-id>
+     # Боевой запуск только при наличии PINTEREST_ACCESS_TOKEN и PINTEREST_BOARD_ID:
+     PINTEREST_ACCESS_TOKEN=... PINTEREST_BOARD_ID=... npm run factory:publish-pinterest -- --mode api --id <run-id> --live
      ```
 4. Проверь, что все `Link` ведут на `https://musya.app/p/<id>?utm_source=pinterest&utm_medium=organic_pin...` со строчными `utm_*`.
 
