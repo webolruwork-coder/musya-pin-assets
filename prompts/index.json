@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 66,
+  "count": 68,
   "items": [
     {
       "slug": "2026-12-28-slot-03-fashion-campaign-ai-prompt",
@@ -47,6 +47,17 @@
       "publishedAt": "2026-12-27T20:25:00"
     },
     {
+      "slug": "2026-12-27-slot-02-avant-garde-fashion-prompt",
+      "title": "Динамичный fashion-кадр сверху в платье цвета жидкого серебра - промпт",
+      "promptTeaser": "Дерзкий журнальный fashion-кадр с верхней точки на оптику 28 мм: стройная модель с гладко зачесанными влажными...",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-27-slot-02-avant-garde-fashion-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-27-slot-02-avant-garde-fashion-prompt.png",
+      "publishedAt": "2026-12-27T15:20:00"
+    },
+    {
       "slug": "2026-12-27-slot-01-skincare-texture-macro-prompt",
       "title": "Бьюти-портрет под прозрачной водой с барочным жемчугом и бликами - промпт",
       "promptTeaser": "Полнокадровый вертикальный бьюти-портрет сверху: спокойное лицо девушки погружено на сантиметр под тонкую...",
@@ -67,6 +78,17 @@
       "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-26-slot-03-surreal-scale-editorial-photography-.png",
       "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-26-slot-03-surreal-scale-editorial-photography-.png",
       "publishedAt": "2026-12-26T20:25:00"
+    },
+    {
+      "slug": "2026-12-26-slot-02-stylized-3d-character-portrait-gloss",
+      "title": "Мужской 3D-аватар в зеркальных хромированных наушниках на черном - промпт",
+      "promptTeaser": "Коллекционный стилизованный мужской 3D-портрет на чисто-черном фоне: парень с глянцевой карамельной...",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-26-slot-02-stylized-3d-character-portrait-gloss.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-26-slot-02-stylized-3d-character-portrait-gloss.png",
+      "publishedAt": "2026-12-26T15:20:00"
     },
     {
       "slug": "2026-12-26-slot-01-editorial-portrait-ai-prompt",

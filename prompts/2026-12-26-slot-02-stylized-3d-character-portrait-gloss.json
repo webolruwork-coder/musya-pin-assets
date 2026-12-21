@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "slug": "2026-12-26-slot-02-stylized-3d-character-portrait-gloss",
+  "title": "Мужской 3D-аватар в зеркальных хромированных наушниках на черном - промпт",
+  "description": "Фактурный мужской 3D-персонаж для аватарок музыкантов, диджеев, авторов и техно-каналов. Подстройте цвета под себя и откройте полный промпт в Musya GPT.",
+  "promptTeaser": "Коллекционный стилизованный мужской 3D-портрет на чисто-черном фоне: парень с глянцевой карамельной...",
+  "hiddenCharsCount": 313,
+  "prompt": "Коллекционный стилизованный мужской 3D-портрет на чисто-черном фоне: парень с глянцевой карамельной винил-фарфоровой кожей и короткой стрижкой фейд в массивных зеркальных хромированных ретро-наушниках с пушистыми неоново-мандариновыми бархатными амбушюрами и полупрозрачных оранжевых очках-визорах. Четкие отражения студийных софтбоксов на хроме и фарфоровом глянце, мягкое подповерхностное свечение, формат 2:3.",
+  "category": "3d_liquid_glass",
+  "categoryLabel": "3D и материалы",
+  "model": "Nano Banana Pro",
+  "board": "3D и Liquid Glass промпты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-26-slot-02-stylized-3d-character-portrait-gloss.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-26-slot-02-stylized-3d-character-portrait-gloss.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "мужской 3d аватар промпт",
+    "3d персонаж в наушниках",
+    "аватарка для канала ии",
+    "стилизованный 3d рендер",
+    "nano banana"
+  ],
+  "tweaks": [
+    {
+      "slot": "color",
+      "label": "Кислотно-зеленый акцент",
+      "find": "неоново-мандариновыми бархатными амбушюрами и полупрозрачных оранжевых очках-визорах",
+      "replace": "кислотно-лаймовыми меховыми амбушюрами и полупрозрачных зеленых очках-визорах"
+    },
+    {
+      "slot": "subject",
+      "label": "Женский 3D-образ",
+      "find": "парень с глянцевой карамельной винил-фарфоровой кожей и короткой стрижкой фейд",
+      "replace": "девушка с глянцевой винил-фарфоровой кожей и двумя гладкими черными косами"
+    },
+    {
+      "slot": "photo",
+      "label": "+ По своему селфи",
+      "append": "Перенеси черты лица и прическу человека с прикрепленного фото в этот 3D-стиль."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-26-slot-02-stylized-3d-character-portrait-gloss?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2026-12-26-slot-02-stylized-3d-character-portrait-gloss",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-26-slot-02-stylized-3d-character-portrait-gloss.json",
+  "publishedAt": "2026-12-26T15:20:00"
+}

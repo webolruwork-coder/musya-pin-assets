@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "slug": "2026-12-27-slot-02-avant-garde-fashion-prompt",
+  "title": "Динамичный fashion-кадр сверху в платье цвета жидкого серебра - промпт",
+  "description": "Кадр в эстетике глянцевых фотосессий 90-х и кампейнов Mugler с верхним ракурсом и жидким серебром. Подстройте цвет платья или внешность и откройте весь промпт в Musya GPT.",
+  "promptTeaser": "Дерзкий журнальный fashion-кадр с верхней точки на оптику 28 мм: стройная модель с гладко зачесанными влажными...",
+  "hiddenCharsCount": 295,
+  "prompt": "Дерзкий журнальный fashion-кадр с верхней точки на оптику 28 мм: стройная модель с гладко зачесанными влажными темными волосами в пластичной динамичной позе на темно-шоколадном полу студии, на ней асимметричное мини-платье из ткани цвета жидкой зеркальной ртути, смотрящая вверх прямо в камеру. Жесткая прямая вспышка зажигает слепящие серебряные блики на складках атласа и рисует четкую тень, формат 2:3.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-27-slot-02-avant-garde-fashion-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-27-slot-02-avant-garde-fashion-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "верхний ракурс фотосессия промпт",
+    "серебряное платье ии",
+    "стиль 90х fashion промпт",
+    "динамичная поза нейросеть",
+    "flux"
+  ],
+  "tweaks": [
+    {
+      "slot": "dress",
+      "label": "Алый лаковый винил",
+      "find": "ткани цвета жидкой зеркальной ртути",
+      "replace": "глянцевого ярко-алого лакового винила"
+    },
+    {
+      "slot": "dress",
+      "label": "Золотая кольчуга",
+      "find": "ткани цвета жидкой зеркальной ртути",
+      "replace": "струящейся золотой металлической сетки"
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим лицом",
+      "append": "Сохрани черты лица модели с прикрепленного фото."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-27-slot-02-avant-garde-fashion-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2026-12-27-slot-02-avant-garde-fashion-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-27-slot-02-avant-garde-fashion-prompt.json",
+  "publishedAt": "2026-12-27T15:20:00"
+}

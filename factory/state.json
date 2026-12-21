@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T23:19:49.712Z",
+  "updated_at": "2026-12-21T23:21:14.442Z",
   "runs": [
     {
       "id": "2026-09-21-prompt-trends",
@@ -653,10 +653,10 @@
     {
       "id": "2026-12-26-slot-02-stylized-3d-character-portrait-gloss",
       "manifest": "factory/runs/2026-12-26-slot-02-stylized-3d-character-portrait-gloss/manifest.json",
-      "status": "needs_review",
+      "status": "validated",
       "scheduled_at": null,
       "metricool_post_id": null,
-      "updated_at": "2026-12-21T23:18:14.967Z"
+      "updated_at": "2026-12-21T23:21:14.308Z"
     },
     {
       "id": "2026-12-26-slot-03-surreal-scale-editorial-photography-",
@@ -677,10 +677,10 @@
     {
       "id": "2026-12-27-slot-02-avant-garde-fashion-prompt",
       "manifest": "factory/runs/2026-12-27-slot-02-avant-garde-fashion-prompt/manifest.json",
-      "status": "needs_review",
+      "status": "validated",
       "scheduled_at": null,
       "metricool_post_id": null,
-      "updated_at": "2026-12-21T23:18:58.556Z"
+      "updated_at": "2026-12-21T23:21:14.434Z"
     },
     {
       "id": "2026-12-27-slot-03-liquid-glass-3d-prompt",

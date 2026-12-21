@@ -2,17 +2,17 @@
   "version": 2,
   "id": "2026-12-27-slot-02-avant-garde-fashion-prompt",
   "created_at": "2026-12-21T23:12:53.174Z",
-  "updated_at": "2026-12-21T23:18:58.556Z",
-  "status": "needs_review",
+  "updated_at": "2026-12-21T23:21:14.434Z",
+  "status": "validated",
   "search": {
     "query": "avant garde fashion prompt",
     "global_query": "avant garde fashion prompt",
     "result_limit": 25,
     "reference_urls": [
-      "https://www.pinterest.com/pin/e1_AfqPShwsouAe-qi7O1Yp9oXftDl_DQxj-BHQzl0kjl-z3BaNjgiI/"
+      "https://www.pinterest.com/pin/e1_AfqPShwHQJJ7nHoW4bCKI8DV2LBl0jmcv2KL1e7muEOtpMmtrVrNMg/"
     ],
     "reference_fingerprints": [
-      "9a6349463677cce7ab49bb422ff905ffa7ca1720490a2942b72774707904284e"
+      "17c35ab8a75df7b546d6de3e7370ba44c6e7321a18eaf786903b30f4d500c261"
     ],
     "pattern_summary": "Смелый верхний ракурс 28 мм + пластичный изгиб позы в зеркальном серебре под жесткой вспышкой"
   },
@@ -52,7 +52,7 @@
   "assets": {
     "source_image": "factory/runs/2026-12-27-slot-02-avant-garde-fashion-prompt/source.png",
     "final_image": "factory/runs/2026-12-27-slot-02-avant-garde-fashion-prompt/pin.png",
-    "media_url": "",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-27-slot-02-avant-garde-fashion-prompt.png",
     "raw_media_url": "",
     "prompt_page_json_url": ""
   },
@@ -68,12 +68,12 @@
     "pinterest_pin_id": null
   },
   "validation": {
-    "passed": false,
-    "checked_at": "2026-12-21T23:18:58.556Z",
+    "passed": true,
+    "checked_at": "2026-12-21T23:21:14.353Z",
     "checks": {
       "content": true,
       "references": true,
-      "references_unique": false,
+      "references_unique": true,
       "research_evidence": true,
       "final_image_exists": true,
       "final_image_dimensions": true,
@@ -84,14 +84,12 @@
       },
       "publishing_fields": true
     },
-    "errors": [
-      "One or more references were already used by another run"
-    ]
+    "errors": []
   },
   "approval": {
-    "status": "pending",
-    "reviewed_at": null,
-    "note": ""
+    "status": "approved",
+    "reviewed_at": "2026-12-21T23:21:14.385Z",
+    "note": "Unique reference fixed and visual QA passed"
   },
   "production": {
     "target_date": "2026-12-27",
@@ -102,16 +100,16 @@
   },
   "research_evidence": {
     "source": "Pinterest public global search",
-    "global_query": "editorial visual pool",
-    "global_search_report": "factory/research/2026-12-21/editorial-visual-search.json",
+    "global_query": "промпт",
+    "global_search_report": "factory/research/2026-11-25/global-prompt-search.json",
     "date_range": "2026-12-21",
-    "posts_analyzed": 9,
+    "posts_analyzed": 25,
     "reference_images_reviewed": 12,
     "selected_reference": {
-      "url": "https://www.pinterest.com/pin/e1_AfqPShwsouAe-qi7O1Yp9oXftDl_DQxj-BHQzl0kjl-z3BaNjgiI/",
-      "title": "Pinterest organic rank #4",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwHQJJ7nHoW4bCKI8DV2LBl0jmcv2KL1e7muEOtpMmtrVrNMg/",
+      "title": "Pinterest organic rank #11",
       "public_saves": null,
-      "search_rank": 4,
+      "search_rank": 11,
       "impressions": null,
       "saves": null,
       "clicks": null
@@ -155,6 +153,16 @@
       "status": "needs_review",
       "at": "2026-12-21T23:18:58.556Z",
       "note": "One or more references were already used by another run"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-21T23:21:14.353Z",
+      "note": "Review issue fixed"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-21T23:21:14.353Z",
+      "note": "Automated manifest and image checks passed"
     }
   ],
   "taste_review": {

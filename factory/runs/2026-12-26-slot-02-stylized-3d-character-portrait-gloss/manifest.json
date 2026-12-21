@@ -2,17 +2,17 @@
   "version": 2,
   "id": "2026-12-26-slot-02-stylized-3d-character-portrait-gloss",
   "created_at": "2026-12-21T23:12:53.061Z",
-  "updated_at": "2026-12-21T23:18:14.967Z",
-  "status": "needs_review",
+  "updated_at": "2026-12-21T23:21:14.308Z",
+  "status": "validated",
   "search": {
     "query": "stylized 3D character portrait glossy",
     "global_query": "stylized 3D character portrait glossy",
     "result_limit": 25,
     "reference_urls": [
-      "https://www.pinterest.com/pin/e1_AfqPShwsouAe-qi7O1Yp9oXftDl_DQxj-BHQzl0kjl-z3BaNjgiI/"
+      "https://www.pinterest.com/pin/e1_AfqPShylSek7exReZO7H-bQ5WlpO-EBojOurxKUHpJLBNrDjMlUb/"
     ],
     "reference_fingerprints": [
-      "9a6349463677cce7ab49bb422ff905ffa7ca1720490a2942b72774707904284e"
+      "084f05f2b50849fa657e2ae060fe2cdab067c27f3cbf08636ee391666cbf61ea"
     ],
     "pattern_summary": "Глянцевый винил-фарфоровый мужской 3D-персонаж + зеркальный хром и неоновый мандариновый бархат на черном"
   },
@@ -52,7 +52,7 @@
   "assets": {
     "source_image": "factory/runs/2026-12-26-slot-02-stylized-3d-character-portrait-gloss/source.png",
     "final_image": "factory/runs/2026-12-26-slot-02-stylized-3d-character-portrait-gloss/pin.png",
-    "media_url": "",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-26-slot-02-stylized-3d-character-portrait-gloss.png",
     "raw_media_url": "",
     "prompt_page_json_url": ""
   },
@@ -68,12 +68,12 @@
     "pinterest_pin_id": null
   },
   "validation": {
-    "passed": false,
-    "checked_at": "2026-12-21T23:18:14.967Z",
+    "passed": true,
+    "checked_at": "2026-12-21T23:21:14.229Z",
     "checks": {
       "content": true,
       "references": true,
-      "references_unique": false,
+      "references_unique": true,
       "research_evidence": true,
       "final_image_exists": true,
       "final_image_dimensions": true,
@@ -84,14 +84,12 @@
       },
       "publishing_fields": true
     },
-    "errors": [
-      "One or more references were already used by another run"
-    ]
+    "errors": []
   },
   "approval": {
-    "status": "pending",
-    "reviewed_at": null,
-    "note": ""
+    "status": "approved",
+    "reviewed_at": "2026-12-21T23:21:14.266Z",
+    "note": "Unique reference fixed and visual QA passed"
   },
   "production": {
     "target_date": "2026-12-26",
@@ -108,10 +106,10 @@
     "posts_analyzed": 9,
     "reference_images_reviewed": 12,
     "selected_reference": {
-      "url": "https://www.pinterest.com/pin/e1_AfqPShwsouAe-qi7O1Yp9oXftDl_DQxj-BHQzl0kjl-z3BaNjgiI/",
-      "title": "Pinterest organic rank #4",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShylSek7exReZO7H-bQ5WlpO-EBojOurxKUHpJLBNrDjMlUb/",
+      "title": "Pinterest organic rank #6",
       "public_saves": null,
-      "search_rank": 4,
+      "search_rank": 6,
       "impressions": null,
       "saves": null,
       "clicks": null
@@ -155,6 +153,16 @@
       "status": "needs_review",
       "at": "2026-12-21T23:18:14.967Z",
       "note": "One or more references were already used by another run"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-21T23:21:14.230Z",
+      "note": "Review issue fixed"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-21T23:21:14.230Z",
+      "note": "Automated manifest and image checks passed"
     }
   ],
   "taste_review": {
