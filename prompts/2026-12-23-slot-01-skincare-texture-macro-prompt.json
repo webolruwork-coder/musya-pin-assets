@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "slug": "2026-12-23-slot-01-skincare-texture-macro-prompt",
+  "title": "Глянцевые макроволны блесков черной вишни, шампанского и карамели - промпт",
+  "description": "Тактильный бьюти-свотч уровня кампейнов Rhode и YSL Beauty на весь экран. Выберите свои оттенки и откройте полный промпт в чате Musya GPT.",
+  "promptTeaser": "Полнокадровое рекламное бьюти-макро от края до края без пустых полей: три густые диагональные глянцевые волны...",
+  "hiddenCharsCount": 317,
+  "prompt": "Полнокадровое рекламное бьюти-макро от края до края без пустых полей: три густые диагональные глянцевые волны косметических текстур вплотную друг к другу - полупрозрачное масло черной вишни с мелкими пузырьками воздуха, перламутровый бальзам цвета шампанского и густой карамельно-кофейный тинт. Жесткий верхний студийный импульс, зеркальные жидкие блики на гребнях текстуры, тактильная вязкость кампейна косметики, формат 2:3.",
+  "category": "beauty_macro",
+  "categoryLabel": "Beauty",
+  "model": "Nano Banana Pro",
+  "board": "Beauty-макро и косметика в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-23-slot-01-skincare-texture-macro-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-23-slot-01-skincare-texture-macro-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "бьюти макро промпт",
+    "текстура блеска ии",
+    "свотч косметики нейросеть",
+    "визуал бьюти бренда",
+    "rhode эстетика"
+  ],
+  "tweaks": [
+    {
+      "slot": "palette",
+      "label": "Розовый кварц и молоко",
+      "find": "полупрозрачное масло черной вишни с мелкими пузырьками воздуха, перламутровый бальзам цвета шампанского и густой карамельно-кофейный тинт",
+      "replace": "прозрачное клубничное желе, густое молочное суфле и перламутровый розовый хайлайтер"
+    },
+    {
+      "slot": "palette",
+      "label": "Мед, золото и бронза",
+      "find": "полупрозрачное масло черной вишни с мелкими пузырьками воздуха, перламутровый бальзам цвета шампанского и густой карамельно-кофейный тинт",
+      "replace": "тягучий янтарный мед, жидкое сусальное золото и теплый бронзовый гель"
+    },
+    {
+      "slot": "photo",
+      "label": "+ Оттенки со своего фото",
+      "append": "Возьми точную цветовую палитру и текстуру средства с прикрепленного фото."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-23-slot-01-skincare-texture-macro-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2026-12-23-slot-01-skincare-texture-macro-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-23-slot-01-skincare-texture-macro-prompt.json",
+  "publishedAt": "2026-12-23T10:15:00"
+}

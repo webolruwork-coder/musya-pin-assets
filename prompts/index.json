@@ -1,102 +1,112 @@
 {
-  "version": 1,
+  "version": 2,
   "count": 56,
   "items": [
     {
-      "slug": "2026-12-21-slot-03-ai-product-photography-prompt",
-      "title": "Динамичный всплеск эспрессо в янтарном стекле — промпт для рекламы",
-      "category": "product_ecom",
-      "categoryLabel": "Предметная съёмка",
-      "model": "Nano Banana Pro",
-      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-21-slot-03-ai-product-photography-prompt.png",
-      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-21-slot-03-ai-product-photography-prompt.png",
-      "publishedAt": "2026-12-21T20:25:00"
-    },
-    {
-      "slug": "2026-12-21-slot-02-editorial-portrait-ai-prompt",
-      "title": "Портрет через стекло с каплями дождя в тёплом свете — промпт для ИИ",
-      "category": "ai_portraits",
-      "categoryLabel": "Портрет",
-      "model": "Nano Banana Pro",
-      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-21-slot-02-editorial-portrait-ai-prompt.png",
-      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-21-slot-02-editorial-portrait-ai-prompt.png",
-      "publishedAt": "2026-12-21T15:20:00"
-    },
-    {
-      "slug": "2026-12-21-slot-01-liquid-glass-3d-prompt",
-      "title": "Объёмный замок-сердце из жидкого стекла с каустикой — 3D-промпт",
-      "category": "3d_liquid_glass",
-      "categoryLabel": "3D и материалы",
-      "model": "Nano Banana Pro",
-      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-21-slot-01-liquid-glass-3d-prompt.png",
-      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-21-slot-01-liquid-glass-3d-prompt.png",
-      "publishedAt": "2026-12-21T10:15:00"
-    },
-    {
-      "slug": "2026-12-20-slot-03-inflatable-soft-sculpture-prompt",
-      "title": "Полупрозрачный 3D-кот из мятного желейного стекла — промпт для маскота",
-      "category": "3d_liquid_glass",
-      "categoryLabel": "3D и материалы",
-      "model": "Nano Banana Pro",
-      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-20-slot-03-inflatable-soft-sculpture-prompt.png",
-      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-20-slot-03-inflatable-soft-sculpture-prompt.png",
-      "publishedAt": "2026-12-20T20:25:00"
-    },
-    {
-      "slug": "2026-12-20-slot-02-avant-garde-fashion-prompt",
-      "title": "Кутюрный профиль с высоким воротником из барочного жемчуга — fashion-промпт",
+      "slug": "2026-12-24-slot-03-fashion-campaign-ai-prompt",
+      "title": "Ночной street-fashion кампейн в алой шубе с жесткой вспышкой папарацци - промпт",
+      "promptTeaser": "Ночной репортажный fashion-кампейн на 35-мм пленку: высокая модель стремительно шагает прямо на камеру по...",
       "category": "fashion_editorial",
       "categoryLabel": "Мода",
       "model": "Flux 1.1 Pro",
-      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-20-slot-02-avant-garde-fashion-prompt.png",
-      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-20-slot-02-avant-garde-fashion-prompt.png",
-      "publishedAt": "2026-12-20T15:20:00"
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-24-slot-03-fashion-campaign-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-24-slot-03-fashion-campaign-ai-prompt.png",
+      "publishedAt": "2026-12-24T20:25:00"
     },
     {
-      "slug": "2026-12-20-slot-01-skincare-texture-macro-prompt",
-      "title": "Макротекстура гелевой сыворотки с пипеткой — beauty-промпт для бренда",
-      "category": "beauty_macro",
-      "categoryLabel": "Beauty",
-      "model": "Nano Banana Pro",
-      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-20-slot-01-skincare-texture-macro-prompt.png",
-      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-20-slot-01-skincare-texture-macro-prompt.png",
-      "publishedAt": "2026-12-20T10:15:00"
-    },
-    {
-      "slug": "2026-12-19-slot-03-surreal-cinematic-ai-prompt",
-      "title": "Стеклянные светящиеся бабочки над чёрной лестницей — кино-промпт",
-      "category": "concept_art",
-      "categoryLabel": "Сюрреализм",
-      "model": "Midjourney v7",
-      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-19-slot-03-surreal-cinematic-ai-prompt.png",
-      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-19-slot-03-surreal-cinematic-ai-prompt.png",
-      "publishedAt": "2026-12-19T20:25:00"
-    },
-    {
-      "slug": "2026-12-19-slot-02-luxury-product-advertising-prompt",
-      "title": "Предметная съёмка парфюма на камне с каплями воды — промпт для товара",
+      "slug": "2026-12-24-slot-02-luxury-product-advertising-prompt",
+      "title": "Хрустальный флакон в бирюзовой воде бассейна с солнечными бликами - промпт",
+      "promptTeaser": "Летний рекламный макрокадр сверху на весь экран: тяжелый граненый стеклянный флакон с золотисто-персиковым...",
       "category": "product_ecom",
-      "categoryLabel": "Предметная съёмка",
+      "categoryLabel": "Предметная фотосессия",
       "model": "Nano Banana Pro",
-      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-19-slot-02-luxury-product-advertising-prompt.png",
-      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-19-slot-02-luxury-product-advertising-prompt.png",
-      "publishedAt": "2026-12-19T15:20:00"
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-24-slot-02-luxury-product-advertising-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-24-slot-02-luxury-product-advertising-prompt.png",
+      "publishedAt": "2026-12-24T15:20:00"
     },
     {
-      "slug": "2026-12-19-slot-01-cinematic-character-portrait-prompt",
-      "title": "Кинематографичный портрет в закатном контровом свете — промпт для ИИ",
+      "slug": "2026-12-24-slot-01-cinematic-character-portrait-prompt",
+      "title": "Мужской альпийский портрет со снежинками на ресницах и вспышкой - промпт",
+      "promptTeaser": "Документальный fashion-портрет крупным планом на оптику 50 мм в синих сумерках высокогорья: скандинавский...",
       "category": "ai_portraits",
       "categoryLabel": "Портрет",
       "model": "Nano Banana Pro",
-      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-19-slot-01-cinematic-character-portrait-prompt.png",
-      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-19-slot-01-cinematic-character-portrait-prompt.png",
-      "publishedAt": "2026-12-19T10:15:00"
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-24-slot-01-cinematic-character-portrait-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-24-slot-01-cinematic-character-portrait-prompt.png",
+      "publishedAt": "2026-12-24T10:15:00"
+    },
+    {
+      "slug": "2026-12-23-slot-03-liquid-glass-3d-prompt",
+      "title": "Скульптурные наушники целиком из жидкого оптического стекла - 3D-промпт",
+      "promptTeaser": "Крупный студийный 3D-кадр промышленного дизайна: минималистичные полноразмерные наушники, отлитые целиком из...",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-23-slot-03-liquid-glass-3d-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-23-slot-03-liquid-glass-3d-prompt.png",
+      "publishedAt": "2026-12-23T20:25:00"
+    },
+    {
+      "slug": "2026-12-23-slot-02-avant-garde-fashion-prompt",
+      "title": "Кутюрный капюшон-оригами из белой плиссировки на фоне синего неба - промпт",
+      "promptTeaser": "Архитектурный fashion-кадр с низкой точки на фоне чистого насыщенного кобальтово-синего летнего неба: темнокожая...",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-23-slot-02-avant-garde-fashion-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-23-slot-02-avant-garde-fashion-prompt.png",
+      "publishedAt": "2026-12-23T15:20:00"
+    },
+    {
+      "slug": "2026-12-23-slot-01-skincare-texture-macro-prompt",
+      "title": "Глянцевые макроволны блесков черной вишни, шампанского и карамели - промпт",
+      "promptTeaser": "Полнокадровое рекламное бьюти-макро от края до края без пустых полей: три густые диагональные глянцевые волны...",
+      "category": "beauty_macro",
+      "categoryLabel": "Beauty",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-23-slot-01-skincare-texture-macro-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-23-slot-01-skincare-texture-macro-prompt.png",
+      "publishedAt": "2026-12-23T10:15:00"
+    },
+    {
+      "slug": "2026-12-22-slot-03-surreal-scale-editorial-photography-",
+      "title": "Миниатюрные альпинисты на гигантском круассане в сахарной пудре - промпт",
+      "promptTeaser": "Ироничный рекламный макрокадр с игрой масштаба на темном студийном фоне: два крошечных альпиниста в белых...",
+      "category": "concept_art",
+      "categoryLabel": "Сюрреализм",
+      "model": "Midjourney v7",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-22-slot-03-surreal-scale-editorial-photography-.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-22-slot-03-surreal-scale-editorial-photography-.png",
+      "publishedAt": "2026-12-22T20:25:00"
+    },
+    {
+      "slug": "2026-12-22-slot-02-stylized-3d-character-portrait-gloss",
+      "title": "Глянцевый 3D-аватар в кобальтовой меховой шапке на черном фоне - промпт",
+      "promptTeaser": "Стилизованный коллекционный 3D-портрет на чисто-черном бархатном фоне: девушка с теплой оливковой...",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-22-slot-02-stylized-3d-character-portrait-gloss.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-22-slot-02-stylized-3d-character-portrait-gloss.png",
+      "publishedAt": "2026-12-22T15:20:00"
+    },
+    {
+      "slug": "2026-12-22-slot-01-editorial-portrait-ai-prompt",
+      "title": "Авангардный крупный портрет в хромированных очках со вспышкой - промпт ИИ",
+      "promptTeaser": "Авангардный плотный крупный портрет: мокрые глянцевые пряди черных волос на лбу, узкие скульптурные очки из...",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-22-slot-01-editorial-portrait-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-22-slot-01-editorial-portrait-ai-prompt.png",
+      "publishedAt": "2026-12-22T10:15:00"
     },
     {
       "slug": "2026-11-04-slot-02-ai-product-photography-prompt",
-      "title": "Промпт для портрета с питомцем — создай в Musya",
+      "title": "Промпт для портрета с питомцем - создай в Musya",
+      "promptTeaser": "Сверхкрупный портрет девушки рядом с доберманом. По одному глазу на одной высоте, спокойный взгляд в камеру...",
       "category": "product_ecom",
-      "categoryLabel": "Предметная съёмка",
+      "categoryLabel": "Предметная фотосессия",
       "model": "Nano Banana Pro",
       "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-11-04-slot-02-ai-product-photography-prompt.png",
       "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-11-04-slot-02-ai-product-photography-prompt.png",
@@ -104,7 +114,8 @@
     },
     {
       "slug": "2026-10-25-slot-06-beauty-cosmetic-photography-prompt",
-      "title": "Промпт для beauty-макро: кобальтовая подводка — Musya",
+      "title": "Промпт для beauty-макро: кобальтовая подводка - Musya",
+      "promptTeaser": "Beauty-макро закрытого глаза и скулы на теплой темной коже. Кобальтовая графичная подводка, тонкий серебристый...",
       "category": "beauty_macro",
       "categoryLabel": "Beauty",
       "model": "Nano Banana Pro",
@@ -114,7 +125,8 @@
     },
     {
       "slug": "2026-10-25-slot-05-surreal-cinematic-ai-prompt",
-      "title": "Промпт: терракотовый сон среди облаков — Musya",
+      "title": "Промпт: терракотовый сон среди облаков - Musya",
+      "promptTeaser": "Гигантский терракотовый бюст с закрытыми глазами на белой соляной равнине. Облако обвивает голову, у подножия ...",
       "category": "concept_art",
       "categoryLabel": "Сюрреализм",
       "model": "Midjourney v7",
@@ -124,7 +136,8 @@
     },
     {
       "slug": "2026-10-25-slot-04-fashion-campaign-ai-prompt",
-      "title": "Промпт для fashion-съёмки с солнечным светом — Musya",
+      "title": "Промпт для fashion-съемки с солнечным светом - Musya",
+      "promptTeaser": "Fashion-съемка: взрослая модель с черным бобом сидит на бетонном блоке. Скульптурная блуза цвета слоновой кости...",
       "category": "fashion_editorial",
       "categoryLabel": "Мода",
       "model": "Flux 1.1 Pro",
@@ -134,7 +147,8 @@
     },
     {
       "slug": "2026-10-25-slot-03-editorial-portrait-ai-prompt",
-      "title": "Промпт для портрета с жемчугом — создай в Musya",
+      "title": "Промпт для портрета с жемчугом - создай в Musya",
+      "promptTeaser": "Портрет по пояс: темнокожая женщина с короткими кудрями в графитовом жакете. Одна серьга с барочной жемчужиной...",
       "category": "ai_portraits",
       "categoryLabel": "Портрет",
       "model": "Nano Banana Pro",
@@ -144,9 +158,10 @@
     },
     {
       "slug": "2026-10-25-slot-02-ai-product-photography-prompt",
-      "title": "Промпт для предметной съёмки мыла — создай в Musya",
+      "title": "Промпт для предметной съемки мыла - создай в Musya",
+      "promptTeaser": "Сними янтарное мыло на черной керамической тарелке. Микропена, капли воды, мягкий боковой свет, теплый фон...",
       "category": "product_ecom",
-      "categoryLabel": "Предметная съёмка",
+      "categoryLabel": "Предметная фотосессия",
       "model": "Nano Banana Pro",
       "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-25-slot-02-ai-product-photography-prompt.png",
       "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-25-slot-02-ai-product-photography-prompt.png",
@@ -154,7 +169,8 @@
     },
     {
       "slug": "2026-10-25-slot-01-liquid-glass-3d-prompt",
-      "title": "Скат из жидкого стекла — 3D-промпт для Musya",
+      "title": "Скат из жидкого стекла - 3D-промпт для Musya",
+      "promptTeaser": "Скат из прозрачного жидкого стекла парит над шафрановой поверхностью. Широкие плавники по диагонали, синие...",
       "category": "3d_liquid_glass",
       "categoryLabel": "3D и материалы",
       "model": "Nano Banana Pro",
@@ -164,7 +180,8 @@
     },
     {
       "slug": "2026-10-23-slot-03-editorial-portrait-ai-prompt",
-      "title": "Промпт: портрет с серебристыми кудрями — создай в Musya",
+      "title": "Промпт: портрет с серебристыми кудрями - создай в Musya",
+      "promptTeaser": "Редакционный портрет женщины 60 лет в строгом профиле. Короткие серебристые кудри, охристый свитер с высоким...",
       "category": "ai_portraits",
       "categoryLabel": "Портрет",
       "model": "Nano Banana Pro",
@@ -174,9 +191,10 @@
     },
     {
       "slug": "2026-10-23-slot-02-ai-product-photography-prompt",
-      "title": "Промпт для предметной съёмки: наушники в каплях — Musya",
+      "title": "Промпт для предметной съемки: наушники в каплях - Musya",
+      "promptTeaser": "Предметная макросъемка: открытый сливовый футляр с двумя жемчужными наушниками на мокром базальте. Капли воды...",
       "category": "product_ecom",
-      "categoryLabel": "Предметная съёмка",
+      "categoryLabel": "Предметная фотосессия",
       "model": "Nano Banana Pro",
       "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-23-slot-02-ai-product-photography-prompt.png",
       "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-23-slot-02-ai-product-photography-prompt.png",
@@ -184,7 +202,8 @@
     },
     {
       "slug": "2026-10-23-slot-01-liquid-glass-3d-prompt",
-      "title": "Промпт для 3D: лист гинкго из жидкого стекла — Musya",
+      "title": "Промпт для 3D: лист гинкго из жидкого стекла - Musya",
+      "promptTeaser": "Лист гинкго из жидкого стекла на бордовом постаменте. Дымчато-оливковые преломления, янтарные прожилки, фон...",
       "category": "3d_liquid_glass",
       "categoryLabel": "3D и материалы",
       "model": "Nano Banana Pro",
@@ -194,9 +213,10 @@
     },
     {
       "slug": "2026-10-17-slot-02-ai-product-photography-prompt",
-      "title": "Промпт для премиальной предметной съёмки",
+      "title": "Промпт для премиальной предметной съемки",
+      "promptTeaser": "премиальная предметная съемка: кобальтовый стеклянный флакон без бренда, хромированная дуга, персиковый подиум...",
       "category": "product_ecom",
-      "categoryLabel": "Предметная съёмка",
+      "categoryLabel": "Предметная фотосессия",
       "model": "Nano Banana Pro",
       "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-17-slot-02-ai-product-photography-prompt.png",
       "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-17-slot-02-ai-product-photography-prompt.png",
@@ -204,7 +224,8 @@
     },
     {
       "slug": "2026-10-16-slot-05-surreal-cinematic-ai-prompt",
-      "title": "Промпт: стеклянный кит в ночной оранжерее — создай в Musya",
+      "title": "Промпт: стеклянный кит в ночной оранжерее - создай в Musya",
+      "promptTeaser": "Сюрреалистичный кинематографичный натюрморт: прозрачный полуночный синий кит из стекла парит над круглым...",
       "category": "concept_art",
       "categoryLabel": "Сюрреализм",
       "model": "Midjourney v7",
@@ -215,6 +236,7 @@
     {
       "slug": "2026-10-16-slot-04-fashion-campaign-ai-prompt",
       "title": "Промпт для fashion-кампании в архитектурном пространстве",
+      "promptTeaser": "Редакционная fashion-кампания: модель в кобальтовом костюме и полупрозрачной накидке в терракотовой галерее...",
       "category": "fashion_editorial",
       "categoryLabel": "Мода",
       "model": "Flux 1.1 Pro",
@@ -225,6 +247,7 @@
     {
       "slug": "2026-10-16-slot-03-editorial-portrait-ai-prompt",
       "title": "Промпт для editorial-портрета в движении",
+      "promptTeaser": "Поясной editorial-портрет женщины в движении: она повернута в три четверти, темно-синий шелковый шарф...",
       "category": "ai_portraits",
       "categoryLabel": "Портрет",
       "model": "Nano Banana Pro",
@@ -234,9 +257,10 @@
     },
     {
       "slug": "2026-10-16-slot-02-ai-product-photography-prompt",
-      "title": "Промпт для предметной съёмки: янтарный флакон",
+      "title": "Промпт для предметной съемки: янтарный флакон",
+      "promptTeaser": "Арочный флакон янтарного парфюма на известняковом пьедестале, теплый боковой свет, длинная тень, редакционная...",
       "category": "product_ecom",
-      "categoryLabel": "Предметная съёмка",
+      "categoryLabel": "Предметная фотосессия",
       "model": "Nano Banana Pro",
       "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-16-slot-02-ai-product-photography-prompt.png",
       "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-16-slot-02-ai-product-photography-prompt.png",
@@ -244,7 +268,8 @@
     },
     {
       "slug": "2026-10-16-slot-01-liquid-glass-3d-prompt",
-      "title": "Промпт: раковина из жидкого стекла — создать в Musya",
+      "title": "Промпт: раковина из жидкого стекла - создать в Musya",
+      "promptTeaser": "Скульптурная раковина наутилуса из прозрачного жидкого стекла: спираль с янтарным сердцем, дымчато-бирюзовые...",
       "category": "3d_liquid_glass",
       "categoryLabel": "3D и материалы",
       "model": "Nano Banana Pro",
@@ -254,7 +279,8 @@
     },
     {
       "slug": "2026-10-15-slot-05-surreal-cinematic-ai-prompt",
-      "title": "Промпт: груша в невесомости — создай в Musya",
+      "title": "Промпт: груша в невесомости - создай в Musya",
+      "promptTeaser": "Сюрреалистичный натюрморт: золотистая груша и два ее ломтика парят внутри медной спирали. Темный бирюзовый фон...",
       "category": "concept_art",
       "categoryLabel": "Сюрреализм",
       "model": "Midjourney v7",
@@ -264,7 +290,8 @@
     },
     {
       "slug": "2026-10-15-slot-04-fashion-campaign-ai-prompt",
-      "title": "Промпт: яркая fashion-кампания — создай в Musya",
+      "title": "Промпт: яркая fashion-кампания - создай в Musya",
+      "promptTeaser": "Fashion-портрет взрослой модели с короткой стрижкой. Лимонный жакет, крупные серебряные серьги-кольца, сиреневый...",
       "category": "fashion_editorial",
       "categoryLabel": "Мода",
       "model": "Flux 1.1 Pro",
@@ -274,7 +301,8 @@
     },
     {
       "slug": "2026-10-15-slot-03-editorial-portrait-ai-prompt",
-      "title": "Промпт: портрет в движении — создай в Musya",
+      "title": "Промпт: портрет в движении - создай в Musya",
+      "promptTeaser": "Портрет мужчины 55 лет на вечерней платформе. Лицо резкое, прохожие размыты горизонтальным движением. Синий...",
       "category": "ai_portraits",
       "categoryLabel": "Портрет",
       "model": "Nano Banana Pro",
@@ -284,9 +312,10 @@
     },
     {
       "slug": "2026-10-15-slot-02-ai-product-photography-prompt",
-      "title": "Промпт для предметной съёмки чайника — создай в Musya",
+      "title": "Промпт для предметной съемки чайника - создай в Musya",
+      "promptTeaser": "Сними молочный фарфоровый чайник с латунной ручкой и одну чашку на ступенях темного сланца. Боковой свет, тонкий...",
       "category": "product_ecom",
-      "categoryLabel": "Предметная съёмка",
+      "categoryLabel": "Предметная фотосессия",
       "model": "Nano Banana Pro",
       "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-15-slot-02-ai-product-photography-prompt.png",
       "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-15-slot-02-ai-product-photography-prompt.png",
@@ -294,9 +323,10 @@
     },
     {
       "slug": "2026-10-14-slot-02-ai-product-photography-prompt",
-      "title": "Промпт для предметной съёмки очков — создать в Musya",
+      "title": "Промпт для предметной съемки очков - создать в Musya",
+      "promptTeaser": "Черные ацетатные очки на складке розового сатина. Молочный фон, мягкий боковой свет, диагональный ракурс...",
       "category": "product_ecom",
-      "categoryLabel": "Предметная съёмка",
+      "categoryLabel": "Предметная фотосессия",
       "model": "Nano Banana Pro",
       "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-14-slot-02-ai-product-photography-prompt.png",
       "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-14-slot-02-ai-product-photography-prompt.png",
@@ -305,6 +335,7 @@
     {
       "slug": "2026-10-10-slot-04-fashion-campaign-ai-prompt",
       "title": "Промпт: 9 кадров модной кампании",
+      "promptTeaser": "Создай модный фотосториборд 3×3: одна модель в кобальтовом кейпе на янтарной станции метро. Девять ракурсов от...",
       "category": "fashion_editorial",
       "categoryLabel": "Мода",
       "model": "Flux 1.1 Pro",
@@ -315,6 +346,7 @@
     {
       "slug": "2026-10-10-slot-03-editorial-portrait-ai-prompt",
       "title": "Промпт для ночного editorial-портрета",
+      "promptTeaser": "Ночной editorial-портрет: взрослая модель в черном жакете и зеркальных очках держит янтарную стеклянную сферу...",
       "category": "ai_portraits",
       "categoryLabel": "Портрет",
       "model": "Nano Banana Pro",
@@ -324,9 +356,10 @@
     },
     {
       "slug": "2026-10-10-slot-02-ai-product-photography-prompt",
-      "title": "Промпт для предметной AI-съёмки",
+      "title": "Промпт для предметной AI-съемки",
+      "promptTeaser": "Рекламная предметная съемка: сапфировый флакон сыворотки на волне темного стекла, холодный боковой свет, капли...",
       "category": "product_ecom",
-      "categoryLabel": "Предметная съёмка",
+      "categoryLabel": "Предметная фотосессия",
       "model": "Nano Banana Pro",
       "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-10-slot-02-ai-product-photography-prompt.png",
       "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-10-slot-02-ai-product-photography-prompt.png",
@@ -335,6 +368,7 @@
     {
       "slug": "2026-10-10-slot-01-liquid-glass-3d-prompt",
       "title": "Промпт: скульптура из жидкого стекла",
+      "promptTeaser": "Прозрачная лента из жидкого стекла обнимает матовую сиреневую сферу; мягкий студийный свет, каустики, теплый...",
       "category": "3d_liquid_glass",
       "categoryLabel": "3D и материалы",
       "model": "Nano Banana Pro",
@@ -344,7 +378,8 @@
     },
     {
       "slug": "2026-10-13-slot-05-surreal-cinematic-ai-prompt",
-      "title": "Промпт: город внутри времени — создать в Musya",
+      "title": "Промпт: город внутри времени - создать в Musya",
+      "promptTeaser": "Сюрреалистические стеклянные песочные часы парят над черным морем; внутри - миниатюрный ночной город, голубой...",
       "category": "concept_art",
       "categoryLabel": "Сюрреализм",
       "model": "Midjourney v7",
@@ -355,6 +390,7 @@
     {
       "slug": "2026-10-13-slot-04-fashion-campaign-ai-prompt",
       "title": "Промпт для модной кампании в Musya",
+      "promptTeaser": "Модная кампания: модель в кобальтовом плиссированном пальто и светлых сапогах на круглом подиуме; теплая студия...",
       "category": "fashion_editorial",
       "categoryLabel": "Мода",
       "model": "Flux 1.1 Pro",
@@ -365,6 +401,7 @@
     {
       "slug": "2026-10-13-slot-03-editorial-portrait-ai-prompt",
       "title": "Промпт: солнечный editorial-портрет в Musya",
+      "promptTeaser": "Редакционный портрет: рыжеволосая модель в сиреневом жакете сидит на каменном постаменте; терракотовая арка...",
       "category": "ai_portraits",
       "categoryLabel": "Портрет",
       "model": "Nano Banana Pro",
@@ -375,8 +412,9 @@
     {
       "slug": "2026-10-13-slot-02-ai-product-photography-prompt",
       "title": "Промпт: создай рекламный кадр в Musya",
+      "promptTeaser": "Один янтарный флакон аромата в двух кадрах: слева светлая каталожная съемка, справа теплая рекламная сцена с...",
       "category": "product_ecom",
-      "categoryLabel": "Предметная съёмка",
+      "categoryLabel": "Предметная фотосессия",
       "model": "Nano Banana Pro",
       "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-13-slot-02-ai-product-photography-prompt.png",
       "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-13-slot-02-ai-product-photography-prompt.png",
@@ -385,6 +423,7 @@
     {
       "slug": "2026-10-13-slot-01-liquid-glass-3d-prompt",
       "title": "Промпт: стеклянная орхидея в 3D",
+      "promptTeaser": "Стеклянная орхидея из текучих прозрачных лепестков на коралловом фоне; косой макроракурс, мягкий свет и радужные...",
       "category": "3d_liquid_glass",
       "categoryLabel": "3D и материалы",
       "model": "Nano Banana Pro",
@@ -395,6 +434,7 @@
     {
       "slug": "2026-10-09-slot-15-trending-ai-image-prompt",
       "title": "Промпт для сюрреалистичного food still life",
+      "promptTeaser": "Разложи ягоды и листья в прозрачных стеклянных сферах: белый фон, мягкие тени, ощущение невесомости, рекламная...",
       "category": "food-still-life",
       "categoryLabel": "Food still life",
       "model": "Nano Banana Pro",
@@ -405,6 +445,7 @@
     {
       "slug": "2026-10-09-slot-14-minimal-studio-still-life-prompt",
       "title": "Промпт для дорогой женской аватарки",
+      "promptTeaser": "Создай мягкий портрет женщины в жемчужно-бежевой гамме: боковой свет, капли как украшения на коже, воздушные...",
       "category": "luxury-avatar",
       "categoryLabel": "Luxury avatar",
       "model": "Nano Banana Pro",
@@ -415,6 +456,7 @@
     {
       "slug": "2026-10-09-slot-13-inflatable-soft-sculpture-prompt",
       "title": "Промпт для портрета с бликами воды",
+      "promptTeaser": "Погрузи лицо модели наполовину в прозрачную воду: солнечные каустические блики, пузырьки, голубые тени, прямой...",
       "category": "general",
       "categoryLabel": "Вода и свет",
       "model": "Nano Banana Pro",
@@ -425,6 +467,7 @@
     {
       "slug": "2026-10-09-slot-12-skincare-texture-macro-prompt",
       "title": "Промпт для портрета наполовину рисунок",
+      "promptTeaser": "Преврати половину реалистичного женского портрета в угольный набросок: плавный переход, белая бумага, видимые...",
       "category": "mixed-media",
       "categoryLabel": "Mixed media",
       "model": "Nano Banana Pro",
@@ -435,6 +478,7 @@
     {
       "slug": "2026-10-09-slot-11-dreamlike-architecture-ai-prompt",
       "title": "Промпт для яркого fisheye-портрета",
+      "promptTeaser": "Сними модель через fisheye сверху: розовая комната, голубой круглый реквизит, удивленный взгляд, широкоугольное...",
       "category": "fisheye",
       "categoryLabel": "Fisheye",
       "model": "Nano Banana Pro",
@@ -445,6 +489,7 @@
     {
       "slug": "2026-10-09-slot-10-avant-garde-fashion-prompt",
       "title": "Промпт для рекламы сыворотки",
+      "promptTeaser": "Сделай макро beauty-кадр: модель держит прозрачную пипетку у щеки, капля розовой сыворотки сияет на коже, мягкий...",
       "category": "skincare-macro",
       "categoryLabel": "Skincare macro",
       "model": "Nano Banana Pro",
@@ -455,6 +500,7 @@
     {
       "slug": "2026-10-09-slot-09-cinematic-character-portrait-prompt",
       "title": "Промпт для кинематографичного мужского портрета",
+      "promptTeaser": "Сними мужчину по плечи на глубоком изумрудном фоне: контровой бирюзовый свет, серьезное выражение, реалистичная...",
       "category": "general",
       "categoryLabel": "Кинопортрет",
       "model": "Nano Banana Pro",
@@ -465,6 +511,7 @@
     {
       "slug": "2026-10-09-slot-08-luxury-product-advertising-prompt",
       "title": "Промпт для двойного концептуального портрета",
+      "promptTeaser": "Соедини в одном кадре половину лица модели и морду черной борзой: одинаковый свет, темный фон, строгая симметрия...",
       "category": "concept-portrait",
       "categoryLabel": "Concept portrait",
       "model": "Nano Banana Pro",
@@ -475,6 +522,7 @@
     {
       "slug": "2026-10-09-slot-07-chrome-translucent-3d-prompt",
       "title": "Промпт для мужского fashion-портрета",
+      "promptTeaser": "Создай жесткий студийный портрет мужчины с короткой стрижкой: симметрия, серый фон, холодный свет, высокая...",
       "category": "general",
       "categoryLabel": "Мужской портрет",
       "model": "Nano Banana Pro",
@@ -485,8 +533,9 @@
     {
       "slug": "2026-10-09-slot-06-beauty-cosmetic-photography-prompt",
       "title": "Промпт для карточки косметического продукта",
+      "promptTeaser": "Поставь матовый голубой тюбик на широкий мазок крема: мягкий серо-голубой фон, аккуратная тень, чистый каталог и...",
       "category": "product_ecom",
-      "categoryLabel": "Предметная съёмка",
+      "categoryLabel": "Предметная фотосессия",
       "model": "Nano Banana Pro",
       "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-10-09-slot-06-beauty-cosmetic-photography-prompt.png",
       "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-10-09-slot-06-beauty-cosmetic-photography-prompt.png",
@@ -495,6 +544,7 @@
     {
       "slug": "2026-10-09-slot-05-surreal-cinematic-ai-prompt",
       "title": "Промпт для модного beauty-портрета",
+      "promptTeaser": "Сними модель снизу крупным планом: гладкая укладка, графичный коралловый румянец, влажный блеск губ, белый фон и...",
       "category": "editorial-makeup",
       "categoryLabel": "Editorial makeup",
       "model": "Nano Banana Pro",
@@ -505,6 +555,7 @@
     {
       "slug": "2026-10-09-slot-04-fashion-campaign-ai-prompt",
       "title": "Промпт для outdoor-рекламы одежды",
+      "promptTeaser": "Создай черно-белую outdoor-кампанию: герой в технической куртке, снежный ветер, размытие движения вокруг лица...",
       "category": "outdoor-fashion",
       "categoryLabel": "Outdoor fashion",
       "model": "Nano Banana Pro",
@@ -515,6 +566,7 @@
     {
       "slug": "2026-10-09-slot-03-editorial-portrait-ai-prompt",
       "title": "Промпт для живого крупного портрета",
+      "promptTeaser": "Сделай очень крупный портрет рыжеволосой модели с веснушками: прямой взгляд, ветер в волосах, теплый солнечный...",
       "category": "ai_portraits",
       "categoryLabel": "Портрет",
       "model": "Nano Banana Pro",
@@ -525,6 +577,7 @@
     {
       "slug": "2026-10-09-slot-02-ai-product-photography-prompt",
       "title": "Промпт для beauty-кампании на природе",
+      "promptTeaser": "Сними модель с минималистичным флаконом среди влажной зелени: естественная кожа, мягкий рассеянный свет, дорогая...",
       "category": "beauty-product",
       "categoryLabel": "Beauty product",
       "model": "Nano Banana Pro",
@@ -534,7 +587,8 @@
     },
     {
       "slug": "2026-10-09-slot-01-liquid-glass-3d-prompt",
-      "title": "Промпт для рекламной съёмки косметики",
+      "title": "Промпт для рекламной съемки косметики",
+      "promptTeaser": "Создай премиальную предметную композицию: набор розовой косметики собран как воздушный букет, полупрозрачная...",
       "category": "general",
       "categoryLabel": "Косметика",
       "model": "Nano Banana Pro",
@@ -545,6 +599,7 @@
     {
       "slug": "2026-09-22-liquid-glass-bookmark",
       "title": "Промпт: 3D-закладка из жидкого стекла",
+      "promptTeaser": "Sculptural bookmark icon made from thick transparent liquid glass, softly folded ribbon silhouette, luminous...",
       "category": "ai_portraits",
       "categoryLabel": "Портрет",
       "model": "Nano Banana Pro",
@@ -554,7 +609,8 @@
     },
     {
       "slug": "2026-09-21-prompt-trends",
-      "title": "Промпт для эффектной предметной съёмки с нейросетью",
+      "title": "Промпт для эффектной предметной съемки с нейросетью",
+      "promptTeaser": "Сюрреалистичная предметная съемка: прозрачная стеклянная клавиша Enter раскрыта как шкатулка, из нее взлетают...",
       "category": "ai_portraits",
       "categoryLabel": "Портрет",
       "model": "Nano Banana Pro",

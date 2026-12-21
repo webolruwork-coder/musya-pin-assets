@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "slug": "2026-12-22-slot-02-stylized-3d-character-portrait-gloss",
+  "title": "Глянцевый 3D-аватар в кобальтовой меховой шапке на черном фоне - промпт",
+  "description": "Стилизованный 3D-персонаж для дерзкой аватарки или обложки профиля. Подстройте цвет шапки или детали под себя на мини-странице и откройте полный промпт в Musya GPT.",
+  "promptTeaser": "Стилизованный коллекционный 3D-портрет на чисто-черном бархатном фоне: девушка с теплой оливковой...",
+  "hiddenCharsCount": 306,
+  "prompt": "Стилизованный коллекционный 3D-портрет на чисто-черном бархатном фоне: девушка с теплой оливковой винил-фарфоровой кожей в огромной пушистой шапке-ушанке из электрического кобальтово-синего меха надувает прозрачный вишневый пузырь жвачки. Мягкое подповерхностное рассеивание света, прорисованный шелковистый ворс в контровом блике, серебряные серьги-кольца и зеркальные отражения софтбоксов, формат 2:3.",
+  "category": "3d_liquid_glass",
+  "categoryLabel": "3D и материалы",
+  "model": "Nano Banana Pro",
+  "board": "3D и Liquid Glass промпты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-22-slot-02-stylized-3d-character-portrait-gloss.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-22-slot-02-stylized-3d-character-portrait-gloss.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "3d аватар промпт",
+    "стилизованный 3d портрет",
+    "аватарка нейросеть",
+    "nano banana 3d",
+    "промпт персонаж"
+  ],
+  "tweaks": [
+    {
+      "slot": "color",
+      "label": "Кислотно-лаймовый мех",
+      "find": "электрического кобальтово-синего меха",
+      "replace": "неонового кислотно-лаймового меха"
+    },
+    {
+      "slot": "subject",
+      "label": "Мужской 3D-персонаж",
+      "find": "девушка с теплой оливковой винил-фарфоровой кожей",
+      "replace": "парень со смуглой винил-фарфоровой кожей и хромированными наушниками"
+    },
+    {
+      "slot": "photo",
+      "label": "+ По своему селфи",
+      "append": "Перенеси прическу, форму глаз и образ человека с прикрепленного фото в этот 3D-стиль."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-22-slot-02-stylized-3d-character-portrait-gloss?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2026-12-22-slot-02-stylized-3d-character-portrait-gloss",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-22-slot-02-stylized-3d-character-portrait-gloss.json",
+  "publishedAt": "2026-12-22T15:20:00"
+}

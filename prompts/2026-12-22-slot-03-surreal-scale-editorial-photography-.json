@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "slug": "2026-12-22-slot-03-surreal-scale-editorial-photography-",
+  "title": "Миниатюрные альпинисты на гигантском круассане в сахарной пудре - промпт",
+  "description": "Вирусный рекламный прием с гигантской едой и микро-героями для соцсетей брендов, кофеен и пекарен. Замените круассан на свой продукт и откройте весь промпт в Musya GPT.",
+  "promptTeaser": "Ироничный рекламный макрокадр с игрой масштаба на темном студийном фоне: два крошечных альпиниста в белых...",
+  "hiddenCharsCount": 331,
+  "prompt": "Ироничный рекламный макрокадр с игрой масштаба на темном студийном фоне: два крошечных альпиниста в белых минималистичных комбинезонах со страховкой поднимаются по хрустящим карамельно-золотистым слоям гигантского свежевыпеченного круассана, словно по горному хребту. Сверху метелью осыпается тонкая сахарная пудра в жестком теплом контровом луче, макрооптика 100 мм с малой глубиной резкости, честная физика слоеного теста, формат 2:3.",
+  "category": "concept_art",
+  "categoryLabel": "Сюрреализм",
+  "model": "Midjourney v7",
+  "board": "Концептуальный AI-арт и постеры",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-22-slot-03-surreal-scale-editorial-photography-.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-22-slot-03-surreal-scale-editorial-photography-.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "креативный промпт для бренда",
+    "фуд фото ии",
+    "миниатюра нейросеть",
+    "промпт для рилс и пинов",
+    "midjourney промпт"
+  ],
+  "tweaks": [
+    {
+      "slot": "subject",
+      "label": "Гигантское эспрессо-зерно",
+      "find": "хрустящим карамельно-золотистым слоям гигантского свежевыпеченного круассана",
+      "replace": "глянцевому рельефу гигантского обжаренного кофейного зерна"
+    },
+    {
+      "slot": "subject",
+      "label": "Флакон косметики",
+      "find": "хрустящим карамельно-золотистым слоям гигантского свежевыпеченного круассана",
+      "replace": "запотевшей грани гигантского стеклянного флакона сыворотки"
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим продуктом",
+      "append": "Сделай гигантской горой в центре кадра продукт с прикрепленного фото."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-22-slot-03-surreal-scale-editorial-photography-?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=concept_art&utm_content=2026-12-22-slot-03-surreal-scale-editorial-photography-",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-22-slot-03-surreal-scale-editorial-photography-.json",
+  "publishedAt": "2026-12-22T20:25:00"
+}

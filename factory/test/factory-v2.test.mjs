@@ -136,25 +136,28 @@ test("validateManifest passes when public_saves is null on e1 Pinterest cards if
   assert.equal(result.passed, true, `Expected validation to pass, errors: ${result.errors.join(", ")}`);
 });
 
-test("reference_v2 SVG includes actionable CTA pill", () => {
+test("reference_v2 SVG shows short teaser with ellipsis and full-prompt-in-Musya CTA pill", () => {
   const svg = makeSvg({
     sourceImage: "/tmp/source.png",
-    prompt: "Крупный портрет с мягким боковым светом",
+    prompt: "Крупный портрет с жесткой прямой вспышкой, мокрые пряди волос, узкие черные очки, честная фактура кожи и глубокие тени студийного фона",
     layout: "reference_v2",
   });
-  assert.match(svg, /Подстроить и повторить → musya\.app/);
+  assert.match(svg, /полный промпт в Мусе -&gt; musya\.app/);
+  assert.match(svg, /\.\.\.<\/tspan>/);
+  assert.doesNotMatch(svg, /глубокие тени студийного фона/);
   assert.match(svg, /id="ref-scrim"/);
 });
 
-test("top_dark_editorial SVG places white editorial header at top and CTA pill at bottom", () => {
+test("top_light_editorial SVG truncates prompt to teaser with ellipsis and includes CTA pill", () => {
   const svg = makeSvg({
     sourceImage: "/tmp/source.png",
-    prompt: "Редакционный fashion-портрет модели в профиль на глубоком матово-угольном фоне.",
-    layout: "top_dark_editorial",
+    prompt: "Скульптурная папка из густого прозрачного жидкого стекла на светлом молочном студийном столе с радужной каустикой и мягкими бликами",
+    layout: "top_light_editorial",
   });
-  assert.match(svg, /id="top-dark"/);
+  assert.match(svg, /id="top-light"/);
   assert.match(svg, /@musya_gpt/);
-  assert.match(svg, /Подстроить и повторить → musya\.app/);
+  assert.match(svg, /\.\.\.<\/tspan>/);
+  assert.match(svg, /полный промпт в Мусе -&gt; musya\.app/);
 });
 
 test("buildPromptPagePayload and Pinterest export produce clean JSON, CSV, and API v5 payload", () => {

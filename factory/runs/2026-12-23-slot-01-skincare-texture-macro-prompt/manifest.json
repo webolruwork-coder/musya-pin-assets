@@ -1,0 +1,173 @@
+{
+  "version": 2,
+  "id": "2026-12-23-slot-01-skincare-texture-macro-prompt",
+  "created_at": "2026-12-21T20:21:37.881Z",
+  "updated_at": "2026-12-21T20:27:32.706Z",
+  "status": "validated",
+  "search": {
+    "query": "skincare texture macro prompt",
+    "global_query": "skincare texture macro prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShzy9fhyIErwTBmNlqSCvbTcihKnTjIk-uRyEUBNNb9fvAS4/"
+    ],
+    "reference_fingerprints": [
+      "d07894501b1062787d3ba20ba3c6750e67058366ed3d86d48faa86a36e270b85"
+    ],
+    "pattern_summary": "Заполнение 100% кадра диагональными густыми глянцевыми свотчами с зеркальным студийным бликом"
+  },
+  "content": {
+    "prompt_ru": "Полнокадровое рекламное бьюти-макро от края до края без пустых полей: три густые диагональные глянцевые волны косметических текстур вплотную друг к другу - полупрозрачное масло черной вишни с мелкими пузырьками воздуха, перламутровый бальзам цвета шампанского и густой карамельно-кофейный тинт. Жесткий верхний студийный импульс, зеркальные жидкие блики на гребнях текстуры, тактильная вязкость кампейна косметики, формат 2:3.",
+    "title_ru": "Глянцевые макроволны блесков черной вишни, шампанского и карамели - промпт",
+    "description_ru": "Тактильный бьюти-свотч уровня кампейнов Rhode и YSL Beauty на весь экран. Выберите свои оттенки и откройте полный промпт в чате Musya GPT.",
+    "keywords_ru": [
+      "бьюти макро промпт",
+      "текстура блеска ии",
+      "свотч косметики нейросеть",
+      "визуал бьюти бренда",
+      "rhode эстетика"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "palette",
+        "label": "Розовый кварц и молоко",
+        "find": "полупрозрачное масло черной вишни с мелкими пузырьками воздуха, перламутровый бальзам цвета шампанского и густой карамельно-кофейный тинт",
+        "replace": "прозрачное клубничное желе, густое молочное суфле и перламутровый розовый хайлайтер"
+      },
+      {
+        "slot": "palette",
+        "label": "Мед, золото и бронза",
+        "find": "полупрозрачное масло черной вишни с мелкими пузырьками воздуха, перламутровый бальзам цвета шампанского и густой карамельно-кофейный тинт",
+        "replace": "тягучий янтарный мед, жидкое сусальное золото и теплый бронзовый гель"
+      },
+      {
+        "slot": "photo",
+        "label": "+ Оттенки со своего фото",
+        "append": "Возьми точную цветовую палитру и текстуру средства с прикрепленного фото."
+      }
+    ],
+    "text_theme": "dark"
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-23-slot-01-skincare-texture-macro-prompt/source.png",
+    "final_image": "factory/runs/2026-12-23-slot-01-skincare-texture-macro-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-23-slot-01-skincare-texture-macro-prompt.png",
+    "raw_media_url": "",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Beauty-макро и косметика в ИИ",
+    "target_url": "https://musya.app/p/2026-12-23-slot-01-skincare-texture-macro-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2026-12-23-slot-01-skincare-texture-macro-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-21T20:27:32.632Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "status": "approved",
+    "reviewed_at": "2026-12-21T20:27:32.665Z",
+    "note": "Editorial anti-slop visual QA and Unicode style check passed"
+  },
+  "production": {
+    "target_date": "2026-12-23",
+    "slot_index": 1,
+    "planned_at_local": "2026-12-23T10:15:00",
+    "pillar": "Beauty",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "source": "Pinterest public global search",
+    "global_query": "промпт",
+    "global_search_report": "factory/research/2026-11-25/global-prompt-search.json",
+    "date_range": "2026-12-21",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 9,
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShzy9fhyIErwTBmNlqSCvbTcihKnTjIk-uRyEUBNNb9fvAS4/",
+      "title": "Pinterest organic rank #4",
+      "public_saves": null,
+      "search_rank": 4,
+      "impressions": null,
+      "saves": null,
+      "clicks": null
+    },
+    "transferred_features": [
+      "Плотная диагональная композиция трех текстур без единого пустого угла",
+      "Зеркальные белые блики жесткого импульсного света на вязком глянце",
+      "Глубокая палитра черной вишни, шампанского и эспрессо"
+    ],
+    "deliberate_changes": [
+      "Добавлен контраст прозрачного геля с микропузырьками и плотного жемчужного шиммера"
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-21T20:21:37.881Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-21T20:24:33.256Z",
+      "note": "Visual Pinterest candidate inspected alongside musya-taste-v1 benchmarks"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-21T20:24:33.256Z",
+      "note": "Full-bleed anti-slop editorial direction and teaser-first copy prepared"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-21T20:26:29.131437Z",
+      "note": "Editorial full-bleed 2:3 visual verified against musya-taste-v1"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-21T20:26:33.942Z",
+      "note": "Rendered 1000x1500 teaser card with local Playwright and Chrome"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-21T20:26:33.987Z",
+      "note": "Automated manifest and image checks passed"
+    }
+  ],
+  "taste_review": {
+    "profile_id": "musya-taste-v1",
+    "example_ids": [
+      "28-golden-eye"
+    ],
+    "must_preserve": [
+      "Плотная диагональная композиция трех текстур без единого пустого угла",
+      "Зеркальные белые блики жесткого импульсного света на вязком глянце",
+      "Глубокая палитра черной вишни, шампанского и эспрессо"
+    ],
+    "allowed_changes": [
+      "Добавлен контраст прозрачного геля с микропузырьками и плотного жемчужного шиммера"
+    ]
+  }
+}

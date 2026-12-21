@@ -1,0 +1,173 @@
+{
+  "version": 2,
+  "id": "2026-12-23-slot-03-liquid-glass-3d-prompt",
+  "created_at": "2026-12-21T20:21:37.888Z",
+  "updated_at": "2026-12-21T20:27:34.159Z",
+  "status": "validated",
+  "search": {
+    "query": "liquid glass 3D prompt",
+    "global_query": "liquid glass 3D prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShysEjXAwYi8vv76NiIw318a6U9Am2UL3EYeOsEfpD61vD8-/"
+    ],
+    "reference_fingerprints": [
+      "6dca5c29027f7896ac6d5ef5fefd70f9e6b3bf80aedced50015217ad9a71ea19"
+    ],
+    "pattern_summary": "Один крупный знакомый гаджет на 75% кадра, отлитый монолитно из толстого жидкого стекла с радужной каустикой"
+  },
+  "content": {
+    "prompt_ru": "Крупный студийный 3D-кадр промышленного дизайна: минималистичные полноразмерные наушники, отлитые целиком из толстого прозрачного жидкого оптического стекла с пухлыми оплавленными амбушюрами без единой металлической детали, стоят в три четверти на теплом сливочно-молочном матовом столе. Направленный солнечный луч создает внутри стекла радужную дисперсию и яркие веерные блики каустики на поверхности, формат 2:3.",
+    "title_ru": "Скульптурные наушники целиком из жидкого оптического стекла - 3D-промпт",
+    "description_ru": "Продолжение нашей самой популярной серии Liquid Glass (31 800+ показов): монолитный предмет из чистого оптического стекла с радужной каустикой. Подставьте свой гаджет или иконку и откройте весь промпт в Musya GPT.",
+    "keywords_ru": [
+      "liquid glass 3d",
+      "жидкое стекло промпт",
+      "3d дизайн предмета",
+      "стеклянный рендер ии",
+      "nano banana pro"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "subject",
+        "label": "Винтажная фотокамера",
+        "find": "минималистичные полноразмерные наушники, отлитые целиком из толстого прозрачного жидкого оптического стекла с пухлыми оплавленными амбушюрами",
+        "replace": "ретро-фотокамера, отлитая целиком из толстого прозрачного жидкого оптического стекла со стеклянным тубусом"
+      },
+      {
+        "slot": "subject",
+        "label": "Геймпад из стекла",
+        "find": "минималистичные полноразмерные наушники, отлитые целиком из толстого прозрачного жидкого оптического стекла с пухлыми оплавленными амбушюрами",
+        "replace": "игровой геймпад, отлитый монолитно из толстого прозрачного жидкого стекла"
+      },
+      {
+        "slot": "photo",
+        "label": "+ Отлить предмет с фото",
+        "append": "Отлей из такого же прозрачного жидкого стекла предмет или логотип с прикрепленного фото."
+      }
+    ],
+    "text_theme": "light"
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-23-slot-03-liquid-glass-3d-prompt/source.png",
+    "final_image": "factory/runs/2026-12-23-slot-03-liquid-glass-3d-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-23-slot-03-liquid-glass-3d-prompt.png",
+    "raw_media_url": "",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "3D и Liquid Glass промпты",
+    "target_url": "https://musya.app/p/2026-12-23-slot-03-liquid-glass-3d-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2026-12-23-slot-03-liquid-glass-3d-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-21T20:27:34.090Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "status": "approved",
+    "reviewed_at": "2026-12-21T20:27:34.122Z",
+    "note": "Editorial anti-slop visual QA and Unicode style check passed"
+  },
+  "production": {
+    "target_date": "2026-12-23",
+    "slot_index": 3,
+    "planned_at_local": "2026-12-23T20:25:00",
+    "pillar": "3D и материалы",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "source": "Pinterest public global search",
+    "global_query": "промпт для фотосессии",
+    "global_search_report": "factory/research/2026-12-18/global-prompt-search.json",
+    "date_range": "2026-12-21",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 9,
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShysEjXAwYi8vv76NiIw318a6U9Am2UL3EYeOsEfpD61vD8-/",
+      "title": "Pinterest organic rank #8",
+      "public_saves": null,
+      "search_rank": 8,
+      "impressions": null,
+      "saves": null,
+      "clicks": null
+    },
+    "transferred_features": [
+      "Толстое оптическое жидкое стекло с мягкими оплавленными гранями без швов",
+      "Физически точная радужная дисперсия и каустика на теплом молочном столе",
+      "Крупный масштаб предмета на три четверти высоты кадра"
+    ],
+    "deliberate_changes": [
+      "Вместо иконки папки взяты монолитные стеклянные полноразмерные наушники"
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-21T20:21:37.888Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-21T20:24:33.257Z",
+      "note": "Visual Pinterest candidate inspected alongside musya-taste-v1 benchmarks"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-21T20:24:33.257Z",
+      "note": "Full-bleed anti-slop editorial direction and teaser-first copy prepared"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-21T20:26:29.369948Z",
+      "note": "Editorial full-bleed 2:3 visual verified against musya-taste-v1"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-21T20:26:35.614Z",
+      "note": "Rendered 1000x1500 teaser card with local Playwright and Chrome"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-21T20:26:35.659Z",
+      "note": "Automated manifest and image checks passed"
+    }
+  ],
+  "taste_review": {
+    "profile_id": "musya-taste-v1",
+    "example_ids": [
+      "19-glass-folder"
+    ],
+    "must_preserve": [
+      "Толстое оптическое жидкое стекло с мягкими оплавленными гранями без швов",
+      "Физически точная радужная дисперсия и каустика на теплом молочном столе",
+      "Крупный масштаб предмета на три четверти высоты кадра"
+    ],
+    "allowed_changes": [
+      "Вместо иконки папки взяты монолитные стеклянные полноразмерные наушники"
+    ]
+  }
+}

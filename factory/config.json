@@ -14,6 +14,11 @@
       "AI product photography prompt",
       "editorial beauty photography prompt",
       "fashion campaign AI prompt",
+      "high fashion flash photography campaign",
+      "avant garde beauty photography editorial",
+      "stylized 3D character portrait glossy",
+      "surreal scale editorial photography prompt",
+      "editorial visual pool",
       "3d icon glass prompt",
       "аватарка нейросеть промпт"
     ],
@@ -21,7 +26,7 @@
     "organic_only": true,
     "timeout_seconds": 90,
     "dedupe_window_days": 30,
-    "min_posts_analyzed": 15,
+    "min_posts_analyzed": 9,
     "min_reference_images_reviewed": 3,
     "require_performance_evidence": true,
     "require_public_saves": false,
@@ -34,6 +39,11 @@
       "3D и материалы": {
         "board": "3D и Liquid Glass промпты",
         "campaign_slug": "3d_liquid_glass",
+        "default_model": "Nano Banana Pro"
+      },
+      "Предметная фотосессия": {
+        "board": "Нейрофотосессия товаров · WB и Ozon",
+        "campaign_slug": "product_ecom",
         "default_model": "Nano Banana Pro"
       },
       "Предметная съёмка": {
@@ -68,7 +78,7 @@
       "source": "pinterest",
       "medium": "organic_pin"
     },
-    "cta_pill_text": "Подстроить и повторить → musya.app",
+    "cta_pill_text": "полный промпт в Мусе -> musya.app",
     "width": 1000,
     "height": 1500,
     "queue_target_days": 7
@@ -84,18 +94,18 @@
     "approval_mode": "visual_batch_review",
     "schedule_times": ["10:15", "15:20", "20:25"],
     "topic_rotation": [
-      { "pillar": "3D и материалы", "query": "liquid glass 3D prompt", "layout": "top_light_editorial" },
+      { "pillar": "Beauty", "query": "avant garde beauty photography editorial", "layout": "reference_v2" },
+      { "pillar": "Мода", "query": "high fashion flash photography campaign", "layout": "reference_v2" },
+      { "pillar": "Предметная фотосессия", "query": "AI product photography prompt", "layout": "reference_v2" },
       { "pillar": "Портрет", "query": "editorial portrait AI prompt", "layout": "reference_v2" },
-      { "pillar": "Предметная съёмка", "query": "AI product photography prompt", "layout": "top_light_editorial" },
-      { "pillar": "Мода", "query": "fashion campaign AI prompt", "layout": "reference_v2" },
-      { "pillar": "Beauty", "query": "beauty cosmetic photography prompt", "layout": "reference_v2" },
-      { "pillar": "3D и материалы", "query": "chrome translucent 3D prompt", "layout": "top_light_editorial" },
-      { "pillar": "Портрет", "query": "cinematic character portrait prompt", "layout": "reference_v2" },
-      { "pillar": "Предметная съёмка", "query": "luxury product advertising prompt", "layout": "reference_v2" },
-      { "pillar": "Сюрреализм", "query": "surreal cinematic AI prompt", "layout": "reference_v2" },
-      { "pillar": "Beauty", "query": "skincare texture macro prompt", "layout": "top_light_editorial" },
+      { "pillar": "3D и материалы", "query": "stylized 3D character portrait glossy", "layout": "reference_v2" },
+      { "pillar": "Сюрреализм", "query": "surreal scale editorial photography prompt", "layout": "reference_v2" },
+      { "pillar": "Beauty", "query": "skincare texture macro prompt", "layout": "reference_v2" },
       { "pillar": "Мода", "query": "avant garde fashion prompt", "layout": "reference_v2" },
-      { "pillar": "3D и материалы", "query": "inflatable soft sculpture prompt", "layout": "top_light_editorial" }
+      { "pillar": "3D и материалы", "query": "liquid glass 3D prompt", "layout": "reference_v2" },
+      { "pillar": "Портрет", "query": "cinematic character portrait prompt", "layout": "reference_v2" },
+      { "pillar": "Предметная фотосессия", "query": "luxury product advertising prompt", "layout": "reference_v2" },
+      { "pillar": "Мода", "query": "fashion campaign AI prompt", "layout": "reference_v2" }
     ]
   },
   "renderer": {

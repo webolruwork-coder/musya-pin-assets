@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "slug": "2026-12-23-slot-02-avant-garde-fashion-prompt",
+  "title": "Кутюрный капюшон-оригами из белой плиссировки на фоне синего неба - промпт",
+  "description": "Журнальный fashion-кадр в духе Jacquemus и Schiaparelli: белый скульптурный крой против густого синего неба. Полный промпт открывается в Musya GPT в один клик.",
+  "promptTeaser": "Архитектурный fashion-кадр с низкой точки на фоне чистого насыщенного кобальтово-синего летнего неба: темнокожая...",
+  "hiddenCharsCount": 322,
+  "prompt": "Архитектурный fashion-кадр с низкой точки на фоне чистого насыщенного кобальтово-синего летнего неба: темнокожая модель в точеный полупрофиль в монументальном скульптурном белом капюшоне-воротнике из мелкой плиссированной органзы, изогнутом вокруг головы подобно цветку каллы, с крупной серьгой из барочного жемчуга. Прямое полуденное солнце рисует графичные тени, полупрозрачное свечение складок ткани и живой блеск кожи, формат 2:3.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-23-slot-02-avant-garde-fashion-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-23-slot-02-avant-garde-fashion-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "fashion кампейн промпт",
+    "кутюр промпт ии",
+    "jacquemus эстетика",
+    "модная фотосессия нейросеть",
+    "flux fashion"
+  ],
+  "tweaks": [
+    {
+      "slot": "color",
+      "label": "Алый шелк на синем небе",
+      "find": "белом капюшоне-воротнике из мелкой плиссированной органзы",
+      "replace": "алом скульптурном капюшоне из тафты"
+    },
+    {
+      "slot": "subject",
+      "label": "Светлокожий типаж",
+      "find": "темнокожая модель в точеный полупрофиль",
+      "replace": "модель со светлой фарфоровой кожей и гладким пучком в полупрофиль"
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим лицом",
+      "append": "Сохрани черты лица модели с прикрепленного фото."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-23-slot-02-avant-garde-fashion-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2026-12-23-slot-02-avant-garde-fashion-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-23-slot-02-avant-garde-fashion-prompt.json",
+  "publishedAt": "2026-12-23T15:20:00"
+}

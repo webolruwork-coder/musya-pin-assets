@@ -1,0 +1,184 @@
+{
+  "version": 2,
+  "id": "2026-12-24-slot-03-fashion-campaign-ai-prompt",
+  "created_at": "2026-12-21T20:21:38.000Z",
+  "updated_at": "2026-12-21T20:27:36.041Z",
+  "status": "validated",
+  "search": {
+    "query": "fashion campaign AI prompt",
+    "global_query": "fashion campaign AI prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwHrHCkcig3GQ7i-noiPJJpAY0lLfztHq72vIB6GJntkwngfA/"
+    ],
+    "reference_fingerprints": [
+      "cb3783828dd21f4aa0583625317cd609383ed699654c19984093e0922e0092bc"
+    ],
+    "pattern_summary": "Прямая ночная вспышка папарацци в лоб + яркий пушистый мех в движении на фоне черного мокрого асфальта"
+  },
+  "content": {
+    "prompt_ru": "Ночной репортажный fashion-кампейн на 35-мм пленку: высокая модель стремительно шагает прямо на камеру по мокрому темному асфальту ночного перехода в пушистой ярко-алой шубе в пол, тонких черных колготках, острых лаковых лодочках и узких черных очках. Прямая ксеноновая вспышка папарацци выхватывает алый ворс, глянцевые губы и блики мокрого асфальта из густой черной ночи, легкое пленочное зерно, формат 2:3.",
+    "title_ru": "Ночной street-fashion кампейн в алой шубе с жесткой вспышкой папарацци - промпт",
+    "description_ru": "Дерзкая ночная fashion-фотосессия со вспышкой папарацци в эстетике Saint Laurent. Подстройте образ или добавьте свое фото и откройте полный промпт в Musya GPT.",
+    "keywords_ru": [
+      "ночная фотосессия со вспышкой промпт",
+      "street fashion ии",
+      "папарацци стиль промпт",
+      "saint laurent эстетика",
+      "модный промпт"
+    ],
+    "recommended_model": "Flux 1.1 Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "outfit",
+        "label": "Белая шуба и серебро",
+        "find": "пушистой ярко-алой шубе в пол, тонких черных колготках, острых лаковых лодочках",
+        "replace": "снежно-белой пушистой шубе и зеркальных серебристых сапогах"
+      },
+      {
+        "slot": "outfit",
+        "label": "Черный лаковый тренч",
+        "find": "пушистой ярко-алой шубе в пол",
+        "replace": "длинном черном лаковом кожаном тренче с широкими плечами"
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим лицом",
+        "append": "Сохрани черты лица и внешность человека с прикрепленного фото."
+      }
+    ],
+    "text_theme": "dark"
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-24-slot-03-fashion-campaign-ai-prompt/source.png",
+    "final_image": "factory/runs/2026-12-24-slot-03-fashion-campaign-ai-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-24-slot-03-fashion-campaign-ai-prompt.png",
+    "raw_media_url": "",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Fashion и рекламные кампейны в ИИ",
+    "target_url": "https://musya.app/p/2026-12-24-slot-03-fashion-campaign-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2026-12-24-slot-03-fashion-campaign-ai-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-21T20:27:35.956Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "status": "approved",
+    "reviewed_at": "2026-12-21T20:27:35.988Z",
+    "note": "Editorial anti-slop visual QA and Unicode style check passed"
+  },
+  "production": {
+    "target_date": "2026-12-24",
+    "slot_index": 3,
+    "planned_at_local": "2026-12-24T20:25:00",
+    "pillar": "Мода",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "source": "Pinterest public global search",
+    "global_query": "editorial visual pool",
+    "global_search_report": "factory/research/2026-12-21/editorial-visual-search.json",
+    "date_range": "2026-12-21",
+    "posts_analyzed": 9,
+    "reference_images_reviewed": 9,
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwHrHCkcig3GQ7i-noiPJJpAY0lLfztHq72vIB6GJntkwngfA/",
+      "title": "Pinterest organic rank #1",
+      "public_saves": null,
+      "search_rank": 1,
+      "impressions": null,
+      "saves": null,
+      "clicks": null
+    },
+    "transferred_features": [
+      "Жесткая фронтальная ночная вспышка, изолирующая фигуру из глубокой темноты улицы",
+      "Динамичный шаг прямо в оптика и фактурный огненно-алый длинный ворс",
+      "Контраст пушистого меха, полупрозрачных черных колготок и лаковых каблуков"
+    ],
+    "deliberate_changes": [
+      "Убраны номера машин и дорожные знаки ради чистого темного ночного фона кампейна"
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-21T20:21:38.000Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-21T20:24:33.258Z",
+      "note": "Visual Pinterest candidate inspected alongside musya-taste-v1 benchmarks"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-21T20:24:33.258Z",
+      "note": "Full-bleed anti-slop editorial direction and teaser-first copy prepared"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-21T20:26:29.748239Z",
+      "note": "Editorial full-bleed 2:3 visual verified against musya-taste-v1"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-21T20:26:38.788Z",
+      "note": "Rendered 1000x1500 teaser card with local Playwright and Chrome"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-21T20:26:38.857Z",
+      "note": "Automated manifest and image checks passed"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-21T20:27:35.915Z",
+      "note": "Rendered 1000x1500 teaser card with local Playwright and Chrome"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-21T20:27:35.956Z",
+      "note": "Automated manifest and image checks passed"
+    }
+  ],
+  "taste_review": {
+    "profile_id": "musya-taste-v1",
+    "example_ids": [
+      "24-y2k-perfume",
+      "32-scorpion"
+    ],
+    "must_preserve": [
+      "Жесткая фронтальная ночная вспышка, изолирующая фигуру из глубокой темноты улицы",
+      "Динамичный шаг прямо в оптика и фактурный огненно-алый длинный ворс",
+      "Контраст пушистого меха, полупрозрачных черных колготок и лаковых каблуков"
+    ],
+    "allowed_changes": [
+      "Убраны номера машин и дорожные знаки ради чистого темного ночного фона кампейна"
+    ]
+  }
+}

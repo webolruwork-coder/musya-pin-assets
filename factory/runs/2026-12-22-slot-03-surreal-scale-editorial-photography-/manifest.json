@@ -1,0 +1,173 @@
+{
+  "version": 2,
+  "id": "2026-12-22-slot-03-surreal-scale-editorial-photography-",
+  "created_at": "2026-12-21T20:21:37.783Z",
+  "updated_at": "2026-12-21T20:27:32.565Z",
+  "status": "validated",
+  "search": {
+    "query": "surreal scale editorial photography prompt",
+    "global_query": "surreal scale editorial photography prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShy7bIsgMQFDmOFnxshaSNqIb5kQK5MtXBJm20Uw42rcmFIk/"
+    ],
+    "reference_fingerprints": [
+      "360d72e9bfe5f00dea1add44566c59c2ec1225763d3e97b59c1fef2ee9e715bb"
+    ],
+    "pattern_summary": "Радикальный контраст масштаба (микро-люди + гигантская фактурная выпечка) в драматичном студийном контровом свете"
+  },
+  "content": {
+    "prompt_ru": "Ироничный рекламный макрокадр с игрой масштаба на темном студийном фоне: два крошечных альпиниста в белых минималистичных комбинезонах со страховкой поднимаются по хрустящим карамельно-золотистым слоям гигантского свежевыпеченного круассана, словно по горному хребту. Сверху метелью осыпается тонкая сахарная пудра в жестком теплом контровом луче, макрооптика 100 мм с малой глубиной резкости, честная физика слоеного теста, формат 2:3.",
+    "title_ru": "Миниатюрные альпинисты на гигантском круассане в сахарной пудре - промпт",
+    "description_ru": "Вирусный рекламный прием с гигантской едой и микро-героями для соцсетей брендов, кофеен и пекарен. Замените круассан на свой продукт и откройте весь промпт в Musya GPT.",
+    "keywords_ru": [
+      "креативный промпт для бренда",
+      "фуд фото ии",
+      "миниатюра нейросеть",
+      "промпт для рилс и пинов",
+      "midjourney промпт"
+    ],
+    "recommended_model": "Midjourney v7",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "subject",
+        "label": "Гигантское эспрессо-зерно",
+        "find": "хрустящим карамельно-золотистым слоям гигантского свежевыпеченного круассана",
+        "replace": "глянцевому рельефу гигантского обжаренного кофейного зерна"
+      },
+      {
+        "slot": "subject",
+        "label": "Флакон косметики",
+        "find": "хрустящим карамельно-золотистым слоям гигантского свежевыпеченного круассана",
+        "replace": "запотевшей грани гигантского стеклянного флакона сыворотки"
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим продуктом",
+        "append": "Сделай гигантской горой в центре кадра продукт с прикрепленного фото."
+      }
+    ],
+    "text_theme": "dark"
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-22-slot-03-surreal-scale-editorial-photography-/source.png",
+    "final_image": "factory/runs/2026-12-22-slot-03-surreal-scale-editorial-photography-/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-22-slot-03-surreal-scale-editorial-photography-.png",
+    "raw_media_url": "",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Концептуальный AI-арт и постеры",
+    "target_url": "https://musya.app/p/2026-12-22-slot-03-surreal-scale-editorial-photography-?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=concept_art&utm_content=2026-12-22-slot-03-surreal-scale-editorial-photography-",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-21T20:27:32.482Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "status": "approved",
+    "reviewed_at": "2026-12-21T20:27:32.515Z",
+    "note": "Editorial anti-slop visual QA and Unicode style check passed"
+  },
+  "production": {
+    "target_date": "2026-12-22",
+    "slot_index": 3,
+    "planned_at_local": "2026-12-22T20:25:00",
+    "pillar": "Сюрреализм",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "source": "Pinterest public global search",
+    "global_query": "промпт",
+    "global_search_report": "factory/research/2026-11-25/global-prompt-search.json",
+    "date_range": "2026-12-21",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 9,
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShy7bIsgMQFDmOFnxshaSNqIb5kQK5MtXBJm20Uw42rcmFIk/",
+      "title": "Pinterest organic rank #6",
+      "public_saves": null,
+      "search_rank": 6,
+      "impressions": null,
+      "saves": null,
+      "clicks": null
+    },
+    "transferred_features": [
+      "Сверхдетализированная хрустящая фактура слоеного теста на весь вертикальный кадр",
+      "Два крошечных альпиниста и падающая сахарная пудра как снежная лавина",
+      "Глубокий черный фон с жестким золотым контровым светом"
+    ],
+    "deliberate_changes": [
+      "Кадр выстроен строго вертикально как журнальный кампейн без мультяшности"
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-21T20:21:37.783Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-21T20:24:33.256Z",
+      "note": "Visual Pinterest candidate inspected alongside musya-taste-v1 benchmarks"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-21T20:24:33.256Z",
+      "note": "Full-bleed anti-slop editorial direction and teaser-first copy prepared"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-21T20:26:29.009208Z",
+      "note": "Editorial full-bleed 2:3 visual verified against musya-taste-v1"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-21T20:26:33.126Z",
+      "note": "Rendered 1000x1500 teaser card with local Playwright and Chrome"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-21T20:26:33.167Z",
+      "note": "Automated manifest and image checks passed"
+    }
+  ],
+  "taste_review": {
+    "profile_id": "musya-taste-v1",
+    "example_ids": [
+      "36-flower-runway"
+    ],
+    "must_preserve": [
+      "Сверхдетализированная хрустящая фактура слоеного теста на весь вертикальный кадр",
+      "Два крошечных альпиниста и падающая сахарная пудра как снежная лавина",
+      "Глубокий черный фон с жестким золотым контровым светом"
+    ],
+    "allowed_changes": [
+      "Кадр выстроен строго вертикально как журнальный кампейн без мультяшности"
+    ]
+  }
+}

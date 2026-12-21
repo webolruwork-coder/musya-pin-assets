@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "slug": "2026-12-24-slot-02-luxury-product-advertising-prompt",
+  "title": "Хрустальный флакон в бирюзовой воде бассейна с солнечными бликами - промпт",
+  "description": "Сочный летний товарный кадр в воде бассейна для карточек WB, Ozon и соцсетей брендов косметики и парфюма. Впишите свой товар и откройте весь промпт в Musya GPT.",
+  "promptTeaser": "Летний рекламный макрокадр сверху на весь экран: тяжелый граненый стеклянный флакон с золотисто-персиковым...",
+  "hiddenCharsCount": 288,
+  "prompt": "Летний рекламный макрокадр сверху на весь экран: тяжелый граненый стеклянный флакон с золотисто-персиковым маслом без этикеток плывет наполовину погруженным в прозрачную ярко-бирюзовую воду бассейна. Слепящее полуденное солнце рисует резкую алмазную сетку каустики и концентрические круги воды на белой керамической мозаике дна, крупные капли блестят на массивной стеклянной крышке, формат 2:3.",
+  "category": "product_ecom",
+  "categoryLabel": "Предметная фотосессия",
+  "model": "Nano Banana Pro",
+  "board": "Нейрофотосессия товаров · WB и Ozon",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-24-slot-02-luxury-product-advertising-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-24-slot-02-luxury-product-advertising-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "предметное фото в воде промпт",
+    "карточка товара косметика ии",
+    "летний визуал бренда",
+    "промпт флакон бассейн",
+    "нейрофото товара"
+  ],
+  "tweaks": [
+    {
+      "slot": "subject",
+      "label": "Розовый блеск для губ",
+      "find": "тяжелый граненый стеклянный флакон с золотисто-персиковым маслом без этикеток",
+      "replace": "глянцевый прозрачный тюбик нежно-розового масла для губ без надписей"
+    },
+    {
+      "slot": "subject",
+      "label": "Солнцезащитный спрей",
+      "find": "тяжелый граненый стеклянный флакон с золотисто-персиковым маслом без этикеток",
+      "replace": "матовый ярко-оранжевый флакон летнего спрея для загара без надписей"
+    },
+    {
+      "slot": "photo",
+      "label": "+ Свой флакон по фото",
+      "append": "Помести в бирюзовую воду бассейна точную упаковку товара с прикрепленного фото."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-24-slot-02-luxury-product-advertising-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2026-12-24-slot-02-luxury-product-advertising-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-24-slot-02-luxury-product-advertising-prompt.json",
+  "publishedAt": "2026-12-24T15:20:00"
+}

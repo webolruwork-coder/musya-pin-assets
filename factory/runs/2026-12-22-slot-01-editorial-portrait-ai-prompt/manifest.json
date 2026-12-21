@@ -1,0 +1,173 @@
+{
+  "version": 2,
+  "id": "2026-12-22-slot-01-editorial-portrait-ai-prompt",
+  "created_at": "2026-12-21T20:21:37.775Z",
+  "updated_at": "2026-12-21T20:27:32.260Z",
+  "status": "validated",
+  "search": {
+    "query": "editorial portrait AI prompt",
+    "global_query": "editorial portrait AI prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShzl_4Om66KvIH7KvgduovkDDjr_qoDpr74a7IdvOqnGy2Pe/"
+    ],
+    "reference_fingerprints": [
+      "78cccb4de9eb4c290c1ab4fdbf4c9e9466d0ec4f1ff8b948d0476df18704bc2c"
+    ],
+    "pattern_summary": "Сверхплотное кадрирование лица + жесткая бьюти-вспышка + один необычный тактильный акцент (хром и влажный лепесток)"
+  },
+  "content": {
+    "prompt_ru": "Авангардный плотный крупный портрет: мокрые глянцевые пряди черных волос на лбу, узкие скульптурные очки из жидкого хрома спущены на переносицу, влажный лепесток белой орхидеи на скуле. Жесткая прямая бьюти-вспышка в лоб, холодный молочно-белый бесшовный фон, честная микрофактура кожи с порами и влажными бликами, рекламное напряжение кампейна оптики, формат 2:3.",
+    "title_ru": "Авангардный крупный портрет в хромированных очках со вспышкой - промпт ИИ",
+    "description_ru": "Журнальный бьюти-портрет в эстетике кампейнов оптики с жесткой вспышкой. Начало промпта на карточке, а весь промпт со схемой света и фактуры открывается в чате Musya GPT по ссылке.",
+    "keywords_ru": [
+      "бьюти портрет промпт",
+      "авангардная фотосессия ии",
+      "промпт со вспышкой",
+      "нейрофотосессия",
+      "musya gpt"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "subject",
+        "label": "Женский образ",
+        "find": "мокрые глянцевые пряди черных волос на лбу",
+        "replace": "девушка с гладкими влажными темными волосами"
+      },
+      {
+        "slot": "detail",
+        "label": "Капли воды вместо цветка",
+        "find": "влажный лепесток белой орхидеи на скуле",
+        "replace": "крупные прозрачные капли воды на скулах и ресницах"
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим лицом",
+        "append": "Сохрани черты лица и внешность человека с прикрепленного фото."
+      }
+    ]
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-22-slot-01-editorial-portrait-ai-prompt/source.png",
+    "final_image": "factory/runs/2026-12-22-slot-01-editorial-portrait-ai-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-22-slot-01-editorial-portrait-ai-prompt.png",
+    "raw_media_url": "",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "ИИ-фотосессии и портреты",
+    "target_url": "https://musya.app/p/2026-12-22-slot-01-editorial-portrait-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2026-12-22-slot-01-editorial-portrait-ai-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-21T20:27:32.164Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "status": "approved",
+    "reviewed_at": "2026-12-21T20:27:32.198Z",
+    "note": "Editorial anti-slop visual QA and Unicode style check passed"
+  },
+  "production": {
+    "target_date": "2026-12-22",
+    "slot_index": 1,
+    "planned_at_local": "2026-12-22T10:15:00",
+    "pillar": "Портрет",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "source": "Pinterest public global search",
+    "global_query": "промпт для фотосессии",
+    "global_search_report": "factory/research/2026-12-18/global-prompt-search.json",
+    "date_range": "2026-12-21",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 9,
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShzl_4Om66KvIH7KvgduovkDDjr_qoDpr74a7IdvOqnGy2Pe/",
+      "title": "Pinterest organic rank #13",
+      "public_saves": null,
+      "search_rank": 13,
+      "impressions": null,
+      "saves": null,
+      "clicks": null
+    },
+    "transferred_features": [
+      "Плотное журнальное кадрирование от бровей до ключиц без пустых полей",
+      "Жесткая прямая вспышка с влажными бликами и видимыми порами кожи",
+      "Контраст узких футуристичных очков и живой органики на коже"
+    ],
+    "deliberate_changes": [
+      "Вместо темного монохрома собрана светлая глянцевая студия с жидким хромом и белым лепестком орхидеи"
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-21T20:21:37.775Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-21T20:24:33.250Z",
+      "note": "Visual Pinterest candidate inspected alongside musya-taste-v1 benchmarks"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-21T20:24:33.250Z",
+      "note": "Full-bleed anti-slop editorial direction and teaser-first copy prepared"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-21T20:26:28.732087Z",
+      "note": "Editorial full-bleed 2:3 visual verified against musya-taste-v1"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-21T20:26:31.543Z",
+      "note": "Rendered 1000x1500 teaser card with local Playwright and Chrome"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-21T20:26:31.611Z",
+      "note": "Automated manifest and image checks passed"
+    }
+  ],
+  "taste_review": {
+    "profile_id": "musya-taste-v1",
+    "example_ids": [
+      "32-scorpion",
+      "28-golden-eye"
+    ],
+    "must_preserve": [
+      "Плотное журнальное кадрирование от бровей до ключиц без пустых полей",
+      "Жесткая прямая вспышка с влажными бликами и видимыми порами кожи",
+      "Контраст узких футуристичных очков и живой органики на коже"
+    ],
+    "allowed_changes": [
+      "Вместо темного монохрома собрана светлая глянцевая студия с жидким хромом и белым лепестком орхидеи"
+    ]
+  }
+}

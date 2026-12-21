@@ -1,0 +1,183 @@
+{
+  "version": 2,
+  "id": "2026-12-23-slot-02-avant-garde-fashion-prompt",
+  "created_at": "2026-12-21T20:21:37.888Z",
+  "updated_at": "2026-12-21T20:27:34.028Z",
+  "status": "validated",
+  "search": {
+    "query": "avant garde fashion prompt",
+    "global_query": "avant garde fashion prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwFDmD8jFB_ELZmuKCamgCV6rzwftHBNdD4OznOab-UWnaf/"
+    ],
+    "reference_fingerprints": [
+      "8ea5d6038e981579235e4a63c8e6e19e362bd09f4f964d7141793d2fd178c157"
+    ],
+    "pattern_summary": "Героический нижний ракурс + белая архитектурная плиссировка против насыщенного синего неба в жестком солнце"
+  },
+  "content": {
+    "prompt_ru": "Архитектурный fashion-кадр с низкой точки на фоне чистого насыщенного кобальтово-синего летнего неба: темнокожая модель в точеный полупрофиль в монументальном скульптурном белом капюшоне-воротнике из мелкой плиссированной органзы, изогнутом вокруг головы подобно цветку каллы, с крупной серьгой из барочного жемчуга. Прямое полуденное солнце рисует графичные тени, полупрозрачное свечение складок ткани и живой блеск кожи, формат 2:3.",
+    "title_ru": "Кутюрный капюшон-оригами из белой плиссировки на фоне синего неба - промпт",
+    "description_ru": "Журнальный fashion-кадр в духе Jacquemus и Schiaparelli: белый скульптурный крой против густого синего неба. Полный промпт открывается в Musya GPT в один клик.",
+    "keywords_ru": [
+      "fashion кампейн промпт",
+      "кутюр промпт ии",
+      "jacquemus эстетика",
+      "модная фотосессия нейросеть",
+      "flux fashion"
+    ],
+    "recommended_model": "Flux 1.1 Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "color",
+        "label": "Алый шелк на синем небе",
+        "find": "белом капюшоне-воротнике из мелкой плиссированной органзы",
+        "replace": "алом скульптурном капюшоне из тафты"
+      },
+      {
+        "slot": "subject",
+        "label": "Светлокожий типаж",
+        "find": "темнокожая модель в точеный полупрофиль",
+        "replace": "модель со светлой фарфоровой кожей и гладким пучком в полупрофиль"
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим лицом",
+        "append": "Сохрани черты лица модели с прикрепленного фото."
+      }
+    ]
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-23-slot-02-avant-garde-fashion-prompt/source.png",
+    "final_image": "factory/runs/2026-12-23-slot-02-avant-garde-fashion-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-23-slot-02-avant-garde-fashion-prompt.png",
+    "raw_media_url": "",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Fashion и рекламные кампейны в ИИ",
+    "target_url": "https://musya.app/p/2026-12-23-slot-02-avant-garde-fashion-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2026-12-23-slot-02-avant-garde-fashion-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-21T20:27:33.957Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "status": "approved",
+    "reviewed_at": "2026-12-21T20:27:33.989Z",
+    "note": "Editorial anti-slop visual QA and Unicode style check passed"
+  },
+  "production": {
+    "target_date": "2026-12-23",
+    "slot_index": 2,
+    "planned_at_local": "2026-12-23T15:20:00",
+    "pillar": "Мода",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "source": "Pinterest public global search",
+    "global_query": "промпт",
+    "global_search_report": "factory/research/2026-11-25/global-prompt-search.json",
+    "date_range": "2026-12-21",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 9,
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwFDmD8jFB_ELZmuKCamgCV6rzwftHBNdD4OznOab-UWnaf/",
+      "title": "Pinterest organic rank #8",
+      "public_saves": null,
+      "search_rank": 8,
+      "impressions": null,
+      "saves": null,
+      "clicks": null
+    },
+    "transferred_features": [
+      "Смелый нижний ракурс на фоне чистого густо-синего полуденного неба",
+      "Скульптурный белый плиссированный силуэт как единственная главная форма",
+      "Глубокий естественный блеск темной кожи и жемчужной серьги на солнце"
+    ],
+    "deliberate_changes": [
+      "Блуза превращена в высокий архитектурный капюшон-каллу из полупрозрачной плиссированной органзы"
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-21T20:21:37.888Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-21T20:24:33.256Z",
+      "note": "Visual Pinterest candidate inspected alongside musya-taste-v1 benchmarks"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-21T20:24:33.256Z",
+      "note": "Full-bleed anti-slop editorial direction and teaser-first copy prepared"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-21T20:26:29.245976Z",
+      "note": "Editorial full-bleed 2:3 visual verified against musya-taste-v1"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-21T20:26:34.792Z",
+      "note": "Rendered 1000x1500 teaser card with local Playwright and Chrome"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-21T20:26:34.856Z",
+      "note": "Automated manifest and image checks passed"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-21T20:27:33.901Z",
+      "note": "Rendered 1000x1500 teaser card with local Playwright and Chrome"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-21T20:27:33.957Z",
+      "note": "Automated manifest and image checks passed"
+    }
+  ],
+  "taste_review": {
+    "profile_id": "musya-taste-v1",
+    "example_ids": [
+      "34-pearl-couture",
+      "36-flower-runway"
+    ],
+    "must_preserve": [
+      "Смелый нижний ракурс на фоне чистого густо-синего полуденного неба",
+      "Скульптурный белый плиссированный силуэт как единственная главная форма",
+      "Глубокий естественный блеск темной кожи и жемчужной серьги на солнце"
+    ],
+    "allowed_changes": [
+      "Блуза превращена в высокий архитектурный капюшон-каллу из полупрозрачной плиссированной органзы"
+    ]
+  }
+}

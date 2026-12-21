@@ -1,0 +1,173 @@
+{
+  "version": 2,
+  "id": "2026-12-24-slot-02-luxury-product-advertising-prompt",
+  "created_at": "2026-12-21T20:21:37.999Z",
+  "updated_at": "2026-12-21T20:27:35.190Z",
+  "status": "validated",
+  "search": {
+    "query": "luxury product advertising prompt",
+    "global_query": "luxury product advertising prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwK6OllljXe6Jp1B50pGT_2I19lCDAAohcTO5WDpN85f-SK/"
+    ],
+    "reference_fingerprints": [
+      "343e84ed8e74015c0407684ab6e3e8fe1f2c006f8296c06c71b815afcd9d5e97"
+    ],
+    "pattern_summary": "Топ-1 выдачи Pinterest: стеклянный флакон наполовину в ярко-бирюзовой воде бассейна с жесткой солнечной сеткой бликов на плитке"
+  },
+  "content": {
+    "prompt_ru": "Летний рекламный макрокадр сверху на весь экран: тяжелый граненый стеклянный флакон с золотисто-персиковым маслом без этикеток плывет наполовину погруженным в прозрачную ярко-бирюзовую воду бассейна. Слепящее полуденное солнце рисует резкую алмазную сетку каустики и концентрические круги воды на белой керамической мозаике дна, крупные капли блестят на массивной стеклянной крышке, формат 2:3.",
+    "title_ru": "Хрустальный флакон в бирюзовой воде бассейна с солнечными бликами - промпт",
+    "description_ru": "Сочный летний товарный кадр в воде бассейна для карточек WB, Ozon и соцсетей брендов косметики и парфюма. Впишите свой товар и откройте весь промпт в Musya GPT.",
+    "keywords_ru": [
+      "предметное фото в воде промпт",
+      "карточка товара косметика ии",
+      "летний визуал бренда",
+      "промпт флакон бассейн",
+      "нейрофото товара"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "subject",
+        "label": "Розовый блеск для губ",
+        "find": "тяжелый граненый стеклянный флакон с золотисто-персиковым маслом без этикеток",
+        "replace": "глянцевый прозрачный тюбик нежно-розового масла для губ без надписей"
+      },
+      {
+        "slot": "subject",
+        "label": "Солнцезащитный спрей",
+        "find": "тяжелый граненый стеклянный флакон с золотисто-персиковым маслом без этикеток",
+        "replace": "матовый ярко-оранжевый флакон летнего спрея для загара без надписей"
+      },
+      {
+        "slot": "photo",
+        "label": "+ Свой флакон по фото",
+        "append": "Помести в бирюзовую воду бассейна точную упаковку товара с прикрепленного фото."
+      }
+    ]
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-24-slot-02-luxury-product-advertising-prompt/source.png",
+    "final_image": "factory/runs/2026-12-24-slot-02-luxury-product-advertising-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-24-slot-02-luxury-product-advertising-prompt.png",
+    "raw_media_url": "",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Нейрофотосессия товаров · WB и Ozon",
+    "target_url": "https://musya.app/p/2026-12-24-slot-02-luxury-product-advertising-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2026-12-24-slot-02-luxury-product-advertising-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-21T20:27:35.119Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "status": "approved",
+    "reviewed_at": "2026-12-21T20:27:35.151Z",
+    "note": "Editorial anti-slop visual QA and Unicode style check passed"
+  },
+  "production": {
+    "target_date": "2026-12-24",
+    "slot_index": 2,
+    "planned_at_local": "2026-12-24T15:20:00",
+    "pillar": "Предметная фотосессия",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "source": "Pinterest public global search",
+    "global_query": "промпт",
+    "global_search_report": "factory/research/2026-11-25/global-prompt-search.json",
+    "date_range": "2026-12-21",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 9,
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwK6OllljXe6Jp1B50pGT_2I19lCDAAohcTO5WDpN85f-SK/",
+      "title": "Pinterest organic rank #1",
+      "public_saves": null,
+      "search_rank": 1,
+      "impressions": null,
+      "saves": null,
+      "clicks": null
+    },
+    "transferred_features": [
+      "Электрическая бирюзовая вода бассейна с белой мозаичной плиткой на дне",
+      "Резкая полуденная сетка солнечной каустики и живые капли на стекле",
+      "Диагональное положение чистого флакона крупным планом на весь кадр"
+    ],
+    "deliberate_changes": [
+      "Розовый тюбик заменен на тяжелый скульптурный флакон с золотисто-абрикосовым нектаром без надписей"
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-21T20:21:37.999Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-21T20:24:33.258Z",
+      "note": "Visual Pinterest candidate inspected alongside musya-taste-v1 benchmarks"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-21T20:24:33.258Z",
+      "note": "Full-bleed anti-slop editorial direction and teaser-first copy prepared"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-21T20:26:29.629618Z",
+      "note": "Editorial full-bleed 2:3 visual verified against musya-taste-v1"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-21T20:26:37.882Z",
+      "note": "Rendered 1000x1500 teaser card with local Playwright and Chrome"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-21T20:26:37.969Z",
+      "note": "Automated manifest and image checks passed"
+    }
+  ],
+  "taste_review": {
+    "profile_id": "musya-taste-v1",
+    "example_ids": [
+      "33-water-glasses",
+      "24-y2k-perfume"
+    ],
+    "must_preserve": [
+      "Электрическая бирюзовая вода бассейна с белой мозаичной плиткой на дне",
+      "Резкая полуденная сетка солнечной каустики и живые капли на стекле",
+      "Диагональное положение чистого флакона крупным планом на весь кадр"
+    ],
+    "allowed_changes": [
+      "Розовый тюбик заменен на тяжелый скульптурный флакон с золотисто-абрикосовым нектаром без надписей"
+    ]
+  }
+}

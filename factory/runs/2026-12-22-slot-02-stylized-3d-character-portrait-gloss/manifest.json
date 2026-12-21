@@ -1,0 +1,173 @@
+{
+  "version": 2,
+  "id": "2026-12-22-slot-02-stylized-3d-character-portrait-gloss",
+  "created_at": "2026-12-21T20:21:37.782Z",
+  "updated_at": "2026-12-21T20:27:32.416Z",
+  "status": "validated",
+  "search": {
+    "query": "stylized 3D character portrait glossy",
+    "global_query": "stylized 3D character portrait glossy",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwUnGDGa-xou8yhvKcASUDXzZqeeBJmSvntVwybMIfM5J3b/"
+    ],
+    "reference_fingerprints": [
+      "266438cba4a0f313873094cbbf17b66057717035d41b2d1f25b04034e973c479"
+    ],
+    "pattern_summary": "Коллекционный винил-фарфоровый 3D-персонаж + контраст пушистого цветного меха и чистого черного фона"
+  },
+  "content": {
+    "prompt_ru": "Стилизованный коллекционный 3D-портрет на чисто-черном бархатном фоне: девушка с теплой оливковой винил-фарфоровой кожей в огромной пушистой шапке-ушанке из электрического кобальтово-синего меха надувает прозрачный вишневый пузырь жвачки. Мягкое подповерхностное рассеивание света, прорисованный шелковистый ворс в контровом блике, серебряные серьги-кольца и зеркальные отражения софтбоксов, формат 2:3.",
+    "title_ru": "Глянцевый 3D-аватар в кобальтовой меховой шапке на черном фоне - промпт",
+    "description_ru": "Стилизованный 3D-персонаж для дерзкой аватарки или обложки профиля. Подстройте цвет шапки или детали под себя на мини-странице и откройте полный промпт в Musya GPT.",
+    "keywords_ru": [
+      "3d аватар промпт",
+      "стилизованный 3d портрет",
+      "аватарка нейросеть",
+      "nano banana 3d",
+      "промпт персонаж"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "color",
+        "label": "Кислотно-лаймовый мех",
+        "find": "электрического кобальтово-синего меха",
+        "replace": "неонового кислотно-лаймового меха"
+      },
+      {
+        "slot": "subject",
+        "label": "Мужской 3D-персонаж",
+        "find": "девушка с теплой оливковой винил-фарфоровой кожей",
+        "replace": "парень со смуглой винил-фарфоровой кожей и хромированными наушниками"
+      },
+      {
+        "slot": "photo",
+        "label": "+ По своему селфи",
+        "append": "Перенеси прическу, форму глаз и образ человека с прикрепленного фото в этот 3D-стиль."
+      }
+    ],
+    "text_theme": "dark"
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-22-slot-02-stylized-3d-character-portrait-gloss/source.png",
+    "final_image": "factory/runs/2026-12-22-slot-02-stylized-3d-character-portrait-gloss/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-22-slot-02-stylized-3d-character-portrait-gloss.png",
+    "raw_media_url": "",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "3D и Liquid Glass промпты",
+    "target_url": "https://musya.app/p/2026-12-22-slot-02-stylized-3d-character-portrait-gloss?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2026-12-22-slot-02-stylized-3d-character-portrait-gloss",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-21T20:27:32.326Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "status": "approved",
+    "reviewed_at": "2026-12-21T20:27:32.359Z",
+    "note": "Editorial anti-slop visual QA and Unicode style check passed"
+  },
+  "production": {
+    "target_date": "2026-12-22",
+    "slot_index": 2,
+    "planned_at_local": "2026-12-22T15:20:00",
+    "pillar": "3D и материалы",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "source": "Pinterest public global search",
+    "global_query": "промпт",
+    "global_search_report": "factory/research/2026-11-25/global-prompt-search.json",
+    "date_range": "2026-12-21",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 9,
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwUnGDGa-xou8yhvKcASUDXzZqeeBJmSvntVwybMIfM5J3b/",
+      "title": "Pinterest organic rank #10",
+      "public_saves": null,
+      "search_rank": 10,
+      "impressions": null,
+      "saves": null,
+      "clicks": null
+    },
+    "transferred_features": [
+      "Тактильный контраст длинного цветного ворса шапки и глянцевой винил-фарфоровой кожи",
+      "Выразительная дерзкая деталь у губ (прозрачный вишневый пузырь жвачки)",
+      "Чистый глубокий черный фон, выталкивающий цветной акцент вперед"
+    ],
+    "deliberate_changes": [
+      "Лаймовая панама заменена на фактурную кобальтово-синюю ушанку и вишневый глянцевый акцент"
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-21T20:21:37.782Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-21T20:24:33.255Z",
+      "note": "Visual Pinterest candidate inspected alongside musya-taste-v1 benchmarks"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-21T20:24:33.255Z",
+      "note": "Full-bleed anti-slop editorial direction and teaser-first copy prepared"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-21T20:26:28.866440Z",
+      "note": "Editorial full-bleed 2:3 visual verified against musya-taste-v1"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-21T20:26:32.325Z",
+      "note": "Rendered 1000x1500 teaser card with local Playwright and Chrome"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-21T20:26:32.366Z",
+      "note": "Automated manifest and image checks passed"
+    }
+  ],
+  "taste_review": {
+    "profile_id": "musya-taste-v1",
+    "example_ids": [
+      "29-lime-hat"
+    ],
+    "must_preserve": [
+      "Тактильный контраст длинного цветного ворса шапки и глянцевой винил-фарфоровой кожи",
+      "Выразительная дерзкая деталь у губ (прозрачный вишневый пузырь жвачки)",
+      "Чистый глубокий черный фон, выталкивающий цветной акцент вперед"
+    ],
+    "allowed_changes": [
+      "Лаймовая панама заменена на фактурную кобальтово-синюю ушанку и вишневый глянцевый акцент"
+    ]
+  }
+}
