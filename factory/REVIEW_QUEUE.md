@@ -7,7 +7,7 @@ Production-пины автоматически одобряются только
 ## Ночной street-fashion кампейн в алой шубе с жесткой вспышкой папарацци - промпт
 
 **Решение:** Одобрен<br>
-**Статус:** `validated`<br>
+**Статус:** `hosted`<br>
 **Слот:** 2026-12-24 · 20:25 · Мода<br>
 **Ссылка:** https://musya.app/p/2026-12-24-slot-03-fashion-campaign-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2026-12-24-slot-03-fashion-campaign-ai-prompt<br>
 **Референс:** Pinterest organic rank #1 — — показов, — сохранений
@@ -21,7 +21,7 @@ Production-пины автоматически одобряются только
 ## Хрустальный флакон в бирюзовой воде бассейна с солнечными бликами - промпт
 
 **Решение:** Одобрен<br>
-**Статус:** `validated`<br>
+**Статус:** `hosted`<br>
 **Слот:** 2026-12-24 · 15:20 · Предметная фотосессия<br>
 **Ссылка:** https://musya.app/p/2026-12-24-slot-02-luxury-product-advertising-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2026-12-24-slot-02-luxury-product-advertising-prompt<br>
 **Референс:** Pinterest organic rank #1 — — показов, — сохранений
@@ -35,7 +35,7 @@ Production-пины автоматически одобряются только
 ## Мужской альпийский портрет со снежинками на ресницах и вспышкой - промпт
 
 **Решение:** Одобрен<br>
-**Статус:** `validated`<br>
+**Статус:** `hosted`<br>
 **Слот:** 2026-12-24 · 10:15 · Портрет<br>
 **Ссылка:** https://musya.app/p/2026-12-24-slot-01-cinematic-character-portrait-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2026-12-24-slot-01-cinematic-character-portrait-prompt<br>
 **Референс:** Pinterest organic rank #9 — — показов, — сохранений
@@ -49,7 +49,7 @@ Production-пины автоматически одобряются только
 ## Скульптурные наушники целиком из жидкого оптического стекла - 3D-промпт
 
 **Решение:** Одобрен<br>
-**Статус:** `validated`<br>
+**Статус:** `hosted`<br>
 **Слот:** 2026-12-23 · 20:25 · 3D и материалы<br>
 **Ссылка:** https://musya.app/p/2026-12-23-slot-03-liquid-glass-3d-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2026-12-23-slot-03-liquid-glass-3d-prompt<br>
 **Референс:** Pinterest organic rank #8 — — показов, — сохранений
@@ -63,7 +63,7 @@ Production-пины автоматически одобряются только
 ## Кутюрный капюшон-оригами из белой плиссировки на фоне синего неба - промпт
 
 **Решение:** Одобрен<br>
-**Статус:** `validated`<br>
+**Статус:** `hosted`<br>
 **Слот:** 2026-12-23 · 15:20 · Мода<br>
 **Ссылка:** https://musya.app/p/2026-12-23-slot-02-avant-garde-fashion-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2026-12-23-slot-02-avant-garde-fashion-prompt<br>
 **Референс:** Pinterest organic rank #8 — — показов, — сохранений
@@ -77,7 +77,7 @@ Production-пины автоматически одобряются только
 ## Глянцевые макроволны блесков черной вишни, шампанского и карамели - промпт
 
 **Решение:** Одобрен<br>
-**Статус:** `validated`<br>
+**Статус:** `hosted`<br>
 **Слот:** 2026-12-23 · 10:15 · Beauty<br>
 **Ссылка:** https://musya.app/p/2026-12-23-slot-01-skincare-texture-macro-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2026-12-23-slot-01-skincare-texture-macro-prompt<br>
 **Референс:** Pinterest organic rank #4 — — показов, — сохранений
@@ -91,7 +91,7 @@ Production-пины автоматически одобряются только
 ## Миниатюрные альпинисты на гигантском круассане в сахарной пудре - промпт
 
 **Решение:** Одобрен<br>
-**Статус:** `validated`<br>
+**Статус:** `hosted`<br>
 **Слот:** 2026-12-22 · 20:25 · Сюрреализм<br>
 **Ссылка:** https://musya.app/p/2026-12-22-slot-03-surreal-scale-editorial-photography-?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=concept_art&utm_content=2026-12-22-slot-03-surreal-scale-editorial-photography-<br>
 **Референс:** Pinterest organic rank #6 — — показов, — сохранений
@@ -105,7 +105,7 @@ Production-пины автоматически одобряются только
 ## Глянцевый 3D-аватар в кобальтовой меховой шапке на черном фоне - промпт
 
 **Решение:** Одобрен<br>
-**Статус:** `validated`<br>
+**Статус:** `hosted`<br>
 **Слот:** 2026-12-22 · 15:20 · 3D и материалы<br>
 **Ссылка:** https://musya.app/p/2026-12-22-slot-02-stylized-3d-character-portrait-gloss?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2026-12-22-slot-02-stylized-3d-character-portrait-gloss<br>
 **Референс:** Pinterest organic rank #10 — — показов, — сохранений
@@ -119,7 +119,7 @@ Production-пины автоматически одобряются только
 ## Авангардный крупный портрет в хромированных очках со вспышкой - промпт ИИ
 
 **Решение:** Одобрен<br>
-**Статус:** `validated`<br>
+**Статус:** `hosted`<br>
 **Слот:** 2026-12-22 · 10:15 · Портрет<br>
 **Ссылка:** https://musya.app/p/2026-12-22-slot-01-editorial-portrait-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2026-12-22-slot-01-editorial-portrait-ai-prompt<br>
 **Референс:** Pinterest organic rank #13 — — показов, — сохранений

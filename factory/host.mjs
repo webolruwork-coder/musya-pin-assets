@@ -60,7 +60,11 @@ async function confirm(id) {
   }
   if (!manifest.assets.media_url) throw new Error("Run factory:prepare-host first");
 
-  const response = await fetch(manifest.assets.media_url, { redirect: "follow" });
+  const response = await fetch(manifest.assets.media_url, {
+    method: "HEAD",
+    redirect: "follow",
+    signal: AbortSignal.timeout(10000),
+  });
   const contentType = response.headers.get("content-type") || "";
   if (!response.ok || !contentType.startsWith("image/")) {
     throw new Error(`Media URL check failed: HTTP ${response.status}, content-type ${contentType || "missing"}`);

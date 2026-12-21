@@ -2,8 +2,8 @@
   "version": 2,
   "id": "2026-12-23-slot-03-liquid-glass-3d-prompt",
   "created_at": "2026-12-21T20:21:37.888Z",
-  "updated_at": "2026-12-21T20:27:34.159Z",
-  "status": "validated",
+  "updated_at": "2026-12-21T22:25:21.973Z",
+  "status": "hosted",
   "search": {
     "query": "liquid glass 3D prompt",
     "global_query": "liquid glass 3D prompt",
@@ -154,6 +154,11 @@
       "status": "validated",
       "at": "2026-12-21T20:26:35.659Z",
       "note": "Automated manifest and image checks passed"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-21T22:25:21.972Z",
+      "note": "Public media verified: https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-23-slot-03-liquid-glass-3d-prompt.png"
     }
   ],
   "taste_review": {
