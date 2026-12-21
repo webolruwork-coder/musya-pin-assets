@@ -1,0 +1,175 @@
+{
+  "version": 2,
+  "id": "2026-12-27-slot-02-avant-garde-fashion-prompt",
+  "created_at": "2026-12-21T23:12:53.174Z",
+  "updated_at": "2026-12-21T23:18:58.556Z",
+  "status": "needs_review",
+  "search": {
+    "query": "avant garde fashion prompt",
+    "global_query": "avant garde fashion prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwsouAe-qi7O1Yp9oXftDl_DQxj-BHQzl0kjl-z3BaNjgiI/"
+    ],
+    "reference_fingerprints": [
+      "9a6349463677cce7ab49bb422ff905ffa7ca1720490a2942b72774707904284e"
+    ],
+    "pattern_summary": "Смелый верхний ракурс 28 мм + пластичный изгиб позы в зеркальном серебре под жесткой вспышкой"
+  },
+  "content": {
+    "prompt_ru": "Дерзкий журнальный fashion-кадр с верхней точки на оптику 28 мм: стройная модель с гладко зачесанными влажными темными волосами в пластичной динамичной позе на темно-шоколадном полу студии, на ней асимметричное мини-платье из ткани цвета жидкой зеркальной ртути, смотрящая вверх прямо в камеру. Жесткая прямая вспышка зажигает слепящие серебряные блики на складках атласа и рисует четкую тень, формат 2:3.",
+    "title_ru": "Динамичный fashion-кадр сверху в платье цвета жидкого серебра - промпт",
+    "description_ru": "Кадр в эстетике глянцевых фотосессий 90-х и кампейнов Mugler с верхним ракурсом и жидким серебром. Подстройте цвет платья или внешность и откройте весь промпт в Musya GPT.",
+    "keywords_ru": [
+      "верхний ракурс фотосессия промпт",
+      "серебряное платье ии",
+      "стиль 90х fashion промпт",
+      "динамичная поза нейросеть",
+      "flux"
+    ],
+    "recommended_model": "Flux 1.1 Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "dress",
+        "label": "Алый лаковый винил",
+        "find": "ткани цвета жидкой зеркальной ртути",
+        "replace": "глянцевого ярко-алого лакового винила"
+      },
+      {
+        "slot": "dress",
+        "label": "Золотая кольчуга",
+        "find": "ткани цвета жидкой зеркальной ртути",
+        "replace": "струящейся золотой металлической сетки"
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим лицом",
+        "append": "Сохрани черты лица модели с прикрепленного фото."
+      }
+    ]
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-27-slot-02-avant-garde-fashion-prompt/source.png",
+    "final_image": "factory/runs/2026-12-27-slot-02-avant-garde-fashion-prompt/pin.png",
+    "media_url": "",
+    "raw_media_url": "",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Fashion и рекламные кампейны в ИИ",
+    "target_url": "https://musya.app/p/2026-12-27-slot-02-avant-garde-fashion-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2026-12-27-slot-02-avant-garde-fashion-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": false,
+    "checked_at": "2026-12-21T23:18:58.556Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": false,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": [
+      "One or more references were already used by another run"
+    ]
+  },
+  "approval": {
+    "status": "pending",
+    "reviewed_at": null,
+    "note": ""
+  },
+  "production": {
+    "target_date": "2026-12-27",
+    "slot_index": 2,
+    "planned_at_local": "2026-12-27T15:20:00",
+    "pillar": "Мода",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "source": "Pinterest public global search",
+    "global_query": "editorial visual pool",
+    "global_search_report": "factory/research/2026-12-21/editorial-visual-search.json",
+    "date_range": "2026-12-21",
+    "posts_analyzed": 9,
+    "reference_images_reviewed": 12,
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwsouAe-qi7O1Yp9oXftDl_DQxj-BHQzl0kjl-z3BaNjgiI/",
+      "title": "Pinterest organic rank #4",
+      "public_saves": null,
+      "search_rank": 4,
+      "impressions": null,
+      "saves": null,
+      "clicks": null
+    },
+    "transferred_features": [
+      "Необычная верхняя точка и диагональная пластика тела на весь кадр",
+      "Слепящий металлический глянец ткани на контрасте с темно-шоколадным фоном",
+      "Жесткая прямая вспышка с короткой графичной тенью"
+    ],
+    "deliberate_changes": [
+      "Холодный голубой трикотаж переведен в зеркальный атлас цвета жидкой ртути"
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-21T23:12:53.174Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-21T23:16:07.488Z",
+      "note": "Verified unique Pinterest visual reference against musya-taste-v1"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-21T23:16:07.488Z",
+      "note": "Editorial full-bleed direction and teaser-first copy prepared"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-21T23:18:56.104832Z",
+      "note": "Editorial full-bleed 2:3 visual generated"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-21T23:18:58.515Z",
+      "note": "Rendered 1000x1500 teaser card with local Playwright and Chrome"
+    },
+    {
+      "status": "needs_review",
+      "at": "2026-12-21T23:18:58.556Z",
+      "note": "One or more references were already used by another run"
+    }
+  ],
+  "taste_review": {
+    "profile_id": "musya-taste-v1",
+    "example_ids": [
+      "32-scorpion",
+      "24-y2k-perfume"
+    ],
+    "must_preserve": [
+      "Необычная верхняя точка и диагональная пластика тела на весь кадр",
+      "Слепящий металлический глянец ткани на контрасте с темно-шоколадным фоном",
+      "Жесткая прямая вспышка с короткой графичной тенью"
+    ],
+    "allowed_changes": [
+      "Холодный голубой трикотаж переведен в зеркальный атлас цвета жидкой ртути"
+    ]
+  }
+}

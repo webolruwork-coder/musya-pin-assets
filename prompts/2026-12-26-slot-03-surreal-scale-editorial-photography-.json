@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "slug": "2026-12-26-slot-03-surreal-scale-editorial-photography-",
+  "title": "Кутюрное платье из гигантских бархатных лепестков алой розы в отеле - промпт",
+  "description": "Грандиозный кутюрный образ на стыке высокой моды и ботаники в духе показов Schiaparelli. Замените алую розу на свой цветок или материал и откройте весь промпт в Musya GPT.",
+  "promptTeaser": "Монументальный fashion-кадр с низкой точки на широкоугольную оптику 24 мм в полутемном коридоре исторического...",
+  "hiddenCharsCount": 323,
+  "prompt": "Монументальный fashion-кадр с низкой точки на широкоугольную оптику 24 мм в полутемном коридоре исторического парижского отеля с панелями темного ореха: высокая модель стоит по центру в скульптурном кутюрном платье, собранном из огромных бархатистых темно-алых лепестков розы, раскрывающихся вокруг плеч архитектурной раковиной. Теплый свет настенных бра в сочетании с прямой журнальной вспышкой, легкое пленочное зерно, формат 2:3.",
+  "category": "concept_art",
+  "categoryLabel": "Сюрреализм",
+  "model": "Midjourney v7",
+  "board": "Концептуальный AI-арт и постеры",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-26-slot-03-surreal-scale-editorial-photography-.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-26-slot-03-surreal-scale-editorial-photography-.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "кутюрное платье цветы промпт",
+    "модный кампейн в отеле ии",
+    "schiaparelli эстетика",
+    "сказочная фотосессия нейросеть",
+    "midjourney fashion"
+  ],
+  "tweaks": [
+    {
+      "slot": "flower",
+      "label": "Лепестки черного ириса",
+      "find": "темно-алых лепестков розы",
+      "replace": "бархатных фиолетово-черных лепестков королевского ириса"
+    },
+    {
+      "slot": "flower",
+      "label": "Белая магнолия",
+      "find": "темно-алых лепестков розы",
+      "replace": "плотных восковых лепестков белой магнолии с каплями росы"
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим лицом",
+      "append": "Сохрани черты лица модели с прикрепленного фото."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-26-slot-03-surreal-scale-editorial-photography-?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=concept_art&utm_content=2026-12-26-slot-03-surreal-scale-editorial-photography-",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-26-slot-03-surreal-scale-editorial-photography-.json",
+  "publishedAt": "2026-12-26T20:25:00"
+}

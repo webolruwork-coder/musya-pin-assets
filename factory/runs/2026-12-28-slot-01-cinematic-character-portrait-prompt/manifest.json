@@ -1,0 +1,173 @@
+{
+  "version": 2,
+  "id": "2026-12-28-slot-01-cinematic-character-portrait-prompt",
+  "created_at": "2026-12-21T23:12:53.271Z",
+  "updated_at": "2026-12-21T23:19:49.559Z",
+  "status": "validated",
+  "search": {
+    "query": "cinematic character portrait prompt",
+    "global_query": "cinematic character portrait prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShyM_HUO8Oo0EhEWp4MZuJxvyepzp3wKOiJFTlQK0y10NxxF/"
+    ],
+    "reference_fingerprints": [
+      "e9032814c440cc567031adc02c623ee8f7c743d138a0542644ff4c0bb28b3ba9"
+    ],
+    "pattern_summary": "Фотосессия с улицы сквозь дождевое стекло автомобиля с теплыми янтарно-изумрудными рефлексами неона"
+  },
+  "content": {
+    "prompt_ru": "Кинематографичный ночной портрет на 35-мм пленку, снятый снаружи сквозь покрытое каплями дождя боковое стекло черного винтажного седана: девушка в пальто верблюжьего цвета и черепаховых очках поворачивает взгляд к окну, по мокрому стеклу и скулам скользят теплые янтарно-золотые и изумрудные отражения ночных огней города, мягкое пленочное зерно и живая фактура кожи, формат 2:3.",
+    "title_ru": "Ночной кинопортрет через мокрое окно автомобиля в неоновых бликах - промпт",
+    "description_ru": "Кино-портрет в настроении фильмов Вонга Карвая и кампейнов Prada на ночной улице. Добавьте свое фото и откройте полный промпт в чате Musya GPT.",
+    "keywords_ru": [
+      "ночной портрет в машине промпт",
+      "вонг карвай эстетика ии",
+      "портрет через стекло дождь",
+      "кино фотосессия нейросеть",
+      "промпт"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "subject",
+        "label": "Мужской кинообраз",
+        "find": "девушка в пальто верблюжьего цвета и черепаховых очках",
+        "replace": "мужчина в темно-сером шерстяном пальто и черной водолазке"
+      },
+      {
+        "slot": "light",
+        "label": "Красный неон мегаполиса",
+        "find": "теплые янтарно-золотые и изумрудные отражения",
+        "replace": "контрастные рубиново-красные и холодные синие отражения"
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим лицом",
+        "append": "Сохрани черты лица человека с прикрепленного фото."
+      }
+    ]
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-28-slot-01-cinematic-character-portrait-prompt/source.png",
+    "final_image": "factory/runs/2026-12-28-slot-01-cinematic-character-portrait-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-28-slot-01-cinematic-character-portrait-prompt.png",
+    "raw_media_url": "",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "ИИ-фотосессии и портреты",
+    "target_url": "https://musya.app/p/2026-12-28-slot-01-cinematic-character-portrait-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2026-12-28-slot-01-cinematic-character-portrait-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-21T23:19:00.310Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "status": "approved",
+    "reviewed_at": "2026-12-21T23:19:49.515Z",
+    "note": "Editorial 4x3 visual QA and Unicode style check passed"
+  },
+  "production": {
+    "target_date": "2026-12-28",
+    "slot_index": 1,
+    "planned_at_local": "2026-12-28T10:15:00",
+    "pillar": "Портрет",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "source": "Pinterest public global search",
+    "global_query": "editorial visual pool",
+    "global_search_report": "factory/research/2026-12-21/editorial-visual-search.json",
+    "date_range": "2026-12-21",
+    "posts_analyzed": 9,
+    "reference_images_reviewed": 12,
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShyM_HUO8Oo0EhEWp4MZuJxvyepzp3wKOiJFTlQK0y10NxxF/",
+      "title": "Pinterest organic rank #8",
+      "public_saves": null,
+      "search_rank": 8,
+      "impressions": null,
+      "saves": null,
+      "clicks": null
+    },
+    "transferred_features": [
+      "Двухслойная глубина: резкие капли и цветные блики на стекле поверх живого портрета внутри салона",
+      "Богатое сочетание верблюжьего шерстяного пальто, янтарного света и изумрудных теней",
+      "Аутентичное зерно ночной 35-мм кинопленки"
+    ],
+    "deliberate_changes": [
+      "Вместо статичного студийного портрета у шторы создана живая ночная киносцена в автомобиле"
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-21T23:12:53.271Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-21T23:16:07.489Z",
+      "note": "Verified unique Pinterest visual reference against musya-taste-v1"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-21T23:16:07.489Z",
+      "note": "Editorial full-bleed direction and teaser-first copy prepared"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-21T23:18:56.316309Z",
+      "note": "Editorial full-bleed 2:3 visual generated"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-21T23:19:00.269Z",
+      "note": "Rendered 1000x1500 teaser card with local Playwright and Chrome"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-21T23:19:00.310Z",
+      "note": "Automated manifest and image checks passed"
+    }
+  ],
+  "taste_review": {
+    "profile_id": "musya-taste-v1",
+    "example_ids": [
+      "35-angel-staircase",
+      "28-golden-eye"
+    ],
+    "must_preserve": [
+      "Двухслойная глубина: резкие капли и цветные блики на стекле поверх живого портрета внутри салона",
+      "Богатое сочетание верблюжьего шерстяного пальто, янтарного света и изумрудных теней",
+      "Аутентичное зерно ночной 35-мм кинопленки"
+    ],
+    "allowed_changes": [
+      "Вместо статичного студийного портрета у шторы создана живая ночная киносцена в автомобиле"
+    ]
+  }
+}

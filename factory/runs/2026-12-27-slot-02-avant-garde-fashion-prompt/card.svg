@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1500" viewBox="0 0 1000 1500" data-template="reference-v2-teaser" data-theme="auto">
+  <defs>
+    <linearGradient id="ref-scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#161118" stop-opacity="0"/>
+      <stop offset="0.46" stop-color="#161118" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#161118" stop-opacity="0.80"/>
+    </linearGradient>
+  </defs>
+  <image id="source" x="0" y="0" width="1000" height="1500" preserveAspectRatio="xMidYMid slice" href="file:///Users/nataliakorcagina/projects/musya-pin-assets/factory/runs/2026-12-27-slot-02-avant-garde-fashion-prompt/source.png" xlink:href="file:///Users/nataliakorcagina/projects/musya-pin-assets/factory/runs/2026-12-27-slot-02-avant-garde-fashion-prompt/source.png"/>
+  <rect x="0" y="960" width="1000" height="540" fill="url(#ref-scrim)"/>
+  <text id="heading" x="500" y="1248" fill="#ffffff" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="74" font-weight="400" letter-spacing="1.2">ПРОМПТ</text>
+  <text id="prompt" x="500" y="1302" fill="#ffffff" fill-opacity="0.92" text-anchor="middle" font-family="Avenir Next, Avenir, Helvetica Neue, Arial, sans-serif" font-size="19.5" font-weight="400"><tspan x="500" dy="0">Дерзкий журнальный fashion-кадр с верхней точки на</tspan><tspan x="500" dy="27">оптику 28 мм: стройная модель с гладко...</tspan></text>
+  <g transform="translate(324 1398)">
+    <rect id="pill" x="0" y="0" width="352" height="44" rx="22" fill="#ffffff" fill-opacity="0.38"/>
+    <text id="pill-text" x="176" y="28" fill="#17130f" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="500" letter-spacing="0.1">полный промпт в Мусе -&gt; musya.app</text>
+  </g>
+</svg>

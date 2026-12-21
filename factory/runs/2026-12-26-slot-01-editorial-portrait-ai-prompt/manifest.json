@@ -1,0 +1,172 @@
+{
+  "version": 2,
+  "id": "2026-12-26-slot-01-editorial-portrait-ai-prompt",
+  "created_at": "2026-12-21T23:12:53.054Z",
+  "updated_at": "2026-12-21T23:19:49.170Z",
+  "status": "validated",
+  "search": {
+    "query": "editorial portrait AI prompt",
+    "global_query": "editorial portrait AI prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwEfQkf2jjHvyevKUZ7Q76CaoTGVPFX5N0LdE6ScLhpI6ui/"
+    ],
+    "reference_fingerprints": [
+      "087c27c2b34f8716b73e88a17f590083e35360a78f9454504aa80c294e5dd53e"
+    ],
+    "pattern_summary": "Сверхчистый парный крупный план двух контрастных типажей с влажной сияющей кожей без лишнего реквизита"
+  },
+  "content": {
+    "prompt_ru": "Чистый парный бьюти-портрет крупным планом вплотную щека к щеке: две молодые модели с платиновыми и гладкими темными волосами, светлой веснушчатой и глубокой эспрессо-смуглой кожей смотрят прямо в камеру, влажный эффект сияющей ухоженной кожи, зачесанные натуральные брови и глянцевый нюдовый бальзам на губах. Мягкий рассеянный фронтальный свет портретной тарелки, теплый кашемирово-бежевый фон, честная микрофактура кожи, формат 2:3.",
+    "title_ru": "Парный студийный бьюти-портрет с сияющей кожей в стиле Rhode - промпт",
+    "description_ru": "Чистая дорогая бьюти-эстетика уровня кампейнов Rhode и Chanel для брендов ухода, клиник и портфолио. Откройте полный промпт в чате Musya GPT.",
+    "keywords_ru": [
+      "чистый бьюти портрет промпт",
+      "rhode кампейн ии",
+      "парная фотосессия нейросеть",
+      "сияющая кожа промпт",
+      "ии портрет"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "mode",
+        "label": "Одиночный портрет",
+        "find": "две молодые модели с платиновыми и гладкими темными волосами, светлой веснушчатой и глубокой эспрессо-смуглой кожей смотрят прямо в камеру",
+        "replace": "девушка с гладким высоким пучком и естественными веснушками смотрит прямо в камеру"
+      },
+      {
+        "slot": "bg",
+        "label": "Чисто-белый фон",
+        "find": "теплый кашемирово-бежевый фон",
+        "replace": "чисто-белый бесшовный студийный фон"
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим лицом",
+        "append": "Сохрани черты лица человека с прикрепленного фото."
+      }
+    ]
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-26-slot-01-editorial-portrait-ai-prompt/source.png",
+    "final_image": "factory/runs/2026-12-26-slot-01-editorial-portrait-ai-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-26-slot-01-editorial-portrait-ai-prompt.png",
+    "raw_media_url": "",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "ИИ-фотосессии и портреты",
+    "target_url": "https://musya.app/p/2026-12-26-slot-01-editorial-portrait-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2026-12-26-slot-01-editorial-portrait-ai-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-21T23:18:14.128Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "status": "approved",
+    "reviewed_at": "2026-12-21T23:19:49.127Z",
+    "note": "Editorial 4x3 visual QA and Unicode style check passed"
+  },
+  "production": {
+    "target_date": "2026-12-26",
+    "slot_index": 1,
+    "planned_at_local": "2026-12-26T10:15:00",
+    "pillar": "Портрет",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "source": "Pinterest public global search",
+    "global_query": "промпт",
+    "global_search_report": "factory/research/2026-11-25/global-prompt-search.json",
+    "date_range": "2026-12-21",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 12,
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwEfQkf2jjHvyevKUZ7Q76CaoTGVPFX5N0LdE6ScLhpI6ui/",
+      "title": "Pinterest organic rank #3",
+      "public_saves": null,
+      "search_rank": 3,
+      "impressions": null,
+      "saves": null,
+      "clicks": null
+    },
+    "transferred_features": [
+      "Плотная симметричная композиция двух лиц крупным планом на весь кадр",
+      "Контраст фарфоровой кожи с веснушками и глубокой смуглой кожи в едином мягком свете",
+      "Честная живая фактура пор без пластикового размытия"
+    ],
+    "deliberate_changes": [
+      "Фон переведен в спокойный кашемирово-бежевый тон, чтобы кожа и блики стали единственным акцентом"
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-21T23:12:53.054Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-21T23:16:07.488Z",
+      "note": "Verified unique Pinterest visual reference against musya-taste-v1"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-21T23:16:07.488Z",
+      "note": "Editorial full-bleed direction and teaser-first copy prepared"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-21T23:18:09.209088Z",
+      "note": "Editorial full-bleed 2:3 visual generated"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-21T23:18:14.087Z",
+      "note": "Rendered 1000x1500 teaser card with local Playwright and Chrome"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-21T23:18:14.129Z",
+      "note": "Automated manifest and image checks passed"
+    }
+  ],
+  "taste_review": {
+    "profile_id": "musya-taste-v1",
+    "example_ids": [
+      "37-clean-bun"
+    ],
+    "must_preserve": [
+      "Плотная симметричная композиция двух лиц крупным планом на весь кадр",
+      "Контраст фарфоровой кожи с веснушками и глубокой смуглой кожи в едином мягком свете",
+      "Честная живая фактура пор без пластикового размытия"
+    ],
+    "allowed_changes": [
+      "Фон переведен в спокойный кашемирово-бежевый тон, чтобы кожа и блики стали единственным акцентом"
+    ]
+  }
+}

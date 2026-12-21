@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T22:25:23.491Z",
+  "updated_at": "2026-12-21T23:19:49.712Z",
   "runs": [
     {
       "id": "2026-09-21-prompt-trends",
@@ -617,6 +617,102 @@
       "scheduled_at": null,
       "metricool_post_id": null,
       "updated_at": "2026-12-21T22:25:23.476Z"
+    },
+    {
+      "id": "2026-12-25-slot-01-avant-garde-beauty-photography-edito",
+      "manifest": "factory/runs/2026-12-25-slot-01-avant-garde-beauty-photography-edito/manifest.json",
+      "status": "validated",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-21T23:19:48.950Z"
+    },
+    {
+      "id": "2026-12-25-slot-02-high-fashion-flash-photography-campa",
+      "manifest": "factory/runs/2026-12-25-slot-02-high-fashion-flash-photography-campa/manifest.json",
+      "status": "validated",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-21T23:19:49.023Z"
+    },
+    {
+      "id": "2026-12-25-slot-03-ai-product-photography-prompt",
+      "manifest": "factory/runs/2026-12-25-slot-03-ai-product-photography-prompt/manifest.json",
+      "status": "validated",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-21T23:19:49.095Z"
+    },
+    {
+      "id": "2026-12-26-slot-01-editorial-portrait-ai-prompt",
+      "manifest": "factory/runs/2026-12-26-slot-01-editorial-portrait-ai-prompt/manifest.json",
+      "status": "validated",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-21T23:19:49.170Z"
+    },
+    {
+      "id": "2026-12-26-slot-02-stylized-3d-character-portrait-gloss",
+      "manifest": "factory/runs/2026-12-26-slot-02-stylized-3d-character-portrait-gloss/manifest.json",
+      "status": "needs_review",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-21T23:18:14.967Z"
+    },
+    {
+      "id": "2026-12-26-slot-03-surreal-scale-editorial-photography-",
+      "manifest": "factory/runs/2026-12-26-slot-03-surreal-scale-editorial-photography-/manifest.json",
+      "status": "validated",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-21T23:19:49.284Z"
+    },
+    {
+      "id": "2026-12-27-slot-01-skincare-texture-macro-prompt",
+      "manifest": "factory/runs/2026-12-27-slot-01-skincare-texture-macro-prompt/manifest.json",
+      "status": "validated",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-21T23:19:49.352Z"
+    },
+    {
+      "id": "2026-12-27-slot-02-avant-garde-fashion-prompt",
+      "manifest": "factory/runs/2026-12-27-slot-02-avant-garde-fashion-prompt/manifest.json",
+      "status": "needs_review",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-21T23:18:58.556Z"
+    },
+    {
+      "id": "2026-12-27-slot-03-liquid-glass-3d-prompt",
+      "manifest": "factory/runs/2026-12-27-slot-03-liquid-glass-3d-prompt/manifest.json",
+      "status": "validated",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-21T23:19:49.483Z"
+    },
+    {
+      "id": "2026-12-28-slot-01-cinematic-character-portrait-prompt",
+      "manifest": "factory/runs/2026-12-28-slot-01-cinematic-character-portrait-prompt/manifest.json",
+      "status": "validated",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-21T23:19:49.559Z"
+    },
+    {
+      "id": "2026-12-28-slot-02-luxury-product-advertising-prompt",
+      "manifest": "factory/runs/2026-12-28-slot-02-luxury-product-advertising-prompt/manifest.json",
+      "status": "validated",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-21T23:19:49.632Z"
+    },
+    {
+      "id": "2026-12-28-slot-03-fashion-campaign-ai-prompt",
+      "manifest": "factory/runs/2026-12-28-slot-03-fashion-campaign-ai-prompt/manifest.json",
+      "status": "validated",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-21T23:19:49.706Z"
     }
   ],
   "publisher_check": {

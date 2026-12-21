@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "slug": "2026-12-28-slot-02-luxury-product-advertising-prompt",
+  "title": "Граненый флакон и золотой браслет на винном бархате в луче света - промпт",
+  "description": "Дорогая вечерняя предметная подача в духе Tom Ford и Hermes для украшений, часов, парфюма и аксессуаров. Впишите свой товар и откройте весь промпт в Musya GPT.",
+  "promptTeaser": "Камерный рекламный натюрморт с драматичным светом кьяроскуро: тяжелый восьмиугольный флакон духов из дымчатого...",
+  "hiddenCharsCount": 289,
+  "prompt": "Камерный рекламный натюрморт с драматичным светом кьяроскуро: тяжелый восьмиугольный флакон духов из дымчатого топазового хрусталя без этикеток и массивный скульптурный браслет-манжета из литого золота лежат на глубоких складках винно-бордового шелкового бархата. Узкий диагональный театральный луч прорезает темноту, зажигая теплые янтарные блики в гранях стекла и полированном металле, формат 2:3.",
+  "category": "product_ecom",
+  "categoryLabel": "Предметная фотосессия",
+  "model": "Nano Banana Pro",
+  "board": "Нейрофотосессия товаров · WB и Ozon",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-28-slot-02-luxury-product-advertising-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-28-slot-02-luxury-product-advertising-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "предметное фото украшений промпт",
+    "бархат парфюм нейросеть",
+    "дорогая карточка товара ии",
+    "промпт для ювелирного бренда",
+    "musya gpt"
+  ],
+  "tweaks": [
+    {
+      "slot": "fabric",
+      "label": "Изумрудный бархат",
+      "find": "винно-бордового шелкового бархата",
+      "replace": "глубокого темно-изумрудного шелкового бархата"
+    },
+    {
+      "slot": "item",
+      "label": "Наручные часы",
+      "find": "тяжелый восьмиугольный флакон духов из дымчатого топазового хрусталя без этикеток и массивный скульптурный браслет-манжета из литого золота",
+      "replace": "классические механические наручные часы в стальном корпусе без логотипов"
+    },
+    {
+      "slot": "photo",
+      "label": "+ Свое украшение / флакон",
+      "append": "Положи на складки бархата в луч света точный предмет с прикрепленного фото."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-28-slot-02-luxury-product-advertising-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2026-12-28-slot-02-luxury-product-advertising-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-28-slot-02-luxury-product-advertising-prompt.json",
+  "publishedAt": "2026-12-28T15:20:00"
+}

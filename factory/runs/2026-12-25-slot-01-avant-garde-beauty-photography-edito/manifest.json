@@ -1,0 +1,173 @@
+{
+  "version": 2,
+  "id": "2026-12-25-slot-01-avant-garde-beauty-photography-edito",
+  "created_at": "2026-12-21T23:12:52.946Z",
+  "updated_at": "2026-12-21T23:19:48.950Z",
+  "status": "validated",
+  "search": {
+    "query": "avant garde beauty photography editorial",
+    "global_query": "avant garde beauty photography editorial",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwp5-nU1RMqWPKx-VqQV-23L8sJfXjoTsEed7GxN50rE4Nn/"
+    ],
+    "reference_fingerprints": [
+      "e9dfec7c465e39fcfaa35d2547962c4d101d7c8710dc73858753124c76fb32e3"
+    ],
+    "pattern_summary": "Сверхкрупный бьюти-план с вязкой прозрачной глазурью на коже и жесткой кольцевой вспышкой"
+  },
+  "content": {
+    "prompt_ru": "Экстремально крупный бьюти-портрет от бровей до подбородка: густая прозрачная лента золотисто-янтарного медового глянца медленно стекает по веку с золотым шиммером и скуле с естественными веснушками к влажным губам. Жесткая кольцевая студийная вспышка в лоб, честные поры кожи и жидкие зеркальные блики на теплом кремовом фоне, формат 2:3.",
+    "title_ru": "Бьюти-макро с янтарным медовым глянцем и прямой вспышкой - промпт ИИ",
+    "description_ru": "Журнальное бьюти-макро с живой фактурой кожи и жидким янтарным глянцем. Начало промпта на карточке, а полный текст со светом и оптикой открывается в чате Musya GPT.",
+    "keywords_ru": [
+      "бьюти макро промпт",
+      "макияж нейросеть",
+      "глянцевая кожа ии",
+      "промпт для бьюти бренда",
+      "musya gpt"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "glaze",
+        "label": "Прозрачный ледяной гель",
+        "find": "золотисто-янтарного медового глянца медленно стекает по веку с золотым шиммером",
+        "replace": "кристально прозрачного ледяного геля стекает по веку с серебристым влажным шиммером"
+      },
+      {
+        "slot": "glaze",
+        "label": "Ягодный глянец",
+        "find": "золотисто-янтарного медового глянца",
+        "replace": "полупрозрачного вишнево-ягодного блеска"
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим лицом",
+        "append": "Сохрани черты лица и тон кожи человека с прикрепленного фото."
+      }
+    ]
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-25-slot-01-avant-garde-beauty-photography-edito/source.png",
+    "final_image": "factory/runs/2026-12-25-slot-01-avant-garde-beauty-photography-edito/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-25-slot-01-avant-garde-beauty-photography-edito.png",
+    "raw_media_url": "",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Beauty-макро и косметика в ИИ",
+    "target_url": "https://musya.app/p/2026-12-25-slot-01-avant-garde-beauty-photography-edito?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2026-12-25-slot-01-avant-garde-beauty-photography-edito",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-21T23:18:11.416Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "status": "approved",
+    "reviewed_at": "2026-12-21T23:19:48.906Z",
+    "note": "Editorial 4x3 visual QA and Unicode style check passed"
+  },
+  "production": {
+    "target_date": "2026-12-25",
+    "slot_index": 1,
+    "planned_at_local": "2026-12-25T10:15:00",
+    "pillar": "Beauty",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "source": "Pinterest public global search",
+    "global_query": "editorial visual pool",
+    "global_search_report": "factory/research/2026-12-21/editorial-visual-search.json",
+    "date_range": "2026-12-21",
+    "posts_analyzed": 9,
+    "reference_images_reviewed": 12,
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwp5-nU1RMqWPKx-VqQV-23L8sJfXjoTsEed7GxN50rE4Nn/",
+      "title": "Pinterest organic rank #2",
+      "public_saves": null,
+      "search_rank": 2,
+      "impressions": null,
+      "saves": null,
+      "clicks": null
+    },
+    "transferred_features": [
+      "Плотное кадрирование лица на весь вертикальный экран без пустых полей",
+      "Физически убедительная прозрачная янтарная капля поверх живой кожи с веснушками",
+      "Жесткие зеркальные блики от прямой бьюти-вспышки"
+    ],
+    "deliberate_changes": [
+      "Акцент собран на одном закрытом веке с золотым пигментом и теплой кремовой палитре"
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-21T23:12:52.946Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-21T23:16:07.485Z",
+      "note": "Verified unique Pinterest visual reference against musya-taste-v1"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-21T23:16:07.485Z",
+      "note": "Editorial full-bleed direction and teaser-first copy prepared"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-21T23:18:08.889908Z",
+      "note": "Editorial full-bleed 2:3 visual generated"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-21T23:18:11.343Z",
+      "note": "Rendered 1000x1500 teaser card with local Playwright and Chrome"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-21T23:18:11.416Z",
+      "note": "Automated manifest and image checks passed"
+    }
+  ],
+  "taste_review": {
+    "profile_id": "musya-taste-v1",
+    "example_ids": [
+      "28-golden-eye",
+      "33-water-glasses"
+    ],
+    "must_preserve": [
+      "Плотное кадрирование лица на весь вертикальный экран без пустых полей",
+      "Физически убедительная прозрачная янтарная капля поверх живой кожи с веснушками",
+      "Жесткие зеркальные блики от прямой бьюти-вспышки"
+    ],
+    "allowed_changes": [
+      "Акцент собран на одном закрытом веке с золотым пигментом и теплой кремовой палитре"
+    ]
+  }
+}

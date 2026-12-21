@@ -1,0 +1,173 @@
+{
+  "version": 2,
+  "id": "2026-12-25-slot-03-ai-product-photography-prompt",
+  "created_at": "2026-12-21T23:12:52.954Z",
+  "updated_at": "2026-12-21T23:19:49.095Z",
+  "status": "validated",
+  "search": {
+    "query": "AI product photography prompt",
+    "global_query": "AI product photography prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShyc4v5oqdhuk6zhR2L1SNFFUgz_4NsjTs5hgX8uDCyAc00swA/"
+    ],
+    "reference_fingerprints": [
+      "41386fa318b47d0cae57b703baa114cf90764e153091d0c4c48958a391f972ac"
+    ],
+    "pattern_summary": "Продукт и яркий ботанический срез, вмороженные в прозрачный куб тающего льда на контровом солнце"
+  },
+  "content": {
+    "prompt_ru": "Предметный рекламный макрокадр: минималистичный цилиндрический флакон из матового стекла без надписей вморожен внутрь прозрачного прямоугольного куба тающего льда вместе с двумя сочными дольками красного сицилийского апельсина и пузырьками воздуха на мокром светлом камне. Низкий горизонтальный луч солнца пробивает лед насквозь, рисуя огненно-янтарную каустику, формат 2:3.",
+    "title_ru": "Матовый флакон и красный апельсин внутри глыбы тающего льда - промпт",
+    "description_ru": "Эффектная подача флакона, сыворотки или напитка внутри куба прозрачного льда для карточек WB, Ozon и рекламы бренда. Впишите свой товар и откройте весь промпт в Musya GPT.",
+    "keywords_ru": [
+      "предметное фото во льду промпт",
+      "карточка товара wb ии",
+      "промпт для косметики",
+      "визуал парфюма нейросеть",
+      "musya"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "botanical",
+        "label": "Лайм и свежая мята",
+        "find": "двумя сочными дольками красного сицилийского апельсина",
+        "replace": "дольками зеленого лайма и листьями мяты"
+      },
+      {
+        "slot": "botanical",
+        "label": "Белая орхидея во льду",
+        "find": "двумя сочными дольками красного сицилийского апельсина",
+        "replace": "живыми цветами белой орхидеи"
+      },
+      {
+        "slot": "photo",
+        "label": "+ Вморозить свой товар",
+        "append": "Вморозь внутрь куба прозрачного льда точную упаковку товара с прикрепленного фото."
+      }
+    ]
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-25-slot-03-ai-product-photography-prompt/source.png",
+    "final_image": "factory/runs/2026-12-25-slot-03-ai-product-photography-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-25-slot-03-ai-product-photography-prompt.png",
+    "raw_media_url": "",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Нейрофотосессия товаров · WB и Ozon",
+    "target_url": "https://musya.app/p/2026-12-25-slot-03-ai-product-photography-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2026-12-25-slot-03-ai-product-photography-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-21T23:18:13.268Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "status": "approved",
+    "reviewed_at": "2026-12-21T23:19:49.054Z",
+    "note": "Editorial 4x3 visual QA and Unicode style check passed"
+  },
+  "production": {
+    "target_date": "2026-12-25",
+    "slot_index": 3,
+    "planned_at_local": "2026-12-25T20:25:00",
+    "pillar": "Предметная фотосессия",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "source": "Pinterest public global search",
+    "global_query": "промпт",
+    "global_search_report": "factory/research/2026-11-25/global-prompt-search.json",
+    "date_range": "2026-12-21",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 12,
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShyc4v5oqdhuk6zhR2L1SNFFUgz_4NsjTs5hgX8uDCyAc00swA/",
+      "title": "Pinterest organic rank #7",
+      "public_saves": null,
+      "search_rank": 7,
+      "impressions": null,
+      "saves": null,
+      "clicks": null
+    },
+    "transferred_features": [
+      "Контраст холодного кристального льда с пузырьками и ярко-алой мякоти цитруса",
+      "Сквозной низкий солнечный луч с теплыми янтарными преломлениями на мокром камне",
+      "Крупный вертикальный масштаб ледяного блока на весь экран"
+    ],
+    "deliberate_changes": [
+      "Флакон полностью очищен от этикеток под подстановку любого продукта пользователя"
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-21T23:12:52.954Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-21T23:16:07.487Z",
+      "note": "Verified unique Pinterest visual reference against musya-taste-v1"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-21T23:16:07.487Z",
+      "note": "Editorial full-bleed direction and teaser-first copy prepared"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-21T23:18:09.102595Z",
+      "note": "Editorial full-bleed 2:3 visual generated"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-21T23:18:13.227Z",
+      "note": "Rendered 1000x1500 teaser card with local Playwright and Chrome"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-21T23:18:13.268Z",
+      "note": "Automated manifest and image checks passed"
+    }
+  ],
+  "taste_review": {
+    "profile_id": "musya-taste-v1",
+    "example_ids": [
+      "19-glass-folder",
+      "33-water-glasses"
+    ],
+    "must_preserve": [
+      "Контраст холодного кристального льда с пузырьками и ярко-алой мякоти цитруса",
+      "Сквозной низкий солнечный луч с теплыми янтарными преломлениями на мокром камне",
+      "Крупный вертикальный масштаб ледяного блока на весь экран"
+    ],
+    "allowed_changes": [
+      "Флакон полностью очищен от этикеток под подстановку любого продукта пользователя"
+    ]
+  }
+}

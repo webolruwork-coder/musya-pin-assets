@@ -1,7 +1,117 @@
 {
   "version": 2,
-  "count": 56,
+  "count": 66,
   "items": [
+    {
+      "slug": "2026-12-28-slot-03-fashion-campaign-ai-prompt",
+      "title": "Ночной выход в красном платье из пайеток с отражением в витрине - промпт",
+      "promptTeaser": "Ночной уличный fashion-кампейн со вспышкой папарацци: высокая модель в алом платье-футляре без бретелей из...",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-28-slot-03-fashion-campaign-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-28-slot-03-fashion-campaign-ai-prompt.png",
+      "publishedAt": "2026-12-28T20:25:00"
+    },
+    {
+      "slug": "2026-12-28-slot-02-luxury-product-advertising-prompt",
+      "title": "Граненый флакон и золотой браслет на винном бархате в луче света - промпт",
+      "promptTeaser": "Камерный рекламный натюрморт с драматичным светом кьяроскуро: тяжелый восьмиугольный флакон духов из дымчатого...",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная фотосессия",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-28-slot-02-luxury-product-advertising-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-28-slot-02-luxury-product-advertising-prompt.png",
+      "publishedAt": "2026-12-28T15:20:00"
+    },
+    {
+      "slug": "2026-12-28-slot-01-cinematic-character-portrait-prompt",
+      "title": "Ночной кинопортрет через мокрое окно автомобиля в неоновых бликах - промпт",
+      "promptTeaser": "Кинематографичный ночной портрет на 35-мм пленку, снятый снаружи сквозь покрытое каплями дождя боковое стекло...",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-28-slot-01-cinematic-character-portrait-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-28-slot-01-cinematic-character-portrait-prompt.png",
+      "publishedAt": "2026-12-28T10:15:00"
+    },
+    {
+      "slug": "2026-12-27-slot-03-liquid-glass-3d-prompt",
+      "title": "Винтажная фотокамера целиком из прозрачного жидкого стекла - 3D-промпт",
+      "promptTeaser": "Макрокадр предметного 3D-дизайна: минималистичная ретро-дальномерная фотокамера с цилиндрическим тубусом и...",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-27-slot-03-liquid-glass-3d-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-27-slot-03-liquid-glass-3d-prompt.png",
+      "publishedAt": "2026-12-27T20:25:00"
+    },
+    {
+      "slug": "2026-12-27-slot-01-skincare-texture-macro-prompt",
+      "title": "Бьюти-портрет под прозрачной водой с барочным жемчугом и бликами - промпт",
+      "promptTeaser": "Полнокадровый вертикальный бьюти-портрет сверху: спокойное лицо девушки погружено на сантиметр под тонкую...",
+      "category": "beauty_macro",
+      "categoryLabel": "Beauty",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-27-slot-01-skincare-texture-macro-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-27-slot-01-skincare-texture-macro-prompt.png",
+      "publishedAt": "2026-12-27T10:15:00"
+    },
+    {
+      "slug": "2026-12-26-slot-03-surreal-scale-editorial-photography-",
+      "title": "Кутюрное платье из гигантских бархатных лепестков алой розы в отеле - промпт",
+      "promptTeaser": "Монументальный fashion-кадр с низкой точки на широкоугольную оптику 24 мм в полутемном коридоре исторического...",
+      "category": "concept_art",
+      "categoryLabel": "Сюрреализм",
+      "model": "Midjourney v7",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-26-slot-03-surreal-scale-editorial-photography-.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-26-slot-03-surreal-scale-editorial-photography-.png",
+      "publishedAt": "2026-12-26T20:25:00"
+    },
+    {
+      "slug": "2026-12-26-slot-01-editorial-portrait-ai-prompt",
+      "title": "Парный студийный бьюти-портрет с сияющей кожей в стиле Rhode - промпт",
+      "promptTeaser": "Чистый парный бьюти-портрет крупным планом вплотную щека к щеке: две молодые модели с платиновыми и гладкими...",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-26-slot-01-editorial-portrait-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-26-slot-01-editorial-portrait-ai-prompt.png",
+      "publishedAt": "2026-12-26T10:15:00"
+    },
+    {
+      "slug": "2026-12-25-slot-03-ai-product-photography-prompt",
+      "title": "Матовый флакон и красный апельсин внутри глыбы тающего льда - промпт",
+      "promptTeaser": "Предметный рекламный макрокадр: минималистичный цилиндрический флакон из матового стекла без надписей вморожен...",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная фотосессия",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-25-slot-03-ai-product-photography-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-25-slot-03-ai-product-photography-prompt.png",
+      "publishedAt": "2026-12-25T20:25:00"
+    },
+    {
+      "slug": "2026-12-25-slot-02-high-fashion-flash-photography-campa",
+      "title": "Ночной кампейн в парижском бистро в кожаном жакете со вспышкой - промпт",
+      "promptTeaser": "Ночной fashion-кампейн на 35-мм пленку в интерьере парижского бистро: кудрявая модель полулежит на темно-синем...",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-25-slot-02-high-fashion-flash-photography-campa.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-25-slot-02-high-fashion-flash-photography-campa.png",
+      "publishedAt": "2026-12-25T15:20:00"
+    },
+    {
+      "slug": "2026-12-25-slot-01-avant-garde-beauty-photography-edito",
+      "title": "Бьюти-макро с янтарным медовым глянцем и прямой вспышкой - промпт ИИ",
+      "promptTeaser": "Экстремально крупный бьюти-портрет от бровей до подбородка: густая прозрачная лента золотисто-янтарного медового...",
+      "category": "beauty_macro",
+      "categoryLabel": "Beauty",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-25-slot-01-avant-garde-beauty-photography-edito.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-25-slot-01-avant-garde-beauty-photography-edito.png",
+      "publishedAt": "2026-12-25T10:15:00"
+    },
     {
       "slug": "2026-12-24-slot-03-fashion-campaign-ai-prompt",
       "title": "Ночной street-fashion кампейн в алой шубе с жесткой вспышкой папарацци - промпт",
