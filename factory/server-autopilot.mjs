@@ -9,10 +9,10 @@ import { fileURLToPath } from "node:url";
 import { generateAllRssFeeds } from "./build-rss-feeds.mjs";
 import {
   buildTargetUrl,
+  fingerprintReference,
+  imageDimensions,
   loadManifest,
-  normalizeFingerprint,
   readJson,
-  readPngDimensions,
   resolvePillarMeta,
   syncManifest,
   transitionManifest,
@@ -77,7 +77,7 @@ async function collectUsedReferenceFingerprints() {
     try {
       const m = await loadManifest(run.id);
       for (const fp of m.search?.reference_fingerprints || []) used.add(fp);
-      for (const u of m.search?.reference_urls || []) used.add(normalizeFingerprint(u));
+      for (const u of m.search?.reference_urls || []) used.add(fingerprintReference(u));
     } catch {
       // skip missing
     }
@@ -102,7 +102,7 @@ async function collectCandidateReferences(usedFingerprints) {
         for (const item of candidates) {
           const url = item?.url || (item?.id ? `https://www.pinterest.com/pin/${item.id}/` : null);
           if (!url || !url.includes("pinterest.com/pin/")) continue;
-          const fp = normalizeFingerprint(url);
+          const fp = fingerprintReference(url);
           if (usedFingerprints.has(fp)) continue;
           pool.push({
             url,
@@ -305,7 +305,7 @@ async function generateCleanImageToPng({ imagePromptEn, destPngPath, rendererCon
     }
   }
 
-  const dims = await readPngDimensions(destPngPath);
+  const dims = await imageDimensions(destPngPath);
   if (dims.width < 600 || dims.height < 900) {
     throw new Error(`Generated image too small: ${dims.width}x${dims.height}`);
   }
@@ -325,7 +325,7 @@ async function processSingleRun({ id, config, tasteProfile, usedFingerprints, ca
     const fallbackUrl = `https://www.pinterest.com/pin/autopilot-${id}/`;
     picked = {
       url: fallbackUrl,
-      fp: normalizeFingerprint(fallbackUrl),
+      fp: fingerprintReference(fallbackUrl),
       rank: 1,
       saves: null,
       title: manifest.search?.query || "editorial prompt",
@@ -452,7 +452,7 @@ async function processSingleRun({ id, config, tasteProfile, usedFingerprints, ca
       const pm = await loadManifest(r.id).catch(() => null);
       if (pm) prev.push(pm);
     }
-    const validation = await validateManifest(manifest, config, prev);
+    const validation = await validateManifest(manifest, config);
     manifest.validation = validation;
     if (!validation.passed) {
       throw new Error(`Validation failed for ${id}: ${validation.errors.join("; ")}`);
