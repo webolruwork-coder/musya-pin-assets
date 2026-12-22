@@ -18,7 +18,7 @@ import {
   transitionManifest,
   validateManifest,
 } from "./cli.mjs";
-import { exportAllPromptPages } from "./export-prompt-pages.mjs";
+import { exportPromptPages } from "./export-prompt-pages.mjs";
 import { renderWithPlaywright, makeSvg, sanitizeRussianStyle } from "./render.mjs";
 
 const FACTORY_DIR = path.dirname(fileURLToPath(import.meta.url));
@@ -545,7 +545,7 @@ async function main() {
       }
     }
 
-    await exportAllPromptPages();
+    await exportPromptPages();
     await generateAllRssFeeds({ outDir: rssOutDir });
 
     if (!skipGitPush && generatedIds.length > 0) {
