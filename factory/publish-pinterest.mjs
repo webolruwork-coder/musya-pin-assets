@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+import { pinCopy } from "./pin-copy.mjs";
 import fs from "node:fs/promises";
 import path from "node:path";
 import process from "node:process";
@@ -50,12 +51,11 @@ export function resolveCsvPublishDateUtc(plannedAtLocal, timezone = "Europe/Mosc
 export function buildCsvRow(manifest, config, nowMs = Date.now()) {
   const pillar = manifest.production?.pillar || null;
   const pillarMeta = resolvePillarMeta(config, pillar);
-  const title = manifest.content.title_ru.trim().slice(0, 100);
+  const { title, description } = pinCopy(manifest.content);
   const mediaUrl =
     manifest.assets.media_url ||
     `${config.hosting.public_base_url.replace(/\/$/u, "")}/${config.hosting.directory}/${manifest.id}.png`;
   const board = manifest.publishing.board || pillarMeta.board;
-  const description = manifest.content.description_ru.trim().slice(0, 500);
   const link =
     manifest.publishing.target_url?.includes("/p/")
       ? manifest.publishing.target_url
@@ -90,8 +90,7 @@ export function buildPinterestApiPinPayload(manifest, config, boardId) {
 
   return {
     board_id: boardId,
-    title: manifest.content.title_ru.trim().slice(0, 100),
-    description: manifest.content.description_ru.trim().slice(0, 500),
+    ...pinCopy(manifest.content),
     link,
     alt_text: manifest.content.title_ru.trim().slice(0, 500),
     media_source: {

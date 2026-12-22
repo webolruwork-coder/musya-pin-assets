@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 import { execFileSync } from "node:child_process";
+import { pinCopy } from "./pin-copy.mjs";
 import fs from "node:fs/promises";
 import path from "node:path";
 import process from "node:process";
@@ -121,7 +122,7 @@ async function collectCandidateReferences(usedFingerprints) {
   return pool;
 }
 
-async function callOpenRouterConcept({ manifest, tasteProfile, recentTitles }) {
+async function callOpenRouterConcept({ manifest, tasteProfile, recentTitles, modelName }) {
   const baseUrl = (process.env.OPENROUTER_BASE_URL || "").replace(/\/$/u, "");
   const apiKey = process.env.OPENROUTER_API_KEY || "";
   if (!baseUrl || !apiKey) {
@@ -146,8 +147,8 @@ async function callOpenRouterConcept({ manifest, tasteProfile, recentTitles }) {
     "ЖЕСТКИЕ ПРАВИЛА РУССКОГО ТЕКСТА:",
     "- ЗАПРЕЩЕНЫ символы: длинное тире (используй обычный дефис -), кавычки-елочки (используй прямые \") , буква е с двумя точками (пиши обычную е), ТВЕРДЫЙ ЗНАК (заменяй слова: пиши фотосессия/кадр вместо слова с твердым знаком, предмет вместо слова с твердым знаком, силуэт/скульптурный, оптика). Запрещены слова VPN и ВПН.",
     "- prompt_ru: богатый, конкретный русский промпт 270-380 знаков. Первые 100 знаков должны звучать интригующе (это тизер для обложки пина), а точные схемы света, оптики и фактуры идут во второй половине промпта.",
-    "- title_ru: до 90 знаков, цепкий SEO-заголовок с суффиксом '- промпт' или '- промпт ИИ', не повторяющий недавние заголовки.",
-    "- description_ru: 150-240 знаков, живой инфостиль, объясняет для чего кадр и зовет открыть весь промпт в чате Musya GPT по ссылке.",
+    "- title_ru: жанр и главная деталь кадра, до 60 знаков. Пример: Fashion-портрет в капюшоне из белой органзы. Без слова промпт, модели, бренда и ссылок.",
+    "- description_ru: 150-300 знаков. Передай сцену через 2-4 видимые детали, свет и цвет. Вплети жанр и назначение кадра для поиска Pinterest. Пример: На фоне кобальтового неба белый капюшон обрамляет лицо, как лепесток каллы. Солнце просвечивает сквозь складки органзы. Fashion editorial, авангардная мода. Не копируй пример. Без хештегов, названий нейросетей, призывов, Telegram и ссылок. Модель и сайт добавятся автоматически.",
     "- keywords_ru: массив из 5 поисковых фраз на русском.",
     "- tweaks: массив из 3 объектов быстрой кастомизации для мини-страницы (каждый объект: { \"slot\": \"...\", \"label\": \"короткий чип до 26 знаков\", \"append\": \"конкретная инструкция к промпту\" }).",
     "Верни ТОЛЬКО валидный JSON без markdown-обертки.",
@@ -165,8 +166,8 @@ async function callOpenRouterConcept({ manifest, tasteProfile, recentTitles }) {
         image_prompt_en:
           "Detailed English generation prompt for Nano Banana 3, vertical 2:3 full-bleed framing edge-to-edge, concrete lighting, lens, tactile texture, NO text, NO typography, NO watermark, NO empty top margin",
         prompt_ru: "Полный русский промпт 270-380 символов без запрещенных букв и знаков",
-        title_ru: "SEO заголовок пина до 90 символов",
-        description_ru: "Описание пина 150-240 символов",
+        title_ru: "Жанр и сюжет до 60 знаков",
+        description_ru: "Описание кадра 150-300 знаков",
         keywords_ru: ["ключ 1", "ключ 2", "ключ 3", "ключ 4", "musya gpt"],
         tweaks: [
           { slot: "lighting", label: "Вечерний свет", append: "Переведи освещение в теплый вечерний контровой свет." },
@@ -209,12 +210,15 @@ async function callOpenRouterConcept({ manifest, tasteProfile, recentTitles }) {
       if (!parsed.image_prompt_en || !parsed.prompt_ru || !parsed.title_ru) {
         throw new Error("Incomplete concept JSON fields");
       }
+      const title_ru = stripForbiddenWords(parsed.title_ru);
+      const description_ru = stripForbiddenWords(parsed.description_ru || "");
+      pinCopy({ title_ru, description_ru, recommended_model: modelName, site_pin_copy: true });
       return {
         pattern_summary: stripForbiddenWords(parsed.pattern_summary || "Плотное журнальное кадрирование 2:3 с тактильным светом"),
         image_prompt_en: String(parsed.image_prompt_en).trim(),
         prompt_ru: stripForbiddenWords(parsed.prompt_ru),
-        title_ru: stripForbiddenWords(parsed.title_ru).slice(0, 98),
-        description_ru: stripForbiddenWords(parsed.description_ru || parsed.title_ru).slice(0, 480),
+        title_ru,
+        description_ru,
         keywords_ru: Array.isArray(parsed.keywords_ru)
           ? parsed.keywords_ru.map((k) => stripForbiddenWords(k)).filter(Boolean).slice(0, 6)
           : ["промпт для ии", "нейрофотосессия", "musya gpt"],
@@ -383,18 +387,19 @@ async function processSingleRun({ id, config, tasteProfile, usedFingerprints, ca
     await syncManifest(manifest);
   }
 
-  const concept = await callOpenRouterConcept({ manifest, tasteProfile, recentTitles });
+  const concept = await callOpenRouterConcept({ manifest, tasteProfile, recentTitles, modelName: pillarMeta.defaultModel });
   recentTitles.push(concept.title_ru);
 
   if (manifest.status === "researched") {
     manifest.search.pattern_summary = concept.pattern_summary;
     manifest.content.image_prompt_en = concept.image_prompt_en;
     manifest.content.prompt_ru = concept.prompt_ru;
+    manifest.content.site_pin_copy = true;
     manifest.content.title_ru = concept.title_ru;
     manifest.content.description_ru = concept.description_ru;
     manifest.content.keywords_ru = concept.keywords_ru;
     manifest.content.tweaks = concept.tweaks;
-    manifest.content.recommended_model = pillarMeta.default_model;
+    manifest.content.recommended_model = pillarMeta.defaultModel;
     manifest.content.layout = "reference_v2";
     manifest.publishing.board = pillarMeta.board;
     manifest.publishing.target_url = buildTargetUrl(config, manifest.id, pillar);

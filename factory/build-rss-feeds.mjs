@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+import { pinCopy } from "./pin-copy.mjs";
 import fs from "node:fs/promises";
 import path from "node:path";
 import process from "node:process";
@@ -72,8 +73,9 @@ export function buildRssItem({
   const pillar = manifest.production?.pillar || null;
   const pillarMeta = resolvePillarMeta(config, pillar);
   const board = manifest.publishing?.board || pillarMeta.board;
-  const title = sanitizeRussianStyle(manifest.content.title_ru || "").trim().slice(0, 100);
-  const description = sanitizeRussianStyle(manifest.content.description_ru || "").trim().slice(0, 500);
+  const copy = pinCopy(manifest.content);
+  const title = sanitizeRussianStyle(copy.title);
+  const description = sanitizeRussianStyle(copy.description);
   const rawTarget =
     manifest.publishing?.target_url?.includes("/p/")
       ? manifest.publishing.target_url
