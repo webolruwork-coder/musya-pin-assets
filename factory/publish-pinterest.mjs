@@ -31,7 +31,23 @@ export function escapeCsvCell(value) {
   return str;
 }
 
-export function buildCsvRow(manifest, config) {
+export function resolveCsvPublishDateUtc(plannedAtLocal, timezone = "Europe/Moscow", nowMs = Date.now()) {
+  const raw = String(plannedAtLocal ?? "").trim();
+  if (!raw) return "";
+  const hasOffset = /(?:Z|[+-]\d{2}:\d{2})$/u.test(raw);
+  const isoWithOffset = hasOffset
+    ? raw
+    : `${raw}${timezone === "Europe/Moscow" ? "+03:00" : "Z"}`;
+  const targetMs = Date.parse(isoWithOffset);
+  if (!Number.isFinite(targetMs)) return "";
+  // Pinterest CSV requires future UTC timestamps (YYYY-MM-DDTHH:MM:SS); blank publishes immediately.
+  if (targetMs <= nowMs + 45 * 60 * 1000) {
+    return "";
+  }
+  return new Date(targetMs).toISOString().slice(0, 19);
+}
+
+export function buildCsvRow(manifest, config, nowMs = Date.now()) {
   const pillar = manifest.production?.pillar || null;
   const pillarMeta = resolvePillarMeta(config, pillar);
   const title = manifest.content.title_ru.trim().slice(0, 100);
@@ -44,7 +60,11 @@ export function buildCsvRow(manifest, config) {
     manifest.publishing.target_url?.includes("/p/")
       ? manifest.publishing.target_url
       : buildTargetUrl(config, manifest.id, pillar);
-  const publishDate = manifest.production?.planned_at_local || "";
+  const publishDate = resolveCsvPublishDateUtc(
+    manifest.production?.planned_at_local,
+    config?.timezone || "Europe/Moscow",
+    nowMs,
+  );
   const keywords = (manifest.content.keywords_ru || []).join(", ");
 
   return [title, mediaUrl, board, "", description, link, publishDate, keywords];
