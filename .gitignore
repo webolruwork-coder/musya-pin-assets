@@ -8,3 +8,7 @@ factory/research/*/*contact-sheet*
 factory/research/*/global-prompt-response.json
 factory/research/*/generated-map.json
 factory/research/*/network.txt
+.env
+.env.*
+node_modules/
+factory/rss/

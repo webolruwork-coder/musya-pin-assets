@@ -18,6 +18,8 @@
     "factory:record-batch-schedule": "node factory/record-batch-schedule.mjs",
     "factory:export-pages": "node factory/export-prompt-pages.mjs",
     "factory:publish-pinterest": "node factory/publish-pinterest.mjs",
+    "factory:build-rss": "node factory/build-rss-feeds.mjs",
+    "factory:autopilot": "node factory/server-autopilot.mjs",
     "factory:validate": "node factory/cli.mjs validate",
     "test": "node --test factory/test/*.test.mjs"
   }

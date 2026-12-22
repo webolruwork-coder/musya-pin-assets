@@ -17,13 +17,40 @@ function resolveProjectPath(value) {
   return path.isAbsolute(value) ? value : path.join(ROOT_DIR, value);
 }
 
+const HARD_SIGN_WORDS = [
+  [/(?:фото)?съ[её]мка(?![а-яё])/giu, "фотосессия"],
+  [/(?:фото)?съ[её]мки(?![а-яё])/giu, "фотосессии"],
+  [/(?:фото)?съ[её]мке(?![а-яё])/giu, "фотосессии"],
+  [/(?:фото)?съ[её]мку(?![а-яё])/giu, "фотосессию"],
+  [/(?:фото)?съ[её]мкой(?![а-яё])/giu, "фотосессией"],
+  [/видеосъ[её]мка(?![а-яё])/giu, "видеосессия"],
+  [/видеосъ[её]мки(?![а-яё])/giu, "видеосессии"],
+  [/съ[её]мочн([а-яё]+)/giu, "студийн$1"],
+  [/объ[её]мн(ый|ого|ому|ым|ом|ая|ой|ую|ое|ые|ых|ыми)(?![а-яё])/giu, "скульптурн$1"],
+  [/объ[её]м(а|у|ом|е)?(?![а-яё])/giu, "силуэт$1"],
+  [/объектив(?![а-яё])/giu, "кадр"],
+  [/объектива(?![а-яё])/giu, "оптики"],
+  [/объективом(?![а-яё])/giu, "оптикой"],
+  [/объективе(?![а-яё])/giu, "оптике"],
+  [/объект(ы|ов|ам|ами|ах|а|у|ом|е)?(?![а-яё])/giu, "предмет$1"],
+  [/разъ[её]м/giu, "порт"],
+  [/подъ[её]м/giu, "ракурс"],
+  [/съедобн/giu, "десертн"],
+  [/неотъемлем/giu, "важн"],
+  [/объявлен/giu, "карточк"],
+];
+
 export function sanitizeRussianStyle(value) {
-  return String(value)
+  let out = String(value)
     .replaceAll("\u2014", "-")
     .replaceAll("\u00ab", '"')
     .replaceAll("\u00bb", '"')
     .replaceAll("\u0451", "е")
     .replaceAll("\u0401", "Е");
+  for (const [pattern, replacement] of HARD_SIGN_WORDS) {
+    out = out.replace(pattern, replacement);
+  }
+  return out.replaceAll("\u044a", "").replaceAll("\u042a", "");
 }
 
 export function escapeXml(value) {
@@ -100,13 +127,13 @@ export function makeSvg({
   <image x="0" y="0" width="1000" height="1500" preserveAspectRatio="xMidYMid slice" href="${escapeXml(imageUrl)}" xlink:href="${escapeXml(imageUrl)}"/>
   <rect x="0" y="0" width="1000" height="380" fill="url(#top-light)"/>
   <g transform="translate(52 62)" fill="#171717">
-    <text x="1" y="20" font-family="Avenir Next, Avenir, Helvetica Neue, sans-serif" font-size="17" font-weight="600" letter-spacing="0.6">@musya_gpt</text>
-    <text x="-1" y="128" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="104" font-weight="500" letter-spacing="1.2">ПРОМПТ</text>
-    <text x="1" y="172" font-family="Avenir Next, Avenir, Helvetica Neue, sans-serif" font-size="19.5" font-weight="500" opacity="0.94">${lines}</text>
+    <text x="1" y="20" font-family="Avenir Next, Avenir, Inter, Noto Sans, Liberation Sans, Helvetica Neue, sans-serif" font-size="17" font-weight="600" letter-spacing="0.6">@musya_gpt</text>
+    <text x="-1" y="128" font-family="Avenir Next, Inter, Noto Sans, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="104" font-weight="500" letter-spacing="1.2">ПРОМПТ</text>
+    <text x="1" y="172" font-family="Avenir Next, Avenir, Inter, Noto Sans, Liberation Sans, Helvetica Neue, sans-serif" font-size="19.5" font-weight="500" opacity="0.94">${lines}</text>
   </g>
   <g transform="translate(52 1396)">
     <rect x="0" y="0" width="356" height="44" rx="22" fill="#17130f" fill-opacity="0.78"/>
-    <text x="178" y="28" fill="#ffffff" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="500" letter-spacing="0.2">${safeCta}</text>
+    <text x="178" y="28" fill="#ffffff" text-anchor="middle" font-family="Avenir Next, Inter, Noto Sans, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="500" letter-spacing="0.2">${safeCta}</text>
   </g>
 </svg>`;
   }
@@ -133,11 +160,11 @@ export function makeSvg({
   </defs>
   <image id="source" x="0" y="0" width="1000" height="1500" preserveAspectRatio="xMidYMid slice" href="${escapeXml(imageUrl)}" xlink:href="${escapeXml(imageUrl)}"/>
   <rect x="0" y="960" width="1000" height="540" fill="url(#ref-scrim)"/>
-  <text id="heading" x="500" y="1248" fill="${textFill}" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="74" font-weight="400" letter-spacing="1.2">ПРОМПТ</text>
-  <text id="prompt" x="500" y="1302" fill="${textFill}" fill-opacity="0.92" text-anchor="middle" font-family="Avenir Next, Avenir, Helvetica Neue, Arial, sans-serif" font-size="19.5" font-weight="400">${lines}</text>
+  <text id="heading" x="500" y="1248" fill="${textFill}" text-anchor="middle" font-family="Avenir Next, Inter, Noto Sans, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="74" font-weight="400" letter-spacing="1.2">ПРОМПТ</text>
+  <text id="prompt" x="500" y="1302" fill="${textFill}" fill-opacity="0.92" text-anchor="middle" font-family="Avenir Next, Avenir, Inter, Noto Sans, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="19.5" font-weight="400">${lines}</text>
   <g transform="translate(324 1398)">
     <rect id="pill" x="0" y="0" width="352" height="44" rx="22" fill="${pillFill}" fill-opacity="${pillOpacity}"/>
-    <text id="pill-text" x="176" y="28" fill="#17130f" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="500" letter-spacing="0.1">${safeCta}</text>
+    <text id="pill-text" x="176" y="28" fill="#17130f" text-anchor="middle" font-family="Avenir Next, Inter, Noto Sans, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="500" letter-spacing="0.1">${safeCta}</text>
   </g>
 </svg>`;
 }
@@ -201,21 +228,59 @@ function expandHome(value) {
   return value;
 }
 
+function resolvePlaywrightChromium(rendererConfig = {}) {
+  const candidates = [
+    process.env.PLAYWRIGHT_MODULE,
+    "playwright",
+    rendererConfig.playwright_module ? expandHome(rendererConfig.playwright_module) : null,
+  ].filter(Boolean);
+  for (const mod of candidates) {
+    try {
+      const loaded = require(mod);
+      if (loaded?.chromium) return loaded.chromium;
+    } catch {
+      // Try next candidate
+    }
+  }
+  throw new Error("Playwright module not found. Install playwright or set PLAYWRIGHT_MODULE.");
+}
+
+async function resolveChromeExecutable(rendererConfig = {}) {
+  const candidates = [
+    process.env.CHROME_EXECUTABLE,
+    rendererConfig.chrome_executable ? expandHome(rendererConfig.chrome_executable) : null,
+    "/usr/bin/google-chrome",
+    "/usr/bin/chromium-browser",
+    "/usr/bin/chromium",
+  ].filter(Boolean);
+  for (const exe of candidates) {
+    try {
+      await fs.access(exe);
+      return exe;
+    } catch {
+      // Fall through to Playwright bundled chromium
+    }
+  }
+  return undefined;
+}
+
 export async function renderWithPlaywright(svgFile, outputFile, rendererConfig) {
-  const modulePath = expandHome(rendererConfig.playwright_module);
-  const executablePath = expandHome(rendererConfig.chrome_executable);
-  const { chromium } = require(modulePath);
-  await fs.access(executablePath);
-  const browser = await chromium.launch({
-    executablePath,
+  const chromium = resolvePlaywrightChromium(rendererConfig);
+  const executablePath = await resolveChromeExecutable(rendererConfig);
+  const launchOptions = {
     headless: true,
     args: [
       "--allow-file-access-from-files",
       "--disable-background-networking",
       "--disable-component-update",
       "--no-first-run",
+      "--no-sandbox",
     ],
-  });
+  };
+  if (executablePath) {
+    launchOptions.executablePath = executablePath;
+  }
+  const browser = await chromium.launch(launchOptions);
   try {
     const context = await browser.newContext({
       viewport: { width: 1000, height: 1500 },

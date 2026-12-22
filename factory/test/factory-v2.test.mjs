@@ -3,8 +3,9 @@ import test from "node:test";
 
 import { buildTargetUrl, createManifest, productionSlots, resolvePillarMeta, validateManifest } from "../cli.mjs";
 import { buildPromptPagePayload } from "../export-prompt-pages.mjs";
+import { BOARD_RSS_FEEDS, buildRssChannelXml, buildRssItem, selectReleasedItemsForBoard } from "../build-rss-feeds.mjs";
 import { buildCsvRow, buildPinterestApiPinPayload, serializeCsv } from "../publish-pinterest.mjs";
-import { makeSvg } from "../render.mjs";
+import { makeSvg, sanitizeRussianStyle } from "../render.mjs";
 
 const SAMPLE_CONFIG = {
   version: 2,
@@ -193,4 +194,58 @@ test("buildPromptPagePayload and Pinterest export produce clean JSON, CSV, and A
   assert.equal(apiPayload.board_id, "board_123");
   assert.equal(apiPayload.media_source.source_type, "image_url");
   assert.match(apiPayload.link, /https:\/\/musya\.app\/p\/2026-12-19-slot-01-glass/);
+});
+
+
+test("sanitizeRussianStyle removes forbidden typography and hard-sign words", () => {
+  const cleaned = sanitizeRussianStyle("Предметная съёмка — «объёмный объект» в объектив");
+  assert.equal(/[\u2014\u00ab\u00bb\u0451\u0401\u044a\u042a]/u.test(cleaned), false);
+  assert.match(cleaned, /фотосессия/);
+  assert.match(cleaned, /скульптурный предмет/);
+});
+
+test("buildRssItem and selectReleasedItemsForBoard produce valid Pinterest RSS 2.0 with min 1 item per board", () => {
+  assert.equal(BOARD_RSS_FEEDS.length, 6);
+  const manifest = createManifest({
+    id: "2026-12-25-slot-01-glass",
+    query: "liquid glass 3D prompt",
+    config: SAMPLE_CONFIG,
+    production: {
+      target_date: "2026-12-25",
+      slot_index: 1,
+      planned_at_local: "2026-12-25T10:15:00",
+      pillar: "3D и материалы",
+    },
+  });
+  manifest.content.title_ru = "Стеклянный 3D-флакон с каустикой - промпт";
+  manifest.content.description_ru = "Готовый промпт для генерации в Musya GPT.";
+  const futurePlannedMs = Date.parse("2026-12-25T07:15:00Z");
+  const item = buildRssItem({
+    manifest,
+    config: SAMPLE_CONFIG,
+    siteOrigin: "https://musya.app",
+    imageBaseUrl: "https://musya.app/pinterest-pins",
+    imageLengthBytes: 1234567,
+    plannedMs: futurePlannedMs,
+  });
+
+  // Even when plannedMs is in the future, minPerBoard=1 seeds the feed with 1 valid item so Pinterest validator accepts it
+  const released = selectReleasedItemsForBoard({
+    allBoardItems: [item],
+    nowMs: Date.parse("2026-12-22T14:00:00Z"),
+    minPerBoard: 1,
+  });
+  assert.equal(released.length, 1);
+
+  const xml = buildRssChannelXml({
+    title: "Musya GPT - 3D",
+    description: "Лента пинов",
+    feedUrl: "https://musya.app/pinterest-rss/3d-liquid-glass.xml",
+    items: released,
+    nowMs: Date.parse("2026-12-22T14:00:00Z"),
+  });
+  assert.match(xml, /<rss version="2\.0"/);
+  assert.match(xml, /https:\/\/musya\.app\/p\/2026-12-25-slot-01-glass/);
+  assert.match(xml, /https:\/\/musya\.app\/pinterest-pins\/2026-12-25-slot-01-glass\.png/);
+  assert.match(xml, /width="1000" height="1500"/);
 });
