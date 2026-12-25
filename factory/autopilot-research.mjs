@@ -63,3 +63,28 @@ export async function referenceImages(report, used, count) {
   }
   throw new Error("Not enough unused Pinterest images for review");
 }
+
+// Fallbacks transfer composition or materials, never the subject of a different board.
+export function cachedReport(reports, manifest, config, used, now = Date.now()) {
+  const related = {
+    "3D и материалы": ["avant garde beauty photography editorial", "AI product photography prompt"],
+    "Сюрреализм": ["AI product photography prompt", "high fashion flash photography campaign"],
+    "Beauty": ["avant garde beauty photography editorial"],
+    "Портрет": ["avant garde beauty photography editorial", "high fashion flash photography campaign"],
+    "Мода": ["high fashion flash photography campaign"],
+    "Предметная фотосессия": ["AI product photography prompt"],
+  };
+  const queries = [manifest.search.query, ...(related[manifest.production.pillar] || [])];
+  for (const query of queries) {
+    if (query !== manifest.search.query && !config.search.query_pool.includes(query)) continue;
+    for (const report of reports) {
+      const age = now - Date.parse(report.captured_at);
+      if (report.source !== "Pinterest public global search" || report.query !== query ||
+          !Number.isFinite(age) || age < 0 || age > 7 * 86400000 ||
+          report.candidates.length < config.search.min_posts_analyzed) continue;
+      const available = report.candidates.filter(c => !used.has(c.image_key) && !used.has(fingerprintReference(c.url)));
+      if (available.length >= config.search.min_reference_images_reviewed) return report;
+    }
+  }
+  return null;
+}

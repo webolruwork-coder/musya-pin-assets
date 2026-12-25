@@ -29,3 +29,16 @@ test("unavailable profile is not reported as a successful import", () => {
   assert.throws(() => lastSave("Too Many Requests"));
   assert.throws(() => lastSave(data.replace("musya_gpt","other")));
 });
+
+import { cachedReport } from "../autopilot-research.mjs";
+test("cached research preserves the actual query and rejects stale or exhausted reports", () => {
+  const now = Date.parse("2026-12-25");
+  const query = "AI product photography prompt";
+  const report = {source:"Pinterest public global search", query, captured_at:"2026-12-24",
+    candidates:Array.from({length:9}, (_,i) => ({image_key:String(i),url:"https://www.pinterest.com/pin/"+i+"/"}))};
+  const manifest = {search:{query:"surreal scale editorial photography prompt"},production:{pillar:"Сюрреализм"}};
+  const config = {search:{query_pool:[query],min_posts_analyzed:9,min_reference_images_reviewed:3}};
+  assert.equal(cachedReport([report],manifest,config,new Set(),now),report);
+  assert.equal(cachedReport([report],manifest,config,new Set(),now+8*86400000),null);
+  assert.equal(cachedReport([report],manifest,config,new Set("0123456"),now),null);
+});

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 import { execFileSync } from "node:child_process";
-import { searchPinterest, referenceImages } from "./autopilot-research.mjs";
+import { searchPinterest, referenceImages, cachedReport } from "./autopilot-research.mjs";
 import { refreshProfileHealth } from "./profile-health.mjs";
 import { pinCopy } from "./pin-copy.mjs";
 import fs from "node:fs/promises";
@@ -127,7 +127,9 @@ async function callOpenRouterConcept({ manifest, tasteProfile, recentTitles, mod
   const userPrompt = JSON.stringify(
     {
       slot_id: manifest.id,
-      search_results: report.candidates.map(c => ({rank: c.search_rank, title: c.title})),
+      reference_query: report.query,
+      direction: "Создай сцену строго по search_query и pillar. Если тема референсов отличается, переноси только свет, материал или композицию. Для stylized 3D нужен именно стилизованный трехмерный персонаж. Для surreal scale обязательна игра масштаба.",
+      search_results: report.candidates.map(c => ({rank: c.search_rank, title: c.title, image: c.image_url})),
       image_ranks: references.map(r => r.item.search_rank),
       pillar,
       search_query: query,
@@ -313,7 +315,31 @@ async function generateCleanImageToPng({ imagePromptEn, destPngPath, rendererCon
   return dims;
 }
 
-async function processSingleRun({ id, config, tasteProfile, usedFingerprints, recentTitles }) {
+async function collectReport(manifest, config, used, searchState) {
+  let failure = searchState.throttled;
+  if (!failure) {
+    try {
+      return await searchPinterest(manifest.search.query, config);
+    } catch (error) {
+      failure = error;
+      if (error.message === "Pinterest HTTP 429") searchState.throttled = error;
+    }
+  }
+  const reports = [];
+  const state = await readJson(STATE_PATH);
+  for (const run of state.runs.slice(-45).reverse()) {
+    if (run.id === manifest.id) continue;
+    const name = path.join(FACTORY_DIR, "runs", run.id, "research.json");
+    const record = await readJson(name).catch(e => { if (e.code !== "ENOENT") throw e; });
+    if (record?.candidates) reports.push({ ...record, origin: record.origin || run.id });
+  }
+  const backup = cachedReport(reports, manifest, config, used);
+  if (!backup) throw failure;
+  console.warn("Using archived search", backup.origin, backup.captured_at, "for", manifest.id);
+  return backup;
+}
+
+async function processSingleRun({ id, config, tasteProfile, usedFingerprints, recentTitles, searchState }) {
   const manifest = await loadManifest(id);
   if (manifest.status === "hosted") return manifest;
 
@@ -326,8 +352,8 @@ async function processSingleRun({ id, config, tasteProfile, usedFingerprints, re
     let report = await readJson(reportFile).catch(e => {
       if (e.code !== "ENOENT") throw e;
     });
-    if (!report || report.query !== manifest.search.query || Date.now() - Date.parse(report.captured_at) > 86400000) {
-      report = await searchPinterest(manifest.search.query, config);
+    if (!report || !cachedReport([report], manifest, config, usedFingerprints)) {
+      report = await collectReport(manifest, config, usedFingerprints, searchState);
       await fs.writeFile(reportFile, JSON.stringify(report, null, 2) + "\n");
     }
     const references = await referenceImages(report, usedFingerprints, config.search.min_reference_images_reviewed);
@@ -345,6 +371,7 @@ async function processSingleRun({ id, config, tasteProfile, usedFingerprints, re
     manifest.search.reference_urls = [picked.url];
     manifest.search.reference_fingerprints = [fingerprintReference(picked.url)];
     manifest.research_evidence = {
+      ...(report.origin ? { cached_from: report.origin } : {}),
       source: report.source, global_query: report.query, global_search_report: path.relative(ROOT_DIR, reportFile),
       date_range: report.captured_at.slice(0,10), posts_analyzed: report.candidates.length, ...concept.research,
     };
@@ -479,6 +506,7 @@ async function main(rssOutDir, rssOnly) {
   const generatedIds = [];
   if (dates.length) {
     const usedFingerprints = await collectUsedReferenceFingerprints();
+    const searchState = { throttled: process.argv.includes("--cached-research") ? new Error("No suitable cached research") : null };
     const recentTitles = [];
     for (const r of (state.runs || []).slice(-30)) {
       const m = await loadManifest(r.id).catch(() => null);
@@ -500,6 +528,7 @@ async function main(rssOutDir, rssOnly) {
           config,
           tasteProfile,
           usedFingerprints,
+          searchState,
           recentTitles,
         });
         generatedIds.push(run.id);
