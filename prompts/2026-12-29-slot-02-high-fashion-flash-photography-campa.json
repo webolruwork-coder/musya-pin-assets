@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2026-12-29-slot-02-high-fashion-flash-photography-campa",
+  "title": "Модный портрет с гигантской лимонной сумкой",
+  "description": "Лимонная сумка-подушка закрывает почти весь шерстяной костюм. Высокий ракурс усиливает ее масштаб, мягкий свет рисует широкие блики на лаковой коже. Хромированный табурет и фон айвори дополняют модный портрет для журнальной кампании аксессуаров.",
+  "promptTeaser": "Сумка размером с подушку затмила весь гардероб: девушка прижимает лимонный лаковый аксессуар к груди, сидя на...",
+  "hiddenCharsCount": 251,
+  "prompt": "Сумка размером с подушку затмила весь гардероб: девушка прижимает лимонный лаковый аксессуар к груди, сидя на низком хромированном табурете. Шерстяной костюм в тон, острые туфли. Высокий ракурс, оптика 28 мм, софтбокс сверху слева, отражатель справа. Видны поры кожи, ворс и швы. Формат 2:3, плотный кадр до краев, без пустого верха, рамок, текста и логотипов.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-02-high-fashion-flash-photography-campa.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-02-high-fashion-flash-photography-campa.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "модный портрет с сумкой",
+    "рекламная фотосессия аксессуаров",
+    "лимонный монохром в одежде",
+    "лаковая сумка крупным планом",
+    "высокий ракурс в модной фотографии"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Жесткая вспышка",
+      "append": "Замени софтбокс прямой вспышкой у камеры: четкие тени за табуретом, компактные белые блики на лаковой коже, видимые поры."
+    },
+    {
+      "slot": "palette",
+      "label": "Фисташковый монохром",
+      "append": "Замени лимонный цвет сумки, костюма и туфель на бледный фисташковый. Сохрани фон айвори и серебристый хром."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность человека с прикрепленного фото: черты лица, тон кожи и цвет волос. Оставь высокий ракурс, позу на табурете и гигантскую сумку."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-29-slot-02-high-fashion-flash-photography-campa?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2026-12-29-slot-02-high-fashion-flash-photography-campa",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-29-slot-02-high-fashion-flash-photography-campa.json",
+  "publishedAt": "2026-12-29T15:20:00"
+}

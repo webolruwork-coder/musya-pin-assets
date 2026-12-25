@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2026-12-29-slot-01-avant-garde-beauty-photography-edito",
+  "title": "Бьюти-макро со стеклянным кольцом у щеки",
+  "description": "Массивное стеклянное кольцо преломляет веснушки на щеке. Лавандовый блеск на губах ловит прямую вспышку, черная махровая ткань оттеняет прозрачное стекло. Авангардная бьюти-фотография для обложки и косметического эдиториала.",
+  "promptTeaser": "Тяжелое стеклянное кольцо у щеки укрупняет веснушки, а губы блестят лавандовым лаком. Бьюти-макро, лицо по...",
+  "hiddenCharsCount": 227,
+  "prompt": "Тяжелое стеклянное кольцо у щеки укрупняет веснушки, а губы блестят лавандовым лаком. Бьюти-макро, лицо по диагонали, пальцы держат кольцо, снизу черный махровый ворот. Вертикаль 2:3, плотный кадр до краев без полей. Прямая вспышка у камеры, оптика 100 мм, поры кожи, отпечатки на стекле, густой блеск. Без текста, рамок и логотипов.",
+  "category": "beauty_macro",
+  "categoryLabel": "Beauty",
+  "model": "Nano Banana Pro",
+  "board": "Beauty-макро и косметика в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-01-avant-garde-beauty-photography-edito.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-01-avant-garde-beauty-photography-edito.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "авангардная бьюти фотография",
+    "портрет со стеклянным кольцом",
+    "лавандовый блеск для губ",
+    "макро естественной кожи",
+    "косметический эдиториал со вспышкой"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Боковая вспышка",
+      "append": "Перенеси вспышку на 30 градусов влево от камеры, сохрани четкие блики на стекле и короткую тень кольца на щеке."
+    },
+    {
+      "slot": "palette",
+      "label": "Вишневые губы",
+      "append": "Замени лавандовый блеск на густой вишневый, сохрани прозрачное стекло и черную махровую ткань."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани черты лица, цвет глаз и тон кожи человека с прикрепленного фото; добавь стеклянное кольцо у щеки и густой блеск на губах."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-29-slot-01-avant-garde-beauty-photography-edito?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2026-12-29-slot-01-avant-garde-beauty-photography-edito",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-29-slot-01-avant-garde-beauty-photography-edito.json",
+  "publishedAt": "2026-12-29T10:15:00"
+}

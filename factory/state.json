@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T23:23:36.569Z",
+  "updated_at": "2026-12-25T16:53:31.288Z",
   "runs": [
     {
       "id": "2026-09-21-prompt-trends",
@@ -713,6 +713,30 @@
       "scheduled_at": null,
       "metricool_post_id": null,
       "updated_at": "2026-12-21T23:23:36.552Z"
+    },
+    {
+      "id": "2026-12-29-slot-01-avant-garde-beauty-photography-edito",
+      "manifest": "factory/runs/2026-12-29-slot-01-avant-garde-beauty-photography-edito/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-25T16:53:31.135Z"
+    },
+    {
+      "id": "2026-12-29-slot-02-high-fashion-flash-photography-campa",
+      "manifest": "factory/runs/2026-12-29-slot-02-high-fashion-flash-photography-campa/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-25T16:53:31.213Z"
+    },
+    {
+      "id": "2026-12-29-slot-03-ai-product-photography-prompt",
+      "manifest": "factory/runs/2026-12-29-slot-03-ai-product-photography-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-25T16:53:31.286Z"
     }
   ],
   "publisher_check": {

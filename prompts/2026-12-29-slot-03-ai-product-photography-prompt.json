@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2026-12-29-slot-03-ai-product-photography-prompt",
+  "title": "Предметный люкс: серебряный браслет на сливочном масле",
+  "description": "Широкий серебряный браслет утопает в сливочных завитках со следами ножа. Теплый боковой свет дает четкие тени и холодные блики на металле. Предметная фотосессия, ювелирный натюрморт для рекламного мудборда.",
+  "promptTeaser": "Серебряный браслет тонет в волнах сливочного масла - ювелирная витрина стала десертом. Завитки масла заполняют...",
+  "hiddenCharsCount": 231,
+  "prompt": "Серебряный браслет тонет в волнах сливочного масла - ювелирная витрина стала десертом. Завитки масла заполняют кадр 2:3 до краев, браслет лежит по диагонали. Жесткий теплый свет слева сверху, белый отражатель справа, макрооптика 100 мм, f/8. На серебре тонкие царапины, на масле следы ножа и влажный блеск. Без текста, рамок и пустого верха.",
+  "category": "product_ecom",
+  "categoryLabel": "Предметная фотосессия",
+  "model": "Nano Banana Pro",
+  "board": "Нейрофотосессия товаров · WB и Ozon",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-03-ai-product-photography-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-03-ai-product-photography-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "предметная фотосессия украшений",
+    "серебряный браслет на масле",
+    "сюрреалистичный ювелирный натюрморт",
+    "макрофотография металла и еды",
+    "люксовая реклама украшений"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Прямая вспышка",
+      "append": "Замени боковой свет жесткой прямой вспышкой у камеры: яркие блики на серебре, короткие плотные тени за завитками масла."
+    },
+    {
+      "slot": "palette",
+      "label": "Теплое золото",
+      "append": "Замени серебро браслета на полированное желтое золото, сохрани тонкие царапины и бледный сливочный цвет масла."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Используй браслет с прикрепленного фото, сохрани его форму, пропорции и материал; размести среди завитков масла без надписей и логотипов."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-29-slot-03-ai-product-photography-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2026-12-29-slot-03-ai-product-photography-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-29-slot-03-ai-product-photography-prompt.json",
+  "publishedAt": "2026-12-29T20:25:00"
+}

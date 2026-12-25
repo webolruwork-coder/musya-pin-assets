@@ -1,0 +1,190 @@
+{
+  "version": 2,
+  "id": "2026-12-29-slot-03-ai-product-photography-prompt",
+  "created_at": "2026-12-24T03:30:05.568Z",
+  "updated_at": "2026-12-25T16:53:31.286Z",
+  "status": "hosted",
+  "search": {
+    "query": "AI product photography prompt",
+    "global_query": "AI product photography prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwnMNoT6yMeMGXi8b4ZJhUbtcyqCofq8hKH1HwCBqP1riDTgA/"
+    ],
+    "reference_fingerprints": [
+      "8594074ff479aaf48c6afc7ce6ac48cb223d7c430abfb68937650da42095d3f1"
+    ],
+    "pattern_summary": "Ювелирный натюрморт на десертном рельефе: теплые диагональные тени, холодное серебро и сливочные складки во весь кадр."
+  },
+  "content": {
+    "prompt_ru": "Серебряный браслет тонет в волнах сливочного масла - ювелирная витрина стала десертом. Завитки масла заполняют кадр 2:3 до краев, браслет лежит по диагонали. Жесткий теплый свет слева сверху, белый отражатель справа, макрооптика 100 мм, f/8. На серебре тонкие царапины, на масле следы ножа и влажный блеск. Без текста, рамок и пустого верха.",
+    "title_ru": "Предметный люкс: серебряный браслет на сливочном масле",
+    "description_ru": "Широкий серебряный браслет утопает в сливочных завитках со следами ножа. Теплый боковой свет дает четкие тени и холодные блики на металле. Предметная фотосессия, ювелирный натюрморт для рекламного мудборда.",
+    "keywords_ru": [
+      "предметная фотосессия украшений",
+      "серебряный браслет на масле",
+      "сюрреалистичный ювелирный натюрморт",
+      "макрофотография металла и еды",
+      "люксовая реклама украшений"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Прямая вспышка",
+        "append": "Замени боковой свет жесткой прямой вспышкой у камеры: яркие блики на серебре, короткие плотные тени за завитками масла."
+      },
+      {
+        "slot": "palette",
+        "label": "Теплое золото",
+        "append": "Замени серебро браслета на полированное желтое золото, сохрани тонкие царапины и бледный сливочный цвет масла."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Используй браслет с прикрепленного фото, сохрани его форму, пропорции и материал; размести среди завитков масла без надписей и логотипов."
+      }
+    ],
+    "image_prompt_en": "Create a high-fashion luxury jewelry still life with an unexpected edible setting. A single broad, open sterling-silver cuff bracelet rests diagonally from lower left to upper right, partially nestled in oversized curls of real pale-yellow butter. Keep the cuff opening and most of its polished outer surface clearly visible. Dense butter ribbons fill the entire scene, touching and cropping across every edge, including the top; no visible horizon or empty backdrop. The curls look carved with a cold butter knife: thick edges, fine parallel scrape marks, tiny fractures and a restrained melting sheen at contact points. The silver has delicate authentic hairline scratches, clean specular highlights and realistic reflections of the butter. Light with a hard warm directional source from upper left at 45 degrees, producing crisp diagonal cast shadows; use a white bounce card on the right and a narrow black flag to define the silver edge. Physically grounded contact shadows, no floating elements. Shoot with a 100 mm macro lens at f/8, camera angled down approximately 35 degrees, cuff and nearby butter ridges sharply resolved. Pale butter yellow, warm cream and cool silver palette. Vertical 2:3, tight full-bleed framing edge-to-edge. No people, no packaging, no decorative props. NO text, NO typography, NO logos, NO watermark, NO borders, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-29-slot-03-ai-product-photography-prompt/source.png",
+    "final_image": "factory/runs/2026-12-29-slot-03-ai-product-photography-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-03-ai-product-photography-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-03-ai-product-photography-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Нейрофотосессия товаров · WB и Ozon",
+    "target_url": "https://musya.app/p/2026-12-29-slot-03-ai-product-photography-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2026-12-29-slot-03-ai-product-photography-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-25T16:53:31.286Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-25T16:52:38.105Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-29",
+    "slot_index": 3,
+    "planned_at_local": "2026-12-29T20:25:00",
+    "pillar": "Предметная фотосессия",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "source": "Pinterest public global search",
+    "global_query": "AI product photography prompt",
+    "global_search_report": "factory/runs/2026-12-29-slot-03-ai-product-photography-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwnMNoT6yMeMGXi8b4ZJhUbtcyqCofq8hKH1HwCBqP1riDTgA/",
+        "image_url": "https://i.pinimg.com/474x/47/e9/f5/47e9f58208e135df9983f20d8a317be6.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "47e9f58208e135df9983f20d8a317be6",
+        "notes": "Фото 1: теплый боковой свет рисует диагональные тени вокруг стеклянного флакона; гладкое стекло контрастирует с зернистой каменной подставкой."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShziM-pmcePfjF4xHwmm0pnowYDTwH-Ix2uF-pmtomVYm4F_YA/",
+        "image_url": "https://i.pinimg.com/474x/8c/e6/1f/8ce61f483ec8e0ef5f7ca9440b9291f8.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "8ce61f483ec8e0ef5f7ca9440b9291f8",
+        "notes": "Фото 2: темный зеленый флакон сохраняет узнаваемый силуэт при смене окружения; в темных сценах светлые блики отделяют его грани от фона."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwEscqS-Ygs8jeuxtPAZP8VYryhr4W37kD-lGGrrVn9-KGgvQ/",
+        "image_url": "https://i.pinimg.com/474x/52/a6/58/52a658d39a416e9f8a1b4a836a7c0149.jpg",
+        "search_rank": 3,
+        "public_saves": null,
+        "image_key": "52a658d39a416e9f8a1b4a836a7c0149",
+        "notes": "Фото 3: в сцене у окна матовая кружка освещена сбоку, а тень от ручки повторяет ее округлую форму на теплой поверхности."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwnMNoT6yMeMGXi8b4ZJhUbtcyqCofq8hKH1HwCBqP1riDTgA/",
+      "image_url": "https://i.pinimg.com/474x/47/e9/f5/47e9f58208e135df9983f20d8a317be6.jpg",
+      "search_rank": 1,
+      "public_saves": null,
+      "image_key": "47e9f58208e135df9983f20d8a317be6"
+    },
+    "transferred_features": [
+      "Свет: теплый направленный источник слева сверху создает четкие диагональные тени, белый отражатель справа сохраняет детали серебра.",
+      "Композиция: один главный предмет среди крупных тактильных форм; плотный вертикальный кадр заполнен до всех краев.",
+      "Фактура: контраст полированного металла с плотным сливочным маслом, тонкими бороздами ножа и локальным влажным блеском."
+    ],
+    "deliberate_changes": [
+      "Вместо косметического флакона на камне - широкий открытый серебряный браслет среди крупных завитков сливочного масла.",
+      "Архитектурное окружение заменено десертным рельефом; сохранены только принципы бокового света, предметного акцента и контраста фактур."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-24T03:30:05.568Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-25T16:51:54.162Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-25T16:52:22.525Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-25T16:52:36.605Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-25T16:52:38.036Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-25T16:52:38.105Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-25T16:52:38.105Z",
+      "note": "Published to musya.app/pinterest-pins and GitHub Pages"
+    }
+  ]
+}

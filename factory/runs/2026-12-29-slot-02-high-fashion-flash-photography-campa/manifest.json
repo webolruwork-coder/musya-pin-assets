@@ -1,0 +1,191 @@
+{
+  "version": 2,
+  "id": "2026-12-29-slot-02-high-fashion-flash-photography-campa",
+  "created_at": "2026-12-24T03:30:05.565Z",
+  "updated_at": "2026-12-25T16:53:31.213Z",
+  "status": "hosted",
+  "search": {
+    "query": "high fashion flash photography campaign",
+    "global_query": "high fashion flash photography campaign",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShyLK_gFut1EvUFQaJyoC2daXTc2XxBqJXg81P0J6669FfWE/"
+    ],
+    "reference_fingerprints": [
+      "4eee44a83655ec55ec83e035d850553ae2f11bf9ca54eb1a352fd0277f327d2d"
+    ],
+    "pattern_summary": "Высокий ракурс превращает ближайший аксессуар в главный акцент, а единый цвет связывает матовую шерсть и блестящую кожу."
+  },
+  "content": {
+    "prompt_ru": "Сумка размером с подушку затмила весь гардероб: девушка прижимает лимонный лаковый аксессуар к груди, сидя на низком хромированном табурете. Шерстяной костюм в тон, острые туфли. Высокий ракурс, оптика 28 мм, софтбокс сверху слева, отражатель справа. Видны поры кожи, ворс и швы. Формат 2:3, плотный кадр до краев, без пустого верха, рамок, текста и логотипов.",
+    "title_ru": "Модный портрет с гигантской лимонной сумкой",
+    "description_ru": "Лимонная сумка-подушка закрывает почти весь шерстяной костюм. Высокий ракурс усиливает ее масштаб, мягкий свет рисует широкие блики на лаковой коже. Хромированный табурет и фон айвори дополняют модный портрет для журнальной кампании аксессуаров.",
+    "keywords_ru": [
+      "модный портрет с сумкой",
+      "рекламная фотосессия аксессуаров",
+      "лимонный монохром в одежде",
+      "лаковая сумка крупным планом",
+      "высокий ракурс в модной фотографии"
+    ],
+    "recommended_model": "Flux 1.1 Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Жесткая вспышка",
+        "append": "Замени софтбокс прямой вспышкой у камеры: четкие тени за табуретом, компактные белые блики на лаковой коже, видимые поры."
+      },
+      {
+        "slot": "palette",
+        "label": "Фисташковый монохром",
+        "append": "Замени лимонный цвет сумки, костюма и туфель на бледный фисташковый. Сохрани фон айвори и серебристый хром."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность человека с прикрепленного фото: черты лица, тон кожи и цвет волос. Оставь высокий ракурс, позу на табурете и гигантскую сумку."
+      }
+    ],
+    "image_prompt_en": "Luxury fashion editorial photograph, vertical 2:3, tight full-bleed framing edge-to-edge. An adult woman with slicked-back dark hair sits sideways on a very low polished chrome stool, hugging an oversized butter-yellow patent-leather pillow bag against her chest and lap. The bag is a believable sewn accessory with a padded rectangular silhouette, rounded corners, a short integrated handle and subtle seam tension, no visible hardware branding. She wears a butter-yellow matte wool short suit and matching pointed leather slingbacks. Her knees angle to the right, both shoes remain visible near the lower edge; her face sits close to the upper edge and looks directly up into the camera. The giant bag projects toward the lens and dominates the center, with her bare hands visibly compressing its padded sides. Shoot from a steep high angle with a 28mm full-frame lens at f/8, keeping the face away from the distorted outer edges. Warm ivory seamless studio floor extends beyond every edge, no horizon. Large rectangular softbox above camera-left, white bounce card camera-right, soft contact shadows under the shoes and stool, broad rectangular reflections across the patent leather. Resolve fine wool fibers, stitching, tiny leather creases, natural skin pores and restrained moist skin highlights. Butter yellow, warm ivory and small silver accents only. Physically plausible anatomy and reflections, no airbrushed plastic skin. Fill the entire frame with the figure, bag and stool; no empty top margin, no reserved copy space, no border, no text, no typography, no logos, no watermark.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-29-slot-02-high-fashion-flash-photography-campa/source.png",
+    "final_image": "factory/runs/2026-12-29-slot-02-high-fashion-flash-photography-campa/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-02-high-fashion-flash-photography-campa.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-02-high-fashion-flash-photography-campa.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Fashion и рекламные кампейны в ИИ",
+    "target_url": "https://musya.app/p/2026-12-29-slot-02-high-fashion-flash-photography-campa?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2026-12-29-slot-02-high-fashion-flash-photography-campa",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-25T16:53:31.213Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-25T16:51:52.979Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-29",
+    "slot_index": 2,
+    "planned_at_local": "2026-12-29T15:20:00",
+    "pillar": "Мода",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "source": "Pinterest public global search",
+    "global_query": "high fashion flash photography campaign",
+    "global_search_report": "factory/runs/2026-12-29-slot-02-high-fashion-flash-photography-campa/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxk7EM_WcZ3SnN9Ilw-oY-62Ct0yziAkTA3OTjTfgG1LsbO/",
+        "image_url": "https://i.pinimg.com/474x/7f/03/e5/7f03e5c803ec19d2c56b68668da1c43e.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "7f03e5c803ec19d2c56b68668da1c43e",
+        "notes": "Фото 1: насыщенный синий бархат выделяется среди теплых коричневых тонов. Диагональ вытянутой ноги ведет взгляд через тесный интерьер, а прямой свет проявляет ворс и блики металла."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxcQTC8nSVSVEsSheNWslGDyJ_Sv_AXXL28lkHJO64DTErP3A/",
+        "image_url": "https://i.pinimg.com/474x/7d/1d/cc/7d1dccc782f427861b63aaf44b93311a.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "7d1dccc782f427861b63aaf44b93311a",
+        "notes": "Фото 2: прямая вспышка выхватывает оранжевый мех из ночной темноты. Полоса разметки направляет взгляд к фигуре, смазанные огни усиливают ощущение движения."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyLK_gFut1EvUFQaJyoC2daXTc2XxBqJXg81P0J6669FfWE/",
+        "image_url": "https://i.pinimg.com/474x/ba/18/74/ba18749609c790cd56bf4f0de4badc70.jpg",
+        "search_rank": 5,
+        "public_saves": null,
+        "image_key": "ba18749609c790cd56bf4f0de4badc70",
+        "notes": "Фото 3: высокий ракурс увеличивает ближайшую перчатку и сокращает перспективу тела. Красная кожа и матовая ткань дают разные блики в мягком студийном свете на белом фоне."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShyLK_gFut1EvUFQaJyoC2daXTc2XxBqJXg81P0J6669FfWE/",
+      "image_url": "https://i.pinimg.com/474x/ba/18/74/ba18749609c790cd56bf4f0de4badc70.jpg",
+      "search_rank": 5,
+      "public_saves": null,
+      "image_key": "ba18749609c790cd56bf4f0de4badc70"
+    },
+    "transferred_features": [
+      "Свет: большой мягкий источник сверху слева, светлый отражатель справа, широкие блики на лаковой коже.",
+      "Композиция: высокий ракурс и подчеркнутая перспектива, крупный аксессуар близко к камере, плотное заполнение кадра.",
+      "Фактура: контраст гладкой лаковой кожи, матовой шерсти и естественной кожи с видимыми порами."
+    ],
+    "deliberate_changes": [
+      "Вместо лежащей фигуры - девушка на низком хромированном табурете, прижимающая к себе гигантскую сумку-подушку.",
+      "Красный монохром заменен сливочно-желтым, сюжет строится вокруг преувеличенного масштаба аксессуара.",
+      "Убраны украшения и узнаваемая фурнитура, оставлены чистые формы и тактильные материалы."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-24T03:30:05.565Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-25T16:51:14.579Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-25T16:51:38.941Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-25T16:51:51.522Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-25T16:51:52.891Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-25T16:51:52.979Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-25T16:51:52.979Z",
+      "note": "Published to musya.app/pinterest-pins and GitHub Pages"
+    }
+  ]
+}

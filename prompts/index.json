@@ -1,7 +1,40 @@
 {
   "version": 2,
-  "count": 68,
+  "count": 71,
   "items": [
+    {
+      "slug": "2026-12-29-slot-03-ai-product-photography-prompt",
+      "title": "Предметный люкс: серебряный браслет на сливочном масле",
+      "promptTeaser": "Серебряный браслет тонет в волнах сливочного масла - ювелирная витрина стала десертом. Завитки масла заполняют...",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная фотосессия",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-03-ai-product-photography-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-03-ai-product-photography-prompt.png",
+      "publishedAt": "2026-12-29T20:25:00"
+    },
+    {
+      "slug": "2026-12-29-slot-02-high-fashion-flash-photography-campa",
+      "title": "Модный портрет с гигантской лимонной сумкой",
+      "promptTeaser": "Сумка размером с подушку затмила весь гардероб: девушка прижимает лимонный лаковый аксессуар к груди, сидя на...",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-02-high-fashion-flash-photography-campa.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-02-high-fashion-flash-photography-campa.png",
+      "publishedAt": "2026-12-29T15:20:00"
+    },
+    {
+      "slug": "2026-12-29-slot-01-avant-garde-beauty-photography-edito",
+      "title": "Бьюти-макро со стеклянным кольцом у щеки",
+      "promptTeaser": "Тяжелое стеклянное кольцо у щеки укрупняет веснушки, а губы блестят лавандовым лаком. Бьюти-макро, лицо по...",
+      "category": "beauty_macro",
+      "categoryLabel": "Beauty",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-01-avant-garde-beauty-photography-edito.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-01-avant-garde-beauty-photography-edito.png",
+      "publishedAt": "2026-12-29T10:15:00"
+    },
     {
       "slug": "2026-12-28-slot-03-fashion-campaign-ai-prompt",
       "title": "Красное платье в отражении ночной витрины",
