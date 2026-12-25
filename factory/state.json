@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T16:53:31.288Z",
+  "updated_at": "2026-12-25T17:00:17.701Z",
   "runs": [
     {
       "id": "2026-09-21-prompt-trends",
@@ -737,6 +737,30 @@
       "scheduled_at": null,
       "metricool_post_id": null,
       "updated_at": "2026-12-25T16:53:31.286Z"
+    },
+    {
+      "id": "2026-12-30-slot-01-editorial-portrait-ai-prompt",
+      "manifest": "factory/runs/2026-12-30-slot-01-editorial-portrait-ai-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-25T16:56:28.615Z"
+    },
+    {
+      "id": "2026-12-30-slot-02-stylized-3d-character-portrait-gloss",
+      "manifest": "factory/runs/2026-12-30-slot-02-stylized-3d-character-portrait-gloss/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-25T16:59:23.144Z"
+    },
+    {
+      "id": "2026-12-30-slot-03-surreal-scale-editorial-photography-",
+      "manifest": "factory/runs/2026-12-30-slot-03-surreal-scale-editorial-photography-/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-25T17:00:17.698Z"
     }
   ],
   "publisher_check": {

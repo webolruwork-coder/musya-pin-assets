@@ -1,7 +1,40 @@
 {
   "version": 2,
-  "count": 71,
+  "count": 74,
   "items": [
+    {
+      "slug": "2026-12-30-slot-03-surreal-scale-editorial-photography-",
+      "title": "Сюрреализм: девушка в ложке на грейпфруте",
+      "promptTeaser": "Девушка размером с дольку отдыхает в серебряной ложке на срезе гигантского грейпфрута. Кобальтовое шелковое...",
+      "category": "concept_art",
+      "categoryLabel": "Сюрреализм",
+      "model": "Midjourney v7",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-03-surreal-scale-editorial-photography-.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-03-surreal-scale-editorial-photography-.png",
+      "publishedAt": "2026-12-30T20:25:00"
+    },
+    {
+      "slug": "2026-12-30-slot-02-stylized-3d-character-portrait-gloss",
+      "title": "3D-портрет улитки в синей стеклянной раковине",
+      "promptTeaser": "Сонная улитка из коллекционного винила прячет щеки в воротнике из синего стекла. Стилизованный 3D-портрет...",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-02-stylized-3d-character-portrait-gloss.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-02-stylized-3d-character-portrait-gloss.png",
+      "publishedAt": "2026-12-30T15:20:00"
+    },
+    {
+      "slug": "2026-12-30-slot-01-editorial-portrait-ai-prompt",
+      "title": "Бьюти-портрет с гигантской янтарной серьгой",
+      "promptTeaser": "Янтарная спираль размером с ладонь висит у щеки, словно застывшая карамель. Бьюти-портрет взрослой женщины в...",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-01-editorial-portrait-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-01-editorial-portrait-ai-prompt.png",
+      "publishedAt": "2026-12-30T10:15:00"
+    },
     {
       "slug": "2026-12-29-slot-03-ai-product-photography-prompt",
       "title": "Предметный люкс: серебряный браслет на сливочном масле",

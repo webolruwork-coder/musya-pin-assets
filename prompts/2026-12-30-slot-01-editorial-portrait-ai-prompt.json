@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2026-12-30-slot-01-editorial-portrait-ai-prompt",
+  "title": "Бьюти-портрет с гигантской янтарной серьгой",
+  "description": "Прозрачная янтарная серьга закручивается спиралью у щеки. Фисташковая замша окружает шею, теплый боковой свет подчеркивает поры и влажный блеск кожи. Бьюти-портрет для журнальной обложки и мудборда украшений.",
+  "promptTeaser": "Янтарная спираль размером с ладонь висит у щеки, словно застывшая карамель. Бьюти-портрет взрослой женщины в...",
+  "hiddenCharsCount": 242,
+  "prompt": "Янтарная спираль размером с ладонь висит у щеки, словно застывшая карамель. Бьюти-портрет взрослой женщины в фисташковом замшевом воротнике, фон цвета сливок. Кадр 2:3 до краев, макушка и плечи срезаны. Теплый свет слева под 45°, черный флаг справа, оптика 85 мм. Поры, влажный блеск кожи, ворс замши, прозрачная смола. Без текста, рамок и логотипов.",
+  "category": "ai_portraits",
+  "categoryLabel": "Портрет",
+  "model": "Nano Banana Pro",
+  "board": "ИИ-фотосессии и портреты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-01-editorial-portrait-ai-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-01-editorial-portrait-ai-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "бьюти портрет с крупной серьгой",
+    "янтарные украшения в модной фотосессии",
+    "портрет с боковым светом",
+    "фисташковый цвет и замша",
+    "журнальная фотосессия украшений"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Прямая вспышка",
+      "append": "Замени боковой свет жесткой прямой вспышкой над оптикой: четкая тень за серьгой, яркие блики на смоле, сохраненная микрофактура кожи."
+    },
+    {
+      "slot": "palette",
+      "label": "Вишневая спираль",
+      "append": "Замени янтарный оттенок прозрачной серьги на глубокий вишневый, сохрани фисташковый воротник и сливочный фон."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани черты лица, оттенок кожи и цвет глаз человека с прикрепленного фото; оставь гигантскую спиральную серьгу и замшевый воротник."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-30-slot-01-editorial-portrait-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2026-12-30-slot-01-editorial-portrait-ai-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-30-slot-01-editorial-portrait-ai-prompt.json",
+  "publishedAt": "2026-12-30T10:15:00"
+}

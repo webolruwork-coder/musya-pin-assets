@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2026-12-30-slot-03-surreal-scale-editorial-photography-",
+  "title": "Сюрреализм: девушка в ложке на грейпфруте",
+  "description": "Миниатюрная девушка в кобальтовом шелке отдыхает в серебряной ложке на розовом срезе грейпфрута. Жесткий боковой свет выделяет капли сока и четкую тень. Сюрреалистичный fashion editorial для вдохновения модной фотосессии.",
+  "promptTeaser": "Девушка размером с дольку отдыхает в серебряной ложке на срезе гигантского грейпфрута. Кобальтовое шелковое...",
+  "hiddenCharsCount": 242,
+  "prompt": "Девушка размером с дольку отдыхает в серебряной ложке на срезе гигантского грейпфрута. Кобальтовое шелковое платье стекает по краю ложки. Ложка идет по диагонали, плод заполняет кадр 2:3 до краев, без пустого верха. Жесткий свет слева сверху, макрооптика 90 мм: зерно мякоти, капли сока, блики металла. Без рамок, текста, логотипов и водяных знаков.",
+  "category": "concept_art",
+  "categoryLabel": "Сюрреализм",
+  "model": "Midjourney v7",
+  "board": "Концептуальный AI-арт и постеры",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-03-surreal-scale-editorial-photography-.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-03-surreal-scale-editorial-photography-.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "сюрреалистичная модная фотография",
+    "миниатюрная девушка среди фруктов",
+    "игра масштаба в фотографии",
+    "серебряная ложка на грейпфруте",
+    "креативная журнальная фотосессия"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Прямая вспышка",
+      "append": "Замени солнечный свет жесткой прямой вспышкой у камеры: яркие блики на серебре, влажный блеск мякоти и плотные тени за ложкой."
+    },
+    {
+      "slot": "palette",
+      "label": "Бордовый шелк",
+      "append": "Замени кобальтовый цвет платья на глубокий бордовый, сохрани розовую мякоть грейпфрута и холодное серебро ложки."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность человека с прикрепленного фото у миниатюрной героини; оставь ее взрослой, сохрани позу в ложке, платье и игру масштаба."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-30-slot-03-surreal-scale-editorial-photography-?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=concept_art&utm_content=2026-12-30-slot-03-surreal-scale-editorial-photography-",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-30-slot-03-surreal-scale-editorial-photography-.json",
+  "publishedAt": "2026-12-30T20:25:00"
+}

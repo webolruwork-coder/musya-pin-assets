@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2026-12-30-slot-02-stylized-3d-character-portrait-gloss",
+  "title": "3D-портрет улитки в синей стеклянной раковине",
+  "description": "Персиковая виниловая улитка сонно смотрит из кобальтовой стеклянной раковины. Ее край охватывает щеки, мягкий боковой свет скользит по лаку и матовым ребрам. Коллекционный 3D-персонаж для мудборда дизайна игрушек и предметного люкса.",
+  "promptTeaser": "Сонная улитка из коллекционного винила прячет щеки в воротнике из синего стекла. Стилизованный 3D-портрет...",
+  "hiddenCharsCount": 235,
+  "prompt": "Сонная улитка из коллекционного винила прячет щеки в воротнике из синего стекла. Стилизованный 3D-портрет: короткие стебельки глаз, персиковая голова, спираль раковины срезана краем. Формат 2:3, вплотную, без полей. Софтбокс слева сверху, оптика 85 мм; лак с микрозерном, матовые ребра стекла. Без текста, рамок, логотипов и водяных знаков.",
+  "category": "3d_liquid_glass",
+  "categoryLabel": "3D и материалы",
+  "model": "Nano Banana Pro",
+  "board": "3D и Liquid Glass промпты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-02-stylized-3d-character-portrait-gloss.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-02-stylized-3d-character-portrait-gloss.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "стилизованный трехмерный персонаж",
+    "коллекционная виниловая игрушка",
+    "улитка из винила",
+    "синяя стеклянная раковина",
+    "глянцевый портрет персонажа"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Прямая вспышка",
+      "append": "Замени софтбокс жесткой прямой вспышкой возле камеры: компактные белые блики на лаке, резкая тень за раковиной."
+    },
+    {
+      "slot": "palette",
+      "label": "Вишневое стекло",
+      "append": "Замени кобальтовое стекло раковины на прозрачное вишневое, сохрани персиковый винил и матовые ребра."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Перенеси с прикрепленного фото цвет глаз и характер взгляда на улитку, сохрани короткие стебельки глаз, виниловый материал и стилизованные пропорции."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-30-slot-02-stylized-3d-character-portrait-gloss?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2026-12-30-slot-02-stylized-3d-character-portrait-gloss",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-30-slot-02-stylized-3d-character-portrait-gloss.json",
+  "publishedAt": "2026-12-30T15:20:00"
+}

@@ -1,0 +1,195 @@
+{
+  "version": 2,
+  "id": "2026-12-30-slot-01-editorial-portrait-ai-prompt",
+  "created_at": "2026-12-25T16:54:00.747Z",
+  "updated_at": "2026-12-25T16:56:28.615Z",
+  "status": "hosted",
+  "search": {
+    "query": "editorial portrait AI prompt",
+    "global_query": "editorial portrait AI prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShzfoJjkbbEpHijNoB80rEhIBl1_N4LQVTy92ydC2wa_w8z6Rg/"
+    ],
+    "reference_fingerprints": [
+      "d5611cbd4e55e25798f30aa26a86fa6f338f4b66f8eeaff42cbd0010e154b16d"
+    ],
+    "pattern_summary": "Теплый боковой свет обединяет кожу и украшение, а матовый воротник усиливает их блеск. Гигантский масштаб одной серьги превращает спокойный портрет в модный натюрморт у лица."
+  },
+  "content": {
+    "prompt_ru": "Янтарная спираль размером с ладонь висит у щеки, словно застывшая карамель. Бьюти-портрет взрослой женщины в фисташковом замшевом воротнике, фон цвета сливок. Кадр 2:3 до краев, макушка и плечи срезаны. Теплый свет слева под 45°, черный флаг справа, оптика 85 мм. Поры, влажный блеск кожи, ворс замши, прозрачная смола. Без текста, рамок и логотипов.",
+    "title_ru": "Бьюти-портрет с гигантской янтарной серьгой",
+    "description_ru": "Прозрачная янтарная серьга закручивается спиралью у щеки. Фисташковая замша окружает шею, теплый боковой свет подчеркивает поры и влажный блеск кожи. Бьюти-портрет для журнальной обложки и мудборда украшений.",
+    "keywords_ru": [
+      "бьюти портрет с крупной серьгой",
+      "янтарные украшения в модной фотосессии",
+      "портрет с боковым светом",
+      "фисташковый цвет и замша",
+      "журнальная фотосессия украшений"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Прямая вспышка",
+        "append": "Замени боковой свет жесткой прямой вспышкой над оптикой: четкая тень за серьгой, яркие блики на смоле, сохраненная микрофактура кожи."
+      },
+      {
+        "slot": "palette",
+        "label": "Вишневая спираль",
+        "append": "Замени янтарный оттенок прозрачной серьги на глубокий вишневый, сохрани фисташковый воротник и сливочный фон."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани черты лица, оттенок кожи и цвет глаз человека с прикрепленного фото; оставь гигантскую спиральную серьгу и замшевый воротник."
+      }
+    ],
+    "image_prompt_en": "Luxury beauty editorial portrait of an adult woman wearing one oversized translucent amber resin spiral earring, palm-sized, hanging beside the camera-left cheek like a ribbon of solid caramel. Show a credible small gold attachment at the earlobe and a clear gap between resin and skin. The thick rounded spiral contains tiny trapped bubbles and subtle internal striations, with realistic refraction and warm edge highlights. Hair slicked back behind the ear. Raised chin, direct gaze, shoulders angled diagonally. A high sculptural pistachio suede collar fills the lower corners, with visible short nap and stitched edges. Cream studio backdrop visible only in narrow slivers. Vertical 2:3, tight full-bleed framing edge-to-edge, crop into the crown and shoulders, NO empty top margin. Shoot with an 85mm portrait lens at f/8, keeping the near eye, cheek and earring sharply resolved. A 60cm diffused warm key light at 45 degrees camera-left and slightly above eye level; black negative-fill flag camera-right creates a gradual shadow falloff. Preserve natural pores, fine facial hair and restrained moist highlights on the cheekbone, no airbrushed or plastic skin. Controlled amber reflections, tactile matte suede, editorial color separation. NO text, NO typography, NO logos, NO watermark, NO border.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-30-slot-01-editorial-portrait-ai-prompt/source.png",
+    "final_image": "factory/runs/2026-12-30-slot-01-editorial-portrait-ai-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-01-editorial-portrait-ai-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-01-editorial-portrait-ai-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "ИИ-фотосессии и портреты",
+    "target_url": "https://musya.app/p/2026-12-30-slot-01-editorial-portrait-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2026-12-30-slot-01-editorial-portrait-ai-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-25T16:56:28.615Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-25T16:56:28.615Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-30",
+    "slot_index": 1,
+    "planned_at_local": "2026-12-30T10:15:00",
+    "pillar": "Портрет",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "source": "Pinterest public global search",
+    "global_query": "editorial portrait AI prompt",
+    "global_search_report": "factory/runs/2026-12-30-slot-01-editorial-portrait-ai-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwcY5bFe-vms2INAafAjftMHf-WgC_QzDlhnzqK5eIBCS3_Kg/",
+        "image_url": "https://i.pinimg.com/474x/4d/ba/76/4dba7611477b6c89324049c6219ca0d7.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "4dba7611477b6c89324049c6219ca0d7",
+        "notes": "Фото 1: направленный свет слева выделяет скулу и линию челюсти, оставляя противоположную сторону лица в тени. Матовый черный костюм создает темное основание на насыщенном красном фоне."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzfoJjkbbEpHijNoB80rEhIBl1_N4LQVTy92ydC2wa_w8z6Rg/",
+        "image_url": "https://i.pinimg.com/474x/7c/3c/bc/7c3cbcb8987b45afef9a76e11281b181.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "7c3cbcb8987b45afef9a76e11281b181",
+        "notes": "Фото 2: приподнятый подбородок и диагональ плеч делают позу скульптурной. Теплый боковой свет связывает блики на щеке, золотой серьге и волнах волос, контрастируя с матовой тканью жакета."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzx790e8pIcd4VNMW0G_dT-FdNBEQIbfZ5MeqQTX056ggdXMA/",
+        "image_url": "https://i.pinimg.com/474x/d3/10/65/d31065cadec9b6853a7e7b3571cdbd60.jpg",
+        "search_rank": 3,
+        "public_saves": null,
+        "image_key": "d31065cadec9b6853a7e7b3571cdbd60",
+        "notes": "Фото 3: темные волосы почти сливаются с черной одеждой и формируют непрерывный силуэт. Освещенная щека и маленькая серебристая серьга становятся двумя локальными акцентами на красном фоне."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShzfoJjkbbEpHijNoB80rEhIBl1_N4LQVTy92ydC2wa_w8z6Rg/",
+      "image_url": "https://i.pinimg.com/474x/7c/3c/bc/7c3cbcb8987b45afef9a76e11281b181.jpg",
+      "search_rank": 2,
+      "public_saves": null,
+      "image_key": "7c3cbcb8987b45afef9a76e11281b181"
+    },
+    "transferred_features": [
+      "Свет: теплый направленный источник слева, плавный переход в тень справа, локальные блики на коже и украшении.",
+      "Композиция: приподнятый подбородок, разворот плеч по диагонали, взгляд в камеру; более тесное кадрирование до краев.",
+      "Фактура: контраст матовой одежды, живой кожи и гладкого украшения перенесен в замшу, влажный блеск кожи и прозрачную смолу."
+    ],
+    "deliberate_changes": [
+      "Вместо делового портрета создан крупный бьюти-кадр с одной гигантской серьгой в форме янтарной спирали.",
+      "Черный жакет заменен высоким фисташковым воротником из замши, красный фон - сливочным.",
+      "Волосы гладко убраны назад, чтобы открыть крепление серьги и не перекрывать прозрачную спираль."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-25T16:54:00.747Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-25T16:55:36.056Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-25T16:56:02.975Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-25T16:56:27.079Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-25T16:56:28.543Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-25T16:56:28.615Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-25T16:56:28.615Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}
