@@ -245,7 +245,15 @@ export async function generateAllRssFeeds({
     "utf8",
   );
 
+  const today = new Date(nowMs + 3 * 3600000).toISOString().slice(0, 10);
+  let readyThrough = null;
+  for (let offset = 0; offset <= builtItems.length; offset++) {
+    const day = new Date(Date.parse(today) + offset * 86400000).toISOString().slice(0, 10);
+    if (builtItems.filter(item => item.id.startsWith(day + "-slot-")).length < config.production.daily_target) break;
+    readyThrough = day;
+  }
   const statusPayload = {
+    readyThrough,
     generatedAt: new Date(nowMs).toISOString(),
     minDate,
     totalHostedApprovedPins: builtItems.length,

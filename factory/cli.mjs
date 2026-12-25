@@ -37,7 +37,9 @@ export async function readJson(file) {
 
 async function writeJson(file, value) {
   await fs.mkdir(path.dirname(file), { recursive: true });
-  await fs.writeFile(file, `${JSON.stringify(value, null, 2)}\n`, "utf8");
+  const tmp = file + "." + process.pid + ".tmp";
+  await fs.writeFile(tmp, `${JSON.stringify(value, null, 2)}\n`, "utf8");
+  await fs.rename(tmp, file);
 }
 
 function parseOptions(args) {

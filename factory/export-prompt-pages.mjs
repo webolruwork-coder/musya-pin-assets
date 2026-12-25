@@ -102,7 +102,7 @@ export function buildPromptPagePayload(manifest, config) {
   };
 }
 
-export async function exportPromptPages({ onlyIds = null } = {}) {
+export async function exportPromptPages({ onlyIds = null, mergeIndex = false } = {}) {
   const config = await readJson(CONFIG_PATH);
   const state = await readJson(STATE_PATH);
   const promptsDir = path.join(ROOT_DIR, config.hosting.prompts_directory || "prompts");
@@ -158,6 +158,11 @@ export async function exportPromptPages({ onlyIds = null } = {}) {
     });
   }
 
+  if (mergeIndex && onlyIds) {
+    if (exported.length !== onlyIds.length) throw new Error("Incomplete page export");
+    const previous = await readJson(path.join(promptsDir, "index.json"));
+    exported.push(...previous.items.filter(item => !onlyIds.includes(item.slug)));
+  }
   exported.sort((a, b) => String(b.publishedAt).localeCompare(String(a.publishedAt)));
   await fs.writeFile(
     path.join(promptsDir, "index.json"),

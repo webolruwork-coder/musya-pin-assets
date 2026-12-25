@@ -91,7 +91,7 @@
       "scale_month_3": { "daily_target": 8, "schedule_times": ["08:30", "10:45", "13:00", "15:15", "17:30", "19:45", "21:30", "23:10"] }
     },
     "buffer_days": 3,
-    "approval_mode": "visual_batch_review",
+    "approval_mode": "automatic_quality_gate",
     "schedule_times": ["10:15", "15:20", "20:25"],
     "topic_rotation": [
       { "pillar": "Beauty", "query": "avant garde beauty photography editorial", "layout": "reference_v2" },
