@@ -20,3 +20,12 @@ test("reference selection rejects duplicates and cannot invent missing pins", as
   assert.equal(candidates[0].public_saves, null);
   await assert.rejects(referenceImages({candidates}, new Set([fingerprintReference(candidates[0].url)]), 3), /Not enough/);
 });
+
+import { lastSave } from "../profile-health.mjs";
+
+test("unavailable profile is not reported as a successful import", () => {
+  const data = '{"username":"musya_gpt","last_pin_save_time":"Fri, 25 Dec 2026 06:16:50 +0000"}';
+  assert.equal(lastSave(data + data), "2026-12-25T06:16:50.000Z");
+  assert.throws(() => lastSave("Too Many Requests"));
+  assert.throws(() => lastSave(data.replace("musya_gpt","other")));
+});

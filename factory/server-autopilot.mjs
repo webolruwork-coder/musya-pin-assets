@@ -2,6 +2,7 @@
 
 import { execFileSync } from "node:child_process";
 import { searchPinterest, referenceImages } from "./autopilot-research.mjs";
+import { refreshProfileHealth } from "./profile-health.mjs";
 import { pinCopy } from "./pin-copy.mjs";
 import fs from "node:fs/promises";
 import path from "node:path";
@@ -447,6 +448,7 @@ async function main(rssOutDir, rssOnly) {
 
   if (rssOnly) {
     const rssSummary = await generateAllRssFeeds({ outDir: rssOutDir });
+    await refreshProfileHealth(rssOutDir);
     console.log(JSON.stringify({ mode: "rss-only", rssSummary }, null, 2));
     return;
   }

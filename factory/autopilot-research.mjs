@@ -18,14 +18,27 @@ export function candidatesFromResults(results) {
 }
 
 export async function searchPinterest(query, config) {
+  try {
+    return await searchOnce(query, config);
+  } catch (error) {
+    // Respect rate limits. The next scheduled run will resume the same slot.
+    if (error.name !== "TimeoutError" && !error.message.startsWith("Pinterest HTTP 5")) throw error;
+    await new Promise(resolve => setTimeout(resolve, 30000));
+    return searchOnce(query, config);
+  }
+}
+
+async function searchOnce(query, config) {
   const { chromium } = await import("playwright");
   const browser = await chromium.launch({headless: true});
   try {
     const page = await browser.newPage();
+    const timeout = (config.search.timeout_seconds || 90) * 1000;
     const [response] = await Promise.all([
-      page.waitForResponse(r => r.url().includes("/resource/BaseSearchResource/") && r.ok(), { timeout: 35000 }),
-      page.goto("https://www.pinterest.com/search/pins/?q=" + encodeURIComponent(query), { waitUntil: "domcontentloaded" }),
+      page.waitForResponse(r => r.url().includes("/resource/BaseSearchResource/"), { timeout }),
+      page.goto("https://www.pinterest.com/search/pins/?q=" + encodeURIComponent(query), { waitUntil: "domcontentloaded", timeout }),
     ]);
+    if (!response.ok()) throw new Error("Pinterest HTTP " + response.status());
     const results = (await response.json()).resource_response?.data?.results || [];
     const candidates = candidatesFromResults(results).slice(0, config.search.result_limit);
     if (candidates.length < config.search.min_posts_analyzed) throw new Error("Insufficient organic Pinterest results");
