@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T17:00:17.701Z",
+  "updated_at": "2026-12-26T03:32:13.616Z",
   "runs": [
     {
       "id": "2026-09-21-prompt-trends",
@@ -761,6 +761,30 @@
       "scheduled_at": null,
       "metricool_post_id": null,
       "updated_at": "2026-12-25T17:00:17.698Z"
+    },
+    {
+      "id": "2026-12-31-slot-01-skincare-texture-macro-prompt",
+      "manifest": "factory/runs/2026-12-31-slot-01-skincare-texture-macro-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-26T03:30:58.024Z"
+    },
+    {
+      "id": "2026-12-31-slot-02-avant-garde-fashion-prompt",
+      "manifest": "factory/runs/2026-12-31-slot-02-avant-garde-fashion-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-26T03:31:34.518Z"
+    },
+    {
+      "id": "2026-12-31-slot-03-liquid-glass-3d-prompt",
+      "manifest": "factory/runs/2026-12-31-slot-03-liquid-glass-3d-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-26T03:32:13.614Z"
     }
   ],
   "publisher_check": {

@@ -1,7 +1,40 @@
 {
   "version": 2,
-  "count": 74,
+  "count": 77,
   "items": [
+    {
+      "slug": "2026-12-31-slot-03-liquid-glass-3d-prompt",
+      "title": "3D-персонаж: стеклянный тюлененок с персиком",
+      "promptTeaser": "Стеклянный тюлененок обнимает фарфоровый персик, утонув в складках белого войлока. Стилизованный 3D-персонаж с...",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-31-slot-03-liquid-glass-3d-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-31-slot-03-liquid-glass-3d-prompt.png",
+      "publishedAt": "2026-12-31T20:25:00"
+    },
+    {
+      "slug": "2026-12-31-slot-02-avant-garde-fashion-prompt",
+      "title": "Fashion-кадр в жакете с бархатными рукавами-спиралями",
+      "promptTeaser": "Рукава закручены в огромные синие спирали: героиня в бархатном жакете сидит поперек стальной лестницы. Нога...",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-31-slot-02-avant-garde-fashion-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-31-slot-02-avant-garde-fashion-prompt.png",
+      "publishedAt": "2026-12-31T15:20:00"
+    },
+    {
+      "slug": "2026-12-31-slot-01-skincare-texture-macro-prompt",
+      "title": "Бьюти-макро с петлей крема и лимонной сывороткой",
+      "promptTeaser": "Петля белого крема запирает на щеке лимонную каплю сыворотки, похожую на крошечное стеклянное озеро. Бьюти-макро...",
+      "category": "beauty_macro",
+      "categoryLabel": "Beauty",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-31-slot-01-skincare-texture-macro-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-31-slot-01-skincare-texture-macro-prompt.png",
+      "publishedAt": "2026-12-31T10:15:00"
+    },
     {
       "slug": "2026-12-30-slot-03-surreal-scale-editorial-photography-",
       "title": "Сюрреализм: девушка в ложке на грейпфруте",

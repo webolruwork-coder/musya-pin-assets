@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2026-12-31-slot-02-avant-garde-fashion-prompt",
+  "created_at": "2026-12-26T03:30:05.160Z",
+  "updated_at": "2026-12-26T03:31:34.518Z",
+  "status": "hosted",
+  "search": {
+    "query": "avant garde fashion prompt",
+    "global_query": "avant garde fashion prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShxk7EM_WcZ3SnN9Ilw-oY-62Ct0yziAkTA3OTjTfgG1LsbO/"
+    ],
+    "reference_fingerprints": [
+      "8f6dc852a5d2e7d9e3151657e2a5fcb4aef0a32c0b20c90caf12aaef28e8e658"
+    ],
+    "pattern_summary": "Холодный насыщенный бархат на теплом фоне, жесткая вспышка и диагональная поза внутри тесного многослойного кадра."
+  },
+  "content": {
+    "prompt_ru": "Рукава закручены в огромные синие спирали: героиня в бархатном жакете сидит поперек стальной лестницы. Нога тянется к нижнему углу, за спиной медовая стена. Жесткая вспышка в лоб, теплый фоновый свет, оптика 35 мм; видны ворс, поры кожи и царапины стали. Вертикаль 2:3, кадр плотно заполнен до краев, без пустого верха, рамок, текста и логотипов.",
+    "title_ru": "Fashion-кадр в жакете с бархатными рукавами-спиралями",
+    "description_ru": "Кобальтовые рукава-спирали почти касаются краев кадра. Героиня сидит на стальной лестнице у медовой стены, вытянув ногу по диагонали. Прямая вспышка проявляет ворс бархата. Авангардная мода, идея для журнальной фотосессии.",
+    "keywords_ru": [
+      "авангардная модная фотосессия",
+      "скульптурный жакет из бархата",
+      "синие рукава спирали",
+      "модный портрет со вспышкой",
+      "журнальная фотография на лестнице"
+    ],
+    "recommended_model": "Flux 1.1 Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Холодный фон",
+        "append": "Замени теплый фоновый свет на холодный белый, сохрани жесткую прямую вспышку на героине."
+      },
+      {
+        "slot": "palette",
+        "label": "Вишневый бархат",
+        "append": "Замени кобальтовый цвет жакета и шорт на глубокий вишневый, сохрани медовую стену и серебристую сталь."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани черты лица, прическу и тон кожи человека с прикрепленного фото; оставь позу, бархатные спирали и лестницу."
+      }
+    ],
+    "image_prompt_en": "Avant-garde fashion editorial photograph, vertical 2:3. An adult woman sits sideways across a narrow brushed stainless-steel staircase, wearing a cropped cobalt-blue velvet jacket with enormous sculptural sleeves constructed as padded spiral coils, matching tailored shorts and pointed oxblood leather heels. Her hands emerge naturally from the sleeve openings. One bare leg stretches diagonally toward the lower left corner, the other bends onto a higher step. Her chin turns toward the camera with a composed expression. A honey-colored plaster wall encloses the staircase. Entirely new architectural scene, no lounge furniture or telephone. Tight full-bleed framing edge-to-edge: head close to the upper edge, spiral sleeves nearly touching both side edges, foreground steps cropped at the bottom. Hard direct on-camera flash, crisp shadows behind the sleeves, weak warm tungsten ambient light on the rear wall, foreground brighter than background. 35mm lens, close viewpoint slightly below eye level, f/8. Render directional velvet pile, compressed seams along the coils, fine brushed-steel scratches, narrow reflected flash highlights, visible skin pores and subtle natural sheen. Physically constructed couture, realistic anatomy, no synthetic smooth skin. NO text, NO typography, NO logos, NO watermark, NO borders, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-31-slot-02-avant-garde-fashion-prompt/source.png",
+    "final_image": "factory/runs/2026-12-31-slot-02-avant-garde-fashion-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-31-slot-02-avant-garde-fashion-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-31-slot-02-avant-garde-fashion-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Fashion и рекламные кампейны в ИИ",
+    "target_url": "https://musya.app/p/2026-12-31-slot-02-avant-garde-fashion-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2026-12-31-slot-02-avant-garde-fashion-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-26T03:31:34.518Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-26T03:31:34.518Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-31",
+    "slot_index": 2,
+    "planned_at_local": "2026-12-31T15:20:00",
+    "pillar": "Мода",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-02-high-fashion-flash-photography-campa",
+    "source": "Pinterest public global search",
+    "global_query": "high fashion flash photography campaign",
+    "global_search_report": "factory/runs/2026-12-31-slot-02-avant-garde-fashion-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxk7EM_WcZ3SnN9Ilw-oY-62Ct0yziAkTA3OTjTfgG1LsbO/",
+        "image_url": "https://i.pinimg.com/474x/7f/03/e5/7f03e5c803ec19d2c56b68668da1c43e.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "7f03e5c803ec19d2c56b68668da1c43e",
+        "notes": "Фото 1: насыщенный синий бархат выделяется на фоне теплого интерьера. Направленный фронтальный свет проявляет ворс, а диагонали ног и телефонного шнура связывают плотно заполненный кадр."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxcQTC8nSVSVEsSheNWslGDyJ_Sv_AXXL28lkHJO64DTErP3A/",
+        "image_url": "https://i.pinimg.com/474x/7d/1d/cc/7d1dccc782f427861b63aaf44b93311a.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "7d1dccc782f427861b63aaf44b93311a",
+        "notes": "Фото 2: оранжевая шуба становится центральным цветовым пятном среди темных машин. Вспышка фиксирует фигуру, а вытянутые следы фонарей добавляют ощущение движения."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwxM3oJCCZIF9x3uAVzVbPIA3BJ2YdaQHia1tWjzokOlrqm/",
+        "image_url": "https://i.pinimg.com/474x/06/40/da/0640dafced75bad37067c545e4833dd8.jpg",
+        "search_rank": 6,
+        "public_saves": null,
+        "image_key": "0640dafced75bad37067c545e4833dd8",
+        "notes": "Фото 3: поднятая рука вдоль столба создает асимметричную вертикаль. Прямой свет выделяет отдельные белые волоски меха на почти черном фоне улицы."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShxk7EM_WcZ3SnN9Ilw-oY-62Ct0yziAkTA3OTjTfgG1LsbO/",
+      "image_url": "https://i.pinimg.com/474x/7f/03/e5/7f03e5c803ec19d2c56b68668da1c43e.jpg",
+      "search_rank": 1,
+      "public_saves": null,
+      "image_key": "7f03e5c803ec19d2c56b68668da1c43e"
+    },
+    "transferred_features": [
+      "Свет: жесткая фронтальная вспышка на героине и слабое теплое освещение пространства позади.",
+      "Композиция: плотное заполнение кадра, диагональ ног и несколько перекрывающихся планов.",
+      "Фактура: направленный ворс насыщенного бархата с глубокими тенями и яркими бликами на сгибах."
+    ],
+    "deliberate_changes": [
+      "Вместо салона с креслом и телефоном - узкая лестница из шлифованной стали.",
+      "Вместо классического костюма - короткий скульптурный жакет с огромными рукавами, свернутыми в спирали.",
+      "Узорный интерьер заменен медовой стеной, чтобы подчеркнуть столкновение бархата и металла."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-26T03:30:05.160Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-26T03:31:00.897Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-26T03:31:20.989Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-26T03:31:33.094Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-26T03:31:34.451Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-26T03:31:34.518Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-26T03:31:34.518Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2026-12-31-slot-01-skincare-texture-macro-prompt",
+  "created_at": "2026-12-26T03:30:05.134Z",
+  "updated_at": "2026-12-26T03:30:58.024Z",
+  "status": "hosted",
+  "search": {
+    "query": "skincare texture macro prompt",
+    "global_query": "skincare texture macro prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShyX1UPM3eYiWJmS-JFuzjRTvVnVA4rMNUeHtVeT5SrrGOlQBw/"
+    ],
+    "reference_fingerprints": [
+      "e2f45d955d2001e4893fd7ca65d60749ed6dc41ec10eade1f3e0cefd26428229"
+    ],
+    "pattern_summary": "Скульптурная петля, асимметричный акцент и контролируемый блик превращают текстуру ухода в графический бьюти-кадр."
+  },
+  "content": {
+    "prompt_ru": "Петля белого крема запирает на щеке лимонную каплю сыворотки, похожую на крошечное стеклянное озеро. Бьюти-макро 2:3, кожа заполняет кадр до краев, без пустого верха. Фронтальная вспышка через рассеиватель сверху слева, макрооптика 100 мм, f/11. Видны поры, пушок, бороздки крема и влажный край геля. Без ретуши кожи, рамок, текста, логотипов и водяных знаков.",
+    "title_ru": "Бьюти-макро с петлей крема и лимонной сывороткой",
+    "description_ru": "Плотная петля белого крема окружает прозрачную лимонную каплю на щеке. Мягкая фронтальная вспышка выделяет поры, тонкий пушок и рельефный край крема. Бьюти-макро для рекламы ухода за кожей и косметических мудбордов.",
+    "keywords_ru": [
+      "макро текстуры уходовой косметики",
+      "крем и сыворотка на коже",
+      "рекламная фотография косметики",
+      "бьюти макро с естественной кожей",
+      "косметический мудборд"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Жесткая вспышка",
+        "append": "Замени рассеянный свет на прямую фронтальную вспышку без рассеивателя: короткие резкие тени под кремом и компактный белый блик на сыворотке."
+      },
+      {
+        "slot": "palette",
+        "label": "Розовая сыворотка",
+        "append": "Замени лимонный оттенок прозрачной сыворотки на нежный розовый, сохрани белый крем и естественный теплый тон кожи."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Используй кожу щеки с прикрепленного фото, сохрани ее тон, поры и веснушки; добавь петлю крема и каплю сыворотки в экстремальном макро."
+      }
+    ],
+    "image_prompt_en": "Luxury experimental skincare macro editorial photograph. Vertical 2:3, tight full-bleed framing edge-to-edge. An extreme close-up of a real human cheek fills the entire image, with no visible eyes, lips, hair, clothing or background. A thick ivory moisturizer ribbon forms one irregular closed oval loop diagonally across the cheek, occupying most of the frame. The cream has a raised rounded ridge, tiny application striations and a short tapered tail. Inside the loop, slightly off-center, rests a cohesive transparent viscous serum droplet with a very faint lemon tint. The droplet adheres naturally to the skin, with a rounded meniscus, a crisp reflected light source and subtle optical magnification of the pores beneath it. Preserve authentic pores, fine peach fuzz, delicate skin creases and restrained natural moisture. Warm peach skin, ivory cream, pale lemon serum. Transfer only the reference's loop-based graphic composition, smooth highlights and natural skin contrast, not its hairstyle or makeup. Light with a frontal flash through a 60 cm rectangular diffuser positioned slightly above and to camera left; soft short shadows beneath the cream ridge, gentle negative fill on the right. Use a 100 mm macro lens at f/11, focus on the cream ridge and the serum contact edge, realistic shallow falloff across cheek curvature. Physical cosmetic textures, no floating liquid, no glitter, no plastic skin, no beauty smoothing. NO text, NO typography, NO logos, NO watermark, NO border, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-31-slot-01-skincare-texture-macro-prompt/source.png",
+    "final_image": "factory/runs/2026-12-31-slot-01-skincare-texture-macro-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-31-slot-01-skincare-texture-macro-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-31-slot-01-skincare-texture-macro-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Beauty-макро и косметика в ИИ",
+    "target_url": "https://musya.app/p/2026-12-31-slot-01-skincare-texture-macro-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2026-12-31-slot-01-skincare-texture-macro-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-26T03:30:58.024Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-26T03:30:58.024Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-31",
+    "slot_index": 1,
+    "planned_at_local": "2026-12-31T10:15:00",
+    "pillar": "Beauty",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-01-avant-garde-beauty-photography-edito",
+    "source": "Pinterest public global search",
+    "global_query": "avant garde beauty photography editorial",
+    "global_search_report": "factory/runs/2026-12-31-slot-01-skincare-texture-macro-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 23,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxG_MEHYA6X8sb8I1S-G2xphf8E-6WWj7YSs3i43EjVP3nZWQ/",
+        "image_url": "https://i.pinimg.com/474x/d2/54/a3/d254a3f9fccfdb8683cae6a37e0bfb9f.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "d254a3f9fccfdb8683cae6a37e0bfb9f",
+        "notes": "Фото 1: красные крапины и золотистый пигмент образуют широкую полосу вокруг глаз; сухие светлые листья по диагонали контрастируют с блестками черной ткани."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyX1UPM3eYiWJmS-JFuzjRTvVnVA4rMNUeHtVeT5SrrGOlQBw/",
+        "image_url": "https://i.pinimg.com/474x/b2/1f/ab/b21fab6d4683cc08163406ee303b0d27.jpg",
+        "search_rank": 4,
+        "public_saves": null,
+        "image_key": "b21fab6d4683cc08163406ee303b0d27",
+        "notes": "Фото 2: гладкие петли черных волос создают крупный графический ритм вокруг лица; фронтальный свет выявляет их шелковистые блики, а желтый акцент нарушает симметрию."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxtJfaDltt5wYcND4Kqjbb-_xjtXapqjNdpjY9lNTycCJwx/",
+        "image_url": "https://i.pinimg.com/474x/c0/ac/19/c0ac199b3e1299b9a1485ad49e54b813.jpg",
+        "search_rank": 5,
+        "public_saves": null,
+        "image_key": "c0ac199b3e1299b9a1485ad49e54b813",
+        "notes": "Фото 3: белые перья перекрывают часть лица на переднем плане; боковой мягкий свет разделяет пушистую фактуру, прозрачные крылья и кожу с веснушками на темном фоне."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShyX1UPM3eYiWJmS-JFuzjRTvVnVA4rMNUeHtVeT5SrrGOlQBw/",
+      "image_url": "https://i.pinimg.com/474x/b2/1f/ab/b21fab6d4683cc08163406ee303b0d27.jpg",
+      "search_rank": 4,
+      "public_saves": null,
+      "image_key": "b21fab6d4683cc08163406ee303b0d27"
+    },
+    "transferred_features": [
+      "Свет: по фото 2 - широкий фронтальный источник чуть выше лица, плавные тени и четко читаемые блики на гладких поверхностях.",
+      "Композиция: крупная замкнутая петля и смещенный цветовой акцент; в новом кадре графика перенесена в экстремальное макро.",
+      "Фактура: контраст гладкой блестящей поверхности и естественной кожи; вместо волос используются крем и прозрачный гель."
+    ],
+    "deliberate_changes": [
+      "Вместо портрета с петлями волос - участок щеки, заполненный крупной петлей плотного белого крема.",
+      "Внутри кремового контура лежит прозрачная капля сыворотки с едва заметным лимонным оттенком.",
+      "Убраны прическа, макияж, украшения и одежда; главным сюжетом стали текстуры ухода на живой коже."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-26T03:30:05.134Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-26T03:30:13.957Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-26T03:30:39.185Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-26T03:30:56.457Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-26T03:30:57.907Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-26T03:30:58.024Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-26T03:30:58.024Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

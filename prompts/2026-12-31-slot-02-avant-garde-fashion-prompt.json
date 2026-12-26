@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2026-12-31-slot-02-avant-garde-fashion-prompt",
+  "title": "Fashion-кадр в жакете с бархатными рукавами-спиралями",
+  "description": "Кобальтовые рукава-спирали почти касаются краев кадра. Героиня сидит на стальной лестнице у медовой стены, вытянув ногу по диагонали. Прямая вспышка проявляет ворс бархата. Авангардная мода, идея для журнальной фотосессии.",
+  "promptTeaser": "Рукава закручены в огромные синие спирали: героиня в бархатном жакете сидит поперек стальной лестницы. Нога...",
+  "hiddenCharsCount": 239,
+  "prompt": "Рукава закручены в огромные синие спирали: героиня в бархатном жакете сидит поперек стальной лестницы. Нога тянется к нижнему углу, за спиной медовая стена. Жесткая вспышка в лоб, теплый фоновый свет, оптика 35 мм; видны ворс, поры кожи и царапины стали. Вертикаль 2:3, кадр плотно заполнен до краев, без пустого верха, рамок, текста и логотипов.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-31-slot-02-avant-garde-fashion-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-31-slot-02-avant-garde-fashion-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "авангардная модная фотосессия",
+    "скульптурный жакет из бархата",
+    "синие рукава спирали",
+    "модный портрет со вспышкой",
+    "журнальная фотография на лестнице"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Холодный фон",
+      "append": "Замени теплый фоновый свет на холодный белый, сохрани жесткую прямую вспышку на героине."
+    },
+    {
+      "slot": "palette",
+      "label": "Вишневый бархат",
+      "append": "Замени кобальтовый цвет жакета и шорт на глубокий вишневый, сохрани медовую стену и серебристую сталь."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани черты лица, прическу и тон кожи человека с прикрепленного фото; оставь позу, бархатные спирали и лестницу."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-31-slot-02-avant-garde-fashion-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2026-12-31-slot-02-avant-garde-fashion-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-31-slot-02-avant-garde-fashion-prompt.json",
+  "publishedAt": "2026-12-31T15:20:00"
+}

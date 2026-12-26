@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2026-12-31-slot-03-liquid-glass-3d-prompt",
+  "created_at": "2026-12-26T03:30:05.164Z",
+  "updated_at": "2026-12-26T03:32:13.614Z",
+  "status": "hosted",
+  "search": {
+    "query": "liquid glass 3D prompt",
+    "global_query": "liquid glass 3D prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShxtJfaDltt5wYcND4Kqjbb-_xjtXapqjNdpjY9lNTycCJwx/"
+    ],
+    "reference_fingerprints": [
+      "f98ee8175042e45cc4b313c3bdcd5b1400db74805afe3958c084b030a60dc580"
+    ],
+    "pattern_summary": "Прозрачный герой возникает из плотного белого переднего плана; темный фон усиливает хрупкость стекла и мягкость ворса."
+  },
+  "content": {
+    "prompt_ru": "Стеклянный тюлененок обнимает фарфоровый персик, утонув в складках белого войлока. Стилизованный 3D-персонаж с короткими ластами и глазами-бусинами. Вертикаль 2:3, кадр до краев, без пустого верха. Свет слева сверху, узкий контровой справа, оптика 85 мм. Черный фон, каустика на ворсе, пузырьки в стекле. Без текста, рамок, логотипов и водяных знаков.",
+    "title_ru": "3D-персонаж: стеклянный тюлененок с персиком",
+    "description_ru": "Прозрачный тюлененок прижимает матовый фарфоровый персик среди складок белого войлока. Боковой свет оставляет каустику на ворсе, черный фон подчеркивает контуры. Коллекционный 3D-персонаж, предметный люкс для мудборда материалов.",
+    "keywords_ru": [
+      "стеклянный персонаж в 3д",
+      "эффект жидкого стекла",
+      "коллекционная фигурка тюленя",
+      "каустика на белом войлоке",
+      "предметный люкс с прозрачным стеклом"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Жесткая вспышка",
+        "append": "Замени мягкий основной свет на прямую фронтальную вспышку: маленькие резкие блики на стекле и четкая тень от персика на войлоке."
+      },
+      {
+        "slot": "palette",
+        "label": "Дымчато-розовое стекло",
+        "append": "Придай стеклу тюлененка слабый дымчато-розовый оттенок, сохрани прозрачность, белый войлок и черный фон."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим предметом",
+        "append": "Замени фарфоровый персик предметом с прикрепленного фото, сохрани его форму и цвет, уменьши до размера между ластами. Не переноси надписи и логотипы."
+      }
+    ],
+    "image_prompt_en": "Create a luxury collectible-style 3D character editorial: a plump baby seal sculpted from clear liquid glass, with a rounded head, very short flippers, a tiny muzzle and two small black glass bead eyes. The seal tenderly hugs a matte blush-peach porcelain peach with a subtle crease and a small ivory ceramic leaf. It nestles inside deep folds of thick ivory wool felt, not water. Clearly stylized three-dimensional character proportions, physically believable materials, no human figure. Vertical 2:3, tight full-bleed framing edge-to-edge. Place the face in the upper-right third, close to the top edge; a large felt fold rises through the lower-left foreground and partially conceals the body. Let felt folds exit the bottom and side edges. Almost black studio background visible only in narrow pockets. Large diffused key light above camera-left, soft falloff; a narrow harder rear-right light creates a crisp glass rim and localized refractive caustics on the felt. 85mm lens, close studio perspective, f/8, face and peach sharply resolved. Thick transparent glass with realistic refraction, rounded meniscus-like edges, a few tiny trapped air bubbles and faint handling marks; individually visible wool fibers; unglazed porcelain micrograin. Restrained ivory, clear glass, blush peach and black palette. No internal glow, no neon, no plastic skin. NO text, NO typography, NO logos, NO watermark, NO border, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-31-slot-03-liquid-glass-3d-prompt/source.png",
+    "final_image": "factory/runs/2026-12-31-slot-03-liquid-glass-3d-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-31-slot-03-liquid-glass-3d-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-31-slot-03-liquid-glass-3d-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "3D и Liquid Glass промпты",
+    "target_url": "https://musya.app/p/2026-12-31-slot-03-liquid-glass-3d-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2026-12-31-slot-03-liquid-glass-3d-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-26T03:32:13.614Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-26T03:32:13.614Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-31",
+    "slot_index": 3,
+    "planned_at_local": "2026-12-31T20:25:00",
+    "pillar": "3D и материалы",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-01-avant-garde-beauty-photography-edito",
+    "source": "Pinterest public global search",
+    "global_query": "avant garde beauty photography editorial",
+    "global_search_report": "factory/runs/2026-12-31-slot-03-liquid-glass-3d-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 23,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxG_MEHYA6X8sb8I1S-G2xphf8E-6WWj7YSs3i43EjVP3nZWQ/",
+        "image_url": "https://i.pinimg.com/474x/d2/54/a3/d254a3f9fccfdb8683cae6a37e0bfb9f.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "d254a3f9fccfdb8683cae6a37e0bfb9f",
+        "notes": "Фото 1: красно-золотой пигмент рассыпан вокруг глаз мелкими пятнами. Мягкий свет выявляет металлический блеск, а диагональ сухих веток связывает лицо с черной тканью в пайетках."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxtJfaDltt5wYcND4Kqjbb-_xjtXapqjNdpjY9lNTycCJwx/",
+        "image_url": "https://i.pinimg.com/474x/c0/ac/19/c0ac199b3e1299b9a1485ad49e54b813.jpg",
+        "search_rank": 5,
+        "public_saves": null,
+        "image_key": "c0ac199b3e1299b9a1485ad49e54b813",
+        "notes": "Фото 2: крупный белый передний план частично перекрывает лицо и заполняет нижний край. На почти черном фоне боковой свет разделяет пушистые перья, полупрозрачные крылья и живую фактуру кожи."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwmpIn8FESZEzFNH9GYutTczdZT00xYBArDCmziOWdaJqlS/",
+        "image_url": "https://i.pinimg.com/474x/46/ef/3a/46ef3acdc58890a6fd04e03b786af43b.jpg",
+        "search_rank": 6,
+        "public_saves": null,
+        "image_key": "46ef3acdc58890a6fd04e03b786af43b",
+        "notes": "Фото 3: низкая точка камеры усиливает диагональ шеи. Направленный свет выделяет влажные пряди, густой сливовый блеск губ и металлический панцирь жука на плече."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShxtJfaDltt5wYcND4Kqjbb-_xjtXapqjNdpjY9lNTycCJwx/",
+      "image_url": "https://i.pinimg.com/474x/c0/ac/19/c0ac199b3e1299b9a1485ad49e54b813.jpg",
+      "search_rank": 5,
+      "public_saves": null,
+      "image_key": "c0ac199b3e1299b9a1485ad49e54b813"
+    },
+    "transferred_features": [
+      "Свет: мягкий направленный источник слева сверху на почти черном фоне, с плавным переходом от блика к тени.",
+      "Композиция: герой смещен вправо, крупный светлый передний план перекрывает его нижнюю часть и уходит за края.",
+      "Фактура: контраст тонкого прозрачного материала и густого белого ворса, перенесенный в стекло и войлок."
+    ],
+    "deliberate_changes": [
+      "Вместо человека создан стилизованный трехмерный тюлененок из прозрачного жидкого стекла.",
+      "Перья заменены складками белого войлока, а мотив крыльев не повторяется.",
+      "Новый сюжет: стеклянный персонаж прижимает к груди матовый фарфоровый персик."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-26T03:30:05.164Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-26T03:31:36.713Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-26T03:32:02.759Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-26T03:32:12.171Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-26T03:32:13.548Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-26T03:32:13.614Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-26T03:32:13.614Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}
