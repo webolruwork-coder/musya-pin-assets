@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T03:32:13.616Z",
+  "updated_at": "2026-12-27T03:32:25.725Z",
   "runs": [
     {
       "id": "2026-09-21-prompt-trends",
@@ -785,6 +785,30 @@
       "scheduled_at": null,
       "metricool_post_id": null,
       "updated_at": "2026-12-26T03:32:13.614Z"
+    },
+    {
+      "id": "2027-01-01-slot-01-cinematic-character-portrait-prompt",
+      "manifest": "factory/runs/2027-01-01-slot-01-cinematic-character-portrait-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-27T03:30:51.460Z"
+    },
+    {
+      "id": "2027-01-01-slot-02-luxury-product-advertising-prompt",
+      "manifest": "factory/runs/2027-01-01-slot-02-luxury-product-advertising-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-27T03:31:44.663Z"
+    },
+    {
+      "id": "2027-01-01-slot-03-fashion-campaign-ai-prompt",
+      "manifest": "factory/runs/2027-01-01-slot-03-fashion-campaign-ai-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-27T03:32:25.723Z"
     }
   ],
   "publisher_check": {

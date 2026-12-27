@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-01-slot-03-fashion-campaign-ai-prompt",
+  "title": "Fashion-кампания в лаймовом платье с веером складок",
+  "description": "Веер лаймового шелка выступает над бедром, хромированный клатч ловит белый блик. Кобальтовая рифленая стена подчеркивает наклон фигуры. Жесткая вспышка проявляет ткань и кожу. Модная кампания, идея для рекламной фотосессии одежды.",
+  "promptTeaser": "Лаймовое платье раскрывает веер складок на бедре, словно девушка носит с собой карманный ветер. Она наклонена у...",
+  "hiddenCharsCount": 224,
+  "prompt": "Лаймовое платье раскрывает веер складок на бедре, словно девушка носит с собой карманный ветер. Она наклонена у кобальтовой рифленой стены, в руке хромированный клатч-цилиндр. Кадр 2:3 до краев, без полей, рамок и текста. Жесткая вспышка в лоб, оптика 50 мм, f/8; резкая тень, ребристый шелк, поры кожи, царапины эмали и блик на хроме.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-03-fashion-campaign-ai-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-03-fashion-campaign-ai-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "модная кампания со вспышкой",
+    "лаймовое платье со складками",
+    "авангардная рекламная фотосессия",
+    "кобальтовый фон для портрета",
+    "контраст шелка и хрома"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Боковая вспышка",
+      "append": "Перенеси жесткую вспышку на 45 градусов влево от камеры, сохрани резкую тень на рифленой стене и видимые поры кожи."
+    },
+    {
+      "slot": "palette",
+      "label": "Розовый и шоколад",
+      "append": "Замени лаймовый цвет платья на холодный розовый, а кобальтовую стену на шоколадную; клатч оставь хромированным."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность человека с прикрепленного фото, оставь лаймовое платье, диагональную позу и тесное кадрирование."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-01-slot-03-fashion-campaign-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-01-slot-03-fashion-campaign-ai-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-01-slot-03-fashion-campaign-ai-prompt.json",
+  "publishedAt": "2027-01-01T20:25:00"
+}

@@ -1,7 +1,40 @@
 {
   "version": 2,
-  "count": 77,
+  "count": 80,
   "items": [
+    {
+      "slug": "2027-01-01-slot-03-fashion-campaign-ai-prompt",
+      "title": "Fashion-кампания в лаймовом платье с веером складок",
+      "promptTeaser": "Лаймовое платье раскрывает веер складок на бедре, словно девушка носит с собой карманный ветер. Она наклонена у...",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-03-fashion-campaign-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-03-fashion-campaign-ai-prompt.png",
+      "publishedAt": "2027-01-01T20:25:00"
+    },
+    {
+      "slug": "2027-01-01-slot-02-luxury-product-advertising-prompt",
+      "title": "Предметный люкс: пудреница в изумрудной коже",
+      "promptTeaser": "Серебряная пудреница раскрылась среди изумрудных кожаных волн, как раковина с розовой пудрой. Люксовый...",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная фотосессия",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-02-luxury-product-advertising-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-02-luxury-product-advertising-prompt.png",
+      "publishedAt": "2027-01-01T15:20:00"
+    },
+    {
+      "slug": "2027-01-01-slot-01-cinematic-character-portrait-prompt",
+      "title": "Кинопортрет смотрительницы маяка в ярком плаще",
+      "promptTeaser": "Смотрительница маяка встречает рассвет: соль на скулах, серебряные волосы, воротник цвета хурмы. Кинопортрет...",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-01-cinematic-character-portrait-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-01-cinematic-character-portrait-prompt.png",
+      "publishedAt": "2027-01-01T10:15:00"
+    },
     {
       "slug": "2026-12-31-slot-03-liquid-glass-3d-prompt",
       "title": "3D-персонаж: стеклянный тюлененок с персиком",

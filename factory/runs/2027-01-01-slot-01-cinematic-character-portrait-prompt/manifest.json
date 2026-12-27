@@ -1,0 +1,195 @@
+{
+  "version": 2,
+  "id": "2027-01-01-slot-01-cinematic-character-portrait-prompt",
+  "created_at": "2026-12-27T03:30:04.655Z",
+  "updated_at": "2026-12-27T03:30:51.460Z",
+  "status": "hosted",
+  "search": {
+    "query": "cinematic character portrait prompt",
+    "global_query": "cinematic character portrait prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwGL3lJuGGbAKGk3i99Y90AiLW49sn1YnH3cfOBnJ5qpwpvEw/"
+    ],
+    "reference_fingerprints": [
+      "ef88592bcb7cd8c00702592e288e0dac4a50ed70a5b393e610e4d003b5f0ad19"
+    ],
+    "pattern_summary": "Жесткая оконная тень превращает стену в графический фон, а теплый боковой свет проявляет кожу и заломы ткани."
+  },
+  "content": {
+    "prompt_ru": "Смотрительница маяка встречает рассвет: соль на скулах, серебряные волосы, воротник цвета хурмы. Кинопортрет 2:3, лицо и плечи заполняют кадр до краев, без верхнего поля. Низкое солнце справа через оконную решетку дает резкую тень на зеленой эмали; оптика 85 мм, f/4, видны поры, капли и заломы вощеной ткани. Без текста, рамок, логотипов и водяных знаков.",
+    "title_ru": "Кинопортрет смотрительницы маяка в ярком плаще",
+    "description_ru": "Серебряные пряди, соль на скулах и высокий воротник цвета хурмы. Рассветное солнце рисует оконную сетку на зеленой эмали. Кинематографичный портрет героини для журнального мудборда и поиска идей фотосессии.",
+    "keywords_ru": [
+      "кинематографичный женский портрет",
+      "портрет смотрительницы маяка",
+      "жесткий солнечный свет в портрете",
+      "портрет в оранжевом плаще",
+      "журнальная портретная фотосессия"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Свет через круглое окно",
+        "append": "Замени оконную сетку одним круглым пятном низкого солнечного света на стене; сохрани резкую тень головы слева."
+      },
+      {
+        "slot": "palette",
+        "label": "Кобальтовый плащ",
+        "append": "Замени цвет вощеного плаща на глубокий кобальтовый; сохрани зеленую эмаль стены и янтарный солнечный свет."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани черты лица и возраст человека с прикрепленного фото; оставь плащ, кабину маяка и схему света из описания."
+      }
+    ],
+    "image_prompt_en": "Cinematic editorial character portrait of a female lighthouse keeper around fifty, inside a narrow coastal lighthouse cabin at sunrise. Silver hair loosely swept back, a few damp strands at her temple, weathered skin with real pores, fine lines and tiny salt crystals along the cheekbone. She wears a persimmon-orange waxed canvas storm coat with a tall folded collar, visible seam stitching, pressure creases and scattered seawater droplets. Her head turns slightly toward camera right, gaze fixed beyond the frame, expression quietly alert. Behind her is a worn sea-green enamel wall with small chips. Low direct sunlight enters from camera right through a metal window grid, casting crisp rectangular shadows and a distinct head silhouette onto the wall to her left. Warm amber highlights, cool muted green shadows, minimal ambient fill, no artificial glow. Camera at eye level, 85mm lens, f/4, nearest eye and cheek sharply resolved, wall texture slightly softer but shadow geometry legible. Vertical 2:3 tight full-bleed framing edge-to-edge: crown grazes the top edge, shoulders extend beyond both sides, collar fills the bottom. One continuous photographic scene, not a collage. Natural skin texture, tactile waxed fabric, subtle film grain. NO text, NO typography, NO logo, NO watermark, NO border, NO empty top margin, no plastic skin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-01-slot-01-cinematic-character-portrait-prompt/source.png",
+    "final_image": "factory/runs/2027-01-01-slot-01-cinematic-character-portrait-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-01-cinematic-character-portrait-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-01-cinematic-character-portrait-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "ИИ-фотосессии и портреты",
+    "target_url": "https://musya.app/p/2027-01-01-slot-01-cinematic-character-portrait-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-01-slot-01-cinematic-character-portrait-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-27T03:30:51.460Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-27T03:30:51.460Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-01",
+    "slot_index": 1,
+    "planned_at_local": "2027-01-01T10:15:00",
+    "pillar": "Портрет",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "source": "Pinterest public global search",
+    "global_query": "cinematic character portrait prompt",
+    "global_search_report": "factory/runs/2027-01-01-slot-01-cinematic-character-portrait-prompt/research.json",
+    "date_range": "2026-12-27",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxUk8E0EvAQ4eiTahnkyAcjOx0s4LrcdgkFEpKzSFlviwg9YA/",
+        "image_url": "https://i.pinimg.com/474x/1e/9b/c2/1e9bc2d3b569fee53c90991bb8c87beb.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "1e9bc2d3b569fee53c90991bb8c87beb",
+        "notes": "Фото 1: мягкий рассеянный свет и светлый фон сохраняют читаемость черного костюма; повторение разных ракурсов помогает сравнить силуэт и черты лица."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwGL3lJuGGbAKGk3i99Y90AiLW49sn1YnH3cfOBnJ5qpwpvEw/",
+        "image_url": "https://i.pinimg.com/474x/13/bd/33/13bd33d1fe1604d7179d8c2378e5caae.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "13bd33d1fe1604d7179d8c2378e5caae",
+        "notes": "Фото 2: низкий янтарный свет создает жесткую геометрию оконных теней; темная одежда и крупная тень головы усиливают контраст с теплой стеной."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxY_fqa0HLVem5TXdu2ILzDe6RNLflaRwzonDFfXECuNfz-/",
+        "image_url": "https://i.pinimg.com/474x/dc/28/a0/dc28a007bad1d2b8878d4300bf8b33c3.jpg",
+        "search_rank": 3,
+        "public_saves": null,
+        "image_key": "dc28a007bad1d2b8878d4300bf8b33c3",
+        "notes": "Фото 3: тесный профильный портрет построен на теплом контровом свете и холодной тени на лице; малая глубина резкости превращает дальние блики в мягкие диски."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwGL3lJuGGbAKGk3i99Y90AiLW49sn1YnH3cfOBnJ5qpwpvEw/",
+      "image_url": "https://i.pinimg.com/474x/13/bd/33/13bd33d1fe1604d7179d8c2378e5caae.jpg",
+      "search_rank": 2,
+      "public_saves": null,
+      "image_key": "13bd33d1fe1604d7179d8c2378e5caae"
+    },
+    "transferred_features": [
+      "Свет: низкое прямое солнце через оконную решетку, четкие границы теней и янтарные блики.",
+      "Композиция: лицо смещено вправо, слева остается крупная тень силуэта; плечи и волосы подходят к краям кадра.",
+      "Фактура: естественная кожа, отдельные пряди волос и матовая поверхность стены без цифрового сглаживания."
+    ],
+    "deliberate_changes": [
+      "Вместо юноши в футболке - смотрительница маяка около пятидесяти лет с серебряными волосами.",
+      "Вместо жилого интерьера - тесная кабина маяка с потертой зеленой эмалью.",
+      "Главный цветовой акцент - высокий воротник вощеного плаща цвета хурмы; на коже и ткани видны следы морской воды."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-27T03:30:04.655Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-27T03:30:12.989Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-27T03:30:38.184Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-27T03:30:49.957Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-27T03:30:51.386Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-27T03:30:51.460Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-27T03:30:51.460Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

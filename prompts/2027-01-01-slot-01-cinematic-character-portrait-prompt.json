@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-01-slot-01-cinematic-character-portrait-prompt",
+  "title": "Кинопортрет смотрительницы маяка в ярком плаще",
+  "description": "Серебряные пряди, соль на скулах и высокий воротник цвета хурмы. Рассветное солнце рисует оконную сетку на зеленой эмали. Кинематографичный портрет героини для журнального мудборда и поиска идей фотосессии.",
+  "promptTeaser": "Смотрительница маяка встречает рассвет: соль на скулах, серебряные волосы, воротник цвета хурмы. Кинопортрет...",
+  "hiddenCharsCount": 248,
+  "prompt": "Смотрительница маяка встречает рассвет: соль на скулах, серебряные волосы, воротник цвета хурмы. Кинопортрет 2:3, лицо и плечи заполняют кадр до краев, без верхнего поля. Низкое солнце справа через оконную решетку дает резкую тень на зеленой эмали; оптика 85 мм, f/4, видны поры, капли и заломы вощеной ткани. Без текста, рамок, логотипов и водяных знаков.",
+  "category": "ai_portraits",
+  "categoryLabel": "Портрет",
+  "model": "Nano Banana Pro",
+  "board": "ИИ-фотосессии и портреты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-01-cinematic-character-portrait-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-01-cinematic-character-portrait-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "кинематографичный женский портрет",
+    "портрет смотрительницы маяка",
+    "жесткий солнечный свет в портрете",
+    "портрет в оранжевом плаще",
+    "журнальная портретная фотосессия"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Свет через круглое окно",
+      "append": "Замени оконную сетку одним круглым пятном низкого солнечного света на стене; сохрани резкую тень головы слева."
+    },
+    {
+      "slot": "palette",
+      "label": "Кобальтовый плащ",
+      "append": "Замени цвет вощеного плаща на глубокий кобальтовый; сохрани зеленую эмаль стены и янтарный солнечный свет."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани черты лица и возраст человека с прикрепленного фото; оставь плащ, кабину маяка и схему света из описания."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-01-slot-01-cinematic-character-portrait-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-01-slot-01-cinematic-character-portrait-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-01-slot-01-cinematic-character-portrait-prompt.json",
+  "publishedAt": "2027-01-01T10:15:00"
+}

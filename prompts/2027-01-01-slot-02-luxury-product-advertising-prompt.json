@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-01-slot-02-luxury-product-advertising-prompt",
+  "title": "Предметный люкс: пудреница в изумрудной коже",
+  "description": "Раскрытая серебряная пудреница лежит между высокими складками изумрудной кожи. Розовая пудра покрыта тонкими кольцами, боковой свет проявляет зерно кожи и блеск металла. Предметная фотосессия для рекламы косметики, люксовый натюрморт.",
+  "promptTeaser": "Серебряная пудреница раскрылась среди изумрудных кожаных волн, как раковина с розовой пудрой. Люксовый...",
+  "hiddenCharsCount": 230,
+  "prompt": "Серебряная пудреница раскрылась среди изумрудных кожаных волн, как раковина с розовой пудрой. Люксовый предметный кадр 2:3, плотно до краев, без пустого верха. Жесткий свет справа под 35°, черный флаг слева; макро 90 мм, f/8. Видны зерно кожи, крупинки пудры и тонкие царапины серебра. Без рамок, текста, логотипов и водяных знаков.",
+  "category": "product_ecom",
+  "categoryLabel": "Предметная фотосессия",
+  "model": "Nano Banana Pro",
+  "board": "Нейрофотосессия товаров · WB и Ozon",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-02-luxury-product-advertising-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-02-luxury-product-advertising-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "люксовая предметная фотосессия",
+    "рекламный кадр пудреницы",
+    "косметика на зеленой коже",
+    "серебро и розовая пудра",
+    "предметный натюрморт для рекламы"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Прямая вспышка",
+      "append": "Замени боковой источник жесткой прямой вспышкой рядом с камерой, сохрани четкие тени в складках кожи и контролируемые блики на серебре."
+    },
+    {
+      "slot": "palette",
+      "label": "Кожа цвета вишни",
+      "append": "Замени изумрудную кожу на темно-вишневую, сохрани розовую пудру и холодный серебряный металл."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Используй форму и пропорции косметического футляра с прикрепленного фото вместо пудреницы, сохрани кожаные волны и диагональную композицию. Удали все надписи и логотипы."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-01-slot-02-luxury-product-advertising-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2027-01-01-slot-02-luxury-product-advertising-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-01-slot-02-luxury-product-advertising-prompt.json",
+  "publishedAt": "2027-01-01T15:20:00"
+}
