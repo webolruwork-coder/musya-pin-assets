@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2026-12-30-slot-10-avant-garde-beauty-photography-edito",
+  "title": "Бьюти-портрет с кобальтовыми лепестками над бровями",
+  "description": "Над бровями поднимаются кобальтовые лепестки из матового силикона. Прямая вспышка выделяет поры и влажный блеск скул, губы сияют персиковым глянцем. Авангардный бьюти-портрет для подборок необычного макияжа и журнальной фотографии.",
+  "promptTeaser": "Кобальтовые лепестки растут над бровями, превращая лицо в живую скульптуру для бьюти-редакции. По три тонких...",
+  "hiddenCharsCount": 251,
+  "prompt": "Кобальтовые лепестки растут над бровями, превращая лицо в живую скульптуру для бьюти-редакции. По три тонких силиконовых лепестка с каждой стороны, персиковый блеск на губах. Лицо наклонено, крупный план 2:3 до краев, без полей. Прямая вспышка над оптикой 100 мм, f/11: влажные скулы, поры, матовый силикон с прозрачными краями. Без текста, рамок и логотипов.",
+  "category": "beauty_macro",
+  "categoryLabel": "Beauty",
+  "model": "Nano Banana Pro",
+  "board": "Beauty-макро и косметика в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-10-avant-garde-beauty-photography-edito.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-10-avant-garde-beauty-photography-edito.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "авангардный бьюти портрет",
+    "скульптурный макияж",
+    "кобальтовый макияж глаз",
+    "портрет с прямой вспышкой",
+    "журнальная бьюти фотография"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Боковая вспышка",
+      "append": "Перенеси жесткую вспышку на 45 градусов влево от камеры, сохрани влажные блики и короткие тени от лепестков."
+    },
+    {
+      "slot": "palette",
+      "label": "Лайм вместо кобальта",
+      "append": "Замени кобальтовый цвет силиконовых лепестков на кислотный лайм, сохрани матовую поверхность и прозрачные края."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность человека с прикрепленного фото: черты лица, оттенок кожи и цвет глаз. Добавь силиконовые лепестки над бровями."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-30-slot-10-avant-garde-beauty-photography-edito?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2026-12-30-slot-10-avant-garde-beauty-photography-edito",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-30-slot-10-avant-garde-beauty-photography-edito.json",
+  "publishedAt": "2026-12-30T22:15:00"
+}

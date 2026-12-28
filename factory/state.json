@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T15:09:22.808Z",
+  "updated_at": "2026-12-28T15:16:00.915Z",
   "runs": [
     {
       "id": "2026-09-21-prompt-trends",
@@ -817,6 +817,62 @@
       "scheduled_at": null,
       "metricool_post_id": null,
       "updated_at": "2026-12-25T17:00:17.698Z"
+    },
+    {
+      "id": "2026-12-30-slot-04-skincare-texture-macro-prompt",
+      "manifest": "factory/runs/2026-12-30-slot-04-skincare-texture-macro-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T15:10:44.680Z"
+    },
+    {
+      "id": "2026-12-30-slot-05-avant-garde-fashion-prompt",
+      "manifest": "factory/runs/2026-12-30-slot-05-avant-garde-fashion-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T15:11:37.483Z"
+    },
+    {
+      "id": "2026-12-30-slot-06-liquid-glass-3d-prompt",
+      "manifest": "factory/runs/2026-12-30-slot-06-liquid-glass-3d-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T15:12:27.864Z"
+    },
+    {
+      "id": "2026-12-30-slot-07-cinematic-character-portrait-prompt",
+      "manifest": "factory/runs/2026-12-30-slot-07-cinematic-character-portrait-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T15:13:21.608Z"
+    },
+    {
+      "id": "2026-12-30-slot-08-luxury-product-advertising-prompt",
+      "manifest": "factory/runs/2026-12-30-slot-08-luxury-product-advertising-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T15:14:11.583Z"
+    },
+    {
+      "id": "2026-12-30-slot-09-fashion-campaign-ai-prompt",
+      "manifest": "factory/runs/2026-12-30-slot-09-fashion-campaign-ai-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T15:15:10.097Z"
+    },
+    {
+      "id": "2026-12-30-slot-10-avant-garde-beauty-photography-edito",
+      "manifest": "factory/runs/2026-12-30-slot-10-avant-garde-beauty-photography-edito/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T15:16:00.913Z"
     },
     {
       "id": "2026-12-31-slot-01-skincare-texture-macro-prompt",

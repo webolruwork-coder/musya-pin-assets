@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2026-12-30-slot-07-cinematic-character-portrait-prompt",
+  "title": "Кинопортрет мастерицы стекла с сетчатым щитком",
+  "description": "Янтарный свет печи обводит седые кудри, холодный свет окна раскрывает морщинки и след сажи на щеке. Поднятый сетчатый щиток контрастирует с потертой кожей фартука. Кинематографичный портрет для мудборда персонажа и журнальной фотосессии.",
+  "promptTeaser": "Она укрощает стекло: седые кудри горят янтарем, поднятый сетчатый щиток венчает лицо мастерицы. Кинопортрет у...",
+  "hiddenCharsCount": 238,
+  "prompt": "Она укрощает стекло: седые кудри горят янтарем, поднятый сетчатый щиток венчает лицо мастерицы. Кинопортрет у печи, взгляд мимо камеры, потертый кожаный фартук. Свет печи слева сзади, холодное окно справа; 85 мм, f/2.8, фокус на глазу, поры и влажный блеск кожи. Вертикаль 2:3, лицо и плечи до краев, без пустоты сверху, рамок, текста и логотипов.",
+  "category": "ai_portraits",
+  "categoryLabel": "Портрет",
+  "model": "Nano Banana Pro",
+  "board": "ИИ-фотосессии и портреты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-07-cinematic-character-portrait-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-07-cinematic-character-portrait-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "кинематографичный портрет женщины",
+    "портрет мастерицы стекла",
+    "теплый контровой свет",
+    "портрет с сетчатым щитком",
+    "журнальная фотосессия в мастерской"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Глубже тени",
+      "append": "Уменьши холодное заполнение лица на одну ступень, сохрани янтарный контур волос и читаемый блик в ближнем глазу."
+    },
+    {
+      "slot": "palette",
+      "label": "Фартук цвета хвои",
+      "append": "Замени бордовый цвет кожаного фартука на темный хвойный, сохрани потертости, заломы и теплые отражения печи."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани узнаваемые черты лица с прикрепленного фото, оставь мастерскую, поднятый сетчатый щиток и заданную схему света."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-30-slot-07-cinematic-character-portrait-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2026-12-30-slot-07-cinematic-character-portrait-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-30-slot-07-cinematic-character-portrait-prompt.json",
+  "publishedAt": "2026-12-30T13:35:00"
+}

@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2026-12-30-slot-05-avant-garde-fashion-prompt",
+  "title": "Fashion-кадр в лаковом платье с боковым парусом",
+  "description": "Белое лаковое платье образует жесткий парус у бедра. Влажные медные пряди прилипли к виску, латунные стойки двери стали золотыми полосами. Прямая вспышка фиксирует шаг. Авангардная модная фотография для мудборда fashion editorial.",
+  "promptTeaser": "Белое лаковое платье раскрывается парусом у бедра, пока девушка проходит вращающуюся дверь отеля. Медные волосы...",
+  "hiddenCharsCount": 239,
+  "prompt": "Белое лаковое платье раскрывается парусом у бедра, пока девушка проходит вращающуюся дверь отеля. Медные волосы липнут к виску, латунь за спиной тянется золотыми полосами. Вертикаль 2:3, кадр до колен в край, без полей. Вспышка в лоб, 35 мм, 1/8 с, проводка; поры кожи, влажный блеск, швы и заломы лака. Без текста, рамок, логотипов и водяных знаков.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-05-avant-garde-fashion-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-05-avant-garde-fashion-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "авангардная модная фотография",
+    "белое лаковое платье",
+    "скульптурный крой одежды",
+    "модный портрет со вспышкой",
+    "фотография с длинной выдержкой"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Резкий фон",
+      "append": "Замени выдержку 1/8 с на 1/200 с, убери проводку и световые полосы. Сохрани прямую вспышку и теплые отражения латуни."
+    },
+    {
+      "slot": "palette",
+      "label": "Вишневый лак",
+      "append": "Замени белый цвет лакового платья на глубокий вишневый, сохрани золотую латунь и медные волосы."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность человека с прикрепленного фото, включая черты лица, оттенок кожи и цвет волос; оставь платье-парус и вращающуюся дверь."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-30-slot-05-avant-garde-fashion-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2026-12-30-slot-05-avant-garde-fashion-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-30-slot-05-avant-garde-fashion-prompt.json",
+  "publishedAt": "2026-12-30T08:40:00"
+}

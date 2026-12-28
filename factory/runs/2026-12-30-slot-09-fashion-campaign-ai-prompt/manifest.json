@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2026-12-30-slot-09-fashion-campaign-ai-prompt",
+  "created_at": "2026-12-28T15:09:52.949Z",
+  "updated_at": "2026-12-28T15:15:10.097Z",
+  "status": "hosted",
+  "search": {
+    "query": "fashion campaign AI prompt",
+    "global_query": "fashion campaign AI prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwU-anu173S1Ufvn7fMqHFSGoVLTU-T62bCTnkjOVUrPnZN/"
+    ],
+    "reference_fingerprints": [
+      "0a8d1c0374edc1280d7eae83905be4ff79f807bc484d73ed32175d15e7d3b9df"
+    ],
+    "pattern_summary": "Вспышка фиксирует широкий шаг, диагонали мебели создают ритм, а мокрый пол удваивает цвет шелка."
+  },
+  "content": {
+    "prompt_ru": "Девушка в шафрановом шелке перешагивает хромированный стул, словно подиум стал полосой препятствий. Шарф летит над мокрым черным мрамором, винные сапоги режут отражение. Fashion-кампания, 2:3, кадр от края до края. Прямая вспышка, 35 мм, фон темнее на 2 стопа; поры кожи, нити шелка, капли на хроме. Без полей, текста, рамок, логотипов и водяных знаков.",
+    "title_ru": "Fashion-кампания: шафрановый шелк и хромированный стул",
+    "description_ru": "Шафрановый шарф летит над опрокинутым хромированным стулом. Винные сапоги пересекают отражение на мокром черном мраморе. Прямая вспышка проявляет нити шелка. Fashion editorial для вдохновения модной рекламной кампанией.",
+    "keywords_ru": [
+      "модная кампания со вспышкой",
+      "шафрановое шелковое платье",
+      "винные кожаные сапоги",
+      "модная фотосессия в движении",
+      "хром и мокрый мрамор"
+    ],
+    "recommended_model": "Flux 1.1 Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Холодные отражения",
+        "append": "Сохрани прямую вспышку, замени теплый свет на фоне холодным белым отражением на мокром мраморе."
+      },
+      {
+        "slot": "palette",
+        "label": "Ледяной голубой шелк",
+        "append": "Замени шафрановый цвет платья и шарфа на ледяной голубой, сохрани винные сапоги и черный мрамор."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность человека с прикрепленного фото, оставь широкий шаг, шелковое платье и прямую вспышку."
+      }
+    ],
+    "image_prompt_en": "Luxury fashion campaign photograph, vertical 2:3, tight full-bleed framing edge-to-edge. An adult woman in a saffron silk scarf-neck dress and wine-red slouch leather boots takes a decisive step over a low overturned tubular chrome chair in a dark black-marble salon. One boot is planted beside the chair, the other clears its low horizontal frame without touching it; anatomically credible balance and visible separation between limbs and metal. The long integrated silk scarf sweeps diagonally through the upper corner, keeping the top visually occupied. Her gaze turns toward the camera. Crop closely around her head, moving scarf and boots, with chrome chair tubing entering from the bottom edge. A thin film of water on the marble produces broken amber reflections and small ripples beneath the planted boot. Hard direct on-camera flash, 35mm full-frame lens, f/5.6, 1/200 second, ambient background two stops darker. A concealed warm wall lamp creates a narrow amber reflection on the wet floor, no visible signage. Crisp flash highlights on chrome, visible silk weave and seam puckering, natural skin pores and a slight moist sheen, creases in the leather boots, individual droplets on the chair. Arrested motion, rich saffron against burgundy and black, photographic realism without skin smoothing. NO text, NO typography, NO logos, NO watermark, NO borders, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-30-slot-09-fashion-campaign-ai-prompt/source.png",
+    "final_image": "factory/runs/2026-12-30-slot-09-fashion-campaign-ai-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-09-fashion-campaign-ai-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-09-fashion-campaign-ai-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Fashion и рекламные кампейны в ИИ",
+    "target_url": "https://musya.app/p/2026-12-30-slot-09-fashion-campaign-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2026-12-30-slot-09-fashion-campaign-ai-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T15:15:10.097Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T15:15:10.097Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-30",
+    "slot_index": 9,
+    "planned_at_local": "2026-12-30T18:45:00",
+    "pillar": "Мода",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-02-high-fashion-flash-photography-campa",
+    "source": "Pinterest public global search",
+    "global_query": "high fashion flash photography campaign",
+    "global_search_report": "factory/runs/2026-12-30-slot-09-fashion-campaign-ai-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxcQTC8nSVSVEsSheNWslGDyJ_Sv_AXXL28lkHJO64DTErP3A/",
+        "image_url": "https://i.pinimg.com/474x/7d/1d/cc/7d1dccc782f427861b63aaf44b93311a.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "7d1dccc782f427861b63aaf44b93311a",
+        "notes": "Фото 1: яркий оранжевый ворс вспыхивает на почти черном фоне. Центральную фигуру поддерживает белая дорожная линия, а короткие световые следы вокруг усиливают ощущение движения."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwU-anu173S1Ufvn7fMqHFSGoVLTU-T62bCTnkjOVUrPnZN/",
+        "image_url": "https://i.pinimg.com/474x/a2/22/a7/a222a799e0cc7c54b10340185d32eede.jpg",
+        "search_rank": 9,
+        "public_saves": null,
+        "image_key": "a222a799e0cc7c54b10340185d32eede",
+        "notes": "Фото 2: прямая вспышка выделяет лицо и зернистую ткань жакета на фоне ночной улицы. Широкий шаг пересекает диагонали перехода, мокрый асфальт отражает теплые огни."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwjQswNY9uWDRFmk3hzTm_Hx6eEgwUCd-6srjp-BvOsZDTj/",
+        "image_url": "https://i.pinimg.com/474x/cf/f7/5c/cff75c5c4a363b6c1426d06e7ee957ab.jpg",
+        "search_rank": 12,
+        "public_saves": null,
+        "image_key": "cff75c5c4a363b6c1426d06e7ee957ab",
+        "notes": "Фото 3: низкая точка камеры и поза на корточках собирают фигуру в компактный треугольник. Направленный фронтальный свет проявляет складки коричневой кожи, красные туфли завершают композицию."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwU-anu173S1Ufvn7fMqHFSGoVLTU-T62bCTnkjOVUrPnZN/",
+      "image_url": "https://i.pinimg.com/474x/a2/22/a7/a222a799e0cc7c54b10340185d32eede.jpg",
+      "search_rank": 9,
+      "public_saves": null,
+      "image_key": "a222a799e0cc7c54b10340185d32eede"
+    },
+    "transferred_features": [
+      "Свет: прямая вспышка на героине, темный фон и теплые отражения на мокром полу.",
+      "Композиция: широкий шаг и встречные диагонали, плотное кадрирование с активным передним планом.",
+      "Фактура: контраст отчетливой ткани, естественной кожи и влажной отражающей поверхности."
+    ],
+    "deliberate_changes": [
+      "Ночная улица заменена темным залом с мокрым черным мрамором.",
+      "Вместо перехода героиня перешагивает низкий опрокинутый хромированный стул.",
+      "Жакет и брюки заменены шафрановым шелковым платьем с длинным шарфом и винными сапогами."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T15:09:52.949Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T15:14:13.272Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T15:14:45.907Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T15:15:08.591Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T15:15:10.017Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T15:15:10.097Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T15:15:10.097Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

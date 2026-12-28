@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2026-12-30-slot-09-fashion-campaign-ai-prompt",
+  "title": "Fashion-кампания: шафрановый шелк и хромированный стул",
+  "description": "Шафрановый шарф летит над опрокинутым хромированным стулом. Винные сапоги пересекают отражение на мокром черном мраморе. Прямая вспышка проявляет нити шелка. Fashion editorial для вдохновения модной рекламной кампанией.",
+  "promptTeaser": "Девушка в шафрановом шелке перешагивает хромированный стул, словно подиум стал полосой препятствий. Шарф летит...",
+  "hiddenCharsCount": 243,
+  "prompt": "Девушка в шафрановом шелке перешагивает хромированный стул, словно подиум стал полосой препятствий. Шарф летит над мокрым черным мрамором, винные сапоги режут отражение. Fashion-кампания, 2:3, кадр от края до края. Прямая вспышка, 35 мм, фон темнее на 2 стопа; поры кожи, нити шелка, капли на хроме. Без полей, текста, рамок, логотипов и водяных знаков.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-09-fashion-campaign-ai-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-09-fashion-campaign-ai-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "модная кампания со вспышкой",
+    "шафрановое шелковое платье",
+    "винные кожаные сапоги",
+    "модная фотосессия в движении",
+    "хром и мокрый мрамор"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Холодные отражения",
+      "append": "Сохрани прямую вспышку, замени теплый свет на фоне холодным белым отражением на мокром мраморе."
+    },
+    {
+      "slot": "palette",
+      "label": "Ледяной голубой шелк",
+      "append": "Замени шафрановый цвет платья и шарфа на ледяной голубой, сохрани винные сапоги и черный мрамор."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность человека с прикрепленного фото, оставь широкий шаг, шелковое платье и прямую вспышку."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-30-slot-09-fashion-campaign-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2026-12-30-slot-09-fashion-campaign-ai-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-30-slot-09-fashion-campaign-ai-prompt.json",
+  "publishedAt": "2026-12-30T18:45:00"
+}

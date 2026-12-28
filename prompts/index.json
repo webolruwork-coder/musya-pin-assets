@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 90,
+  "count": 97,
   "items": [
     {
       "slug": "2027-01-02-slot-03-ai-product-photography-prompt",
@@ -102,6 +102,17 @@
       "publishedAt": "2026-12-31T10:15:00"
     },
     {
+      "slug": "2026-12-30-slot-10-avant-garde-beauty-photography-edito",
+      "title": "Бьюти-портрет с кобальтовыми лепестками над бровями",
+      "promptTeaser": "Кобальтовые лепестки растут над бровями, превращая лицо в живую скульптуру для бьюти-редакции. По три тонких...",
+      "category": "beauty_macro",
+      "categoryLabel": "Beauty",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-10-avant-garde-beauty-photography-edito.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-10-avant-garde-beauty-photography-edito.png",
+      "publishedAt": "2026-12-30T22:15:00"
+    },
+    {
       "slug": "2026-12-30-slot-03-surreal-scale-editorial-photography-",
       "title": "Сюрреализм: девушка в ложке на грейпфруте",
       "promptTeaser": "Девушка размером с дольку отдыхает в серебряной ложке на срезе гигантского грейпфрута. Кобальтовое шелковое...",
@@ -111,6 +122,28 @@
       "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-03-surreal-scale-editorial-photography-.png",
       "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-03-surreal-scale-editorial-photography-.png",
       "publishedAt": "2026-12-30T20:25:00"
+    },
+    {
+      "slug": "2026-12-30-slot-09-fashion-campaign-ai-prompt",
+      "title": "Fashion-кампания: шафрановый шелк и хромированный стул",
+      "promptTeaser": "Девушка в шафрановом шелке перешагивает хромированный стул, словно подиум стал полосой препятствий. Шарф летит...",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-09-fashion-campaign-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-09-fashion-campaign-ai-prompt.png",
+      "publishedAt": "2026-12-30T18:45:00"
+    },
+    {
+      "slug": "2026-12-30-slot-08-luxury-product-advertising-prompt",
+      "title": "Предметный люкс: лаковая туфля на бумажной волне",
+      "promptTeaser": "Бордовая лаковая туфля застыла на гребне мятой бумаги, словно на сливочной волне. Ремешок рисует дугу, тонкий...",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная фотосессия",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-08-luxury-product-advertising-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-08-luxury-product-advertising-prompt.png",
+      "publishedAt": "2026-12-30T17:05:00"
     },
     {
       "slug": "2026-12-30-slot-02-stylized-3d-character-portrait-gloss",
@@ -124,6 +157,28 @@
       "publishedAt": "2026-12-30T15:20:00"
     },
     {
+      "slug": "2026-12-30-slot-07-cinematic-character-portrait-prompt",
+      "title": "Кинопортрет мастерицы стекла с сетчатым щитком",
+      "promptTeaser": "Она укрощает стекло: седые кудри горят янтарем, поднятый сетчатый щиток венчает лицо мастерицы. Кинопортрет у...",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-07-cinematic-character-portrait-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-07-cinematic-character-portrait-prompt.png",
+      "publishedAt": "2026-12-30T13:35:00"
+    },
+    {
+      "slug": "2026-12-30-slot-06-liquid-glass-3d-prompt",
+      "title": "3D-персонаж: стеклянный заяц с вишней внутри",
+      "promptTeaser": "Стеклянный заяц хранит в груди темную вишню, а его уши застыли петлями, словно густая прозрачная карамель...",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-06-liquid-glass-3d-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-06-liquid-glass-3d-prompt.png",
+      "publishedAt": "2026-12-30T11:50:00"
+    },
+    {
       "slug": "2026-12-30-slot-01-editorial-portrait-ai-prompt",
       "title": "Бьюти-портрет с гигантской янтарной серьгой",
       "promptTeaser": "Янтарная спираль размером с ладонь висит у щеки, словно застывшая карамель. Бьюти-портрет взрослой женщины в...",
@@ -133,6 +188,28 @@
       "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-01-editorial-portrait-ai-prompt.png",
       "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-01-editorial-portrait-ai-prompt.png",
       "publishedAt": "2026-12-30T10:15:00"
+    },
+    {
+      "slug": "2026-12-30-slot-05-avant-garde-fashion-prompt",
+      "title": "Fashion-кадр в лаковом платье с боковым парусом",
+      "promptTeaser": "Белое лаковое платье раскрывается парусом у бедра, пока девушка проходит вращающуюся дверь отеля. Медные волосы...",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-05-avant-garde-fashion-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-05-avant-garde-fashion-prompt.png",
+      "publishedAt": "2026-12-30T08:40:00"
+    },
+    {
+      "slug": "2026-12-30-slot-04-skincare-texture-macro-prompt",
+      "title": "Бьюти-макро: складка крема на хромированной лопатке",
+      "promptTeaser": "Крем собирается в мягкую складку на хромированной лопатке, словно жидкий шелк на теплой коже. Бьюти-макро...",
+      "category": "beauty_macro",
+      "categoryLabel": "Beauty",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-04-skincare-texture-macro-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-04-skincare-texture-macro-prompt.png",
+      "publishedAt": "2026-12-30T07:10:00"
     },
     {
       "slug": "2026-12-29-slot-10-cinematic-character-portrait-prompt",

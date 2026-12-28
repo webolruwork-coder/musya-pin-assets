@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2026-12-30-slot-08-luxury-product-advertising-prompt",
+  "title": "Предметный люкс: лаковая туфля на бумажной волне",
+  "description": "Бордовая лаковая туфля лежит на гребне плотной кремовой бумаги. Ремешок рисует дугу, теплый боковой свет проявляет блики и сухие волокна. Предметная фотосессия для рекламы обуви и журнальной кампании аксессуаров.",
+  "promptTeaser": "Бордовая лаковая туфля застыла на гребне мятой бумаги, словно на сливочной волне. Ремешок рисует дугу, тонкий...",
+  "hiddenCharsCount": 214,
+  "prompt": "Бордовая лаковая туфля застыла на гребне мятой бумаги, словно на сливочной волне. Ремешок рисует дугу, тонкий каблук уходит в складку. Предметная реклама, вертикаль 2:3, плотный кадр без полей. Теплый свет слева через диффузор, 85 мм, f/8; блики на лаке, поры кожаной стельки, волокна бумаги. Без текста, логотипов и рамок.",
+  "category": "product_ecom",
+  "categoryLabel": "Предметная фотосессия",
+  "model": "Nano Banana Pro",
+  "board": "Нейрофотосессия товаров · WB и Ozon",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-08-luxury-product-advertising-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-08-luxury-product-advertising-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "предметная фотосессия обуви",
+    "реклама люксовых аксессуаров",
+    "бордовые лаковые туфли",
+    "бумажный декор для фотосессии",
+    "теплый свет в предметной фотографии"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Жесткий солнечный свет",
+      "append": "Замени рассеянный свет на жесткий теплый источник слева сверху: четкие тени от ремешка, узкие яркие блики на лаке, сохраненная фактура бумаги."
+    },
+    {
+      "slot": "palette",
+      "label": "Лак цвета баклажана",
+      "append": "Замени бордовый цвет туфли на глубокий баклажановый, сохрани кремовую бумагу и теплый песочный фон."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Используй обувь с прикрепленного фото, сохрани форму носка, высоту каблука и конструкцию ремешка. Размести ее на бумажной волне без видимых надписей и логотипов."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-30-slot-08-luxury-product-advertising-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2026-12-30-slot-08-luxury-product-advertising-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-30-slot-08-luxury-product-advertising-prompt.json",
+  "publishedAt": "2026-12-30T17:05:00"
+}

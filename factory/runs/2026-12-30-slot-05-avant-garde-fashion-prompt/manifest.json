@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2026-12-30-slot-05-avant-garde-fashion-prompt",
+  "created_at": "2026-12-28T15:09:52.931Z",
+  "updated_at": "2026-12-28T15:11:37.483Z",
+  "status": "hosted",
+  "search": {
+    "query": "avant garde fashion prompt",
+    "global_query": "avant garde fashion prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShzKRKsoVmh55P-ANNnRzwijCQII52rEXsZOGIsrvg2BXPyu2Q/"
+    ],
+    "reference_fingerprints": [
+      "5e10cc2b553b4e93eb9cebbb0a56edf4534fd60fd5298722852ee6f565556832"
+    ],
+    "pattern_summary": "Резкая фигура под прямой вспышкой на фоне золотых следов движения; скульптурная складка платья заполняет край кадра."
+  },
+  "content": {
+    "prompt_ru": "Белое лаковое платье раскрывается парусом у бедра, пока девушка проходит вращающуюся дверь отеля. Медные волосы липнут к виску, латунь за спиной тянется золотыми полосами. Вертикаль 2:3, кадр до колен в край, без полей. Вспышка в лоб, 35 мм, 1/8 с, проводка; поры кожи, влажный блеск, швы и заломы лака. Без текста, рамок, логотипов и водяных знаков.",
+    "title_ru": "Fashion-кадр в лаковом платье с боковым парусом",
+    "description_ru": "Белое лаковое платье образует жесткий парус у бедра. Влажные медные пряди прилипли к виску, латунные стойки двери стали золотыми полосами. Прямая вспышка фиксирует шаг. Авангардная модная фотография для мудборда fashion editorial.",
+    "keywords_ru": [
+      "авангардная модная фотография",
+      "белое лаковое платье",
+      "скульптурный крой одежды",
+      "модный портрет со вспышкой",
+      "фотография с длинной выдержкой"
+    ],
+    "recommended_model": "Flux 1.1 Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Резкий фон",
+        "append": "Замени выдержку 1/8 с на 1/200 с, убери проводку и световые полосы. Сохрани прямую вспышку и теплые отражения латуни."
+      },
+      {
+        "slot": "palette",
+        "label": "Вишневый лак",
+        "append": "Замени белый цвет лакового платья на глубокий вишневый, сохрани золотую латунь и медные волосы."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность человека с прикрепленного фото, включая черты лица, оттенок кожи и цвет волос; оставь платье-парус и вращающуюся дверь."
+      }
+    ],
+    "image_prompt_en": "Avant-garde luxury fashion editorial photograph, vertical 2:3, tight full-bleed framing edge-to-edge. An adult woman steps through a revolving glass hotel door, wearing an ivory patent-leather dress with one enormous stiff sail-shaped fold projecting from her right hip. The fold is visibly constructed from stitched leather over a concealed garment support, not floating fabric. Her torso is turned slightly toward the camera, her gaze direct, damp copper hair tucked behind one ear with strands clinging to her temple. Crop from the crown of her head to her knees, crown almost touching the upper edge, the sculptural hip fold extending beyond the right edge. Brass door uprights and glass reflections fill the background with warm gold diagonals against deep brown shadows. Direct hard on-camera flash, rear-curtain sync, 35mm lens, f/5.6, 1/8 second with a short lateral camera pan; flash freezes the face and garment while the dim ambient lights form streaks. Preserve natural skin pores, subtle perspiration, fine leather grain beneath the patent finish, stitched seams, small tension creases and crisp specular highlights. Controlled editorial contrast, ivory, copper, brass and espresso palette. No airbrushed plastic skin. NO text, NO typography, NO logos, NO watermark, NO borders, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-30-slot-05-avant-garde-fashion-prompt/source.png",
+    "final_image": "factory/runs/2026-12-30-slot-05-avant-garde-fashion-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-05-avant-garde-fashion-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-05-avant-garde-fashion-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Fashion и рекламные кампейны в ИИ",
+    "target_url": "https://musya.app/p/2026-12-30-slot-05-avant-garde-fashion-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2026-12-30-slot-05-avant-garde-fashion-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T15:11:37.483Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T15:11:37.483Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-30",
+    "slot_index": 5,
+    "planned_at_local": "2026-12-30T08:40:00",
+    "pillar": "Мода",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-02-high-fashion-flash-photography-campa",
+    "source": "Pinterest public global search",
+    "global_query": "high fashion flash photography campaign",
+    "global_search_report": "factory/runs/2026-12-30-slot-05-avant-garde-fashion-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxcQTC8nSVSVEsSheNWslGDyJ_Sv_AXXL28lkHJO64DTErP3A/",
+        "image_url": "https://i.pinimg.com/474x/7d/1d/cc/7d1dccc782f427861b63aaf44b93311a.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "7d1dccc782f427861b63aaf44b93311a",
+        "notes": "Фото 1: фронтальная вспышка выделяет огненно-оранжевый ворс на почти черном фоне. Белая дорожная полоса ведет взгляд к шагающей фигуре, а короткие световые следы усиливают движение."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwU-anu173S1Ufvn7fMqHFSGoVLTU-T62bCTnkjOVUrPnZN/",
+        "image_url": "https://i.pinimg.com/474x/a2/22/a7/a222a799e0cc7c54b10340185d32eede.jpg",
+        "search_rank": 9,
+        "public_saves": null,
+        "image_key": "a222a799e0cc7c54b10340185d32eede",
+        "notes": "Фото 2: диагональ широкого шага поддержана полосами перехода. Прямой свет выявляет зернистую ткань жакета, мокрый асфальт отражает теплые городские огни."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzKRKsoVmh55P-ANNnRzwijCQII52rEXsZOGIsrvg2BXPyu2Q/",
+        "image_url": "https://i.pinimg.com/474x/dc/af/99/dcaf99f2bd3007991d5b7075edcd9572.jpg",
+        "search_rank": 11,
+        "public_saves": null,
+        "image_key": "dcaf99f2bd3007991d5b7075edcd9572",
+        "notes": "Фото 3: лицо и черная кожа остаются резкими на фоне растянутых световых полос. Близкое кадрирование и смещенная влево фигура создают ощущение внезапного модного репортажа."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShzKRKsoVmh55P-ANNnRzwijCQII52rEXsZOGIsrvg2BXPyu2Q/",
+      "image_url": "https://i.pinimg.com/474x/dc/af/99/dcaf99f2bd3007991d5b7075edcd9572.jpg",
+      "search_rank": 11,
+      "public_saves": null,
+      "image_key": "dcaf99f2bd3007991d5b7075edcd9572"
+    },
+    "transferred_features": [
+      "Свет: прямая вспышка фиксирует лицо и одежду, длинная выдержка растягивает теплые фоновые огни.",
+      "Композиция: близкая фигура со смещением влево, диагональные следы движения заполняют фон.",
+      "Фактура: направленные блики на лаковой коже, различимые швы и заломы, естественные поры лица."
+    ],
+    "deliberate_changes": [
+      "Ночная улица заменена вращающейся стеклянной дверью отеля с латунными стойками.",
+      "Черная куртка заменена белым лаковым платьем с жесткой складкой-парусом у правого бедра.",
+      "Вместо темных очков и распущенных волос - открытый взгляд и влажные медные пряди у виска."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T15:09:52.931Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T15:10:49.462Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T15:11:19.700Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T15:11:35.599Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T15:11:37.343Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T15:11:37.483Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T15:11:37.483Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

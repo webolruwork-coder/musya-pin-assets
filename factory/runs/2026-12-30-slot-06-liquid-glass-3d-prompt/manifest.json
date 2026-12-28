@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2026-12-30-slot-06-liquid-glass-3d-prompt",
+  "created_at": "2026-12-28T15:09:52.935Z",
+  "updated_at": "2026-12-28T15:12:27.864Z",
+  "status": "hosted",
+  "search": {
+    "query": "liquid glass 3D prompt",
+    "global_query": "liquid glass 3D prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShxs_XoLVkyVshNWxxsT_gkqxCJINQMpvdW0g1KcYFwIiJlr/"
+    ],
+    "reference_fingerprints": [
+      "fb308558cdd4ddf1950752c94cb13d23d686a7864cdac33c1461b4629e04ca02"
+    ],
+    "pattern_summary": "Крупные петли венчают центральный силуэт; мелкая фактура и темный акцент читаются сквозь прозрачный материал на розовом фоне."
+  },
+  "content": {
+    "prompt_ru": "Стеклянный заяц хранит в груди темную вишню, а его уши застыли петлями, словно густая прозрачная карамель. Стилизованный 3D-персонаж на розовом фоне, лапы на матовом алюминии. Формат 2:3, плотный кроп без пустот. Фронтальная вспышка и задний боковой свет, оптика 85 мм: пузырьки в стекле, каустика на металле. Без рамок, текста, логотипов и водяных знаков.",
+    "title_ru": "3D-персонаж: стеклянный заяц с вишней внутри",
+    "description_ru": "Прозрачный заяц с ушами-петлями хранит темную вишню в груди. Пузырьки застыли в стекле, свет рисует каустику на матовом алюминии. Розовый фон усиливает контраст. Коллекционный 3D-дизайн для вдохновения в предметной рекламе.",
+    "keywords_ru": [
+      "персонаж из жидкого стекла",
+      "стеклянный заяц в 3д",
+      "коллекционная дизайнерская фигурка",
+      "каустика стекла на металле",
+      "предметная реклама на розовом фоне"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Острые блики",
+        "append": "Уменьши размер фронтального источника света, сохрани задний боковой свет и сделай блики на стеклянных ушах более резкими."
+      },
+      {
+        "slot": "palette",
+        "label": "Ледяная палитра",
+        "append": "Замени розовый фон на ледяной голубой, сохрани бесцветное стекло и темно-бордовую вишню внутри груди."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Возьми силуэт игрушки с прикрепленного фото за основу персонажа, сохрани прозрачное стекло, вишню внутри и плотный кроп."
+      }
+    ],
+    "image_prompt_en": "Create a luxury collectible stylized 3D glass rabbit, not a realistic animal. Vertical 2:3 image, tight full-bleed framing edge-to-edge. Oversized rounded head, tiny recessed dark eyes, a small molded nose, squat pear-shaped torso and short heavy paws. Two thick transparent ears fold into asymmetric sculptural loops that touch the top edge; the paws reach the bottom edge. The rabbit is made from clear colorless liquid-like solid glass with rounded meniscus edges, subtle flow ridges and scattered tiny trapped air bubbles. A single deep burgundy cherry with a short curved stem is suspended inside its chest, visibly refracted through the curved glass. No clothing or accessories. Saturated raspberry-pink seamless background, a narrow brushed aluminum supporting surface beneath the paws. Centered frontal composition inspired by tightly cropped beauty editorials, with a slightly lower camera angle revealing the glass thickness. Use an 85mm lens, f/8, crisp eyes and chest. A small frontal studio strobe just above the lens creates defined white reflections; a harder upper-left rear light generates physically plausible refractive caustics on the aluminum. Keep the glass transparent rather than milky, with realistic reflection, refraction and contact shadows. Fine directional scratches on the metal, natural cherry skin texture, restrained luxury product rendering. No luminous aura, no neon, no robot elements. NO text, NO typography, NO logos, NO watermark, NO border, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-30-slot-06-liquid-glass-3d-prompt/source.png",
+    "final_image": "factory/runs/2026-12-30-slot-06-liquid-glass-3d-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-06-liquid-glass-3d-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-06-liquid-glass-3d-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "3D и Liquid Glass промпты",
+    "target_url": "https://musya.app/p/2026-12-30-slot-06-liquid-glass-3d-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2026-12-30-slot-06-liquid-glass-3d-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T15:12:27.863Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T15:12:27.863Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-30",
+    "slot_index": 6,
+    "planned_at_local": "2026-12-30T11:50:00",
+    "pillar": "3D и материалы",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-01-avant-garde-beauty-photography-edito",
+    "source": "Pinterest public global search",
+    "global_query": "avant garde beauty photography editorial",
+    "global_search_report": "factory/runs/2026-12-30-slot-06-liquid-glass-3d-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 23,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxG_MEHYA6X8sb8I1S-G2xphf8E-6WWj7YSs3i43EjVP3nZWQ/",
+        "image_url": "https://i.pinimg.com/474x/d2/54/a3/d254a3f9fccfdb8683cae6a37e0bfb9f.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "d254a3f9fccfdb8683cae6a37e0bfb9f",
+        "notes": "Фото 1: диагональ сухих веток пересекает темную одежду; красно-золотой пигмент вокруг глаз и блики пайеток создают два разных масштаба зернистой фактуры."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxs_XoLVkyVshNWxxsT_gkqxCJINQMpvdW0g1KcYFwIiJlr/",
+        "image_url": "https://i.pinimg.com/474x/7b/84/46/7b8446a3028b8218f6dbe2aa037dee0c.jpg",
+        "search_rank": 9,
+        "public_saves": null,
+        "image_key": "7b8446a3028b8218f6dbe2aa037dee0c",
+        "notes": "Фото 2: лицо плотно вписано в розовый фон, черные завитки волос удерживают верх кадра. Мелкие цветы образуют рельефный контур, фронтальный свет выделяет нос и скулы."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwHa220el9rIt_hFW9ghPmnLIDfUuzWVg2EnFCYnIRx6Wpa/",
+        "image_url": "https://i.pinimg.com/474x/2f/b5/e3/2fb5e3d2ad445a1effff2f056caae1de.jpg",
+        "search_rank": 11,
+        "public_saves": null,
+        "image_key": "2fb5e3d2ad445a1effff2f056caae1de",
+        "notes": "Фото 3: наклон головы создает диагональ, темные петли волос обрамляют лицо. Светлый блик на щеке контрастирует с растушеванным темным пигментом вокруг глаз."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShxs_XoLVkyVshNWxxsT_gkqxCJINQMpvdW0g1KcYFwIiJlr/",
+      "image_url": "https://i.pinimg.com/474x/7b/84/46/7b8446a3028b8218f6dbe2aa037dee0c.jpg",
+      "search_rank": 9,
+      "public_saves": null,
+      "image_key": "7b8446a3028b8218f6dbe2aa037dee0c"
+    },
+    "transferred_features": [
+      "Свет: фронтальный студийный источник с четкими бликами на выступающих поверхностях.",
+      "Композиция: центральный силуэт, плотный кроп, крупные петли сверху и насыщенный розовый фон.",
+      "Фактура: контраст гладкой поверхности с мелким рельефом, перенесенный в стеклянные наплывы и пузырьки."
+    ],
+    "deliberate_changes": [
+      "Вместо бьюти-портрета создан стилизованный трехмерный заяц из прозрачного жидкого стекла.",
+      "Завитки заменены сложенными в петли ушами, цветочный декор - пузырьками в толще стекла.",
+      "Внутри груди помещена одна темная вишня, под лапами появилась матовая алюминиевая плита."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T15:09:52.935Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T15:11:39.122Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T15:12:07.524Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T15:12:26.488Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T15:12:27.767Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T15:12:27.863Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T15:12:27.864Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

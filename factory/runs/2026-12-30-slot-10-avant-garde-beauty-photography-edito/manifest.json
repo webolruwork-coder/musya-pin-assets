@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2026-12-30-slot-10-avant-garde-beauty-photography-edito",
+  "created_at": "2026-12-28T15:09:52.955Z",
+  "updated_at": "2026-12-28T15:16:00.913Z",
+  "status": "hosted",
+  "search": {
+    "query": "avant garde beauty photography editorial",
+    "global_query": "avant garde beauty photography editorial",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwHa220el9rIt_hFW9ghPmnLIDfUuzWVg2EnFCYnIRx6Wpa/"
+    ],
+    "reference_fingerprints": [
+      "6f277242857d7b6b5443b3537c30415373b74cb6367211903bf0cc03bd2e6e7d"
+    ],
+    "pattern_summary": "Диагональный бьюти-портрет, где влажная кожа ловит яркий свет, а скульптурный матовый акцент задает графический ритм."
+  },
+  "content": {
+    "prompt_ru": "Кобальтовые лепестки растут над бровями, превращая лицо в живую скульптуру для бьюти-редакции. По три тонких силиконовых лепестка с каждой стороны, персиковый блеск на губах. Лицо наклонено, крупный план 2:3 до краев, без полей. Прямая вспышка над оптикой 100 мм, f/11: влажные скулы, поры, матовый силикон с прозрачными краями. Без текста, рамок и логотипов.",
+    "title_ru": "Бьюти-портрет с кобальтовыми лепестками над бровями",
+    "description_ru": "Над бровями поднимаются кобальтовые лепестки из матового силикона. Прямая вспышка выделяет поры и влажный блеск скул, губы сияют персиковым глянцем. Авангардный бьюти-портрет для подборок необычного макияжа и журнальной фотографии.",
+    "keywords_ru": [
+      "авангардный бьюти портрет",
+      "скульптурный макияж",
+      "кобальтовый макияж глаз",
+      "портрет с прямой вспышкой",
+      "журнальная бьюти фотография"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Боковая вспышка",
+        "append": "Перенеси жесткую вспышку на 45 градусов влево от камеры, сохрани влажные блики и короткие тени от лепестков."
+      },
+      {
+        "slot": "palette",
+        "label": "Лайм вместо кобальта",
+        "append": "Замени кобальтовый цвет силиконовых лепестков на кислотный лайм, сохрани матовую поверхность и прозрачные края."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность человека с прикрепленного фото: черты лица, оттенок кожи и цвет глаз. Добавь силиконовые лепестки над бровями."
+      }
+    ],
+    "image_prompt_en": "Avant-garde beauty editorial photograph of an adult woman with three short sculptural cobalt-blue silicone petals attached immediately above each eyebrow using invisible cosmetic adhesive. These are tangible makeup prosthetics, not jewelry: thin translucent edges, finely frosted faces, slightly curved tips, approximately 15 mm tall, casting small believable shadows on the forehead. Hair slicked completely back and mostly outside the crop. Head inclined diagonally, eyes looking directly at the camera, relaxed mouth. A fine matte graphite line follows the upper lashes; lips carry thick transparent peach gloss with visible natural lip creases. Extreme close portrait, vertical 2:3, tight full-bleed framing edge-to-edge, forehead and chin partially cropped, both eyes visible, face filling the image with only narrow wedges of cool gray background. Hard direct frontal flash just above the lens creates a crisp moist highlight on the cheekbone and tiny defined shadows beneath the silicone petals; black negative-fill cards on both sides preserve facial contour. Full-frame camera, 100 mm macro lens, f/11, crisp focus on eyes, silicone edges and cheek texture. Real skin pores, fine facial hairs, subtle uneven pigmentation, no smoothing. Restrained peach, cobalt and graphite palette. Photographic physical realism, no CGI skin, no robotic elements. NO text, NO typography, NO logos, NO watermark, NO borders, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-30-slot-10-avant-garde-beauty-photography-edito/source.png",
+    "final_image": "factory/runs/2026-12-30-slot-10-avant-garde-beauty-photography-edito/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-10-avant-garde-beauty-photography-edito.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-10-avant-garde-beauty-photography-edito.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Beauty-макро и косметика в ИИ",
+    "target_url": "https://musya.app/p/2026-12-30-slot-10-avant-garde-beauty-photography-edito?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2026-12-30-slot-10-avant-garde-beauty-photography-edito",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T15:16:00.913Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T15:16:00.913Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-30",
+    "slot_index": 10,
+    "planned_at_local": "2026-12-30T22:15:00",
+    "pillar": "Beauty",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-01-avant-garde-beauty-photography-edito",
+    "source": "Pinterest public global search",
+    "global_query": "avant garde beauty photography editorial",
+    "global_search_report": "factory/runs/2026-12-30-slot-10-avant-garde-beauty-photography-edito/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 23,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxG_MEHYA6X8sb8I1S-G2xphf8E-6WWj7YSs3i43EjVP3nZWQ/",
+        "image_url": "https://i.pinimg.com/474x/d2/54/a3/d254a3f9fccfdb8683cae6a37e0bfb9f.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "d254a3f9fccfdb8683cae6a37e0bfb9f",
+        "notes": "Фото 1: красные точки пигмента расходятся от глаз к вискам поверх золотистого сияния. Сухие ветки пересекают портрет по диагонали, а черные пайетки усиливают контраст матового и блестящего."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwHa220el9rIt_hFW9ghPmnLIDfUuzWVg2EnFCYnIRx6Wpa/",
+        "image_url": "https://i.pinimg.com/474x/2f/b5/e3/2fb5e3d2ad445a1effff2f056caae1de.jpg",
+        "search_rank": 11,
+        "public_saves": null,
+        "image_key": "2fb5e3d2ad445a1effff2f056caae1de",
+        "notes": "Фото 2: наклон лица создает диагональ внутри тесного кадра. Светлый блик на скуле соседствует с темной растушевкой вокруг глаз, черные петли волос обрамляют лицо."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzzJ4zVhEuq2Cg77iSgU_2RNYMw5C18Ufycu-uxqickDMim/",
+        "image_url": "https://i.pinimg.com/474x/52/c3/ca/52c3ca31d0bc0160aeedc4e72c632074.jpg",
+        "search_rank": 12,
+        "public_saves": null,
+        "image_key": "52c3ca31d0bc0160aeedc4e72c632074",
+        "notes": "Фото 3: длинные косы образуют дуги вокруг головы и выходят за края кадра. Теплый направленный свет выделяет блеск плеча, а вертикали жемчужных серег контрастируют с изгибами волос."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwHa220el9rIt_hFW9ghPmnLIDfUuzWVg2EnFCYnIRx6Wpa/",
+      "image_url": "https://i.pinimg.com/474x/2f/b5/e3/2fb5e3d2ad445a1effff2f056caae1de.jpg",
+      "search_rank": 11,
+      "public_saves": null,
+      "image_key": "2fb5e3d2ad445a1effff2f056caae1de"
+    },
+    "transferred_features": [
+      "Свет: фронтальное освещение с отчетливым бликом на скуле и темными акцентами вокруг глаз.",
+      "Композиция: тесный портрет с диагональным наклоном лица, минимум видимого фона.",
+      "Фактура: контраст влажного сияния кожи, плотного матового пигмента и гладких темных поверхностей."
+    ],
+    "deliberate_changes": [
+      "Вместо черных петель волос главный акцент создают три коротких кобальтовых лепестка из силикона над каждой бровью.",
+      "Темная растушевка заменена тонкой графитовой линией вдоль ресниц, губы покрыты прозрачным персиковым блеском.",
+      "Кадр приближен до лица, волосы полностью убраны назад, фон становится холодным серым."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T15:09:52.955Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T15:15:12.223Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T15:15:43.121Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T15:15:59.410Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T15:16:00.832Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T15:16:00.913Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T15:16:00.913Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

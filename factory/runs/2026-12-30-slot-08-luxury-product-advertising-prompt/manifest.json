@@ -1,0 +1,193 @@
+{
+  "version": 2,
+  "id": "2026-12-30-slot-08-luxury-product-advertising-prompt",
+  "created_at": "2026-12-28T15:09:52.942Z",
+  "updated_at": "2026-12-28T15:14:11.583Z",
+  "status": "hosted",
+  "search": {
+    "query": "luxury product advertising prompt",
+    "global_query": "luxury product advertising prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShxH790iaL-P9UXC_BZ5H9XRJA2z8QCEDA5jMbF9weovpyfR/"
+    ],
+    "reference_fingerprints": [
+      "92506e8eeca7f4042faa6d52546f062cd47705c590d29dc8de87cbb662628f9c"
+    ],
+    "pattern_summary": "Теплый боковой свет, изогнутый силуэт и столкновение гладкого лака с сухой волокнистой бумагой."
+  },
+  "content": {
+    "prompt_ru": "Бордовая лаковая туфля застыла на гребне мятой бумаги, словно на сливочной волне. Ремешок рисует дугу, тонкий каблук уходит в складку. Предметная реклама, вертикаль 2:3, плотный кадр без полей. Теплый свет слева через диффузор, 85 мм, f/8; блики на лаке, поры кожаной стельки, волокна бумаги. Без текста, логотипов и рамок.",
+    "title_ru": "Предметный люкс: лаковая туфля на бумажной волне",
+    "description_ru": "Бордовая лаковая туфля лежит на гребне плотной кремовой бумаги. Ремешок рисует дугу, теплый боковой свет проявляет блики и сухие волокна. Предметная фотосессия для рекламы обуви и журнальной кампании аксессуаров.",
+    "keywords_ru": [
+      "предметная фотосессия обуви",
+      "реклама люксовых аксессуаров",
+      "бордовые лаковые туфли",
+      "бумажный декор для фотосессии",
+      "теплый свет в предметной фотографии"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Жесткий солнечный свет",
+        "append": "Замени рассеянный свет на жесткий теплый источник слева сверху: четкие тени от ремешка, узкие яркие блики на лаке, сохраненная фактура бумаги."
+      },
+      {
+        "slot": "palette",
+        "label": "Лак цвета баклажана",
+        "append": "Замени бордовый цвет туфли на глубокий баклажановый, сохрани кремовую бумагу и теплый песочный фон."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Используй обувь с прикрепленного фото, сохрани форму носка, высоту каблука и конструкцию ремешка. Размести ее на бумажной волне без видимых надписей и логотипов."
+      }
+    ],
+    "image_prompt_en": "Luxury footwear advertising photograph, one sculptural deep burgundy patent-leather slingback pump resting diagonally on a crest of densely crumpled ivory cotton-rag paper. The paper resembles a frozen cream-colored wave but remains unmistakably dry physical paper, with thick torn edges, compressed folds and visible fibers. The pointed toe rests securely on the raised paper crest toward the upper left; the slim heel settles into a lower fold toward the right. The curved slingback strap forms an elegant arc behind the shoe. Three-quarter side view showing the silhouette, leather insole and small sections of the sole. Vertical 2:3, tight full-bleed framing edge-to-edge, shoe and folded paper occupy the entire composition, paper folds cropped by the bottom and side edges, upper silhouette close to the top edge, NO empty top margin. Warm directional studio light from upper camera-left through a large diffusion panel, gentle cream bounce from the right, soft shadows falling rightward. Elongated controlled highlights reveal the patent finish without clipping. Visible fine leather grain on the insole, restrained hairline wear in the glossy finish, precise stitching and tactile paper fibers. Warm sand background visible only in narrow gaps. Full-frame camera, 85mm lens, f/8, crisp product detail, natural material rendering, restrained editorial color grading. No bottle, no stone pedestal, no metal ring, no extra shoes. NO text, NO typography, NO logos, NO watermark, NO borders.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-30-slot-08-luxury-product-advertising-prompt/source.png",
+    "final_image": "factory/runs/2026-12-30-slot-08-luxury-product-advertising-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-30-slot-08-luxury-product-advertising-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-30-slot-08-luxury-product-advertising-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Нейрофотосессия товаров · WB и Ozon",
+    "target_url": "https://musya.app/p/2026-12-30-slot-08-luxury-product-advertising-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2026-12-30-slot-08-luxury-product-advertising-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T15:14:11.583Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T15:14:11.583Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-30",
+    "slot_index": 8,
+    "planned_at_local": "2026-12-30T17:05:00",
+    "pillar": "Предметная фотосессия",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-03-ai-product-photography-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "AI product photography prompt",
+    "global_search_report": "factory/runs/2026-12-30-slot-08-luxury-product-advertising-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShziM-pmcePfjF4xHwmm0pnowYDTwH-Ix2uF-pmtomVYm4F_YA/",
+        "image_url": "https://i.pinimg.com/474x/8c/e6/1f/8ce61f483ec8e0ef5f7ca9440b9291f8.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "8ce61f483ec8e0ef5f7ca9440b9291f8",
+        "notes": "Фото 1: сетка миниатюр показывает один темный флакон в разных условиях. На белом фоне особенно четко читается силуэт, на темном форму выделяют узкие блики по краям."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyHqgSpUtb9vAe0katEvE51bps9UcVYYFpfDn2XV7IoUuW8HQ/",
+        "image_url": "https://i.pinimg.com/474x/45/bf/3c/45bf3c657879cef22d3250a8fe966caf.jpg",
+        "search_rank": 7,
+        "public_saves": null,
+        "image_key": "45bf3c657879cef22d3250a8fe966caf",
+        "notes": "Фото 2: в верхнем левом углу гладкий стеклянный флакон расположен по диагонали на шероховатом камне. Контраст прозрачных граней и грубой поверхности усиливает ощущение предметного люкса."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxH790iaL-P9UXC_BZ5H9XRJA2z8QCEDA5jMbF9weovpyfR/",
+        "image_url": "https://i.pinimg.com/474x/ec/41/6b/ec416ba01c03c9addb3f353284912f97.jpg",
+        "search_rank": 8,
+        "public_saves": null,
+        "image_key": "ec416ba01c03c9addb3f353284912f97",
+        "notes": "Фото 3: теплый боковой свет соединяет молочный флакон, зернистый камень и тонкую золотую дугу. Приподнятый предмет и смещенная вправо каменная масса создают асимметричную композицию."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShxH790iaL-P9UXC_BZ5H9XRJA2z8QCEDA5jMbF9weovpyfR/",
+      "image_url": "https://i.pinimg.com/474x/ec/41/6b/ec416ba01c03c9addb3f353284912f97.jpg",
+      "search_rank": 8,
+      "public_saves": null,
+      "image_key": "ec416ba01c03c9addb3f353284912f97"
+    },
+    "transferred_features": [
+      "Свет: теплый рассеянный источник слева, плавные тени справа и мягкие вытянутые блики.",
+      "Композиция: главный предмет приподнят на скульптурной опоре, изогнутая линия уравновешивает асимметрию.",
+      "Фактура: контраст гладкой отражающей поверхности и сухого шероховатого материала в кремовой палитре."
+    ],
+    "deliberate_changes": [
+      "Вместо косметического флакона - одна бордовая лаковая туфля с открытой пяткой.",
+      "Каменный постамент заменен плотной мятой хлопковой бумагой, собранной в гребень волны.",
+      "Золотую дугу заменяет изогнутый ремешок туфли; светлая палитра получает винный акцент.",
+      "Вместо макета с текстовым блоком - плотный вертикальный рекламный кадр от края до края."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T15:09:52.942Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T15:13:22.631Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T15:13:55.611Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T15:14:10.058Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T15:14:11.505Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T15:14:11.583Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T15:14:11.583Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}
