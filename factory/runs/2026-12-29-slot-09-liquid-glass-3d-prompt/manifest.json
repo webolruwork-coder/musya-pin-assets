@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2026-12-29-slot-09-liquid-glass-3d-prompt",
+  "created_at": "2026-12-28T15:03:39.650Z",
+  "updated_at": "2026-12-28T15:08:43.235Z",
+  "status": "hosted",
+  "search": {
+    "query": "liquid glass 3D prompt",
+    "global_query": "liquid glass 3D prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShyTV9ulNwA1wHVZzR3Byd5mtlNnPNDWLieFx6QYtzIm-HUr2A/"
+    ],
+    "reference_fingerprints": [
+      "1d12265c9e50f1afdb0105988415a2ab67784c08b831e92f23a105308f820bd0"
+    ],
+    "pattern_summary": "Темная волна пересекает прозрачный силуэт, а цепочка пузырьков дробит мягкий свет на точечные блики."
+  },
+  "content": {
+    "prompt_ru": "Стеклянный осьминог хранит коралловую каплю, а его черное щупальце рисует волну поперек тела. Стилизованный 3D-персонаж с глазами-бусинами и пузырьками в толще стекла на молочном фоне. Формат 2:3, кадр до краев без полей. Свет большого софтбокса слева, оптика 85 мм, четкие блики, каустика на матовой опоре. Без текста, рамок и логотипов.",
+    "title_ru": "3D-персонаж: стеклянный осьминог с коралловой каплей",
+    "description_ru": "Прозрачный осьминог с глазами-бусинами хранит коралловую каплю внутри. Черное щупальце изгибается волной, пузырьки ловят мягкий боковой свет. Коллекционный 3D-персонаж на молочном фоне для референсов предметного дизайна и стеклянных материалов.",
+    "keywords_ru": [
+      "персонаж из жидкого стекла",
+      "стеклянный осьминог в 3д",
+      "коллекционная дизайнерская фигурка",
+      "каустика прозрачного стекла",
+      "предметный дизайн с коралловым акцентом"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Прямая вспышка",
+        "append": "Замени софтбокс жесткой прямой вспышкой рядом с камерой: компактные белые блики на стекле и четкая тень позади персонажа."
+      },
+      {
+        "slot": "palette",
+        "label": "Капля цвета лайма",
+        "append": "Замени коралловую каплю внутри персонажа на лаймовую, сохрани черное щупальце, прозрачное тело и молочный фон."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Своя фигурка",
+        "append": "Используй силуэт фигурки с прикрепленного фото вместо осьминога. Сохрани прозрачное стекло, внутреннюю цветную каплю и мягкий боковой свет."
+      }
+    ],
+    "image_prompt_en": "Create a luxury collectible stylized 3D octopus character made of clear liquid-like glass, not a realistic animal. Vertical 2:3, tight full-bleed framing edge-to-edge. Three-quarter view, oversized rounded head, two tiny polished onyx bead eyes, eight short rounded tentacles with several naturally occluded behind the body. One tentacle is solid glossy black glass and curls across the front in a bold S-shaped gesture, visibly attached to the body. A single coral-pink liquid droplet is suspended inside the transparent head, surrounded by a sparse trail of small spherical air bubbles. Use physically accurate glass thickness, refraction, internal reflections, crisp bubble rims and subtle surface micro-scratches. A large rectangular softbox high on camera-left creates broad soft illumination and defined white reflections; a narrow white bounce card on the right preserves readable edges. Soft coral-tinted refractive caustics fall onto an ivory matte ceramic support with fine grain. Seamless warm ivory background. Camera at eye level, 85mm lens, f/8 equivalent, face and front tentacle sharply resolved. The crown nearly touches the upper edge, outer tentacles crop at the lower and side edges. Restrained coral, black and ivory palette, tactile editorial product render, no emissive glow, no humanoid anatomy. NO text, NO typography, NO logos, NO watermark, NO borders, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-29-slot-09-liquid-glass-3d-prompt/source.png",
+    "final_image": "factory/runs/2026-12-29-slot-09-liquid-glass-3d-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-09-liquid-glass-3d-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-09-liquid-glass-3d-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "3D и Liquid Glass промпты",
+    "target_url": "https://musya.app/p/2026-12-29-slot-09-liquid-glass-3d-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2026-12-29-slot-09-liquid-glass-3d-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T15:08:43.235Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T15:08:43.235Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-29",
+    "slot_index": 9,
+    "planned_at_local": "2026-12-29T18:45:00",
+    "pillar": "3D и материалы",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-01-avant-garde-beauty-photography-edito",
+    "source": "Pinterest public global search",
+    "global_query": "avant garde beauty photography editorial",
+    "global_search_report": "factory/runs/2026-12-29-slot-09-liquid-glass-3d-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 23,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxG_MEHYA6X8sb8I1S-G2xphf8E-6WWj7YSs3i43EjVP3nZWQ/",
+        "image_url": "https://i.pinimg.com/474x/d2/54/a3/d254a3f9fccfdb8683cae6a37e0bfb9f.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "d254a3f9fccfdb8683cae6a37e0bfb9f",
+        "notes": "Фото 1: мягкий направленный свет выделяет красно-золотую зернистость макияжа. Диагональ сухих веток пересекает портрет, а матовые листья контрастируют с блеском черных пайеток."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxs_XoLVkyVshNWxxsT_gkqxCJINQMpvdW0g1KcYFwIiJlr/",
+        "image_url": "https://i.pinimg.com/474x/7b/84/46/7b8446a3028b8218f6dbe2aa037dee0c.jpg",
+        "search_rank": 9,
+        "public_saves": null,
+        "image_key": "7b8446a3028b8218f6dbe2aa037dee0c",
+        "notes": "Фото 2: фронтальное лицо плотно заполняет розовый фон. Черные петли волос задают графичный ритм, мелкие цветы создают рельеф вокруг глаз и шеи."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyTV9ulNwA1wHVZzR3Byd5mtlNnPNDWLieFx6QYtzIm-HUr2A/",
+        "image_url": "https://i.pinimg.com/474x/f5/53/bb/f553bbd90b46b7d7f3525e55f2be2cb9.jpg",
+        "search_rank": 10,
+        "public_saves": null,
+        "image_key": "f553bbd90b46b7d7f3525e55f2be2cb9",
+        "notes": "Фото 3: темная прядь проходит по лицу волной и направляет взгляд к глазу. Жемчужные бусины дают отдельные световые точки на розовой щеке; широкий мягкий свет сохраняет плавные переходы."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShyTV9ulNwA1wHVZzR3Byd5mtlNnPNDWLieFx6QYtzIm-HUr2A/",
+      "image_url": "https://i.pinimg.com/474x/f5/53/bb/f553bbd90b46b7d7f3525e55f2be2cb9.jpg",
+      "search_rank": 10,
+      "public_saves": null,
+      "image_key": "f553bbd90b46b7d7f3525e55f2be2cb9"
+    },
+    "transferred_features": [
+      "Свет: широкий мягкий источник слева и небольшие яркие отражения на округлых деталях.",
+      "Композиция: тесное кадрирование, поворот в три четверти и темная S-образная линия через передний план.",
+      "Фактура: контраст гладкой темной поверхности, прозрачного стекла и округлых включений с четкими бликами."
+    ],
+    "deliberate_changes": [
+      "Вместо бьюти-портрета создан стилизованный трехмерный осьминог из прозрачного жидкого стекла.",
+      "Графику пряди передает одно черное стеклянное щупальце, а ритм бусин продолжают воздушные пузырьки внутри тела.",
+      "Розовый цвет перенесен в коралловую каплю внутри персонажа; волосы, макияж и украшения исключены."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T15:03:39.650Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T15:07:47.003Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T15:08:20.049Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T15:08:41.719Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T15:08:43.148Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T15:08:43.235Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T15:08:43.235Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2026-12-29-slot-05-stylized-3d-character-portrait-gloss",
+  "created_at": "2026-12-28T15:03:39.630Z",
+  "updated_at": "2026-12-28T15:05:19.983Z",
+  "status": "hosted",
+  "search": {
+    "query": "stylized 3D character portrait glossy",
+    "global_query": "stylized 3D character portrait glossy",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwKIYBfAX07_XsCqvyfWwOoSn9cvzfxQIFA399QyXRp3pDboQ/"
+    ],
+    "reference_fingerprints": [
+      "e5e6db5789d42e2ea78d4695126154187ceaecf53da2c3f82c2cfbb7df64c69b"
+    ],
+    "pattern_summary": "Холодная вспышка превращает глянцевый портрет в тактильный коллекционный предмет: гладкие веки контрастируют с пушистым воротником."
+  },
+  "content": {
+    "prompt_ru": "Сонная фарфоровая лягушка прячет щеки в персиковом мохере, а тяжелые веки блестят, как леденцы. Стилизованный 3D-персонаж, сиреневая глазурь, крошечные черные глаза. Портрет 2:3 до краев, макушка срезана, без пустот сверху. Холодная вспышка в лоб, оптика 85 мм: резкая тень, кракелюр, влажные блики и отдельные ворсинки. Без текста, рамок и логотипов.",
+    "title_ru": "3D-портрет фарфоровой лягушки в мохере",
+    "description_ru": "Сиреневая фарфоровая лягушка утопает в персиковом мохере. На тяжелых веках сверкает прозрачная глазурь, прямая вспышка рисует резкую тень. Коллекционный 3D-персонаж для эстетики дизайнерских игрушек и предметного editorial.",
+    "keywords_ru": [
+      "стилизованный трехмерный персонаж",
+      "фарфоровая лягушка",
+      "глянцевый портрет персонажа",
+      "коллекционная дизайнерская игрушка",
+      "сиреневая глазурь и мохер"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Теплая вспышка",
+        "append": "Сделай прямую вспышку теплой, сохрани компактные блики на глазури и четкую тень на фоне."
+      },
+      {
+        "slot": "palette",
+        "label": "Фисташка и вишня",
+        "append": "Замени сиреневую глазурь на фисташковую, персиковый мохер на темно-вишневый, фон на бледно-зеленый."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Перенеси выражение глаз и наклон головы с прикрепленного фото на фарфоровую лягушку, сохрани ее стилизованную анатомию и мохеровый воротник."
+      }
+    ],
+    "image_prompt_en": "Create a luxury editorial portrait of an original stylized 3D collectible character: a sleepy lavender porcelain frog with an oversized broad head, two raised eye domes, heavy sculpted eyelids, tiny glossy black eyes looking directly at the camera, and a short flat mouth. Clearly nonhuman sculpted anatomy, not a person wearing a frog mask. Thick transparent glaze pools along the eyelid rims, with subtle ceramic pinholes and fine glaze crazing visible in the highlights. A dense peach mohair collar envelops the lower cheeks, with distinct curled fibers and stray hairs. Vertical 2:3, tight full-bleed framing edge-to-edge; crop the top of the eye domes and both shoulders, leaving no empty top margin. Almost symmetrical frontal composition, pale lilac background visible only in narrow side slivers. Use a small hard direct flash just above the lens, cool 5600K illumination, compact white specular reflections and a defined shadow falling onto the nearby backdrop to the lower right. Minimal fill preserves the eyelid relief. 85mm equivalent lens, f/11, sharply resolved face and foreground fibers. Physically based glazed ceramic and mohair materials, sophisticated collectible art direction, no human skin, no neon, no robot elements. NO text, NO typography, NO logos, NO watermark, NO border.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-29-slot-05-stylized-3d-character-portrait-gloss/source.png",
+    "final_image": "factory/runs/2026-12-29-slot-05-stylized-3d-character-portrait-gloss/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-05-stylized-3d-character-portrait-gloss.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-05-stylized-3d-character-portrait-gloss.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "3D и Liquid Glass промпты",
+    "target_url": "https://musya.app/p/2026-12-29-slot-05-stylized-3d-character-portrait-gloss?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2026-12-29-slot-05-stylized-3d-character-portrait-gloss",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T15:05:19.983Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T15:05:19.983Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-29",
+    "slot_index": 5,
+    "planned_at_local": "2026-12-29T08:40:00",
+    "pillar": "3D и материалы",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-01-avant-garde-beauty-photography-edito",
+    "source": "Pinterest public global search",
+    "global_query": "avant garde beauty photography editorial",
+    "global_search_report": "factory/runs/2026-12-29-slot-05-stylized-3d-character-portrait-gloss/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 23,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxG_MEHYA6X8sb8I1S-G2xphf8E-6WWj7YSs3i43EjVP3nZWQ/",
+        "image_url": "https://i.pinimg.com/474x/d2/54/a3/d254a3f9fccfdb8683cae6a37e0bfb9f.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "d254a3f9fccfdb8683cae6a37e0bfb9f",
+        "notes": "Фото 1: красно-золотой пигмент рассыпан вокруг глаз неравномерными пятнами. Сухие веточки пересекают портрет по диагонали, а черные пайетки дают мелкие точечные блики."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzQNgwoqMEBebob25LhsrqvgXIKhLnZuXCHstCYEoPm_uUvSQ/",
+        "image_url": "https://i.pinimg.com/474x/ea/0f/cd/ea0fcd896c9a4321df6fb9feb101882b.jpg",
+        "search_rank": 7,
+        "public_saves": null,
+        "image_key": "ea0fcd896c9a4321df6fb9feb101882b",
+        "notes": "Фото 2: асимметричная бордовая накладка продолжает линию глаза. Синий фон и белая рубашка усиливают цветовой контраст, направленный свет выявляет рельеф кожи и глянца."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwKIYBfAX07_XsCqvyfWwOoSn9cvzfxQIFA399QyXRp3pDboQ/",
+        "image_url": "https://i.pinimg.com/474x/1d/88/09/1d880944bd42f3765a880e117f17e280.jpg",
+        "search_rank": 8,
+        "public_saves": null,
+        "image_key": "1d880944bd42f3765a880e117f17e280",
+        "notes": "Фото 3: фронтальный крупный план почти целиком занят лицом. Холодный прямой свет дает яркие блики на губах и гладких волосах, а сиреневый фон поддерживает розовую палитру макияжа."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwKIYBfAX07_XsCqvyfWwOoSn9cvzfxQIFA399QyXRp3pDboQ/",
+      "image_url": "https://i.pinimg.com/474x/1d/88/09/1d880944bd42f3765a880e117f17e280.jpg",
+      "search_rank": 8,
+      "public_saves": null,
+      "image_key": "1d880944bd42f3765a880e117f17e280"
+    },
+    "transferred_features": [
+      "Свет: холодная прямая вспышка близко к оси камеры, отчетливая тень на фоне и компактные влажные блики.",
+      "Композиция: почти симметричный портрет, взгляд прямо в камеру, макушка и плечи пересекают края.",
+      "Фактура: контраст гладкого глянца и тонких отдельных волокон, перенесенный на глазурь и мохер."
+    ],
+    "deliberate_changes": [
+      "Вместо человека создан стилизованный трехмерный персонаж - сонная фарфоровая лягушка.",
+      "Макияж и прическа заменены скульптурными веками с прозрачной глазурью, одежда - густым персиковым мохером.",
+      "Сохранены только принципы фронтального света, плотного портретного кадрирования и контраста фактур."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T15:03:39.630Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T15:04:30.768Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T15:04:58.796Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T15:05:18.558Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T15:05:19.904Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T15:05:19.983Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T15:05:19.983Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T03:32:50.985Z",
+  "updated_at": "2026-12-28T15:09:22.808Z",
   "runs": [
     {
       "id": "2026-09-21-prompt-trends",
@@ -737,6 +737,62 @@
       "scheduled_at": null,
       "metricool_post_id": null,
       "updated_at": "2026-12-25T16:53:31.286Z"
+    },
+    {
+      "id": "2026-12-29-slot-04-editorial-portrait-ai-prompt",
+      "manifest": "factory/runs/2026-12-29-slot-04-editorial-portrait-ai-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T15:04:28.376Z"
+    },
+    {
+      "id": "2026-12-29-slot-05-stylized-3d-character-portrait-gloss",
+      "manifest": "factory/runs/2026-12-29-slot-05-stylized-3d-character-portrait-gloss/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T15:05:19.983Z"
+    },
+    {
+      "id": "2026-12-29-slot-06-surreal-scale-editorial-photography-",
+      "manifest": "factory/runs/2026-12-29-slot-06-surreal-scale-editorial-photography-/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T15:06:15.216Z"
+    },
+    {
+      "id": "2026-12-29-slot-07-skincare-texture-macro-prompt",
+      "manifest": "factory/runs/2026-12-29-slot-07-skincare-texture-macro-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T15:07:04.213Z"
+    },
+    {
+      "id": "2026-12-29-slot-08-avant-garde-fashion-prompt",
+      "manifest": "factory/runs/2026-12-29-slot-08-avant-garde-fashion-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T15:07:46.066Z"
+    },
+    {
+      "id": "2026-12-29-slot-09-liquid-glass-3d-prompt",
+      "manifest": "factory/runs/2026-12-29-slot-09-liquid-glass-3d-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T15:08:43.235Z"
+    },
+    {
+      "id": "2026-12-29-slot-10-cinematic-character-portrait-prompt",
+      "manifest": "factory/runs/2026-12-29-slot-10-cinematic-character-portrait-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T15:09:22.806Z"
     },
     {
       "id": "2026-12-30-slot-01-editorial-portrait-ai-prompt",

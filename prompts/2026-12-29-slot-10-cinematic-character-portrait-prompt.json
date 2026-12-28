@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2026-12-29-slot-10-cinematic-character-portrait-prompt",
+  "title": "Кинопортрет фехтовальщицы с поднятой маской",
+  "description": "Стальная маска нависает над лицом фехтовальщицы, на висках блестит пот. Серебряный контровой свет отделяет черный стеганый воротник от темноты. Черно-белый кинопортрет для журнальной обложки и мудборда спортивной моды.",
+  "promptTeaser": "После финального укола фехтовальщица поднимает маску: стальная сетка нависает над влажным лицом. Черно-белый...",
+  "hiddenCharsCount": 240,
+  "prompt": "После финального укола фехтовальщица поднимает маску: стальная сетка нависает над влажным лицом. Черно-белый кинопортрет, прямой взгляд, плечи и верх маски срезаны краями. Формат 2:3, без полей, рамок и надписей. Два узких задних источника дают серебряный контур, слабая вспышка в лоб проявляет поры; оптика 85 мм, f/5.6, капли пота, грубый хлопок.",
+  "category": "ai_portraits",
+  "categoryLabel": "Портрет",
+  "model": "Nano Banana Pro",
+  "board": "ИИ-фотосессии и портреты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-10-cinematic-character-portrait-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-10-cinematic-character-portrait-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "кинематографичный женский портрет",
+    "черно-белый портрет с контровым светом",
+    "фехтовальщица в защитной маске",
+    "спортивная мода журнальный кадр",
+    "портрет с фактурной кожей"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Резкий боковой свет",
+      "append": "Замени слабую фронтальную вспышку жестким источником слева под углом 45 градусов, сохрани тонкий задний контур справа."
+    },
+    {
+      "slot": "palette",
+      "label": "Бордовый воротник",
+      "append": "Сделай кадр цветным: кожа естественного оттенка, сталь холодная, стеганый воротник глубокого бордового цвета, фон черный."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани черты лица и возраст человека с прикрепленного фото, оставь поднятую маску, прямой взгляд и плотное кадрирование."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-29-slot-10-cinematic-character-portrait-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2026-12-29-slot-10-cinematic-character-portrait-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-29-slot-10-cinematic-character-portrait-prompt.json",
+  "publishedAt": "2026-12-29T22:15:00"
+}

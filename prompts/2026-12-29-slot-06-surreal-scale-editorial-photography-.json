@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2026-12-29-slot-06-surreal-scale-editorial-photography-",
+  "title": "Сюрреализм: миниатюрная женщина на пуговице",
+  "description": "На гигантской сливочной пуговице сидит миниатюрная женщина в бордовом шелке. Хлопковая нить похожа на канат, боковое солнце рисует глубокие тени в отверстиях. Сюрреалистичная fashion-фотография для концепции модной кампании.",
+  "promptTeaser": "Женщина ростом три сантиметра сидит на краю отверстия гигантской пуговицы, свесив ноги в тень. Бордовый шелковый...",
+  "hiddenCharsCount": 250,
+  "prompt": "Женщина ростом три сантиметра сидит на краю отверстия гигантской пуговицы, свесив ноги в тень. Бордовый шелковый костюм, хлопковая нить как канат, терракотовый стол. Матовая керамика цвета сливок. Солнце справа под 35 градусов, белый отражатель слева; макро 100 мм, f/11. Вертикаль 2:3, края пуговицы срезаны кадром, без пустого верха, рамок, текста и логотипов.",
+  "category": "concept_art",
+  "categoryLabel": "Сюрреализм",
+  "model": "Midjourney v7",
+  "board": "Концептуальный AI-арт и постеры",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-06-surreal-scale-editorial-photography-.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-06-surreal-scale-editorial-photography-.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "сюрреалистичная модная фотография",
+    "миниатюрный человек среди предметов",
+    "гигантская пуговица из керамики",
+    "игра масштаба в фотографии",
+    "предметный натюрморт с человеком"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Прямая вспышка",
+      "append": "Замени солнечный свет жесткой прямой вспышкой рядом с камерой; сохрани зерно керамики и плотные тени внутри отверстий."
+    },
+    {
+      "slot": "palette",
+      "label": "Кобальтовый шелк",
+      "append": "Замени бордовый цвет костюма на насыщенный кобальтовый, сохрани сливочную керамику и терракотовую поверхность."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность взрослого человека с прикрепленного фото, оставь рост три сантиметра, сидячую позу и шелковый костюм."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-29-slot-06-surreal-scale-editorial-photography-?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=concept_art&utm_content=2026-12-29-slot-06-surreal-scale-editorial-photography-",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-29-slot-06-surreal-scale-editorial-photography-.json",
+  "publishedAt": "2026-12-29T11:50:00"
+}

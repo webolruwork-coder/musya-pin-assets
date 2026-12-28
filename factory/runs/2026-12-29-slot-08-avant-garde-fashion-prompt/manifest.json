@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2026-12-29-slot-08-avant-garde-fashion-prompt",
+  "created_at": "2026-12-28T15:03:39.641Z",
+  "updated_at": "2026-12-28T15:07:46.066Z",
+  "status": "hosted",
+  "search": {
+    "query": "avant garde fashion prompt",
+    "global_query": "avant garde fashion prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShx1jiZsRF38HIpFpFdCFSzpEHBG6IXjDbus3EmKOC3VL0FY/"
+    ],
+    "reference_fingerprints": [
+      "a8a3e52c177e465aeabf3f69767a5bd73c876028644579f50a743e0ea786ea22"
+    ],
+    "pattern_summary": "Угловатая сидячая поза превращает одежду в скульптуру; прямая вспышка разделяет матовый войлок, живую кожу и зеркальный металл."
+  },
+  "content": {
+    "prompt_ru": "Кобальтовые плечи-кубы почти касаются стен: девушка в войлочном пальто сидит боком, словно живая архитектура. Желтая ниша, хромированный табурет, бордовые лаковые туфли. Прямая вспышка над оптикой 50 мм дает резкую тень; видны ворс, швы и поры кожи. Колени по диагонали. Вертикаль 2:3, плотный кроп до краев, без пустого верха, рамок, текста и логотипов.",
+    "title_ru": "Fashion-портрет в пальто с плечами-кубами",
+    "description_ru": "Кобальтовое пальто с плечами-кубами заполняет желтую нишу. Девушка сидит боком на хромированном табурете, бордовые туфли касаются края кадра. Прямая вспышка проявляет ворс войлока. Авангардная мода, идея журнальной фотосессии.",
+    "keywords_ru": [
+      "авангардная модная фотосессия",
+      "скульптурное пальто из войлока",
+      "модный портрет с прямой вспышкой",
+      "кобальтовый и желтый в моде",
+      "геометрические плечи в одежде"
+    ],
+    "recommended_model": "Flux 1.1 Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Боковая вспышка",
+        "append": "Перенеси жесткую вспышку на 45 градусов влево от камеры, сохрани резкую тень и читаемый ворс войлока."
+      },
+      {
+        "slot": "palette",
+        "label": "Красный и ледяной",
+        "append": "Замени кобальтовый цвет пальто на томатно-красный, а желтый цвет ниши на ледяной голубой."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани черты лица, оттенок кожи и прическу человека с прикрепленного фото; оставь пальто с плечами-кубами и сидячую позу."
+      }
+    ],
+    "image_prompt_en": "Avant-garde fashion editorial, one adult woman sitting sideways on a low polished chrome stool inside a butter-yellow architectural niche. She wears a sculptural cobalt-blue boiled-wool felt coat with two oversized cubic shoulders, physically supported by internal tailoring, crisp stitched edges and a fitted waist. Her torso twists toward the camera, one hand rests on her knee, bare knees form a strong diagonal, burgundy patent pointed pumps reach the lower edge. Slicked-back hair, composed direct gaze, natural skin pores and subtle moisture highlights. Thick felt fibers, slight compression at the elbows, visible seams, fine scratches on the chrome stool. Hard direct flash mounted just above the lens, low ambient exposure, sharply defined shadow falling behind her and slightly down the wall. Full-frame camera, 50mm lens, f/8, ISO 100, 1/160 sec. Close camera position, vertical 2:3, tight full-bleed framing edge-to-edge; cubic shoulders nearly touch the upper and side edges, shoes touch the bottom edge. Butter-yellow wall meets a matching matte floor. A single photograph, not a collage. NO text, NO typography, NO logos, NO watermark, NO border, NO empty top margin, no airbrushed plastic skin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-29-slot-08-avant-garde-fashion-prompt/source.png",
+    "final_image": "factory/runs/2026-12-29-slot-08-avant-garde-fashion-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-08-avant-garde-fashion-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-08-avant-garde-fashion-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Fashion и рекламные кампейны в ИИ",
+    "target_url": "https://musya.app/p/2026-12-29-slot-08-avant-garde-fashion-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2026-12-29-slot-08-avant-garde-fashion-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T15:07:46.066Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T15:07:46.066Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-29",
+    "slot_index": 8,
+    "planned_at_local": "2026-12-29T17:05:00",
+    "pillar": "Мода",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-02-high-fashion-flash-photography-campa",
+    "source": "Pinterest public global search",
+    "global_query": "high fashion flash photography campaign",
+    "global_search_report": "factory/runs/2026-12-29-slot-08-avant-garde-fashion-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxcQTC8nSVSVEsSheNWslGDyJ_Sv_AXXL28lkHJO64DTErP3A/",
+        "image_url": "https://i.pinimg.com/474x/7d/1d/cc/7d1dccc782f427861b63aaf44b93311a.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "7d1dccc782f427861b63aaf44b93311a",
+        "notes": "Фото 1: прямая вспышка выхватывает оранжевый ворс из темноты; белая дорожная линия ведет взгляд к фигуре, а короткие световые следы усиливают движение."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwU-anu173S1Ufvn7fMqHFSGoVLTU-T62bCTnkjOVUrPnZN/",
+        "image_url": "https://i.pinimg.com/474x/a2/22/a7/a222a799e0cc7c54b10340185d32eede.jpg",
+        "search_rank": 9,
+        "public_saves": null,
+        "image_key": "a222a799e0cc7c54b10340185d32eede",
+        "notes": "Фото 2: широкий шаг пересекает диагонали перехода; холодный свет вспышки на лице и жакете контрастирует с теплыми отражениями фонарей на мокром асфальте."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShx1jiZsRF38HIpFpFdCFSzpEHBG6IXjDbus3EmKOC3VL0FY/",
+        "image_url": "https://i.pinimg.com/474x/6a/b2/02/6ab2025c296bc244d1b1f23383182470.jpg",
+        "search_rank": 10,
+        "public_saves": null,
+        "image_key": "6ab2025c296bc244d1b1f23383182470",
+        "notes": "Фото 3: коллаж с угловатыми сидячими позами и крупными плечами жакетов. Жесткий фронтальный свет подчеркивает складки ткани, блеск кожи и резкие тени на стенах."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShx1jiZsRF38HIpFpFdCFSzpEHBG6IXjDbus3EmKOC3VL0FY/",
+      "image_url": "https://i.pinimg.com/474x/6a/b2/02/6ab2025c296bc244d1b1f23383182470.jpg",
+      "search_rank": 10,
+      "public_saves": null,
+      "image_key": "6ab2025c296bc244d1b1f23383182470"
+    },
+    "transferred_features": [
+      "Свет: прямая вспышка рядом с осью камеры, отчетливая тень за плечами.",
+      "Композиция: сидячая поза с диагональю коленей и крупной геометрией плеч, тесный кроп.",
+      "Фактура: контраст матовой плотной ткани, естественной кожи и лаковых туфель."
+    ],
+    "deliberate_changes": [
+      "Вместо черного жакета - кобальтовое пальто с двумя огромными плечами-кубами из толстого войлока.",
+      "Вместо бытового интерьера - масляно-желтая ниша и низкий хромированный табурет.",
+      "Вместо коллажа - один вертикальный журнальный кадр с фигурой от края до края."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T15:03:39.641Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T15:07:05.158Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T15:07:34.771Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T15:07:44.593Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T15:07:45.945Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T15:07:46.066Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T15:07:46.066Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

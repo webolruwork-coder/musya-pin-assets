@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2026-12-29-slot-05-stylized-3d-character-portrait-gloss",
+  "title": "3D-портрет фарфоровой лягушки в мохере",
+  "description": "Сиреневая фарфоровая лягушка утопает в персиковом мохере. На тяжелых веках сверкает прозрачная глазурь, прямая вспышка рисует резкую тень. Коллекционный 3D-персонаж для эстетики дизайнерских игрушек и предметного editorial.",
+  "promptTeaser": "Сонная фарфоровая лягушка прячет щеки в персиковом мохере, а тяжелые веки блестят, как леденцы. Стилизованный...",
+  "hiddenCharsCount": 242,
+  "prompt": "Сонная фарфоровая лягушка прячет щеки в персиковом мохере, а тяжелые веки блестят, как леденцы. Стилизованный 3D-персонаж, сиреневая глазурь, крошечные черные глаза. Портрет 2:3 до краев, макушка срезана, без пустот сверху. Холодная вспышка в лоб, оптика 85 мм: резкая тень, кракелюр, влажные блики и отдельные ворсинки. Без текста, рамок и логотипов.",
+  "category": "3d_liquid_glass",
+  "categoryLabel": "3D и материалы",
+  "model": "Nano Banana Pro",
+  "board": "3D и Liquid Glass промпты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-05-stylized-3d-character-portrait-gloss.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-05-stylized-3d-character-portrait-gloss.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "стилизованный трехмерный персонаж",
+    "фарфоровая лягушка",
+    "глянцевый портрет персонажа",
+    "коллекционная дизайнерская игрушка",
+    "сиреневая глазурь и мохер"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Теплая вспышка",
+      "append": "Сделай прямую вспышку теплой, сохрани компактные блики на глазури и четкую тень на фоне."
+    },
+    {
+      "slot": "palette",
+      "label": "Фисташка и вишня",
+      "append": "Замени сиреневую глазурь на фисташковую, персиковый мохер на темно-вишневый, фон на бледно-зеленый."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Перенеси выражение глаз и наклон головы с прикрепленного фото на фарфоровую лягушку, сохрани ее стилизованную анатомию и мохеровый воротник."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-29-slot-05-stylized-3d-character-portrait-gloss?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2026-12-29-slot-05-stylized-3d-character-portrait-gloss",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-29-slot-05-stylized-3d-character-portrait-gloss.json",
+  "publishedAt": "2026-12-29T08:40:00"
+}

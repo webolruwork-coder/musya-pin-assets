@@ -1,0 +1,191 @@
+{
+  "version": 2,
+  "id": "2026-12-29-slot-07-skincare-texture-macro-prompt",
+  "created_at": "2026-12-28T15:03:39.638Z",
+  "updated_at": "2026-12-28T15:07:04.213Z",
+  "status": "hosted",
+  "search": {
+    "query": "skincare texture macro prompt",
+    "global_query": "skincare texture macro prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShzQNgwoqMEBebob25LhsrqvgXIKhLnZuXCHstCYEoPm_uUvSQ/"
+    ],
+    "reference_fingerprints": [
+      "a1bf49564bf51e0429b59a3026724d552306b305837302deef6e6ff0ca2a73cf"
+    ],
+    "pattern_summary": "Изогнутая диагональ ведет взгляд через кадр, а узкие блики делают прозрачный гель почти осязаемым."
+  },
+  "content": {
+    "prompt_ru": "На щеке застыла розовая волна геля: хромированная лопатка тянет ее край, оставляя пять тонких борозд. Бьюти-макро, кожа заполняет весь кадр 2:3, уголок глаза у верхнего края. Жесткая вспышка в лоб, макрооптика 100 мм, f/11: видны поры, пушок, пузырьки и влажные блики прозрачного геля. Без ретуши кожи, пустых полей, рамок, текста и логотипов.",
+    "title_ru": "Бьюти-макро с розовой волной геля на щеке",
+    "description_ru": "Прозрачный розовый гель лежит на щеке густой волной. Серебристая лопатка оставляет тонкие бороздки, прямая вспышка выделяет поры и пузырьки. Бьюти-макро для рекламы ухода за кожей и журнальной подборки косметических текстур.",
+    "keywords_ru": [
+      "макро текстуры косметики",
+      "гель на коже крупным планом",
+      "бьюти кадр с прямой вспышкой",
+      "рекламная фотография ухода",
+      "влажная кожа и прозрачный гель"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Боковой жесткий свет",
+        "append": "Замени фронтальную вспышку жестким светом слева под углом 45 градусов, подчеркни тени от бороздок геля."
+      },
+      {
+        "slot": "palette",
+        "label": "Медовый гель",
+        "append": "Замени розовый оттенок геля на прозрачный медово-золотистый, сохрани естественный цвет кожи и серебристую лопатку."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани тон кожи, форму щеки и уголка глаза с прикрепленного фото, оставь макрокадрирование и диагональный мазок геля."
+      }
+    ],
+    "image_prompt_en": "High-fashion skincare texture macro photograph, vertical 2:3, tight full-bleed framing edge-to-edge. An adult woman's cheek fills the entire image, with only the outer corner of one eye entering the upper left edge. A thick translucent tea-rose skincare gel swatch curves diagonally across the cheek like a small breaking wave. Its raised leading edge is gathered by a polished stainless-steel cosmetic spatula entering from the lower right, leaving five distinct curved grooves in the viscous gel. Clearly visible skin pores beneath the transparent product, fine facial peach fuzz, a few tiny trapped air bubbles, realistic hydrated sheen. The gel must look like a topical skincare product, not a rigid ornament or makeup mask. Hard direct frontal flash slightly above the lens produces narrow white specular highlights, a crisp small shadow beneath the gel ridge and subtle refractive light patterns on the skin. Use a 100mm macro lens at f/11, focus on the gel ridge and surrounding pores, gentle falloff toward the distant eye corner. Warm natural skin tones, pale rose gel, cool silver reflections. No skin smoothing, no plastic skin, no decorative flowers, no jewelry, no packaging. No text, no typography, no logos, no watermark, no border, no empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-29-slot-07-skincare-texture-macro-prompt/source.png",
+    "final_image": "factory/runs/2026-12-29-slot-07-skincare-texture-macro-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-07-skincare-texture-macro-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-07-skincare-texture-macro-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Beauty-макро и косметика в ИИ",
+    "target_url": "https://musya.app/p/2026-12-29-slot-07-skincare-texture-macro-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2026-12-29-slot-07-skincare-texture-macro-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T15:07:04.213Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T15:07:04.213Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-29",
+    "slot_index": 7,
+    "planned_at_local": "2026-12-29T13:35:00",
+    "pillar": "Beauty",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-01-avant-garde-beauty-photography-edito",
+    "source": "Pinterest public global search",
+    "global_query": "avant garde beauty photography editorial",
+    "global_search_report": "factory/runs/2026-12-29-slot-07-skincare-texture-macro-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 23,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxG_MEHYA6X8sb8I1S-G2xphf8E-6WWj7YSs3i43EjVP3nZWQ/",
+        "image_url": "https://i.pinimg.com/474x/d2/54/a3/d254a3f9fccfdb8683cae6a37e0bfb9f.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "d254a3f9fccfdb8683cae6a37e0bfb9f",
+        "notes": "Фото 1: рассыпчатый красный пигмент и золотистый блеск образуют широкую маску вокруг глаз. Мягкий свет отделяет гладкую кожу от сухих веточек и черных пайеток."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzQNgwoqMEBebob25LhsrqvgXIKhLnZuXCHstCYEoPm_uUvSQ/",
+        "image_url": "https://i.pinimg.com/474x/ea/0f/cd/ea0fcd896c9a4321df6fb9feb101882b.jpg",
+        "search_rank": 7,
+        "public_saves": null,
+        "image_key": "ea0fcd896c9a4321df6fb9feb101882b",
+        "notes": "Фото 2: изогнутая бордовая форма пересекает глаз по диагонали. Направленный свет создает узкие блики на ее гладкой поверхности, а кобальтовый фон усиливает цветовой контраст."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxs_XoLVkyVshNWxxsT_gkqxCJINQMpvdW0g1KcYFwIiJlr/",
+        "image_url": "https://i.pinimg.com/474x/7b/84/46/7b8446a3028b8218f6dbe2aa037dee0c.jpg",
+        "search_rank": 9,
+        "public_saves": null,
+        "image_key": "7b8446a3028b8218f6dbe2aa037dee0c",
+        "notes": "Фото 3: мелкие цветы плотно обрамляют глаза и шею, контрастируя с крупными гладкими завитками волос. Фронтальный свет выделяет влажный блеск кожи на розовом фоне."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShzQNgwoqMEBebob25LhsrqvgXIKhLnZuXCHstCYEoPm_uUvSQ/",
+      "image_url": "https://i.pinimg.com/474x/ea/0f/cd/ea0fcd896c9a4321df6fb9feb101882b.jpg",
+      "search_rank": 7,
+      "public_saves": null,
+      "image_key": "ea0fcd896c9a4321df6fb9feb101882b"
+    },
+    "transferred_features": [
+      "Свет: направленные блики на влажной поверхности и отчетливый рельеф кожи.",
+      "Композиция: асимметричная изогнутая диагональ как главный акцент плотного кадра.",
+      "Фактура: контраст гладкого глянца, естественных пор и холодной металлической кромки."
+    ],
+    "deliberate_changes": [
+      "Вместо портрета с декоративной маской - макро ухода за кожей: прозрачный розовый гель на щеке.",
+      "Цветную форму заменяет густой мазок с бороздками от косметической лопатки; одежда, серьги и фон исключены."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T15:03:39.638Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T15:06:17.252Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T15:06:43.375Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T15:07:02.648Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T15:07:04.121Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T15:07:04.213Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T15:07:04.213Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

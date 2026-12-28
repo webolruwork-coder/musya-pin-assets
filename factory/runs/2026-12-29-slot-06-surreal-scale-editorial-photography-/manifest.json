@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2026-12-29-slot-06-surreal-scale-editorial-photography-",
+  "created_at": "2026-12-28T15:03:39.634Z",
+  "updated_at": "2026-12-28T15:06:15.216Z",
+  "status": "hosted",
+  "search": {
+    "query": "surreal scale editorial photography prompt",
+    "global_query": "surreal scale editorial photography prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwEscqS-Ygs8jeuxtPAZP8VYryhr4W37kD-lGGrrVn9-KGgvQ/"
+    ],
+    "reference_fingerprints": [
+      "089aea05eb02a9b897804bfaef5de985df33176bfc322c27929751f324cb9496"
+    ],
+    "pattern_summary": "Спокойный предметный натюрморт превращается в fashion-сцену благодаря резкому контрасту масштаба человека и бытовой детали."
+  },
+  "content": {
+    "prompt_ru": "Женщина ростом три сантиметра сидит на краю отверстия гигантской пуговицы, свесив ноги в тень. Бордовый шелковый костюм, хлопковая нить как канат, терракотовый стол. Матовая керамика цвета сливок. Солнце справа под 35 градусов, белый отражатель слева; макро 100 мм, f/11. Вертикаль 2:3, края пуговицы срезаны кадром, без пустого верха, рамок, текста и логотипов.",
+    "title_ru": "Сюрреализм: миниатюрная женщина на пуговице",
+    "description_ru": "На гигантской сливочной пуговице сидит миниатюрная женщина в бордовом шелке. Хлопковая нить похожа на канат, боковое солнце рисует глубокие тени в отверстиях. Сюрреалистичная fashion-фотография для концепции модной кампании.",
+    "keywords_ru": [
+      "сюрреалистичная модная фотография",
+      "миниатюрный человек среди предметов",
+      "гигантская пуговица из керамики",
+      "игра масштаба в фотографии",
+      "предметный натюрморт с человеком"
+    ],
+    "recommended_model": "Midjourney v7",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Прямая вспышка",
+        "append": "Замени солнечный свет жесткой прямой вспышкой рядом с камерой; сохрани зерно керамики и плотные тени внутри отверстий."
+      },
+      {
+        "slot": "palette",
+        "label": "Кобальтовый шелк",
+        "append": "Замени бордовый цвет костюма на насыщенный кобальтовый, сохрани сливочную керамику и терракотовую поверхность."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность взрослого человека с прикрепленного фото, оставь рост три сантиметра, сидячую позу и шелковый костюм."
+      }
+    ],
+    "image_prompt_en": "Surreal-scale luxury fashion editorial photograph, vertical 2:3, tight full-bleed framing edge-to-edge. An enormous 18 cm ivory ceramic four-hole shirt button rests at a slight angle on a terracotta plaster tabletop. A realistically photographed adult woman only 3 cm tall sits on the inner rim of the nearest button hole, her legs dangling into its dark opening. She wears a deep burgundy silk trouser suit and tiny pointed leather shoes, one palm resting on the ceramic for support. Preserve natural human anatomy and skin texture, not a doll or a 3D figurine. Thick ivory cotton thread passes through the two rear holes, its twisted fibers appearing rope-sized beside her. All four holes remain legible. The button dominates the frame, its outer rim cropped by the top and side edges; the woman is placed near the lower-right third. Camera at a steep three-quarter overhead angle, 100 mm macro lens, f/11, focus on the woman, adjacent ceramic rim and cotton fibers. Warm direct sunlight enters from camera right at 35 degrees, producing crisp elongated shadows inside the holes and across the tabletop; a small white bounce card provides subtle fill from the left. Unglazed ceramic micrograin, tiny surface imperfections, dry plaster pores, individual cotton fibers and fine silk folds. Restrained ivory, terracotta and burgundy palette. Physically coherent contact shadows and scale. NO text, NO typography, NO logos, NO watermark, NO borders, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-29-slot-06-surreal-scale-editorial-photography-/source.png",
+    "final_image": "factory/runs/2026-12-29-slot-06-surreal-scale-editorial-photography-/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-06-surreal-scale-editorial-photography-.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-06-surreal-scale-editorial-photography-.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Концептуальный AI-арт и постеры",
+    "target_url": "https://musya.app/p/2026-12-29-slot-06-surreal-scale-editorial-photography-?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=concept_art&utm_content=2026-12-29-slot-06-surreal-scale-editorial-photography-",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T15:06:15.216Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T15:06:15.216Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-29",
+    "slot_index": 6,
+    "planned_at_local": "2026-12-29T11:50:00",
+    "pillar": "Сюрреализм",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-03-ai-product-photography-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "AI product photography prompt",
+    "global_search_report": "factory/runs/2026-12-29-slot-06-surreal-scale-editorial-photography-/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShziM-pmcePfjF4xHwmm0pnowYDTwH-Ix2uF-pmtomVYm4F_YA/",
+        "image_url": "https://i.pinimg.com/474x/8c/e6/1f/8ce61f483ec8e0ef5f7ca9440b9291f8.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "8ce61f483ec8e0ef5f7ca9440b9291f8",
+        "notes": "Фото 1: в темных предметных миниатюрах узкие световые полосы выделяют грани флакона, сохраняя глубокий черный фон."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwEscqS-Ygs8jeuxtPAZP8VYryhr4W37kD-lGGrrVn9-KGgvQ/",
+        "image_url": "https://i.pinimg.com/474x/52/a6/58/52a658d39a416e9f8a1b4a836a7c0149.jpg",
+        "search_rank": 3,
+        "public_saves": null,
+        "image_key": "52a658d39a416e9f8a1b4a836a7c0149",
+        "notes": "Фото 2: в сцене у окна боковой солнечный свет подчеркивает матовую керамику кружки и оставляет длинную тень на теплой поверхности."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyHqgSpUtb9vAe0katEvE51bps9UcVYYFpfDn2XV7IoUuW8HQ/",
+        "image_url": "https://i.pinimg.com/474x/45/bf/3c/45bf3c657879cef22d3250a8fe966caf.jpg",
+        "search_rank": 7,
+        "public_saves": null,
+        "image_key": "45bf3c657879cef22d3250a8fe966caf",
+        "notes": "Фото 3: в верхнем левом углу гладкое стекло флакона контрастирует с грубой каменной опорой; диагональный наклон делает композицию динамичной."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwEscqS-Ygs8jeuxtPAZP8VYryhr4W37kD-lGGrrVn9-KGgvQ/",
+      "image_url": "https://i.pinimg.com/474x/52/a6/58/52a658d39a416e9f8a1b4a836a7c0149.jpg",
+      "search_rank": 3,
+      "public_saves": null,
+      "image_key": "52a658d39a416e9f8a1b4a836a7c0149"
+    },
+    "transferred_features": [
+      "Теплый направленный свет справа через окно, четкие падающие тени и слабое отраженное заполнение слева.",
+      "Один доминирующий предмет, ракурс сверху под углом и тесное кадрирование без свободной зоны над сценой.",
+      "Матовая керамика с мелким зерном, подчеркнутым скользящим боковым светом."
+    ],
+    "deliberate_changes": [
+      "Вместо кружки показана гигантская керамическая пуговица на терракотовой поверхности.",
+      "На краю одного отверстия сидит женщина ростом три сантиметра в бордовом шелковом костюме.",
+      "Толстая хлопковая нить проходит через соседние отверстия и становится канатом рядом с миниатюрной героиней."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T15:03:39.634Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T15:05:22.237Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T15:05:51.914Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T15:06:13.678Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T15:06:15.128Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T15:06:15.216Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T15:06:15.216Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

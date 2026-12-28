@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 83,
+  "count": 90,
   "items": [
     {
       "slug": "2027-01-02-slot-03-ai-product-photography-prompt",
@@ -135,6 +135,17 @@
       "publishedAt": "2026-12-30T10:15:00"
     },
     {
+      "slug": "2026-12-29-slot-10-cinematic-character-portrait-prompt",
+      "title": "Кинопортрет фехтовальщицы с поднятой маской",
+      "promptTeaser": "После финального укола фехтовальщица поднимает маску: стальная сетка нависает над влажным лицом. Черно-белый...",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-10-cinematic-character-portrait-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-10-cinematic-character-portrait-prompt.png",
+      "publishedAt": "2026-12-29T22:15:00"
+    },
+    {
       "slug": "2026-12-29-slot-03-ai-product-photography-prompt",
       "title": "Предметный люкс: серебряный браслет на сливочном масле",
       "promptTeaser": "Серебряный браслет тонет в волнах сливочного масла - ювелирная витрина стала десертом. Завитки масла заполняют...",
@@ -144,6 +155,28 @@
       "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-03-ai-product-photography-prompt.png",
       "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-03-ai-product-photography-prompt.png",
       "publishedAt": "2026-12-29T20:25:00"
+    },
+    {
+      "slug": "2026-12-29-slot-09-liquid-glass-3d-prompt",
+      "title": "3D-персонаж: стеклянный осьминог с коралловой каплей",
+      "promptTeaser": "Стеклянный осьминог хранит коралловую каплю, а его черное щупальце рисует волну поперек тела. Стилизованный...",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-09-liquid-glass-3d-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-09-liquid-glass-3d-prompt.png",
+      "publishedAt": "2026-12-29T18:45:00"
+    },
+    {
+      "slug": "2026-12-29-slot-08-avant-garde-fashion-prompt",
+      "title": "Fashion-портрет в пальто с плечами-кубами",
+      "promptTeaser": "Кобальтовые плечи-кубы почти касаются стен: девушка в войлочном пальто сидит боком, словно живая архитектура...",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-08-avant-garde-fashion-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-08-avant-garde-fashion-prompt.png",
+      "publishedAt": "2026-12-29T17:05:00"
     },
     {
       "slug": "2026-12-29-slot-02-high-fashion-flash-photography-campa",
@@ -157,6 +190,28 @@
       "publishedAt": "2026-12-29T15:20:00"
     },
     {
+      "slug": "2026-12-29-slot-07-skincare-texture-macro-prompt",
+      "title": "Бьюти-макро с розовой волной геля на щеке",
+      "promptTeaser": "На щеке застыла розовая волна геля: хромированная лопатка тянет ее край, оставляя пять тонких борозд...",
+      "category": "beauty_macro",
+      "categoryLabel": "Beauty",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-07-skincare-texture-macro-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-07-skincare-texture-macro-prompt.png",
+      "publishedAt": "2026-12-29T13:35:00"
+    },
+    {
+      "slug": "2026-12-29-slot-06-surreal-scale-editorial-photography-",
+      "title": "Сюрреализм: миниатюрная женщина на пуговице",
+      "promptTeaser": "Женщина ростом три сантиметра сидит на краю отверстия гигантской пуговицы, свесив ноги в тень. Бордовый шелковый...",
+      "category": "concept_art",
+      "categoryLabel": "Сюрреализм",
+      "model": "Midjourney v7",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-06-surreal-scale-editorial-photography-.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-06-surreal-scale-editorial-photography-.png",
+      "publishedAt": "2026-12-29T11:50:00"
+    },
+    {
       "slug": "2026-12-29-slot-01-avant-garde-beauty-photography-edito",
       "title": "Бьюти-макро со стеклянным кольцом у щеки",
       "promptTeaser": "Тяжелое стеклянное кольцо у щеки укрупняет веснушки, а губы блестят лавандовым лаком. Бьюти-макро, лицо по...",
@@ -166,6 +221,28 @@
       "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-01-avant-garde-beauty-photography-edito.png",
       "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-01-avant-garde-beauty-photography-edito.png",
       "publishedAt": "2026-12-29T10:15:00"
+    },
+    {
+      "slug": "2026-12-29-slot-05-stylized-3d-character-portrait-gloss",
+      "title": "3D-портрет фарфоровой лягушки в мохере",
+      "promptTeaser": "Сонная фарфоровая лягушка прячет щеки в персиковом мохере, а тяжелые веки блестят, как леденцы. Стилизованный...",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-05-stylized-3d-character-portrait-gloss.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-05-stylized-3d-character-portrait-gloss.png",
+      "publishedAt": "2026-12-29T08:40:00"
+    },
+    {
+      "slug": "2026-12-29-slot-04-editorial-portrait-ai-prompt",
+      "title": "Журнальный портрет в воротнике из черного фарфора",
+      "promptTeaser": "Черный фарфор раскрывается вокруг лица, словно раковина: портрет с воротником до скул на шафранном фоне. Волосы...",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-04-editorial-portrait-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-04-editorial-portrait-ai-prompt.png",
+      "publishedAt": "2026-12-29T07:10:00"
     },
     {
       "slug": "2026-12-28-slot-03-fashion-campaign-ai-prompt",

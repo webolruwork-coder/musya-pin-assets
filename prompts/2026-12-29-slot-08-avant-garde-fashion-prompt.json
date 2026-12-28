@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2026-12-29-slot-08-avant-garde-fashion-prompt",
+  "title": "Fashion-портрет в пальто с плечами-кубами",
+  "description": "Кобальтовое пальто с плечами-кубами заполняет желтую нишу. Девушка сидит боком на хромированном табурете, бордовые туфли касаются края кадра. Прямая вспышка проявляет ворс войлока. Авангардная мода, идея журнальной фотосессии.",
+  "promptTeaser": "Кобальтовые плечи-кубы почти касаются стен: девушка в войлочном пальто сидит боком, словно живая архитектура...",
+  "hiddenCharsCount": 246,
+  "prompt": "Кобальтовые плечи-кубы почти касаются стен: девушка в войлочном пальто сидит боком, словно живая архитектура. Желтая ниша, хромированный табурет, бордовые лаковые туфли. Прямая вспышка над оптикой 50 мм дает резкую тень; видны ворс, швы и поры кожи. Колени по диагонали. Вертикаль 2:3, плотный кроп до краев, без пустого верха, рамок, текста и логотипов.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-08-avant-garde-fashion-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-08-avant-garde-fashion-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "авангардная модная фотосессия",
+    "скульптурное пальто из войлока",
+    "модный портрет с прямой вспышкой",
+    "кобальтовый и желтый в моде",
+    "геометрические плечи в одежде"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Боковая вспышка",
+      "append": "Перенеси жесткую вспышку на 45 градусов влево от камеры, сохрани резкую тень и читаемый ворс войлока."
+    },
+    {
+      "slot": "palette",
+      "label": "Красный и ледяной",
+      "append": "Замени кобальтовый цвет пальто на томатно-красный, а желтый цвет ниши на ледяной голубой."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани черты лица, оттенок кожи и прическу человека с прикрепленного фото; оставь пальто с плечами-кубами и сидячую позу."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-29-slot-08-avant-garde-fashion-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2026-12-29-slot-08-avant-garde-fashion-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-29-slot-08-avant-garde-fashion-prompt.json",
+  "publishedAt": "2026-12-29T17:05:00"
+}

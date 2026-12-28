@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2026-12-29-slot-07-skincare-texture-macro-prompt",
+  "title": "Бьюти-макро с розовой волной геля на щеке",
+  "description": "Прозрачный розовый гель лежит на щеке густой волной. Серебристая лопатка оставляет тонкие бороздки, прямая вспышка выделяет поры и пузырьки. Бьюти-макро для рекламы ухода за кожей и журнальной подборки косметических текстур.",
+  "promptTeaser": "На щеке застыла розовая волна геля: хромированная лопатка тянет ее край, оставляя пять тонких борозд...",
+  "hiddenCharsCount": 243,
+  "prompt": "На щеке застыла розовая волна геля: хромированная лопатка тянет ее край, оставляя пять тонких борозд. Бьюти-макро, кожа заполняет весь кадр 2:3, уголок глаза у верхнего края. Жесткая вспышка в лоб, макрооптика 100 мм, f/11: видны поры, пушок, пузырьки и влажные блики прозрачного геля. Без ретуши кожи, пустых полей, рамок, текста и логотипов.",
+  "category": "beauty_macro",
+  "categoryLabel": "Beauty",
+  "model": "Nano Banana Pro",
+  "board": "Beauty-макро и косметика в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-07-skincare-texture-macro-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-07-skincare-texture-macro-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "макро текстуры косметики",
+    "гель на коже крупным планом",
+    "бьюти кадр с прямой вспышкой",
+    "рекламная фотография ухода",
+    "влажная кожа и прозрачный гель"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Боковой жесткий свет",
+      "append": "Замени фронтальную вспышку жестким светом слева под углом 45 градусов, подчеркни тени от бороздок геля."
+    },
+    {
+      "slot": "palette",
+      "label": "Медовый гель",
+      "append": "Замени розовый оттенок геля на прозрачный медово-золотистый, сохрани естественный цвет кожи и серебристую лопатку."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани тон кожи, форму щеки и уголка глаза с прикрепленного фото, оставь макрокадрирование и диагональный мазок геля."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-29-slot-07-skincare-texture-macro-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2026-12-29-slot-07-skincare-texture-macro-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-29-slot-07-skincare-texture-macro-prompt.json",
+  "publishedAt": "2026-12-29T13:35:00"
+}

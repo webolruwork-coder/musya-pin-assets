@@ -1,0 +1,196 @@
+{
+  "version": 2,
+  "id": "2026-12-29-slot-10-cinematic-character-portrait-prompt",
+  "created_at": "2026-12-28T15:03:39.654Z",
+  "updated_at": "2026-12-28T15:09:22.806Z",
+  "status": "hosted",
+  "search": {
+    "query": "cinematic character portrait prompt",
+    "global_query": "cinematic character portrait prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShz4hGwTJX9FFjt19hQxvI6mrJG_9C-6aCRApDwjmpmQuHAetA/"
+    ],
+    "reference_fingerprints": [
+      "e0dc74e5c7815f9cc447193633d85d4c6cc6d2087b5d5398725642415ab52a7d"
+    ],
+    "pattern_summary": "Серебряный контур отделяет темный силуэт от черноты, а сдержанный фронтальный свет делает взгляд главным акцентом."
+  },
+  "content": {
+    "prompt_ru": "После финального укола фехтовальщица поднимает маску: стальная сетка нависает над влажным лицом. Черно-белый кинопортрет, прямой взгляд, плечи и верх маски срезаны краями. Формат 2:3, без полей, рамок и надписей. Два узких задних источника дают серебряный контур, слабая вспышка в лоб проявляет поры; оптика 85 мм, f/5.6, капли пота, грубый хлопок.",
+    "title_ru": "Кинопортрет фехтовальщицы с поднятой маской",
+    "description_ru": "Стальная маска нависает над лицом фехтовальщицы, на висках блестит пот. Серебряный контровой свет отделяет черный стеганый воротник от темноты. Черно-белый кинопортрет для журнальной обложки и мудборда спортивной моды.",
+    "keywords_ru": [
+      "кинематографичный женский портрет",
+      "черно-белый портрет с контровым светом",
+      "фехтовальщица в защитной маске",
+      "спортивная мода журнальный кадр",
+      "портрет с фактурной кожей"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Резкий боковой свет",
+        "append": "Замени слабую фронтальную вспышку жестким источником слева под углом 45 градусов, сохрани тонкий задний контур справа."
+      },
+      {
+        "slot": "palette",
+        "label": "Бордовый воротник",
+        "append": "Сделай кадр цветным: кожа естественного оттенка, сталь холодная, стеганый воротник глубокого бордового цвета, фон черный."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани черты лица и возраст человека с прикрепленного фото, оставь поднятую маску, прямой взгляд и плотное кадрирование."
+      }
+    ],
+    "image_prompt_en": "Cinematic black-and-white character portrait of a female fencer in her forties immediately after a bout, looking directly into the camera with quiet resolve. Her fencing mask is pushed up above her forehead, its curved woven steel mesh forming a sculptural arch, with the crown cropped by the upper edge. Damp short hair clings to her temples. She wears an unbranded black quilted cotton fencing jacket with a worn padded collar. Vertical 2:3, tight full-bleed framing edge-to-edge, one continuous photographic frame, shoulders cropped on both sides, absolutely no empty top margin. Black studio background almost entirely concealed by the subject. Two narrow gridded strip lights behind her at rear left and rear right create precise silver rims along the mesh, ears and shoulders; a low-powered direct frontal flash two stops below the rim lights reveals her eyes and facial structure without flattening the shadows. 85mm portrait lens, f/5.6, focus on the eyes, legible mesh texture near the forehead. Natural pores, fine lines, tiny sweat beads, individual wet strands, brushed steel wear and coarse cotton fibers. Deep blacks, controlled silver highlights, subtle film grain, no airbrushed skin. NO text, NO typography, NO logos, NO watermark, NO border, NO collage.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-29-slot-10-cinematic-character-portrait-prompt/source.png",
+    "final_image": "factory/runs/2026-12-29-slot-10-cinematic-character-portrait-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-29-slot-10-cinematic-character-portrait-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-29-slot-10-cinematic-character-portrait-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "ИИ-фотосессии и портреты",
+    "target_url": "https://musya.app/p/2026-12-29-slot-10-cinematic-character-portrait-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2026-12-29-slot-10-cinematic-character-portrait-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T15:09:22.806Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T15:09:22.806Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-29",
+    "slot_index": 10,
+    "planned_at_local": "2026-12-29T22:15:00",
+    "pillar": "Портрет",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2027-01-01-slot-01-cinematic-character-portrait-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "cinematic character portrait prompt",
+    "global_search_report": "factory/runs/2026-12-29-slot-10-cinematic-character-portrait-prompt/research.json",
+    "date_range": "2026-12-27",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxUk8E0EvAQ4eiTahnkyAcjOx0s4LrcdgkFEpKzSFlviwg9YA/",
+        "image_url": "https://i.pinimg.com/474x/1e/9b/c2/1e9bc2d3b569fee53c90991bb8c87beb.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "1e9bc2d3b569fee53c90991bb8c87beb",
+        "notes": "Фото 1: одинаковый мягкий свет и светлый фон сохраняют читаемость черной одежды при смене ракурса; повтор фигуры создает ритм."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxY_fqa0HLVem5TXdu2ILzDe6RNLflaRwzonDFfXECuNfz-/",
+        "image_url": "https://i.pinimg.com/474x/dc/28/a0/dc28a007bad1d2b8878d4300bf8b33c3.jpg",
+        "search_rank": 3,
+        "public_saves": null,
+        "image_key": "dc28a007bad1d2b8878d4300bf8b33c3",
+        "notes": "Фото 2: низкое янтарное солнце подсвечивает кудри сзади, лицо остается в прохладной тени; тесный боковой ракурс усиливает камерность."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShz4hGwTJX9FFjt19hQxvI6mrJG_9C-6aCRApDwjmpmQuHAetA/",
+        "image_url": "https://i.pinimg.com/474x/bb/25/b8/bb25b8ddcdceb1c9a2ab4a2225dc5c33.jpg",
+        "search_rank": 4,
+        "public_saves": null,
+        "image_key": "bb25b8ddcdceb1c9a2ab4a2225dc5c33",
+        "notes": "Фото 3: узкий контровой свет очерчивает волосы, уши и плечи на черном фоне; слабый фронтальный свет удерживает взгляд в центре монохромного портрета."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShz4hGwTJX9FFjt19hQxvI6mrJG_9C-6aCRApDwjmpmQuHAetA/",
+      "image_url": "https://i.pinimg.com/474x/bb/25/b8/bb25b8ddcdceb1c9a2ab4a2225dc5c33.jpg",
+      "search_rank": 4,
+      "public_saves": null,
+      "image_key": "bb25b8ddcdceb1c9a2ab4a2225dc5c33"
+    },
+    "transferred_features": [
+      "Два узких задних источника рисуют серебряный контур, слабая прямая вспышка проявляет глаза.",
+      "Фронтальный портрет по плечи, строгая центральная ось, маска и плечи уходят за края.",
+      "Влажная кожа с порами, отдельные пряди волос, стальная сетка и грубый стеганый хлопок."
+    ],
+    "deliberate_changes": [
+      "Вместо молодого мужчины - взрослая фехтовальщица после поединка.",
+      "Над лицом поднята защитная маска, ее металлическая сетка формирует скульптурную дугу.",
+      "Убрано свободное пространство сверху, кадр плотно заполнен лицом и экипировкой."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T15:03:39.654Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T15:08:44.128Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T15:09:06.463Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T15:09:21.452Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T15:09:22.730Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T15:09:22.806Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T15:09:22.806Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}
