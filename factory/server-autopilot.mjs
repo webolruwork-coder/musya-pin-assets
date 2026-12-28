@@ -11,6 +11,7 @@ import { fileURLToPath } from "node:url";
 
 import { generateAllRssFeeds } from "./build-rss-feeds.mjs";
 import {
+  dailyTargetForDate,
   autoApprovalEligible,
   buildTargetUrl,
   fingerprintReference,
@@ -327,7 +328,7 @@ async function collectReport(manifest, config, used, searchState) {
   }
   const reports = [];
   const state = await readJson(STATE_PATH);
-  for (const run of state.runs.slice(-45).reverse()) {
+  for (const run of state.runs.slice(-130).reverse()) {
     if (run.id === manifest.id) continue;
     const name = path.join(FACTORY_DIR, "runs", run.id, "research.json");
     const record = await readJson(name).catch(e => { if (e.code !== "ENOENT") throw e; });
@@ -458,7 +459,7 @@ export function pendingDates(runs, today, count, target, maxDays) {
   for (let offset = 1; offset <= target && dates.length < maxDays; offset++) {
     const date = addDaysIso(today, offset);
     const ready = runs.filter(r => r.id.startsWith(date + "-slot-") && r.status === "hosted");
-    if (ready.length < count) dates.push(date);
+    if (ready.length < (typeof count === "function" ? count(date) : count)) dates.push(date);
   }
   return dates;
 }
@@ -497,7 +498,7 @@ async function main(rssOutDir, rssOnly) {
   const state = await readJson(STATE_PATH);
   const today = mskTodayIso();
 
-  const count = config.production.daily_target;
+  const count = date => dailyTargetForDate(config, date);
   if (config.production.approval_mode !== "automatic_quality_gate") {
     throw new Error("Automatic approval is disabled");
   }
@@ -520,7 +521,7 @@ async function main(rssOutDir, rssOnly) {
       });
       const refreshedState = await readJson(STATE_PATH);
       const dayRuns = (refreshedState.runs || []).filter((r) => r.id.startsWith(`${cursorDate}-`));
-      if (dayRuns.length !== count) throw new Error("Unexpected slot count for " + cursorDate);
+      if (dayRuns.length !== count(cursorDate)) throw new Error("Unexpected slot count for " + cursorDate);
       for (const run of dayRuns) {
         if (run.status === "hosted") continue;
         await processSingleRun({

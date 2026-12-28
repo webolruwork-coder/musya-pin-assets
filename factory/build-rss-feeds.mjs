@@ -6,7 +6,7 @@ import path from "node:path";
 import process from "node:process";
 import { fileURLToPath } from "node:url";
 
-import { buildTargetUrl, loadManifest, readJson, resolvePillarMeta } from "./cli.mjs";
+import { dailyTargetForDate, buildTargetUrl, loadManifest, readJson, resolvePillarMeta } from "./cli.mjs";
 import { escapeXml, sanitizeRussianStyle } from "./render.mjs";
 
 const FACTORY_DIR = path.dirname(fileURLToPath(import.meta.url));
@@ -249,7 +249,7 @@ export async function generateAllRssFeeds({
   let readyThrough = null;
   for (let offset = 0; offset <= builtItems.length; offset++) {
     const day = new Date(Date.parse(today) + offset * 86400000).toISOString().slice(0, 10);
-    if (builtItems.filter(item => item.id.startsWith(day + "-slot-")).length < config.production.daily_target) break;
+    if (builtItems.filter(item => item.id.startsWith(day + "-slot-")).length < dailyTargetForDate(config, day)) break;
     readyThrough = day;
   }
   const statusPayload = {

@@ -84,7 +84,10 @@
     "queue_target_days": 7
   },
   "production": {
-    "daily_target": 3,
+    "daily_target": 10,
+    "start_date": "2026-12-29",
+    "previous_daily_target": 3,
+    "rotation_step": 3,
     "scale_presets": {
       "warmup_weeks_1_3": { "daily_target": 3, "schedule_times": ["10:15", "15:20", "20:25"] },
       "growth_weeks_4_6": { "daily_target": 5, "schedule_times": ["09:20", "12:40", "16:00", "19:15", "22:10"] },
@@ -92,7 +95,7 @@
     },
     "buffer_days": 3,
     "approval_mode": "automatic_quality_gate",
-    "schedule_times": ["10:15", "15:20", "20:25"],
+    "schedule_times": ["10:15", "15:20", "20:25", "07:10", "08:40", "11:50", "13:35", "17:05", "18:45", "22:15"],
     "topic_rotation": [
       { "pillar": "Beauty", "query": "avant garde beauty photography editorial", "layout": "reference_v2" },
       { "pillar": "Мода", "query": "high fashion flash photography campaign", "layout": "reference_v2" },

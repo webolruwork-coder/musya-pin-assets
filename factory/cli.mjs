@@ -261,8 +261,13 @@ export function createManifest({ id, query, config, production = null }) {
   };
 }
 
+export function dailyTargetForDate(config, date) {
+  const plan = config.production;
+  return plan?.start_date && date < plan.start_date ? plan.previous_daily_target : plan?.daily_target;
+}
+
 export function productionSlots(config, date) {
-  const dailyTarget = config.production?.daily_target;
+  const dailyTarget = dailyTargetForDate(config, date);
   const times = config.production?.schedule_times || [];
   const topics = config.production?.topic_rotation || [];
   if (!Number.isInteger(dailyTarget) || dailyTarget < 1) {
@@ -277,7 +282,7 @@ export function productionSlots(config, date) {
   let dayOffset = 0;
   if (topics.length > dailyTarget && /^\d{4}-\d{2}-\d{2}$/u.test(String(date))) {
     const dayIndex = Math.floor(Date.parse(`${date}T00:00:00Z`) / 86_400_000);
-    dayOffset = ((dayIndex * dailyTarget) % topics.length + topics.length) % topics.length;
+    dayOffset = ((dayIndex * (config.production.rotation_step ?? dailyTarget)) % topics.length + topics.length) % topics.length;
   }
   return Array.from({ length: dailyTarget }, (_, index) => {
     const topic = topics[(dayOffset + index) % topics.length];
@@ -664,7 +669,7 @@ async function commandDayPlan(args) {
         approval: manifest.approval?.status || "pending",
       })),
   );
-  console.log(`${manifests.length}/${config.production.daily_target} manifests for ${date}`);
+  console.log(`${manifests.length}/${dailyTargetForDate(config, date)} manifests for ${date}`);
 }
 
 async function commandReport() {

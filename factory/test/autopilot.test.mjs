@@ -42,3 +42,22 @@ test("cached research preserves the actual query and rejects stale or exhausted 
   assert.equal(cachedReport([report],manifest,config,new Set(),now+8*86400000),null);
   assert.equal(cachedReport([report],manifest,config,new Set("0123456"),now),null);
 });
+
+import { productionSlots, readJson } from "../cli.mjs";
+test("ten daily pins preserve existing slugs and release times across the year boundary", async () => {
+  const config = await readJson(new URL("../config.json", import.meta.url));
+  const state = await readJson(new URL("../state.json", import.meta.url));
+  assert.equal(productionSlots(config, "2026-12-28").length, 3);
+  for (const day of ["2026-12-29","2026-12-30","2026-12-31","2027-01-01","2027-01-02"]) {
+    const slots = productionSlots(config, day);
+    assert.equal(slots.length,10);
+    assert.equal(new Set(slots.map(s=>s.time)).size,10);
+    assert.equal(new Set(slots.map(s=>s.query)).size,10);
+    for (const slot of slots.slice(0,3)) {
+      const run = state.runs.find(r=>r.id.startsWith(day+"-slot-0"+slot.index+"-"));
+      const m = await readJson(new URL("../../"+run.manifest,import.meta.url));
+      assert.equal(slot.query,m.search.query);
+      assert.equal(slot.planned_at_local,m.production.planned_at_local);
+    }
+  }
+});
