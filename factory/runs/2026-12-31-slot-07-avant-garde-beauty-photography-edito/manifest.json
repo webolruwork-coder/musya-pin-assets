@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2026-12-31-slot-07-avant-garde-beauty-photography-edito",
+  "created_at": "2026-12-28T16:30:04.284Z",
+  "updated_at": "2026-12-28T16:33:12.308Z",
+  "status": "hosted",
+  "search": {
+    "query": "avant garde beauty photography editorial",
+    "global_query": "avant garde beauty photography editorial",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShzzJ4zVhEuq2Cg77iSgU_2RNYMw5C18Ufycu-uxqickDMim/"
+    ],
+    "reference_fingerprints": [
+      "29eae94eae744b83e10cd0a729f415a52e9ccd04892ca4df5c74a60c2ebb4570"
+    ],
+    "pattern_summary": "Изогнутая линия обрамляет лицо, а чередование влажных бликов, прозрачного стекла и видимых пор создает тактильный бьюти-портрет."
+  },
+  "content": {
+    "prompt_ru": "Прозрачная стеклянная волна огибает щеку, а глаз дробится в ее ребре, словно в линзе. Авангардный бьюти-портрет: короткие влажные волосы, коралловый блеск на губах, пальцы держат стекло у подбородка. Формат 2:3, лицо от края до края, без полей, рамок и текста. Свет слева сверху, узкий луч через стекло, оптика 85 мм, видимые поры, каустика на коже.",
+    "title_ru": "Бьюти-портрет со стеклянной волной у щеки",
+    "description_ru": "Толстая стеклянная лента огибает щеку и дробит край глаза. Коралловый блеск на губах контрастирует с холодным стеклом, боковой свет рисует каустику на коже. Авангардная бьюти-фотография для журнальной обложки и мудборда макияжа.",
+    "keywords_ru": [
+      "авангардный бьюти портрет",
+      "макияж с коралловым блеском",
+      "портрет со стеклом",
+      "каустика на коже",
+      "журнальная бьюти фотография"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Прямая вспышка",
+        "append": "Замени мягкий основной свет жесткой прямой вспышкой в лоб; сохрани отдельный узкий луч через стекло для каустики на щеке."
+      },
+      {
+        "slot": "palette",
+        "label": "Вишневые губы",
+        "append": "Замени коралловый блеск на густой вишневый, сохрани холодный оттенок прозрачного стекла и теплый фон."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани черты лица, тон кожи и цвет глаз человека с прикрепленного фото; оставь стеклянную волну, позу и плотное кадрирование."
+      }
+    ],
+    "image_prompt_en": "Avant-garde editorial beauty photograph of an adult woman looking back toward the camera over one bare shoulder. Extreme close portrait, vertical 2:3, tight full-bleed framing edge-to-edge, crown and shoulder partially cropped, no empty top margin. Short wet dark hair tucked behind the ear, natural skin with visible pores and fine facial hairs, a thick coral lip-gloss swatch with visible ridges. Her fingertips enter from the lower edge and physically support a substantial transparent hand-blown glass ribbon beside her cheek. The ribbon forms one broad sculptural wave, traveling diagonally from the lower left toward the upper right, with rounded ribbed edges and a faint ice-blue tint. One glass ridge passes in front of the outer corner of her eye, creating a small localized optical displacement while the rest of the face remains clear. Medium diffused directional key light from upper camera left creates defined wet highlights on the cheek and shoulder. A narrow white spotlight from the same side passes through the glass and casts delicate physically plausible caustic bands across the cheek. Warm ivory background visible only in small wedges around the silhouette. 85 mm portrait lens, f/8, sharp skin texture and glass edges, restrained warm skin tones against cool glass. Real glass thickness, subtle manufacturing ripples, no floating elements, no plastic skin, no beauty smoothing, no jewelry, no braids. NO text, NO typography, NO logos, NO watermark, NO border.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-31-slot-07-avant-garde-beauty-photography-edito/source.png",
+    "final_image": "factory/runs/2026-12-31-slot-07-avant-garde-beauty-photography-edito/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-31-slot-07-avant-garde-beauty-photography-edito.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-31-slot-07-avant-garde-beauty-photography-edito.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Beauty-макро и косметика в ИИ",
+    "target_url": "https://musya.app/p/2026-12-31-slot-07-avant-garde-beauty-photography-edito?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2026-12-31-slot-07-avant-garde-beauty-photography-edito",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T16:33:12.308Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T16:33:12.308Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-31",
+    "slot_index": 7,
+    "planned_at_local": "2026-12-31T13:35:00",
+    "pillar": "Beauty",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-01-avant-garde-beauty-photography-edito",
+    "source": "Pinterest public global search",
+    "global_query": "avant garde beauty photography editorial",
+    "global_search_report": "factory/runs/2026-12-31-slot-07-avant-garde-beauty-photography-edito/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 23,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxG_MEHYA6X8sb8I1S-G2xphf8E-6WWj7YSs3i43EjVP3nZWQ/",
+        "image_url": "https://i.pinimg.com/474x/d2/54/a3/d254a3f9fccfdb8683cae6a37e0bfb9f.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "d254a3f9fccfdb8683cae6a37e0bfb9f",
+        "notes": "Фото 1: красная россыпь пигмента перекрывает золотистый макияж вокруг глаз. Мягкий верхнебоковой свет отделяет металлический блеск от матовой кожи, а сухие ветви создают диагональ поверх черных пайеток."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzzJ4zVhEuq2Cg77iSgU_2RNYMw5C18Ufycu-uxqickDMim/",
+        "image_url": "https://i.pinimg.com/474x/52/c3/ca/52c3ca31d0bc0160aeedc4e72c632074.jpg",
+        "search_rank": 12,
+        "public_saves": null,
+        "image_key": "52c3ca31d0bc0160aeedc4e72c632074",
+        "notes": "Фото 2: дуги кос выходят к краям кадра и обрамляют повернутое лицо. Направленный свет дает отчетливые блики на плече и волосах; вертикальные жемчужные серьги контрастируют с изогнутыми линиями прически."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwMAOWYjGrealLecp5Wg9gpWMclKlkoKM2zd4C9-D0EDWRX/",
+        "image_url": "https://i.pinimg.com/474x/46/9a/62/469a622adab1550d5f02c711eb34ecb3.jpg",
+        "search_rank": 13,
+        "public_saves": null,
+        "image_key": "469a622adab1550d5f02c711eb34ecb3",
+        "notes": "Фото 3: профиль соединен с крупной петлей косы в единую графическую композицию. Черные линии макияжа повторяют изгибы волос, а спокойный свет сохраняет фактуру щеки на светлом фоне."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShzzJ4zVhEuq2Cg77iSgU_2RNYMw5C18Ufycu-uxqickDMim/",
+      "image_url": "https://i.pinimg.com/474x/52/c3/ca/52c3ca31d0bc0160aeedc4e72c632074.jpg",
+      "search_rank": 12,
+      "public_saves": null,
+      "image_key": "52c3ca31d0bc0160aeedc4e72c632074"
+    },
+    "transferred_features": [
+      "Свет: направленный верхнебоковой свет и локальные влажные блики, как на фото 2.",
+      "Композиция: дуга вокруг лица и поворот через плечо; кадрирование становится плотнее, до фрагмента плеча и макушки.",
+      "Фактура: контраст гладкой отражающей поверхности и живой кожи; вместо длинных кос акцент получает прозрачное ребристое стекло."
+    ],
+    "deliberate_changes": [
+      "Вместо скульптурной прически и жемчуга героиня держит у лица толстую стеклянную ленту в форме волны.",
+      "Короткие влажные волосы открывают висок, коралловый блеск выделяет губы, а край стекла оптически дробит внешний угол глаза.",
+      "Добавлен узкий луч через стекло, создающий реальную световую каустику на щеке."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T16:30:04.284Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T16:32:20.362Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T16:32:51.206Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T16:33:10.925Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T16:33:12.221Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T16:33:12.308Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T16:33:12.308Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

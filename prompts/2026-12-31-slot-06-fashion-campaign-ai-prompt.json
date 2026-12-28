@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2026-12-31-slot-06-fashion-campaign-ai-prompt",
+  "title": "Fashion-кампания в замшевом костюме на эскалаторе",
+  "description": "Лимонный замшевый костюм контрастирует с бордовыми сапогами и холодной сталью эскалатора. Низкая камера укрупняет носок сапога, вспышка проявляет ворс и складки кожи. Модная рекламная фотосессия для вдохновения стилизацией и позами.",
+  "promptTeaser": "На замершем эскалаторе девушка в лимонной замше складывается в дерзкую позу, бордовый сапог почти касается...",
+  "hiddenCharsCount": 258,
+  "prompt": "На замершем эскалаторе девушка в лимонной замше складывается в дерзкую позу, бордовый сапог почти касается камеры. Жакет и шорты, ладонь на черном поручне. Вертикаль 2:3, кадр до краев без верхнего поля. Низкая точка, 28 мм, вспышка в лоб, фон темнее на 2 ступени; ворс замши, поры лица, складки кожи, рифленая сталь. Без текста, рамок, логотипов и водяных знаков.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-31-slot-06-fashion-campaign-ai-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-31-slot-06-fashion-campaign-ai-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "модная рекламная фотосессия",
+    "фотография с прямой вспышкой",
+    "лимонный замшевый костюм",
+    "бордовые высокие сапоги",
+    "позы для фотосессии на эскалаторе"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Теплый фон, резкая вспышка",
+      "append": "Сохрани прямую нейтральную вспышку на лице и одежде, добавь теплый свет ламп в глубине пассажа; фон оставь на две ступени темнее."
+    },
+    {
+      "slot": "palette",
+      "label": "Пудровая замша",
+      "append": "Замени лимонный цвет замшевого костюма на пудрово-розовый, сохрани бордовые сапоги и холодный оттенок стали."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность человека с прикрепленного фото: черты лица, тон кожи и прическу. Оставь костюм, позу на эскалаторе и низкую точку камеры."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-31-slot-06-fashion-campaign-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2026-12-31-slot-06-fashion-campaign-ai-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-31-slot-06-fashion-campaign-ai-prompt.json",
+  "publishedAt": "2026-12-31T11:50:00"
+}

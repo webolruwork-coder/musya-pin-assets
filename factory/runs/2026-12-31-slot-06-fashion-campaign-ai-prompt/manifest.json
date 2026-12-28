@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2026-12-31-slot-06-fashion-campaign-ai-prompt",
+  "created_at": "2026-12-28T16:30:04.281Z",
+  "updated_at": "2026-12-28T16:32:19.494Z",
+  "status": "hosted",
+  "search": {
+    "query": "fashion campaign AI prompt",
+    "global_query": "fashion campaign AI prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwjQswNY9uWDRFmk3hzTm_Hx6eEgwUCd-6srjp-BvOsZDTj/"
+    ],
+    "reference_fingerprints": [
+      "9ffb4153cfc5b60682af509ef017ef85fa1b4fecdf693f4222b0fa121737da12"
+    ],
+    "pattern_summary": "Низкая камера превращает обувь в главный акцент, вспышка раскрывает тактильные поверхности, а сходящиеся линии собирают кадр вокруг лица."
+  },
+  "content": {
+    "prompt_ru": "На замершем эскалаторе девушка в лимонной замше складывается в дерзкую позу, бордовый сапог почти касается камеры. Жакет и шорты, ладонь на черном поручне. Вертикаль 2:3, кадр до краев без верхнего поля. Низкая точка, 28 мм, вспышка в лоб, фон темнее на 2 ступени; ворс замши, поры лица, складки кожи, рифленая сталь. Без текста, рамок, логотипов и водяных знаков.",
+    "title_ru": "Fashion-кампания в замшевом костюме на эскалаторе",
+    "description_ru": "Лимонный замшевый костюм контрастирует с бордовыми сапогами и холодной сталью эскалатора. Низкая камера укрупняет носок сапога, вспышка проявляет ворс и складки кожи. Модная рекламная фотосессия для вдохновения стилизацией и позами.",
+    "keywords_ru": [
+      "модная рекламная фотосессия",
+      "фотография с прямой вспышкой",
+      "лимонный замшевый костюм",
+      "бордовые высокие сапоги",
+      "позы для фотосессии на эскалаторе"
+    ],
+    "recommended_model": "Flux 1.1 Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Теплый фон, резкая вспышка",
+        "append": "Сохрани прямую нейтральную вспышку на лице и одежде, добавь теплый свет ламп в глубине пассажа; фон оставь на две ступени темнее."
+      },
+      {
+        "slot": "palette",
+        "label": "Пудровая замша",
+        "append": "Замени лимонный цвет замшевого костюма на пудрово-розовый, сохрани бордовые сапоги и холодный оттенок стали."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность человека с прикрепленного фото: черты лица, тон кожи и прическу. Оставь костюм, позу на эскалаторе и низкую точку камеры."
+      }
+    ],
+    "image_prompt_en": "High-fashion campaign photograph of an adult woman crouching on the stationary steps of a stopped escalator inside a closed shopping arcade. She wears a lemon-yellow suede tailored jacket with matching structured shorts and burgundy knee-high leather boots with pointed toes. One boot rests one step closer to the camera, creating bold but believable perspective. Her knees are folded into a compact asymmetrical pose, one hand resting naturally on the black rubber handrail, her gaze directed into the lens. Low camera position, 28mm full-frame lens, f/8, crisp direct on-camera flash with ambient daylight exposed two stops darker. Black handrails and brushed stainless-steel sides converge behind her head. Visible suede nap with directional shading, genuine leather creases at the ankles, finely ribbed metal steps, small scuffs on steel, natural facial pores and restrained moist skin highlights. Lemon yellow, oxblood burgundy, charcoal and cold silver palette. Vertical 2:3, tight full-bleed framing edge-to-edge; head close to the upper edge, near boot close to the lower edge, rails cropped at both sides. No vacant space above the head. Anatomically coherent limbs, realistic scale, no beauty-filter smoothing. NO text, NO typography, NO logos, NO watermark, NO borders, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-31-slot-06-fashion-campaign-ai-prompt/source.png",
+    "final_image": "factory/runs/2026-12-31-slot-06-fashion-campaign-ai-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-31-slot-06-fashion-campaign-ai-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-31-slot-06-fashion-campaign-ai-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Fashion и рекламные кампейны в ИИ",
+    "target_url": "https://musya.app/p/2026-12-31-slot-06-fashion-campaign-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2026-12-31-slot-06-fashion-campaign-ai-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T16:32:19.494Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T16:32:19.494Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-31",
+    "slot_index": 6,
+    "planned_at_local": "2026-12-31T11:50:00",
+    "pillar": "Мода",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-02-high-fashion-flash-photography-campa",
+    "source": "Pinterest public global search",
+    "global_query": "high fashion flash photography campaign",
+    "global_search_report": "factory/runs/2026-12-31-slot-06-fashion-campaign-ai-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxcQTC8nSVSVEsSheNWslGDyJ_Sv_AXXL28lkHJO64DTErP3A/",
+        "image_url": "https://i.pinimg.com/474x/7d/1d/cc/7d1dccc782f427861b63aaf44b93311a.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "7d1dccc782f427861b63aaf44b93311a",
+        "notes": "Фото 1: прямая вспышка выделяет оранжевый мех и ноги на почти черном фоне. Смазанные огни передают движение, а белая дорожная полоса ведет взгляд к фигуре."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwjQswNY9uWDRFmk3hzTm_Hx6eEgwUCd-6srjp-BvOsZDTj/",
+        "image_url": "https://i.pinimg.com/474x/cf/f7/5c/cff75c5c4a363b6c1426d06e7ee957ab.jpg",
+        "search_rank": 12,
+        "public_saves": null,
+        "image_key": "cff75c5c4a363b6c1426d06e7ee957ab",
+        "notes": "Фото 2: низкая камера приближает колени и туфли, компактная поза контрастирует с уходящей вдаль улицей. Вспышка проявляет складки коричневой кожи и отделяет лицо от зданий."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShytEPUAICFGWqwCZT2-VyXGlthHyyt4wLHKEFRAUVuBwota/",
+        "image_url": "https://i.pinimg.com/474x/7f/34/27/7f3427730a3a5ffde6d9bcefc1fdf957.jpg",
+        "search_rank": 13,
+        "public_saves": null,
+        "image_key": "7f3427730a3a5ffde6d9bcefc1fdf957",
+        "notes": "Фото 3: наклон камеры делает каменную архитектуру неустойчивой. Вспышка оставляет резкую тень за фигурой, скрещенные ноги продолжают диагональ композиции."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwjQswNY9uWDRFmk3hzTm_Hx6eEgwUCd-6srjp-BvOsZDTj/",
+      "image_url": "https://i.pinimg.com/474x/cf/f7/5c/cff75c5c4a363b6c1426d06e7ee957ab.jpg",
+      "search_rank": 12,
+      "public_saves": null,
+      "image_key": "cff75c5c4a363b6c1426d06e7ee957ab"
+    },
+    "transferred_features": [
+      "Свет: прямая вспышка рядом с оптикой, четкие блики на коже и металле, окружающий свет на две ступени темнее.",
+      "Композиция: низкая камера, компактная поза и крупная обувь на переднем плане; линии окружения сходятся за лицом.",
+      "Фактура: контраст мягкого ворса замши, складчатой кожи сапог и жестких металлических ребер."
+    ],
+    "deliberate_changes": [
+      "Вместо городской улицы - неподвижный эскалатор закрытого торгового пассажа.",
+      "Вместо коричневого кожаного пальто и красных туфель - лимонный замшевый костюм с шортами и бордовые сапоги.",
+      "Героиня сидит на корточках на остановленных ступенях, придерживая черный поручень; один сапог приближен к камере."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T16:30:04.281Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T16:31:35.205Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T16:32:07.075Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T16:32:17.961Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T16:32:19.409Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T16:32:19.494Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T16:32:19.494Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2026-12-31-slot-05-luxury-product-advertising-prompt",
+  "title": "Предметный люкс: вишневая помада в сливовой коже",
+  "description": "Серебряный футляр лежит по диагонали в складках сливовой кожи. Вишневый кончик помады нависает над черным стеклом, теплый боковой свет очерчивает металл. Предметная фотосессия для рекламы косметики и бьюти-мудборда.",
+  "promptTeaser": "Вишневая помада прячется в складках сливовой кожи, а серебряный футляр ловит золотой блик. Открытый футляр лежит...",
+  "hiddenCharsCount": 240,
+  "prompt": "Вишневая помада прячется в складках сливовой кожи, а серебряный футляр ловит золотой блик. Открытый футляр лежит по диагонали над черным стеклом, кончик не касается кожи. Формат 2:3, плотный кадр до краев, без пустого верха. Теплый свет слева сзади, слабая вспышка в лоб, оптика 85 мм: зерно кожи, воск, царапины металла. Без текста, рамок и логотипов.",
+  "category": "product_ecom",
+  "categoryLabel": "Предметная фотосессия",
+  "model": "Nano Banana Pro",
+  "board": "Нейрофотосессия товаров · WB и Ozon",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-31-slot-05-luxury-product-advertising-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-31-slot-05-luxury-product-advertising-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "люксовая реклама косметики",
+    "предметная фотосессия помады",
+    "серебряный футляр на коже",
+    "темный бьюти натюрморт",
+    "боковой свет в предметной фотографии"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Холодное серебро",
+      "append": "Замени теплый боковой источник на холодный белый свет, сохрани узкую полосу отражения на металле и слабую фронтальную вспышку."
+    },
+    {
+      "slot": "palette",
+      "label": "Красный и графит",
+      "append": "Замени сливовую кожу на графитовую, а вишневую помаду на насыщенную алую. Сохрани серебряный футляр и черное стекло."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани форму, пропорции и цвет косметического предмета с прикрепленного фото. Размести его по диагонали на складках кожи, без надписей и логотипов."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-31-slot-05-luxury-product-advertising-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2026-12-31-slot-05-luxury-product-advertising-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-31-slot-05-luxury-product-advertising-prompt.json",
+  "publishedAt": "2026-12-31T08:40:00"
+}

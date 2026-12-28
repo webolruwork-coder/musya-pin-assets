@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2026-12-31-slot-08-high-fashion-flash-photography-campa",
+  "title": "Fashion-кампания: вязаное мини в пустом бассейне",
+  "description": "Молочное вязаное мини контрастирует с синей плиткой пустого бассейна. Вишневые сапоги скрещены между стальными дугами лестницы, прямая вспышка оставляет резкую тень. Модная журнальная фотосессия, идея для рекламной кампании одежды.",
+  "promptTeaser": "Девушка в молочном вязаном мини и вишневых сапогах сидит на лестнице пустого синего бассейна, как на троне. Ноги...",
+  "hiddenCharsCount": 227,
+  "prompt": "Девушка в молочном вязаном мини и вишневых сапогах сидит на лестнице пустого синего бассейна, как на троне. Ноги скрещены, стальные дуги режут кадр. Формат 2:3, края заполнены, без полей, рамок и надписей. Прямая вспышка в лоб, жесткая тень на плитке, оптика 35 мм, наклон камеры 8 градусов. Крупные петли шерсти, глянец резины, поры кожи.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-31-slot-08-high-fashion-flash-photography-campa.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-31-slot-08-high-fashion-flash-photography-campa.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "модная фотосессия со вспышкой",
+    "рекламная кампания одежды",
+    "фотосессия в пустом бассейне",
+    "вязаное мини платье",
+    "вишневые резиновые сапоги"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Боковая вспышка",
+      "append": "Перенеси жесткую вспышку на 30 градусов левее камеры, сохрани темный окружающий свет и четкую тень на плитке."
+    },
+    {
+      "slot": "palette",
+      "label": "Лимонные сапоги",
+      "append": "Замени вишневый цвет сапог на лимонно-желтый, сохрани молочную шерсть и кобальтовую плитку."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность человека с прикрепленного фото, оставь вязаное мини, сапоги, позу на лестнице и прямую вспышку."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-31-slot-08-high-fashion-flash-photography-campa?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2026-12-31-slot-08-high-fashion-flash-photography-campa",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-31-slot-08-high-fashion-flash-photography-campa.json",
+  "publishedAt": "2026-12-31T17:05:00"
+}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T15:16:00.915Z",
+  "updated_at": "2026-12-28T16:35:34.005Z",
   "runs": [
     {
       "id": "2026-09-21-prompt-trends",
@@ -897,6 +897,62 @@
       "scheduled_at": null,
       "metricool_post_id": null,
       "updated_at": "2026-12-26T03:32:13.614Z"
+    },
+    {
+      "id": "2026-12-31-slot-04-cinematic-character-portrait-prompt",
+      "manifest": "factory/runs/2026-12-31-slot-04-cinematic-character-portrait-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T16:30:54.368Z"
+    },
+    {
+      "id": "2026-12-31-slot-05-luxury-product-advertising-prompt",
+      "manifest": "factory/runs/2026-12-31-slot-05-luxury-product-advertising-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T16:31:34.237Z"
+    },
+    {
+      "id": "2026-12-31-slot-06-fashion-campaign-ai-prompt",
+      "manifest": "factory/runs/2026-12-31-slot-06-fashion-campaign-ai-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T16:32:19.494Z"
+    },
+    {
+      "id": "2026-12-31-slot-07-avant-garde-beauty-photography-edito",
+      "manifest": "factory/runs/2026-12-31-slot-07-avant-garde-beauty-photography-edito/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T16:33:12.308Z"
+    },
+    {
+      "id": "2026-12-31-slot-08-high-fashion-flash-photography-campa",
+      "manifest": "factory/runs/2026-12-31-slot-08-high-fashion-flash-photography-campa/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T16:34:02.002Z"
+    },
+    {
+      "id": "2026-12-31-slot-09-ai-product-photography-prompt",
+      "manifest": "factory/runs/2026-12-31-slot-09-ai-product-photography-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T16:34:44.306Z"
+    },
+    {
+      "id": "2026-12-31-slot-10-editorial-portrait-ai-prompt",
+      "manifest": "factory/runs/2026-12-31-slot-10-editorial-portrait-ai-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T16:35:34.003Z"
     },
     {
       "id": "2027-01-01-slot-01-cinematic-character-portrait-prompt",

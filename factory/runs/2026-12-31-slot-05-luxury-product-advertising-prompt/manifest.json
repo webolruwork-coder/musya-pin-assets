@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2026-12-31-slot-05-luxury-product-advertising-prompt",
+  "created_at": "2026-12-28T16:30:04.276Z",
+  "updated_at": "2026-12-28T16:31:34.237Z",
+  "status": "hosted",
+  "search": {
+    "query": "luxury product advertising prompt",
+    "global_query": "luxury product advertising prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShx3F_20uFNRVt-QOza2nwxZKX9tU5WGlxRwTiKnzfz_5yLpSg/"
+    ],
+    "reference_fingerprints": [
+      "1adfc472d078c7c8faf97c45f60861f55f4f089b209bddcac3f46e143e1445b0"
+    ],
+    "pattern_summary": "Темный предметный люкс: теплый свет скользит по металлу, отражение усиливает форму, а крупная фактура делает сцену тактильной."
+  },
+  "content": {
+    "prompt_ru": "Вишневая помада прячется в складках сливовой кожи, а серебряный футляр ловит золотой блик. Открытый футляр лежит по диагонали над черным стеклом, кончик не касается кожи. Формат 2:3, плотный кадр до краев, без пустого верха. Теплый свет слева сзади, слабая вспышка в лоб, оптика 85 мм: зерно кожи, воск, царапины металла. Без текста, рамок и логотипов.",
+    "title_ru": "Предметный люкс: вишневая помада в сливовой коже",
+    "description_ru": "Серебряный футляр лежит по диагонали в складках сливовой кожи. Вишневый кончик помады нависает над черным стеклом, теплый боковой свет очерчивает металл. Предметная фотосессия для рекламы косметики и бьюти-мудборда.",
+    "keywords_ru": [
+      "люксовая реклама косметики",
+      "предметная фотосессия помады",
+      "серебряный футляр на коже",
+      "темный бьюти натюрморт",
+      "боковой свет в предметной фотографии"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Холодное серебро",
+        "append": "Замени теплый боковой источник на холодный белый свет, сохрани узкую полосу отражения на металле и слабую фронтальную вспышку."
+      },
+      {
+        "slot": "palette",
+        "label": "Красный и графит",
+        "append": "Замени сливовую кожу на графитовую, а вишневую помаду на насыщенную алую. Сохрани серебряный футляр и черное стекло."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани форму, пропорции и цвет косметического предмета с прикрепленного фото. Размести его по диагонали на складках кожи, без надписей и логотипов."
+      }
+    ],
+    "image_prompt_en": "Luxury beauty product advertising photograph, vertical 2:3, tight full-bleed framing edge-to-edge. One uncapped cherry-red lipstick in an unbranded polished silver cylindrical case rests diagonally across a thick fold of deep plum leather on black polished glass. The exposed wax bullet projects beyond the fold without touching the leather; its slanted tip and subtle manufacturing texture remain clearly visible. The silver case dominates the center, with a close partial reflection beneath it. Dense leather folds fill the upper edge and both sides, leaving no empty top margin. Crop the surrounding material, keep the lipstick tip intact. A narrow warm strip light from rear camera-left produces a controlled golden edge reflection along the silver case; a weak direct frontal flash reveals leather grain and tiny metal hairline scratches. Black flags maintain deep shadows and crisp metal contours. Restrained cherry, plum, silver and warm amber palette. Real wax sheen, natural leather pores, physically accurate reflections, no artificial glow. 85mm macro lens, f/8, close camera position, focus on the lipstick tip and front rim of the case, gently softer distant folds. NO text, NO typography, NO logos, NO watermark, NO border, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-31-slot-05-luxury-product-advertising-prompt/source.png",
+    "final_image": "factory/runs/2026-12-31-slot-05-luxury-product-advertising-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-31-slot-05-luxury-product-advertising-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-31-slot-05-luxury-product-advertising-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Нейрофотосессия товаров · WB и Ozon",
+    "target_url": "https://musya.app/p/2026-12-31-slot-05-luxury-product-advertising-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2026-12-31-slot-05-luxury-product-advertising-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T16:31:34.237Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T16:31:34.237Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-31",
+    "slot_index": 5,
+    "planned_at_local": "2026-12-31T08:40:00",
+    "pillar": "Предметная фотосессия",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-03-ai-product-photography-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "AI product photography prompt",
+    "global_search_report": "factory/runs/2026-12-31-slot-05-luxury-product-advertising-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShziM-pmcePfjF4xHwmm0pnowYDTwH-Ix2uF-pmtomVYm4F_YA/",
+        "image_url": "https://i.pinimg.com/474x/8c/e6/1f/8ce61f483ec8e0ef5f7ca9440b9291f8.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "8ce61f483ec8e0ef5f7ca9440b9291f8",
+        "notes": "Фото 1: один темный флакон повторяется в небольших сценах. Светлый фон усиливает читаемость силуэта, а темные поверхности делают заметнее блики на гранях."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyHqgSpUtb9vAe0katEvE51bps9UcVYYFpfDn2XV7IoUuW8HQ/",
+        "image_url": "https://i.pinimg.com/474x/45/bf/3c/45bf3c657879cef22d3250a8fe966caf.jpg",
+        "search_rank": 7,
+        "public_saves": null,
+        "image_key": "45bf3c657879cef22d3250a8fe966caf",
+        "notes": "Фото 2: в верхнем левом углу прозрачный синий флакон стоит под наклоном на грубом светлом блоке. Холодные стеклянные грани контрастируют с зернистой фактурой опоры."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShx3F_20uFNRVt-QOza2nwxZKX9tU5WGlxRwTiKnzfz_5yLpSg/",
+        "image_url": "https://i.pinimg.com/474x/7e/2c/48/7e2c487f3d3cf28caeed3c8183166b25.jpg",
+        "search_rank": 9,
+        "public_saves": null,
+        "image_key": "7e2c487f3d3cf28caeed3c8183166b25",
+        "notes": "Фото 3: в правой верхней сцене черный флакон отделен от темного фона узкими теплыми бликами. Полированная поверхность под ним добавляет отражение и визуальную глубину."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShx3F_20uFNRVt-QOza2nwxZKX9tU5WGlxRwTiKnzfz_5yLpSg/",
+      "image_url": "https://i.pinimg.com/474x/7e/2c/48/7e2c487f3d3cf28caeed3c8183166b25.jpg",
+      "search_rank": 9,
+      "public_saves": null,
+      "image_key": "7e2c487f3d3cf28caeed3c8183166b25"
+    },
+    "transferred_features": [
+      "Свет: узкий теплый боковой источник очерчивает металл на темном фоне, слабая фронтальная вспышка раскрывает детали.",
+      "Композиция: крупный предмет и близкое отражение занимают почти весь кадр, складки материала заполняют верх.",
+      "Фактура: зеркальное серебро, восковая поверхность помады, зернистая сливовая кожа и черное полированное стекло."
+    ],
+    "deliberate_changes": [
+      "Вместо парфюмерного флакона - открытая вишневая помада в серебряном футляре.",
+      "Вместо мраморной плиты - черное стекло со складками сливовой кожи.",
+      "Вертикальная постановка заменена диагональю: футляр лежит на складке, кончик помады свободен и не касается материала."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T16:30:04.276Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T16:30:55.358Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T16:31:23.555Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T16:31:32.912Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T16:31:34.162Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T16:31:34.237Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T16:31:34.237Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

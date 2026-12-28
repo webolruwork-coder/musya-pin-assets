@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2026-12-31-slot-07-avant-garde-beauty-photography-edito",
+  "title": "Бьюти-портрет со стеклянной волной у щеки",
+  "description": "Толстая стеклянная лента огибает щеку и дробит край глаза. Коралловый блеск на губах контрастирует с холодным стеклом, боковой свет рисует каустику на коже. Авангардная бьюти-фотография для журнальной обложки и мудборда макияжа.",
+  "promptTeaser": "Прозрачная стеклянная волна огибает щеку, а глаз дробится в ее ребре, словно в линзе. Авангардный бьюти-портрет...",
+  "hiddenCharsCount": 238,
+  "prompt": "Прозрачная стеклянная волна огибает щеку, а глаз дробится в ее ребре, словно в линзе. Авангардный бьюти-портрет: короткие влажные волосы, коралловый блеск на губах, пальцы держат стекло у подбородка. Формат 2:3, лицо от края до края, без полей, рамок и текста. Свет слева сверху, узкий луч через стекло, оптика 85 мм, видимые поры, каустика на коже.",
+  "category": "beauty_macro",
+  "categoryLabel": "Beauty",
+  "model": "Nano Banana Pro",
+  "board": "Beauty-макро и косметика в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-31-slot-07-avant-garde-beauty-photography-edito.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-31-slot-07-avant-garde-beauty-photography-edito.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "авангардный бьюти портрет",
+    "макияж с коралловым блеском",
+    "портрет со стеклом",
+    "каустика на коже",
+    "журнальная бьюти фотография"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Прямая вспышка",
+      "append": "Замени мягкий основной свет жесткой прямой вспышкой в лоб; сохрани отдельный узкий луч через стекло для каустики на щеке."
+    },
+    {
+      "slot": "palette",
+      "label": "Вишневые губы",
+      "append": "Замени коралловый блеск на густой вишневый, сохрани холодный оттенок прозрачного стекла и теплый фон."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани черты лица, тон кожи и цвет глаз человека с прикрепленного фото; оставь стеклянную волну, позу и плотное кадрирование."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2026-12-31-slot-07-avant-garde-beauty-photography-edito?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2026-12-31-slot-07-avant-garde-beauty-photography-edito",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2026-12-31-slot-07-avant-garde-beauty-photography-edito.json",
+  "publishedAt": "2026-12-31T13:35:00"
+}

@@ -1,0 +1,196 @@
+{
+  "version": 2,
+  "id": "2026-12-31-slot-04-cinematic-character-portrait-prompt",
+  "created_at": "2026-12-28T16:30:04.250Z",
+  "updated_at": "2026-12-28T16:30:54.368Z",
+  "status": "hosted",
+  "search": {
+    "query": "cinematic character portrait prompt",
+    "global_query": "cinematic character portrait prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShyhKiR9OWGw7cpzFCLA6HRubAEw-JA1WNNhxom3O4HANWo6/"
+    ],
+    "reference_fingerprints": [
+      "a9954c98e86cf4d49db881603c05eb7f73af27267b6e4a0dfa54cf600e2d85fa"
+    ],
+    "pattern_summary": "Теплое лицо внутри холодного силуэта: прямой взгляд, тесное кадрирование и бирюзовая кромка света подчеркивают тактильные детали."
+  },
+  "content": {
+    "prompt_ru": "Полярная радистка слушает тишину: иней на меховом капюшоне, витой кабель касается щеки. Прямой взгляд, металлические наушники. Кинопортрет 2:3, лицо и мех до краев, без полей, рамок и надписей. Мягкий свет сверху слева, узкий бирюзовый контровой справа, темно-зеленый фон. Оптика 85 мм, f/5.6; видны поры, морщины, влажный блеск губ и кристаллы льда.",
+    "title_ru": "Кинопортрет полярной радистки с инеем на мехе",
+    "description_ru": "Лицо полярной радистки окружает светлый мех с кристаллами инея. У щеки висит витой кабель, наушники ловят бирюзовый блик. Мягкий свет согревает кожу на темно-зеленом фоне. Кинопортрет для вдохновения в портретной фотографии и дизайне персонажей.",
+    "keywords_ru": [
+      "кинематографичный портрет женщины",
+      "портрет в меховом капюшоне",
+      "полярная радистка персонаж",
+      "бирюзовый контровой свет",
+      "фактурный кинопортрет"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Жесткая вспышка",
+        "append": "Замени мягкий основной свет на жесткую прямую вспышку у камеры, сохрани слабую бирюзовую кромку справа и естественную фактуру кожи."
+      },
+      {
+        "slot": "palette",
+        "label": "Бордовый капюшон",
+        "append": "Сделай мех капюшона глубоким бордовым, сохрани белые кристаллы инея и темно-зеленый фон."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани черты лица человека с прикрепленного фото, оставь меховой капюшон, наушники и схему света."
+      }
+    ],
+    "image_prompt_en": "Cinematic editorial character portrait of a fictional female polar radio operator, approximately 50 years old, staring directly into the camera with quiet alertness, lips slightly parted as she listens. Her face is tightly enclosed by an ivory shearling hood with fine frost crystals on individual fibers. Worn brushed-aluminum radio headphones sit beneath the hood; one ear cup is visible beside her temple, with a black coiled cable descending beside her cheek. Vertical 2:3, tight full-bleed framing edge-to-edge, hood cropped at the top and sides, shoulders cropped at the bottom, no empty top margin. A large diffused key light 45 degrees above camera-left gives a gently warm tone to her face; a narrow flagged teal strip light behind camera-right catches the cheek edge, metal and frosted fur without washing over the face. Deep petrol-green background, almost completely hidden by the hood. Eye-level 85mm portrait lens, f/5.6, both eyes sharply resolved. Real pores, fine wrinkles, slight moisture on the lower lip, dry skin around the nose, scratched aluminum and distinct wool fibers. Restrained film grain, physically plausible light, no skin smoothing, no fantasy glow. One continuous photograph, no inset images, no collage, no borders, NO text, NO typography, NO logos, NO watermark.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-31-slot-04-cinematic-character-portrait-prompt/source.png",
+    "final_image": "factory/runs/2026-12-31-slot-04-cinematic-character-portrait-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-31-slot-04-cinematic-character-portrait-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-31-slot-04-cinematic-character-portrait-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "ИИ-фотосессии и портреты",
+    "target_url": "https://musya.app/p/2026-12-31-slot-04-cinematic-character-portrait-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2026-12-31-slot-04-cinematic-character-portrait-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T16:30:54.367Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T16:30:54.368Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-31",
+    "slot_index": 4,
+    "planned_at_local": "2026-12-31T07:10:00",
+    "pillar": "Портрет",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2027-01-01-slot-01-cinematic-character-portrait-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "cinematic character portrait prompt",
+    "global_search_report": "factory/runs/2026-12-31-slot-04-cinematic-character-portrait-prompt/research.json",
+    "date_range": "2026-12-27",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxUk8E0EvAQ4eiTahnkyAcjOx0s4LrcdgkFEpKzSFlviwg9YA/",
+        "image_url": "https://i.pinimg.com/474x/1e/9b/c2/1e9bc2d3b569fee53c90991bb8c87beb.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "1e9bc2d3b569fee53c90991bb8c87beb",
+        "notes": "Фото 1: повторение фигуры в разных ракурсах создает ритм сетки; мягкий свет на светлом фоне сохраняет читаемость темной одежды."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzw5PipbhYDGsqnIR5jz2zU3U22HgX1326MdyIuzQChGfX8/",
+        "image_url": "https://i.pinimg.com/474x/e5/84/8a/e5848ad4b581b889188d70bafb605a79.jpg",
+        "search_rank": 5,
+        "public_saves": null,
+        "image_key": "e5848ad4b581b889188d70bafb605a79",
+        "notes": "Фото 2: черный текст собран в плотный центральный блок на сером поле. Фотографической сцены нет; видимый прием - контраст плотного центра и свободного окружения."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyhKiR9OWGw7cpzFCLA6HRubAEw-JA1WNNhxom3O4HANWo6/",
+        "image_url": "https://i.pinimg.com/474x/12/ca/d6/12cad6413191b49c5a0bf73993bd7864.jpg",
+        "search_rank": 6,
+        "public_saves": null,
+        "image_key": "12cad6413191b49c5a0bf73993bd7864",
+        "notes": "Фото 3: крупный фронтальный портрет держится на прямом взгляде, светлом рисунке лица и холодной бирюзовой кромке по бокам. Видны морщины и отдельные пряди волос."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShyhKiR9OWGw7cpzFCLA6HRubAEw-JA1WNNhxom3O4HANWo6/",
+      "image_url": "https://i.pinimg.com/474x/12/ca/d6/12cad6413191b49c5a0bf73993bd7864.jpg",
+      "search_rank": 6,
+      "public_saves": null,
+      "image_key": "12cad6413191b49c5a0bf73993bd7864"
+    },
+    "transferred_features": [
+      "Мягкий основной свет сверху слева и узкий бирюзовый контровой справа отделяют лицо от темного фона.",
+      "Фронтальный портрет с прямым взглядом, центральной осью лица и плотным срезом плеч.",
+      "Естественная микрофактура кожи и разделение материалов через локальные блики."
+    ],
+    "deliberate_changes": [
+      "Вместо мужчины в черной водолазке - полярная радистка около 50 лет в меховом капюшоне.",
+      "Добавлены покрытые инеем ворсинки, металлические наушники и витой кабель у щеки.",
+      "Сцена становится одиночным кинопортретом без коллажа, графики и надписей."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T16:30:04.250Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T16:30:12.345Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T16:30:37.449Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T16:30:52.858Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T16:30:54.242Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T16:30:54.368Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T16:30:54.368Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

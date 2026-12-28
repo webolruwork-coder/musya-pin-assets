@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2026-12-31-slot-09-ai-product-photography-prompt",
+  "created_at": "2026-12-28T16:30:04.297Z",
+  "updated_at": "2026-12-28T16:34:44.306Z",
+  "status": "hosted",
+  "search": {
+    "query": "AI product photography prompt",
+    "global_query": "AI product photography prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShzjwpqwPV3BimMc9gm_YxBmTh4IFpB10JGk2HusySX4XpwR/"
+    ],
+    "reference_fingerprints": [
+      "459e8edafaf4c2695eab6467e2c541faa1f61b75eea2086242be60904bad013c"
+    ],
+    "pattern_summary": "Жесткий предмет в мягком тканевом рельефе: сходящиеся складки, близкие оттенки и боковой свет создают тактильный предметный портрет."
+  },
+  "content": {
+    "prompt_ru": "Серебряная камера тонет в стальном шелке, а ее темная оптика похожа на единственную каплю ночи. Предметный люкс, вид сверху, складки сходятся к корпусу. Формат 2:3, плотный кадр до краев без пустого верха. Большой рассеиватель слева, черный флаг справа, 90 мм, f/8; микроцарапины металла, нити шелка, лиловый блик линзы. Без рамок, текста, логотипов и водяных знаков.",
+    "title_ru": "Предметный люкс: серебряная камера в стальном шелке",
+    "description_ru": "Серебряная камера утопает в складках стального шелка. Мягкий свет слева проявляет шлифовку металла, в темной оптике остается лиловый блик. Предметная фотосессия для рекламного мудборда: монохром, тактильность и крупный план.",
+    "keywords_ru": [
+      "предметная фотосессия камеры",
+      "люксовая реклама техники",
+      "серебряный предмет на шелке",
+      "монохромная предметная фотография",
+      "мягкий свет для предметного кадра"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Прямая вспышка",
+        "append": "Замени мягкий источник прямой фронтальной вспышкой: добавь резкие тени под складками и короткие яркие блики на металле, сохрани детали светлых участков."
+      },
+      {
+        "slot": "palette",
+        "label": "Бордовый шелк",
+        "append": "Замени стальной цвет шелка на глубокий бордовый, сохрани серебряный корпус камеры и лиловый блик на оптике."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Используй предмет с прикрепленного фото вместо камеры, сохрани его форму и пропорции, расположи в центре складок шелка и убери все надписи и логотипы."
+      }
+    ],
+    "image_prompt_en": "Luxury editorial product photograph of a single unbranded compact silver camera nestled deeply into steel-gray silk satin. True overhead view, camera centered and rotated 12 degrees clockwise, its dark circular lens facing directly upward. The camera occupies about two thirds of the image width. Dense sculptural folds radiate inward toward the camera and continue beyond all four edges, with fabric partially overlapping only the lower corners of the metal body. Restrained silver-on-silver palette, one subtle violet optical coating reflection inside the lens. Brushed aluminum with fine directional grain, tiny realistic wear scratches, crisp machined controls without markings, dark optical glass with visible internal lens elements, silk with discernible fine weave and soft tension creases. Large diffused rectangular light from upper left at 45 degrees, black negative-fill card on the right, soft contact shadows beneath the camera, controlled broad reflections on metal without blown highlights. Photograph with a 90mm macro lens at f/8, sharp product and nearby fabric, physically realistic materials and restrained editorial retouching. Vertical 2:3, tight full-bleed framing edge-to-edge, no empty top margin. No flowers, no candles, no borders, no graphic panels, NO text, NO typography, NO logos, NO watermark, no letters or numbers on the camera.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2026-12-31-slot-09-ai-product-photography-prompt/source.png",
+    "final_image": "factory/runs/2026-12-31-slot-09-ai-product-photography-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2026-12-31-slot-09-ai-product-photography-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2026-12-31-slot-09-ai-product-photography-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Нейрофотосессия товаров · WB и Ozon",
+    "target_url": "https://musya.app/p/2026-12-31-slot-09-ai-product-photography-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2026-12-31-slot-09-ai-product-photography-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T16:34:44.305Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T16:34:44.306Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2026-12-31",
+    "slot_index": 9,
+    "planned_at_local": "2026-12-31T18:45:00",
+    "pillar": "Предметная фотосессия",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-03-ai-product-photography-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "AI product photography prompt",
+    "global_search_report": "factory/runs/2026-12-31-slot-09-ai-product-photography-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShziM-pmcePfjF4xHwmm0pnowYDTwH-Ix2uF-pmtomVYm4F_YA/",
+        "image_url": "https://i.pinimg.com/474x/8c/e6/1f/8ce61f483ec8e0ef5f7ca9440b9291f8.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "8ce61f483ec8e0ef5f7ca9440b9291f8",
+        "notes": "Фото 1: в миниатюрах темный флакон сохраняет четкий силуэт при смене окружения. Особенно заметен прием контраста почти черного стекла и светлого фона."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyHqgSpUtb9vAe0katEvE51bps9UcVYYFpfDn2XV7IoUuW8HQ/",
+        "image_url": "https://i.pinimg.com/474x/45/bf/3c/45bf3c657879cef22d3250a8fe966caf.jpg",
+        "search_rank": 7,
+        "public_saves": null,
+        "image_key": "45bf3c657879cef22d3250a8fe966caf",
+        "notes": "Фото 2: в верхнем левом углу гладкий стеклянный флакон стоит по диагонали на шероховатом камне. Контраст поверхностей делает стекло визуально более гладким и холодным."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzjwpqwPV3BimMc9gm_YxBmTh4IFpB10JGk2HusySX4XpwR/",
+        "image_url": "https://i.pinimg.com/474x/79/03/13/7903138c37321452a7e994808813ac86.jpg",
+        "search_rank": 10,
+        "public_saves": null,
+        "image_key": "7903138c37321452a7e994808813ac86",
+        "notes": "Фото 3: банка расположена в центре, складки розовой ткани и цветы направляют взгляд к ней. Мягкий боковой свет сохраняет рельеф, а близкие оттенки связывают предмет и окружение."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShzjwpqwPV3BimMc9gm_YxBmTh4IFpB10JGk2HusySX4XpwR/",
+      "image_url": "https://i.pinimg.com/474x/79/03/13/7903138c37321452a7e994808813ac86.jpg",
+      "search_rank": 10,
+      "public_saves": null,
+      "image_key": "7903138c37321452a7e994808813ac86"
+    },
+    "transferred_features": [
+      "Свет: мягкий боковой источник с плавными переходами между бликами и тенями.",
+      "Композиция: центральный предмет окружен складками, которые сходятся к нему и заполняют весь кадр.",
+      "Фактура: текучая ткань контрастирует с жесткой гладкой поверхностью главного предмета."
+    ],
+    "deliberate_changes": [
+      "Вместо свечи и роз - компактная серебряная камера без маркировки.",
+      "Розовая палитра заменена стальной монохромной гаммой с лиловым бликом на оптике.",
+      "Цветы, графическая рамка и все надписи исключены; шелк заполняет изображение до краев."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T16:30:04.297Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T16:34:04.367Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T16:34:32.156Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T16:34:42.897Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T16:34:44.215Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T16:34:44.306Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T16:34:44.306Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}
