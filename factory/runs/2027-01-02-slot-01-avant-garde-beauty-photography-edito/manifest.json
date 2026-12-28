@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2027-01-02-slot-01-avant-garde-beauty-photography-edito",
+  "created_at": "2026-12-28T03:30:05.171Z",
+  "updated_at": "2026-12-28T03:30:57.397Z",
+  "status": "hosted",
+  "search": {
+    "query": "avant garde beauty photography editorial",
+    "global_query": "avant garde beauty photography editorial",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwmpIn8FESZEzFNH9GYutTczdZT00xYBArDCmziOWdaJqlS/"
+    ],
+    "reference_fingerprints": [
+      "6599353aef310e9af28ffa11c5a5d5f8477af6811e85c3e9079f1dc02abc6540"
+    ],
+    "pattern_summary": "Диагональный бьюти-портрет строится на контрасте живой кожи, густого блеска и острых складок серебряного веера."
+  },
+  "content": {
+    "prompt_ru": "Серебряный веер у виска превращает лицо в живую брошь, а губы блестят сиреневым желе. Авангардный бьюти-портрет, подбородок приподнят, фон фисташковый. Вертикаль 2:3, лицо от края до края, без полей, рамок и текста. Свет слева сверху, 85 мм, f/8; мятая фольга с острыми бликами, видимые поры, густой блеск. Без логотипов и водяных знаков.",
+    "title_ru": "Бьюти-портрет с серебряным веером у виска",
+    "description_ru": "Складчатый веер из серебряной фольги раскрывается у виска, на губах лежит густой сиреневый блеск. Боковой свет проявляет поры на фисташковом фоне. Авангардный бьюти-портрет для мудборда макияжа и журнальной фотосессии.",
+    "keywords_ru": [
+      "авангардный бьюти портрет",
+      "макияж с серебряной фольгой",
+      "сиреневый блеск для губ",
+      "журнальная бьюти фотосессия",
+      "необычные украшения для лица"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Прямая вспышка",
+        "append": "Замени мягкий боковой свет жесткой прямой вспышкой в лоб: четкие тени от складок фольги, яркие блики на губах, поры кожи сохранены."
+      },
+      {
+        "slot": "palette",
+        "label": "Ледяная палитра",
+        "append": "Замени фисташковый фон на ледяной голубой, а сиреневый блеск на прозрачный розовый. Сохрани серебряный цвет веера."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани черты лица, цвет глаз и тон кожи человека с прикрепленного фото. Добавь серебряный веер у виска и сиреневый блеск на губах."
+      }
+    ],
+    "image_prompt_en": "Avant-garde beauty editorial photograph of an adult woman with her chin slightly raised, face turned subtly toward camera, direct gaze. A single sculptural fan made from thin, hand-crimped silver foil is attached at the outer temple with an invisible theatrical adhesive tab, safely away from the eye. Its irregular accordion folds radiate outward beside the cheekbone, with the outer tips cropped by the right edge. Dense translucent lilac lip gloss forms a tactile gel layer with small wet highlights. Otherwise minimal makeup, real pores, fine facial hair and subtle natural skin variation, no skin smoothing. Hair swept completely behind the head. Pistachio green matte studio backdrop visible only in narrow wedges around the face. Vertical 2:3, tight full-bleed framing edge-to-edge: crop through the upper hairline, include only a short diagonal of bare shoulder at the bottom, no headroom. A 60 cm diffused softbox positioned 80 cm away, camera-left and 35 degrees above eye level, produces directional soft light and a defined jaw shadow; black negative fill on camera-right. Crisp reflections on foil ridges, darker fold valleys, realistic metallic imperfections. Full-frame camera, 85 mm lens, f/8, focus on the nearer eye, detailed skin and foil. Restrained silver, lilac and pistachio palette. Physical materials, photographic realism, no illustration, no plastic skin. NO text, NO typography, NO logos, NO watermark, NO border, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-02-slot-01-avant-garde-beauty-photography-edito/source.png",
+    "final_image": "factory/runs/2027-01-02-slot-01-avant-garde-beauty-photography-edito/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-01-avant-garde-beauty-photography-edito.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-01-avant-garde-beauty-photography-edito.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Beauty-макро и косметика в ИИ",
+    "target_url": "https://musya.app/p/2027-01-02-slot-01-avant-garde-beauty-photography-edito?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2027-01-02-slot-01-avant-garde-beauty-photography-edito",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T03:30:57.396Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T03:30:57.397Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-02",
+    "slot_index": 1,
+    "planned_at_local": "2027-01-02T10:15:00",
+    "pillar": "Beauty",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-01-avant-garde-beauty-photography-edito",
+    "source": "Pinterest public global search",
+    "global_query": "avant garde beauty photography editorial",
+    "global_search_report": "factory/runs/2027-01-02-slot-01-avant-garde-beauty-photography-edito/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 23,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxG_MEHYA6X8sb8I1S-G2xphf8E-6WWj7YSs3i43EjVP3nZWQ/",
+        "image_url": "https://i.pinimg.com/474x/d2/54/a3/d254a3f9fccfdb8683cae6a37e0bfb9f.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "d254a3f9fccfdb8683cae6a37e0bfb9f",
+        "notes": "Фото 1: красные крапинки и золотой пигмент образуют широкую маску вокруг глаз. Матовые сухие ветки на переднем плане контрастируют с точечными бликами черных пайеток."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwmpIn8FESZEzFNH9GYutTczdZT00xYBArDCmziOWdaJqlS/",
+        "image_url": "https://i.pinimg.com/474x/46/ef/3a/46ef3acdc58890a6fd04e03b786af43b.jpg",
+        "search_rank": 6,
+        "public_saves": null,
+        "image_key": "46ef3acdc58890a6fd04e03b786af43b",
+        "notes": "Фото 2: приподнятый подбородок и диагональ плеча вытягивают портрет. Боковой свет проявляет фактуру кожи, а влажные пряди пересекают лицо тонкими темными линиями."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzQNgwoqMEBebob25LhsrqvgXIKhLnZuXCHstCYEoPm_uUvSQ/",
+        "image_url": "https://i.pinimg.com/474x/ea/0f/cd/ea0fcd896c9a4321df6fb9feb101882b.jpg",
+        "search_rank": 7,
+        "public_saves": null,
+        "image_key": "ea0fcd896c9a4321df6fb9feb101882b",
+        "notes": "Фото 3: асимметричная красная графика вокруг одного глаза рифмуется с длинной изогнутой серьгой. Направленный свет подчеркивает скулы и создает глубокую тень на синем фоне."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwmpIn8FESZEzFNH9GYutTczdZT00xYBArDCmziOWdaJqlS/",
+      "image_url": "https://i.pinimg.com/474x/46/ef/3a/46ef3acdc58890a6fd04e03b786af43b.jpg",
+      "search_rank": 6,
+      "public_saves": null,
+      "image_key": "46ef3acdc58890a6fd04e03b786af43b"
+    },
+    "transferred_features": [
+      "Свет: направленный мягкий источник слева сверху, заметный переход от светлой щеки к тени под челюстью.",
+      "Композиция: приподнятый подбородок, диагональ плеча и тесное портретное кадрирование.",
+      "Фактура: естественная микрофактура кожи рядом с влажным блеском и небольшим отражающим акцентом."
+    ],
+    "deliberate_changes": [
+      "Вместо влажных прядей и декоративного жука - скульптурный веер из тонкой серебряной фольги у виска.",
+      "Разноцветный макияж заменен прозрачным сиреневым гелем на губах и почти чистой кожей.",
+      "Серый фон заменен фисташковым, кадр приближен до лица и короткой диагонали плеча."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T03:30:05.171Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T03:30:13.881Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T03:30:39.692Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T03:30:55.886Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T03:30:57.271Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T03:30:57.397Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T03:30:57.397Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2027-01-02-slot-02-high-fashion-flash-photography-campa",
+  "created_at": "2026-12-28T03:30:05.218Z",
+  "updated_at": "2026-12-28T03:31:57.445Z",
+  "status": "hosted",
+  "search": {
+    "query": "high fashion flash photography campaign",
+    "global_query": "high fashion flash photography campaign",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwxM3oJCCZIF9x3uAVzVbPIA3BJ2YdaQHia1tWjzokOlrqm/"
+    ],
+    "reference_fingerprints": [
+      "fb6ef0da6cbfb66e440036ba6eeedf2b05eae6dbcc57ce4171eafbee156c64a6"
+    ],
+    "pattern_summary": "Фронтальная вспышка превращает длинный ворс в световой рельеф; поднятая рука связывает фигуру с металлической вертикалью."
+  },
+  "content": {
+    "prompt_ru": "Двери лифта ловят ледяно-голубой мех: героиня в сливовом мини держит косяк рукой в черной перчатке. Поднятая рука упирается в верхний край, рукава срезаны краями. Вертикаль 2:3, кадр до бедер, без полей. Вспышка в лоб, оптика 35 мм, f/8; темная кабина, царапины хрома, длинный ворс, складки кожи перчаток и поры лица. Без текста, рамок, логотипов и водяных знаков.",
+    "title_ru": "Fashion-кадр в голубом мехе у дверей лифта",
+    "description_ru": "Ледяно-голубой мех заполняет тесный хромированный лифт. Черная перчатка тянется вдоль косяка, сливовый атлас ловит узкий блик. Жесткая вспышка проявляет ворс и царапины металла. Модная рекламная фотография для подборки смелых вечерних образов.",
+    "keywords_ru": [
+      "модная фотография со вспышкой",
+      "голубая меховая накидка",
+      "модная фотосессия в лифте",
+      "длинные кожаные перчатки",
+      "рекламная фотография одежды"
+    ],
+    "recommended_model": "Flux 1.1 Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Теплый свет кабины",
+        "append": "Сохрани жесткую вспышку в лоб и добавь слабый янтарный потолочный свет только в глубине кабины."
+      },
+      {
+        "slot": "palette",
+        "label": "Вишневый мех",
+        "append": "Замени ледяно-голубой мех на темно-вишневый, а сливовое атласное мини на жемчужно-серое."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани черты лица, цвет волос и внешность человека с прикрепленного фото; оставь позу, одежду и интерьер лифта из сцены."
+      }
+    ],
+    "image_prompt_en": "High-fashion flash campaign photograph of an adult woman pausing at the open threshold of a narrow polished stainless-steel elevator. She wears a sculptural cropped ice-blue long-pile faux-fur cape over a deep plum satin minidress and elbow-length black leather gloves. Her right arm rises along the left edge of the image, her gloved palm resting against the upper door jamb; her torso leans toward the camera while her face turns toward camera right. Frame from the raised wrist to the upper thighs, with fur sleeves partly cropped by both side edges. Vertical 2:3, tight full-bleed framing edge-to-edge, raised wrist touching the top edge, no empty top margin. Use a 35mm lens at f/8, camera at chest height, hard direct flash immediately above the lens. Expose the unlit elevator interior two stops below the foreground. Crisp shadows behind the arm, narrow white flash reflections on scratched steel, individually resolved fur fibers, creased glove leather, directional satin sheen, natural skin pores and subtle moist highlights. Steel reflections remain fragmented, with no duplicated face or extra limbs. Cool blue, plum and black palette. Confident editorial gesture, tactile photographic realism, no skin smoothing, no neon. NO text, NO typography, NO logos, NO watermark, NO border.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-02-slot-02-high-fashion-flash-photography-campa/source.png",
+    "final_image": "factory/runs/2027-01-02-slot-02-high-fashion-flash-photography-campa/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-02-high-fashion-flash-photography-campa.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-02-high-fashion-flash-photography-campa.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Fashion и рекламные кампейны в ИИ",
+    "target_url": "https://musya.app/p/2027-01-02-slot-02-high-fashion-flash-photography-campa?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-02-slot-02-high-fashion-flash-photography-campa",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T03:31:57.445Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T03:31:57.445Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-02",
+    "slot_index": 2,
+    "planned_at_local": "2027-01-02T15:20:00",
+    "pillar": "Мода",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-02-high-fashion-flash-photography-campa",
+    "source": "Pinterest public global search",
+    "global_query": "high fashion flash photography campaign",
+    "global_search_report": "factory/runs/2027-01-02-slot-02-high-fashion-flash-photography-campa/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxcQTC8nSVSVEsSheNWslGDyJ_Sv_AXXL28lkHJO64DTErP3A/",
+        "image_url": "https://i.pinimg.com/474x/7d/1d/cc/7d1dccc782f427861b63aaf44b93311a.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "7d1dccc782f427861b63aaf44b93311a",
+        "notes": "Фото 1: оранжевый мех вспыхивает на почти черном фоне; белая дорожная линия ведет к фигуре, а короткие световые штрихи вокруг усиливают ощущение движения."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwxM3oJCCZIF9x3uAVzVbPIA3BJ2YdaQHia1tWjzokOlrqm/",
+        "image_url": "https://i.pinimg.com/474x/06/40/da/0640dafced75bad37067c545e4833dd8.jpg",
+        "search_rank": 6,
+        "public_saves": null,
+        "image_key": "0640dafced75bad37067c545e4833dd8",
+        "notes": "Фото 2: поднятая рука и металлическая стойка создают вертикальную опору композиции. Прямая вспышка выделяет отдельные ворсинки белого меха, оставляя улицу в глубокой тени."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwU-anu173S1Ufvn7fMqHFSGoVLTU-T62bCTnkjOVUrPnZN/",
+        "image_url": "https://i.pinimg.com/474x/a2/22/a7/a222a799e0cc7c54b10340185d32eede.jpg",
+        "search_rank": 9,
+        "public_saves": null,
+        "image_key": "a222a799e0cc7c54b10340185d32eede",
+        "notes": "Фото 3: широкий шаг пересекает диагонали перехода. Фронтальный свет проявляет зернистую ткань жакета, а теплые отражения на мокром асфальте отделяют силуэт от ночного фона."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwxM3oJCCZIF9x3uAVzVbPIA3BJ2YdaQHia1tWjzokOlrqm/",
+      "image_url": "https://i.pinimg.com/474x/06/40/da/0640dafced75bad37067c545e4833dd8.jpg",
+      "search_rank": 6,
+      "public_saves": null,
+      "image_key": "0640dafced75bad37067c545e4833dd8"
+    },
+    "transferred_features": [
+      "Жесткая прямая вспышка рядом с осью камеры, быстрое падение света в глубину.",
+      "Поднятая рука вдоль металлического края, асимметричная поза и плотное кадрирование.",
+      "Длинный раздельный ворс в контрасте с гладким металлом и естественной фактурой кожи."
+    ],
+    "deliberate_changes": [
+      "Ночная улица заменена тесной кабиной хромированного лифта.",
+      "Белая шуба заменена короткой ледяно-голубой меховой накидкой поверх сливового атласного мини.",
+      "Героиня придерживает дверной косяк поднятой рукой в длинной черной кожаной перчатке."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T03:30:05.218Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T03:30:59.753Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T03:31:29.624Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T03:31:56.014Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T03:31:57.369Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T03:31:57.445Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T03:31:57.445Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

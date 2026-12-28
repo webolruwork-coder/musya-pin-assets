@@ -1,7 +1,40 @@
 {
   "version": 2,
-  "count": 80,
+  "count": 83,
   "items": [
+    {
+      "slug": "2027-01-02-slot-03-ai-product-photography-prompt",
+      "title": "Предметный люкс: хромированный краб в персике",
+      "promptTeaser": "Хромированный краб для волос вместо косточки персика - фрукт стал футляром для металла. Половинка плода на...",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная фотосессия",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-03-ai-product-photography-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-03-ai-product-photography-prompt.png",
+      "publishedAt": "2027-01-02T20:25:00"
+    },
+    {
+      "slug": "2027-01-02-slot-02-high-fashion-flash-photography-campa",
+      "title": "Fashion-кадр в голубом мехе у дверей лифта",
+      "promptTeaser": "Двери лифта ловят ледяно-голубой мех: героиня в сливовом мини держит косяк рукой в черной перчатке. Поднятая...",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-02-high-fashion-flash-photography-campa.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-02-high-fashion-flash-photography-campa.png",
+      "publishedAt": "2027-01-02T15:20:00"
+    },
+    {
+      "slug": "2027-01-02-slot-01-avant-garde-beauty-photography-edito",
+      "title": "Бьюти-портрет с серебряным веером у виска",
+      "promptTeaser": "Серебряный веер у виска превращает лицо в живую брошь, а губы блестят сиреневым желе. Авангардный бьюти-портрет...",
+      "category": "beauty_macro",
+      "categoryLabel": "Beauty",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-01-avant-garde-beauty-photography-edito.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-01-avant-garde-beauty-photography-edito.png",
+      "publishedAt": "2027-01-02T10:15:00"
+    },
     {
       "slug": "2027-01-01-slot-03-fashion-campaign-ai-prompt",
       "title": "Fashion-кампания в лаймовом платье с веером складок",

@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-02-slot-02-high-fashion-flash-photography-campa",
+  "title": "Fashion-кадр в голубом мехе у дверей лифта",
+  "description": "Ледяно-голубой мех заполняет тесный хромированный лифт. Черная перчатка тянется вдоль косяка, сливовый атлас ловит узкий блик. Жесткая вспышка проявляет ворс и царапины металла. Модная рекламная фотография для подборки смелых вечерних образов.",
+  "promptTeaser": "Двери лифта ловят ледяно-голубой мех: героиня в сливовом мини держит косяк рукой в черной перчатке. Поднятая...",
+  "hiddenCharsCount": 256,
+  "prompt": "Двери лифта ловят ледяно-голубой мех: героиня в сливовом мини держит косяк рукой в черной перчатке. Поднятая рука упирается в верхний край, рукава срезаны краями. Вертикаль 2:3, кадр до бедер, без полей. Вспышка в лоб, оптика 35 мм, f/8; темная кабина, царапины хрома, длинный ворс, складки кожи перчаток и поры лица. Без текста, рамок, логотипов и водяных знаков.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-02-high-fashion-flash-photography-campa.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-02-high-fashion-flash-photography-campa.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "модная фотография со вспышкой",
+    "голубая меховая накидка",
+    "модная фотосессия в лифте",
+    "длинные кожаные перчатки",
+    "рекламная фотография одежды"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Теплый свет кабины",
+      "append": "Сохрани жесткую вспышку в лоб и добавь слабый янтарный потолочный свет только в глубине кабины."
+    },
+    {
+      "slot": "palette",
+      "label": "Вишневый мех",
+      "append": "Замени ледяно-голубой мех на темно-вишневый, а сливовое атласное мини на жемчужно-серое."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани черты лица, цвет волос и внешность человека с прикрепленного фото; оставь позу, одежду и интерьер лифта из сцены."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-02-slot-02-high-fashion-flash-photography-campa?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-02-slot-02-high-fashion-flash-photography-campa",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-02-slot-02-high-fashion-flash-photography-campa.json",
+  "publishedAt": "2027-01-02T15:20:00"
+}

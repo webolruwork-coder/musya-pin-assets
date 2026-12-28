@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-02-slot-03-ai-product-photography-prompt",
+  "title": "Предметный люкс: хромированный краб в персике",
+  "description": "Серебристый краб для волос лежит в половинке персика вместо косточки. На влажной мякоти блестят капли сока, вокруг видна голубая плитка. Жесткое солнце выделяет хром и нежный ворс. Предметная фотосессия для рекламы аксессуаров.",
+  "promptTeaser": "Хромированный краб для волос вместо косточки персика - фрукт стал футляром для металла. Половинка плода на...",
+  "hiddenCharsCount": 217,
+  "prompt": "Хромированный краб для волос вместо косточки персика - фрукт стал футляром для металла. Половинка плода на голубой плитке заполняет кадр 2:3 до краев. Солнце слева сверху, жесткие тени, макро 100 мм: ворс кожицы, волокна мякоти, капли сока и резкие блики хрома. Без пустого верха, рамок, текста, логотипов и водяных знаков.",
+  "category": "product_ecom",
+  "categoryLabel": "Предметная фотосессия",
+  "model": "Nano Banana Pro",
+  "board": "Нейрофотосессия товаров · WB и Ozon",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-03-ai-product-photography-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-03-ai-product-photography-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "предметная фотосессия аксессуаров",
+    "хромированный краб для волос",
+    "рекламный натюрморт с фруктами",
+    "макрофотография персика",
+    "креативная фотография товаров"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Прямая вспышка",
+      "append": "Замени солнечный свет жесткой прямой вспышкой рядом с камерой: короткая тень за персиком, яркие точечные блики на соке и хроме."
+    },
+    {
+      "slot": "palette",
+      "label": "Кобальтовая плитка",
+      "append": "Замени бледно-голубую плитку на насыщенную кобальтовую глазурь; сохрани теплый цвет персика и серебристый хром."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Используй форму, пропорции и материал аксессуара с прикрепленного фото вместо хромированного краба; сохрани персик, свет и плотное кадрирование, убери надписи и логотипы."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-02-slot-03-ai-product-photography-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2027-01-02-slot-03-ai-product-photography-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-02-slot-03-ai-product-photography-prompt.json",
+  "publishedAt": "2027-01-02T20:25:00"
+}

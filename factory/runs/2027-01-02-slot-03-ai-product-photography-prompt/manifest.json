@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2027-01-02-slot-03-ai-product-photography-prompt",
+  "created_at": "2026-12-28T03:30:05.222Z",
+  "updated_at": "2026-12-28T03:32:50.983Z",
+  "status": "hosted",
+  "search": {
+    "query": "AI product photography prompt",
+    "global_query": "AI product photography prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShy_To9Oa2LegM8EjHXXA_1-ZF2WnFftk0TOs2dQKjFqM63b/"
+    ],
+    "reference_fingerprints": [
+      "28526e3cd445f93bcbe5611d615d9dfba9df765a53a5d851bee3fa2bfacf4916"
+    ],
+    "pattern_summary": "Теплая тактильная форма становится естественным футляром для прохладного металлического предмета; плотное макро усиливает контраст материалов."
+  },
+  "content": {
+    "prompt_ru": "Хромированный краб для волос вместо косточки персика - фрукт стал футляром для металла. Половинка плода на голубой плитке заполняет кадр 2:3 до краев. Солнце слева сверху, жесткие тени, макро 100 мм: ворс кожицы, волокна мякоти, капли сока и резкие блики хрома. Без пустого верха, рамок, текста, логотипов и водяных знаков.",
+    "title_ru": "Предметный люкс: хромированный краб в персике",
+    "description_ru": "Серебристый краб для волос лежит в половинке персика вместо косточки. На влажной мякоти блестят капли сока, вокруг видна голубая плитка. Жесткое солнце выделяет хром и нежный ворс. Предметная фотосессия для рекламы аксессуаров.",
+    "keywords_ru": [
+      "предметная фотосессия аксессуаров",
+      "хромированный краб для волос",
+      "рекламный натюрморт с фруктами",
+      "макрофотография персика",
+      "креативная фотография товаров"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Прямая вспышка",
+        "append": "Замени солнечный свет жесткой прямой вспышкой рядом с камерой: короткая тень за персиком, яркие точечные блики на соке и хроме."
+      },
+      {
+        "slot": "palette",
+        "label": "Кобальтовая плитка",
+        "append": "Замени бледно-голубую плитку на насыщенную кобальтовую глазурь; сохрани теплый цвет персика и серебристый хром."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Используй форму, пропорции и материал аксессуара с прикрепленного фото вместо хромированного краба; сохрани персик, свет и плотное кадрирование, убери надписи и логотипы."
+      }
+    ],
+    "image_prompt_en": "High-fashion accessory still life, vertical 2:3, tight full-bleed framing edge-to-edge. A real polished chrome hair claw clip, approximately 5 cm long, rests diagonally inside the empty stone cavity of a freshly halved ripe peach, approximately 9 cm wide. The peach sits cut-side up on a glossy pale cyan ceramic tile. Its warm curved flesh frames the silver accessory like a natural jewelry case. The clip has a physically coherent spring hinge and two opposing rows of curved teeth; a few lower teeth gently indent the flesh, while the hinge and polished upper body remain fully visible. Peach shoulders extend beyond the top and side edges, with only narrow irregular glimpses of blue tile around the fruit. Photograph from a close three-quarter overhead angle using a 100 mm macro lens at f/11, focus on the hinge and surrounding fruit fibers. Hard afternoon sunlight enters from upper left, creating crisp shadows toward lower right, sharp chrome highlights and luminous juice droplets. Subtle cool reflected fill from the cyan tile. Render individual peach fuzz, torn fibers inside the pit cavity, translucent wet pulp and fine hairline marks on the chrome. Restrained peach-orange, pale cyan and silver palette. Realistic luxury product photography, not illustration, no extra props, no hands, no packaging. NO text, NO typography, NO logos, NO watermark, NO borders, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-02-slot-03-ai-product-photography-prompt/source.png",
+    "final_image": "factory/runs/2027-01-02-slot-03-ai-product-photography-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-03-ai-product-photography-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-03-ai-product-photography-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Нейрофотосессия товаров · WB и Ozon",
+    "target_url": "https://musya.app/p/2027-01-02-slot-03-ai-product-photography-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2027-01-02-slot-03-ai-product-photography-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T03:32:50.983Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T03:32:50.983Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-02",
+    "slot_index": 3,
+    "planned_at_local": "2027-01-02T20:25:00",
+    "pillar": "Предметная фотосессия",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-03-ai-product-photography-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "AI product photography prompt",
+    "global_search_report": "factory/runs/2027-01-02-slot-03-ai-product-photography-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShziM-pmcePfjF4xHwmm0pnowYDTwH-Ix2uF-pmtomVYm4F_YA/",
+        "image_url": "https://i.pinimg.com/474x/8c/e6/1f/8ce61f483ec8e0ef5f7ca9440b9291f8.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "8ce61f483ec8e0ef5f7ca9440b9291f8",
+        "notes": "Фото 1 - коллаж предметных сцен. В темных вариантах узкие световые полосы на гранях отделяют темный флакон от фона и делают форму читаемой."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwEscqS-Ygs8jeuxtPAZP8VYryhr4W37kD-lGGrrVn9-KGgvQ/",
+        "image_url": "https://i.pinimg.com/474x/52/a6/58/52a658d39a416e9f8a1b4a836a7c0149.jpg",
+        "search_rank": 3,
+        "public_saves": null,
+        "image_key": "52a658d39a416e9f8a1b4a836a7c0149",
+        "notes": "Фото 2 - сетка вариаций с керамической кружкой. В сцене у окна боковое солнце создает отчетливую тень, а матовая керамика сохраняет мягкий световой переход."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShy_To9Oa2LegM8EjHXXA_1-ZF2WnFftk0TOs2dQKjFqM63b/",
+        "image_url": "https://i.pinimg.com/474x/49/d5/53/49d5538486f2b57e9956576d1aef23ac.jpg",
+        "search_rank": 6,
+        "public_saves": null,
+        "image_key": "49d5538486f2b57e9956576d1aef23ac",
+        "notes": "Фото 3 - взгляд изнутри кожаной сумки: края формируют теплую арку вокруг руки и голубого тюбика. Направленный солнечный свет выявляет зерно кожи, прохладный фон усиливает теплую палитру."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShy_To9Oa2LegM8EjHXXA_1-ZF2WnFftk0TOs2dQKjFqM63b/",
+      "image_url": "https://i.pinimg.com/474x/49/d5/53/49d5538486f2b57e9956576d1aef23ac.jpg",
+      "search_rank": 6,
+      "public_saves": null,
+      "image_key": "49d5538486f2b57e9956576d1aef23ac"
+    },
+    "transferred_features": [
+      "Свет: направленное солнце слева сверху, теплые освещенные поверхности и прохладный рефлекс снизу.",
+      "Композиция: крупная природная форма обрамляет главный предмет; диагональ металла пересекает округлую нишу.",
+      "Фактура: контраст ворсистой кожицы, влажных волокон мякоти и зеркального хрома."
+    ],
+    "deliberate_changes": [
+      "Вместо руки с косметикой внутри сумки - хромированный краб для волос в углублении половинки персика.",
+      "Кожаная арка заменена округлым краем плода, голубое небо - глазурованной плиткой.",
+      "Все надписи удалены; сюжет превращен в самостоятельный рекламный натюрморт аксессуара."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T03:30:05.222Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T03:31:59.473Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T03:32:39.928Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T03:32:49.568Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T03:32:50.912Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T03:32:50.983Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T03:32:50.983Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}
