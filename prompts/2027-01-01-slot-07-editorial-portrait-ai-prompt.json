@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-01-slot-07-editorial-portrait-ai-prompt",
+  "title": "Editorial-портрет с вишней и шафрановой перчаткой",
+  "description": "Серебристый ежик, черный фетровый воротник и шафрановая перчатка с вишней у губ. Мягкий боковой свет раскрывает поры кожи и складки перчатки на винном фоне. Журнальный fashion-портрет для мудборда модной фотосессии.",
+  "promptTeaser": "Черная вишня зависла у губ, а шафрановая перчатка выглядит как редкий музейный экспонат. Editorial-портрет...",
+  "hiddenCharsCount": 252,
+  "prompt": "Черная вишня зависла у губ, а шафрановая перчатка выглядит как редкий музейный экспонат. Editorial-портрет девушки с серебристым ежиком и высоким воротником из черного фетра на винном фоне. Кадр 2:3 вплотную до краев, без полей, рамок и текста. Софтбокс слева под 45°, черный флаг справа, оптика 85 мм; поры, влажные губы, ворс фетра и складки кожи перчатки.",
+  "category": "ai_portraits",
+  "categoryLabel": "Портрет",
+  "model": "Nano Banana Pro",
+  "board": "ИИ-фотосессии и портреты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-07-editorial-portrait-ai-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-07-editorial-portrait-ai-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "журнальный портрет крупным планом",
+    "модный портрет с вишней",
+    "шафрановые кожаные перчатки",
+    "портрет с короткими серебристыми волосами",
+    "фотосессия на винном фоне"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Прямая вспышка",
+      "append": "Замени софтбокс прямой вспышкой над оптикой: четкая тень за силуэтом, яркий блик на вишне, отчетливые поры кожи."
+    },
+    {
+      "slot": "palette",
+      "label": "Ледяная перчатка",
+      "append": "Замени шафрановый цвет перчатки на ледяной голубой, сохрани винный фон, черный фетр и темную вишню."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани узнаваемые черты лица человека с прикрепленного фото, оставь воротник, перчатку, вишню и плотное кадрирование."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-01-slot-07-editorial-portrait-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-01-slot-07-editorial-portrait-ai-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-01-slot-07-editorial-portrait-ai-prompt.json",
+  "publishedAt": "2027-01-01T13:35:00"
+}

@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-01-slot-08-stylized-3d-character-portrait-gloss",
+  "title": "3D-портрет виниловой улитки с янтарной петлей",
+  "description": "Сливовая виниловая улитка смотрит влево из янтарной петли раковины. Мягкий боковой свет скользит по лаковому веку и пузырькам в смоле. Коллекционный 3D-персонаж на кремовом фоне для мудборда предметного дизайна и арт-игрушек.",
+  "promptTeaser": "Улитка с тяжелым веком носит янтарную раковину как скульптурный воротник. Стилизованный 3D-персонаж из сливового...",
+  "hiddenCharsCount": 229,
+  "prompt": "Улитка с тяжелым веком носит янтарную раковину как скульптурный воротник. Стилизованный 3D-персонаж из сливового винила, профиль влево, высокая петля раковины у края. Формат 2:3, кадр от края до края без пустого верха. Мягкий свет сверху слева, оптика 85 мм; лак с микрорисками, пузырьки в смоле, кремовый фон. Без текста, логотипов и рамок.",
+  "category": "3d_liquid_glass",
+  "categoryLabel": "3D и материалы",
+  "model": "Nano Banana Pro",
+  "board": "3D и Liquid Glass промпты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-08-stylized-3d-character-portrait-gloss.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-08-stylized-3d-character-portrait-gloss.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "стилизованный трехмерный персонаж",
+    "коллекционная виниловая игрушка",
+    "глянцевый портрет улитки",
+    "янтарная прозрачная смола",
+    "дизайн авторских арт-игрушек"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Прямая вспышка",
+      "append": "Замени мягкий свет прямой фронтальной вспышкой: компактные белые блики на лаке, четкая тень за раковиной, сохраненная микрофактура винила."
+    },
+    {
+      "slot": "palette",
+      "label": "Молоко и вишня",
+      "append": "Сделай виниловое тело молочно-белым, прозрачную раковину вишнево-красной, а фон светлым серо-розовым. Сохрани пузырьки и преломление света."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Перенеси характер профиля и выражение глаз с прикрепленного фото в лицо улитки, сохрани стилизованные пропорции, виниловый материал и янтарную раковину."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-01-slot-08-stylized-3d-character-portrait-gloss?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2027-01-01-slot-08-stylized-3d-character-portrait-gloss",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-01-slot-08-stylized-3d-character-portrait-gloss.json",
+  "publishedAt": "2027-01-01T17:05:00"
+}

@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2027-01-01-slot-06-ai-product-photography-prompt",
+  "created_at": "2026-12-28T20:30:05.268Z",
+  "updated_at": "2026-12-28T20:32:25.796Z",
+  "status": "hosted",
+  "search": {
+    "query": "AI product photography prompt",
+    "global_query": "AI product photography prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShyHqgSpUtb9vAe0katEvE51bps9UcVYYFpfDn2XV7IoUuW8HQ/"
+    ],
+    "reference_fingerprints": [
+      "d5192dac73fc81d2ab7fb0cbbd9c0f7b1f25f3ffbd7b348068303460df75f795"
+    ],
+    "pattern_summary": "Прозрачное кольцо на грубом соляном сколе: диагональ, контраст фактур и свет, проходящий сквозь янтарную толщу."
+  },
+  "content": {
+    "prompt_ru": "Янтарное мыло-кольцо застряло в соляном разломе, словно драгоценность из ледяного карьера. Предметный люкс, вертикаль 2:3, плотный кадр до краев без пустого верха. Макро 90 мм, жесткий свет сзади слева и белый отражатель спереди: каустика на кобальтовой базе, зерна соли, капли и тонкая пена. Без текста, логотипов, рамок и водяных знаков.",
+    "title_ru": "Предметный люкс: янтарное мыло на соляном сколе",
+    "description_ru": "Прозрачное мыло-кольцо зажато в белом соляном разломе. На кобальтовую эмаль ложится золотистая каустика, у кромки мерцает тонкая пена. Жесткий задний свет выявляет кристаллы. Предметная фотосессия для рекламы косметики и бьюти-каталога.",
+    "keywords_ru": [
+      "предметная фотосессия косметики",
+      "рекламное фото мыла",
+      "янтарное мыло на соли",
+      "каустика в предметной фотографии",
+      "люксовый натюрморт"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Резкая каустика",
+        "append": "Уменьши размер заднего источника света и усили золотистый рисунок каустики на эмали, сохрани детали белой соли."
+      },
+      {
+        "slot": "palette",
+        "label": "Мед и бордо",
+        "append": "Замени кобальтовую эмаль на глубокую бордовую, сохрани медовый оттенок мыла и белизну соляных кристаллов."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Замени мыло-кольцо предметом с прикрепленного фото, сохрани его форму и материал, размести в соляном разломе без надписей и логотипов."
+      }
+    ],
+    "image_prompt_en": "Luxury editorial product photograph of a single translucent amber glycerin soap ring wedged upright at a slight diagonal inside a narrow fracture in a thick white rock-salt slab. The soap is a substantial rounded torus with a clearly visible central opening, warm honey-colored transparency, tiny trapped air bubbles and a wet surface. Its lower arc is physically seated in the salt fissure, not floating. A small cluster of delicate soap bubbles gathers at the contact point. The fractured salt slab crosses the frame diagonally and is cropped by both side edges, showing coarse crystals, chalky chips and damp translucent edges. Beneath it, a cobalt-blue enamel surface catches a concentrated golden caustic through the soap. Vertical 2:3, tight full-bleed framing edge-to-edge, the upper arc nearly touches the top edge, no empty top margin. Use a 90mm macro lens, f/11, close three-quarter camera angle. One small hard studio light behind and to camera left shines through the amber soap, with a white reflector near the camera gently opening the front shadows. Crisp crystal shadows, controlled wet highlights, realistic refraction, tactile imperfections, clear product silhouette. A physically built studio still life, not an illustration. NO text, NO typography, NO labels, NO logos, NO watermark, NO borders, NO collage.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-01-slot-06-ai-product-photography-prompt/source.png",
+    "final_image": "factory/runs/2027-01-01-slot-06-ai-product-photography-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-06-ai-product-photography-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-06-ai-product-photography-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Нейрофотосессия товаров · WB и Ozon",
+    "target_url": "https://musya.app/p/2027-01-01-slot-06-ai-product-photography-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2027-01-01-slot-06-ai-product-photography-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T20:32:25.796Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T20:32:25.796Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-01",
+    "slot_index": 6,
+    "planned_at_local": "2027-01-01T11:50:00",
+    "pillar": "Предметная фотосессия",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-03-ai-product-photography-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "AI product photography prompt",
+    "global_search_report": "factory/runs/2027-01-01-slot-06-ai-product-photography-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShziM-pmcePfjF4xHwmm0pnowYDTwH-Ix2uF-pmtomVYm4F_YA/",
+        "image_url": "https://i.pinimg.com/474x/8c/e6/1f/8ce61f483ec8e0ef5f7ca9440b9291f8.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "8ce61f483ec8e0ef5f7ca9440b9291f8",
+        "notes": "Фото 1: в миниатюрах один темный флакон показан на разных поверхностях. В варианте с отражением зеркальная база продолжает силуэт вниз и усиливает ощущение предметного люкса."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyHqgSpUtb9vAe0katEvE51bps9UcVYYFpfDn2XV7IoUuW8HQ/",
+        "image_url": "https://i.pinimg.com/474x/45/bf/3c/45bf3c657879cef22d3250a8fe966caf.jpg",
+        "search_rank": 7,
+        "public_saves": null,
+        "image_key": "45bf3c657879cef22d3250a8fe966caf",
+        "notes": "Фото 2: в верхнем левом углу гладкий голубоватый флакон поставлен на грубый светлый камень. Наклонная композиция и контраст прозрачного стекла с зернистой опорой делают предмет тактильным."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwYvYkbtQH7pYehhrq7Tn8JZeeQGv9nOK9kt5JxTDV8APcA/",
+        "image_url": "https://i.pinimg.com/474x/09/42/b7/0942b70f8364995a7df6aad32dfb9147.jpg",
+        "search_rank": 11,
+        "public_saves": null,
+        "image_key": "0942b70f8364995a7df6aad32dfb9147",
+        "notes": "Фото 3: янтарный флакон окружен темными камнями, а теплый задний свет проявляет края стекла и жидкость. Капли на поверхности добавляют материальность."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShyHqgSpUtb9vAe0katEvE51bps9UcVYYFpfDn2XV7IoUuW8HQ/",
+      "image_url": "https://i.pinimg.com/474x/45/bf/3c/45bf3c657879cef22d3250a8fe966caf.jpg",
+      "search_rank": 7,
+      "public_saves": null,
+      "image_key": "45bf3c657879cef22d3250a8fe966caf"
+    },
+    "transferred_features": [
+      "Свет: боковое освещение проявляет прозрачность главного предмета и рельеф светлой опоры.",
+      "Композиция: диагональная посадка предмета на неровной поверхности, крупный масштаб и тесное соседство материалов.",
+      "Фактура: гладкая прозрачная поверхность противопоставлена шероховатому минеральному сколу."
+    ],
+    "deliberate_changes": [
+      "Вместо флакона на камне - прозрачное янтарное мыло в форме толстого кольца, зажатое в разломе соляной плиты.",
+      "Светлая нейтральная среда заменена кобальтовой эмалью с золотистой каустикой.",
+      "Коллаж заменен одним плотным предметным кадром без графики и надписей."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T20:30:05.268Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T20:31:42.860Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T20:32:10.912Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T20:32:24.297Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T20:32:25.698Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T20:32:25.796Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T20:32:25.796Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

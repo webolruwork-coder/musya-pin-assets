@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 104,
+  "count": 111,
   "items": [
     {
       "slug": "2027-01-02-slot-03-ai-product-photography-prompt",
@@ -36,6 +36,17 @@
       "publishedAt": "2027-01-02T10:15:00"
     },
     {
+      "slug": "2027-01-01-slot-10-skincare-texture-macro-prompt",
+      "title": "Бьюти-макро: лавандовый бальзам на коже",
+      "promptTeaser": "Лавандовый бальзам замирает на коже мягким гребнем, а три капли сыворотки выглядят как прозрачные линзы. Макро...",
+      "category": "beauty_macro",
+      "categoryLabel": "Beauty",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-10-skincare-texture-macro-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-10-skincare-texture-macro-prompt.png",
+      "publishedAt": "2027-01-01T22:15:00"
+    },
+    {
       "slug": "2027-01-01-slot-03-fashion-campaign-ai-prompt",
       "title": "Fashion-кампания в лаймовом платье с веером складок",
       "promptTeaser": "Лаймовое платье раскрывает веер складок на бедре, словно девушка носит с собой карманный ветер. Она наклонена у...",
@@ -45,6 +56,28 @@
       "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-03-fashion-campaign-ai-prompt.png",
       "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-03-fashion-campaign-ai-prompt.png",
       "publishedAt": "2027-01-01T20:25:00"
+    },
+    {
+      "slug": "2027-01-01-slot-09-surreal-scale-editorial-photography-",
+      "title": "Сюрреалистичный editorial: бассейн в грейпфруте",
+      "promptTeaser": "Розовый грейпфрут стал бассейном: крошечная пловчиха в красном купальнике стоит на ложке-трамплине. Половинка...",
+      "category": "concept_art",
+      "categoryLabel": "Сюрреализм",
+      "model": "Midjourney v7",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-09-surreal-scale-editorial-photography-.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-09-surreal-scale-editorial-photography-.png",
+      "publishedAt": "2027-01-01T18:45:00"
+    },
+    {
+      "slug": "2027-01-01-slot-08-stylized-3d-character-portrait-gloss",
+      "title": "3D-портрет виниловой улитки с янтарной петлей",
+      "promptTeaser": "Улитка с тяжелым веком носит янтарную раковину как скульптурный воротник. Стилизованный 3D-персонаж из сливового...",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-08-stylized-3d-character-portrait-gloss.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-08-stylized-3d-character-portrait-gloss.png",
+      "publishedAt": "2027-01-01T17:05:00"
     },
     {
       "slug": "2027-01-01-slot-02-luxury-product-advertising-prompt",
@@ -58,6 +91,28 @@
       "publishedAt": "2027-01-01T15:20:00"
     },
     {
+      "slug": "2027-01-01-slot-07-editorial-portrait-ai-prompt",
+      "title": "Editorial-портрет с вишней и шафрановой перчаткой",
+      "promptTeaser": "Черная вишня зависла у губ, а шафрановая перчатка выглядит как редкий музейный экспонат. Editorial-портрет...",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-07-editorial-portrait-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-07-editorial-portrait-ai-prompt.png",
+      "publishedAt": "2027-01-01T13:35:00"
+    },
+    {
+      "slug": "2027-01-01-slot-06-ai-product-photography-prompt",
+      "title": "Предметный люкс: янтарное мыло на соляном сколе",
+      "promptTeaser": "Янтарное мыло-кольцо застряло в соляном разломе, словно драгоценность из ледяного карьера. Предметный люкс...",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная фотосессия",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-06-ai-product-photography-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-06-ai-product-photography-prompt.png",
+      "publishedAt": "2027-01-01T11:50:00"
+    },
+    {
       "slug": "2027-01-01-slot-01-cinematic-character-portrait-prompt",
       "title": "Кинопортрет смотрительницы маяка в ярком плаще",
       "promptTeaser": "Смотрительница маяка встречает рассвет: соль на скулах, серебряные волосы, воротник цвета хурмы. Кинопортрет...",
@@ -67,6 +122,28 @@
       "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-01-cinematic-character-portrait-prompt.png",
       "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-01-cinematic-character-portrait-prompt.png",
       "publishedAt": "2027-01-01T10:15:00"
+    },
+    {
+      "slug": "2027-01-01-slot-05-high-fashion-flash-photography-campa",
+      "title": "Fashion-кампания: кожаный бант на багажной ленте",
+      "promptTeaser": "Девушка в кожаной накидке с гигантским бантом сидит на багажной ленте, словно забытый ночной багаж. Вишневая...",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-05-high-fashion-flash-photography-campa.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-05-high-fashion-flash-photography-campa.png",
+      "publishedAt": "2027-01-01T08:40:00"
+    },
+    {
+      "slug": "2027-01-01-slot-04-avant-garde-beauty-photography-edito",
+      "title": "Бьюти-макро с кремовым веером на подбородке",
+      "promptTeaser": "На подбородке распускается веер густого белого крема, словно фарфоровый воротник. Бьюти-макро: бордовые губы, у...",
+      "category": "beauty_macro",
+      "categoryLabel": "Beauty",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-04-avant-garde-beauty-photography-edito.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-04-avant-garde-beauty-photography-edito.png",
+      "publishedAt": "2027-01-01T07:10:00"
     },
     {
       "slug": "2026-12-31-slot-10-editorial-portrait-ai-prompt",

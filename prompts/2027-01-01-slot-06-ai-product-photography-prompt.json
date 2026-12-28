@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-01-slot-06-ai-product-photography-prompt",
+  "title": "Предметный люкс: янтарное мыло на соляном сколе",
+  "description": "Прозрачное мыло-кольцо зажато в белом соляном разломе. На кобальтовую эмаль ложится золотистая каустика, у кромки мерцает тонкая пена. Жесткий задний свет выявляет кристаллы. Предметная фотосессия для рекламы косметики и бьюти-каталога.",
+  "promptTeaser": "Янтарное мыло-кольцо застряло в соляном разломе, словно драгоценность из ледяного карьера. Предметный люкс...",
+  "hiddenCharsCount": 233,
+  "prompt": "Янтарное мыло-кольцо застряло в соляном разломе, словно драгоценность из ледяного карьера. Предметный люкс, вертикаль 2:3, плотный кадр до краев без пустого верха. Макро 90 мм, жесткий свет сзади слева и белый отражатель спереди: каустика на кобальтовой базе, зерна соли, капли и тонкая пена. Без текста, логотипов, рамок и водяных знаков.",
+  "category": "product_ecom",
+  "categoryLabel": "Предметная фотосессия",
+  "model": "Nano Banana Pro",
+  "board": "Нейрофотосессия товаров · WB и Ozon",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-06-ai-product-photography-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-06-ai-product-photography-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "предметная фотосессия косметики",
+    "рекламное фото мыла",
+    "янтарное мыло на соли",
+    "каустика в предметной фотографии",
+    "люксовый натюрморт"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Резкая каустика",
+      "append": "Уменьши размер заднего источника света и усили золотистый рисунок каустики на эмали, сохрани детали белой соли."
+    },
+    {
+      "slot": "palette",
+      "label": "Мед и бордо",
+      "append": "Замени кобальтовую эмаль на глубокую бордовую, сохрани медовый оттенок мыла и белизну соляных кристаллов."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Замени мыло-кольцо предметом с прикрепленного фото, сохрани его форму и материал, размести в соляном разломе без надписей и логотипов."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-01-slot-06-ai-product-photography-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2027-01-01-slot-06-ai-product-photography-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-01-slot-06-ai-product-photography-prompt.json",
+  "publishedAt": "2027-01-01T11:50:00"
+}

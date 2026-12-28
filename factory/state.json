@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T16:35:34.005Z",
+  "updated_at": "2026-12-28T20:35:49.211Z",
   "runs": [
     {
       "id": "2026-09-21-prompt-trends",
@@ -977,6 +977,62 @@
       "scheduled_at": null,
       "metricool_post_id": null,
       "updated_at": "2026-12-27T03:32:25.723Z"
+    },
+    {
+      "id": "2027-01-01-slot-04-avant-garde-beauty-photography-edito",
+      "manifest": "factory/runs/2027-01-01-slot-04-avant-garde-beauty-photography-edito/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T20:30:53.664Z"
+    },
+    {
+      "id": "2027-01-01-slot-05-high-fashion-flash-photography-campa",
+      "manifest": "factory/runs/2027-01-01-slot-05-high-fashion-flash-photography-campa/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T20:31:41.809Z"
+    },
+    {
+      "id": "2027-01-01-slot-06-ai-product-photography-prompt",
+      "manifest": "factory/runs/2027-01-01-slot-06-ai-product-photography-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T20:32:25.796Z"
+    },
+    {
+      "id": "2027-01-01-slot-07-editorial-portrait-ai-prompt",
+      "manifest": "factory/runs/2027-01-01-slot-07-editorial-portrait-ai-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T20:33:24.228Z"
+    },
+    {
+      "id": "2027-01-01-slot-08-stylized-3d-character-portrait-gloss",
+      "manifest": "factory/runs/2027-01-01-slot-08-stylized-3d-character-portrait-gloss/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T20:34:16.907Z"
+    },
+    {
+      "id": "2027-01-01-slot-09-surreal-scale-editorial-photography-",
+      "manifest": "factory/runs/2027-01-01-slot-09-surreal-scale-editorial-photography-/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T20:35:04.955Z"
+    },
+    {
+      "id": "2027-01-01-slot-10-skincare-texture-macro-prompt",
+      "manifest": "factory/runs/2027-01-01-slot-10-skincare-texture-macro-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-28T20:35:49.209Z"
     },
     {
       "id": "2027-01-02-slot-01-avant-garde-beauty-photography-edito",

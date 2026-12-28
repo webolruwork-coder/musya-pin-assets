@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-01-slot-05-high-fashion-flash-photography-campa",
+  "title": "Fashion-кампания: кожаный бант на багажной ленте",
+  "description": "Вишневый кожаный бант обрамляет лицо, кремовое кружево контрастирует со стальной багажной лентой. Прямая вспышка оставляет резкие блики, наклон камеры усиливает диагональ. Модная рекламная фотосессия для вдохновения и мудборда кампании.",
+  "promptTeaser": "Девушка в кожаной накидке с гигантским бантом сидит на багажной ленте, словно забытый ночной багаж. Вишневая...",
+  "hiddenCharsCount": 237,
+  "prompt": "Девушка в кожаной накидке с гигантским бантом сидит на багажной ленте, словно забытый ночной багаж. Вишневая кожа, кремовые кружевные колготки, стальные пластины. Формат 2:3, плотный кадр без полей, наклон 12°. Вспышка в лоб, фон темнее на две ступени, оптика 35 мм; поры, зерно кожи, резкие блики. Без текста, логотипов, водяных знаков и рамок.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-05-high-fashion-flash-photography-campa.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-05-high-fashion-flash-photography-campa.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "модная фотосессия со вспышкой",
+    "кожаная накидка с бантом",
+    "кремовые кружевные колготки",
+    "модная кампания в аэропорту",
+    "диагональная композиция в фотографии"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Вспышка сбоку",
+      "append": "Перенеси жесткую вспышку на 30 см левее камеры, сохрани темный фон и добавь четкую тень от кожаного банта на плечо."
+    },
+    {
+      "slot": "palette",
+      "label": "Ледяная кожа",
+      "append": "Замени вишневый цвет накидки, банта и юбки на ледяной голубой, сохрани кремовое кружево и холодный стальной фон."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность человека с прикрепленного фото: черты лица, оттенок кожи и прическу. Одежду, позу и окружение оставь по промпту."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-01-slot-05-high-fashion-flash-photography-campa?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-01-slot-05-high-fashion-flash-photography-campa",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-01-slot-05-high-fashion-flash-photography-campa.json",
+  "publishedAt": "2027-01-01T08:40:00"
+}

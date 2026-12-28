@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-01-slot-04-avant-garde-beauty-photography-edito",
+  "title": "Бьюти-макро с кремовым веером на подбородке",
+  "description": "Белый крем раскрывается рельефным веером под бордовыми губами. Хромированная лопатка ловит резкий блик вспышки, на коже видны поры и влажный блеск. Авангардный бьюти-портрет для мудборда макияжа и журнальной косметической кампании.",
+  "promptTeaser": "На подбородке распускается веер густого белого крема, словно фарфоровый воротник. Бьюти-макро: бордовые губы, у...",
+  "hiddenCharsCount": 223,
+  "prompt": "На подбородке распускается веер густого белого крема, словно фарфоровый воротник. Бьюти-макро: бордовые губы, у челюсти хромированная лопатка. Вертикаль 2:3, лицо заполняет кадр до краев, без полей. Жесткая вспышка в лоб, оптика 100 мм, f/11; поры, влажная кожа, рельефные борозды крема. Без текста, рамок, логотипов и водяных знаков.",
+  "category": "beauty_macro",
+  "categoryLabel": "Beauty",
+  "model": "Nano Banana Pro",
+  "board": "Beauty-макро и косметика в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-04-avant-garde-beauty-photography-edito.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-04-avant-garde-beauty-photography-edito.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "авангардный бьюти портрет",
+    "креативный макияж с кремом",
+    "макро кожи и косметики",
+    "журнальная бьюти фотография",
+    "бордовые губы и белый крем"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Боковой жесткий свет",
+      "append": "Перенеси вспышку на 45 градусов влево от камеры, сохрани резкие блики и подчеркни тени между бороздами крема."
+    },
+    {
+      "slot": "palette",
+      "label": "Сливовые губы",
+      "append": "Замени бордовый цвет губ на глубокий сливовый, сохрани белый крем и холодный серебристый хром."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность человека с прикрепленного фото: черты лица, тон кожи и форму губ; добавь кремовый веер на подбородке."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-01-slot-04-avant-garde-beauty-photography-edito?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2027-01-01-slot-04-avant-garde-beauty-photography-edito",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-01-slot-04-avant-garde-beauty-photography-edito.json",
+  "publishedAt": "2027-01-01T07:10:00"
+}

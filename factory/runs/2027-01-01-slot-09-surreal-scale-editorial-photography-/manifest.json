@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2027-01-01-slot-09-surreal-scale-editorial-photography-",
+  "created_at": "2026-12-28T20:30:05.283Z",
+  "updated_at": "2026-12-28T20:35:04.955Z",
+  "status": "hosted",
+  "search": {
+    "query": "surreal scale editorial photography prompt",
+    "global_query": "surreal scale editorial photography prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwQjURC2lC6jE1EKNnQEZF2VosTxWVzwRTuKo9L4cd18ooLxA/"
+    ],
+    "reference_fingerprints": [
+      "ed52415d7027469dc2fa43198dc43536c07ef3e53789fd2a296b398c4e475250"
+    ],
+    "pattern_summary": "Мягкий проходящий свет и стеклянные отражения делают невероятный масштаб физически убедительным: обычный фрукт становится бассейном для крошечной пловчихи."
+  },
+  "content": {
+    "prompt_ru": "Розовый грейпфрут стал бассейном: крошечная пловчиха в красном купальнике стоит на ложке-трамплине. Половинка плода с соком лежит на рифленом стекле. Формат 2:3, плотный кадр до краев без пустого верха. Свет слева через диффузор, макро 100 мм, f/11; влажные волокна, поры кожуры, блики серебра. Без текста, рамок, логотипов и водяных знаков.",
+    "title_ru": "Сюрреалистичный editorial: бассейн в грейпфруте",
+    "description_ru": "Крошечная пловчиха в красном купальнике стоит на серебряной ложке над бассейном из грейпфрута. Розовый сок и рифленое стекло пропускают теплый боковой свет. Сюрреалистичная предметная фотография для модной кампании и мудборда.",
+    "keywords_ru": [
+      "сюрреалистичная предметная фотография",
+      "игра масштаба в фотографии",
+      "миниатюрные люди и еда",
+      "грейпфрут в предметном кадре",
+      "креативная фотосессия с фруктами"
+    ],
+    "recommended_model": "Midjourney v7",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Жесткая вспышка",
+        "append": "Замени мягкий боковой свет прямой фронтальной вспышкой: четкие короткие тени, резкие блики на ложке и влажной кожуре."
+      },
+      {
+        "slot": "palette",
+        "label": "Кобальтовый купальник",
+        "append": "Замени красный купальник пловчихи на кобальтовый, сохрани розовый сок и теплую кремовую поверхность."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность человека с прикрепленного фото для миниатюрной взрослой пловчихи; оставь красный купальник, позу и масштаб 8 мм."
+      }
+    ],
+    "image_prompt_en": "Surreal-scale luxury editorial photograph, vertical 2:3, tight full-bleed framing edge-to-edge. A real pink grapefruit half becomes an enormous swimming pool for one anatomically realistic miniature adult woman, only 8 mm tall, wearing a matte red one-piece swimsuit and an ivory swimming cap. The fruit is approximately 12 cm across, with its central flesh carefully hollowed into a shallow basin filled with translucent rose-colored grapefruit juice; intact radial citrus segments surround the basin. A polished silver teaspoon rests securely across the near rind, its handle supported outside the fruit and its bowl projecting over the juice like a diving platform. The tiny swimmer stands at the tip of the spoon bowl, arms raised, preparing to dive. Clearly visible contact shadows beneath her feet. The grapefruit sits on a thick ribbed glass plate on wet cream-colored stone. Low three-quarter macro viewpoint, spoon entering diagonally from the lower left, grapefruit filling almost the entire frame, rear rind reaching the upper edge. Soft warm daylight from upper camera-left and slightly behind through a diffusion panel, subtle white bounce from camera-right, realistic refracted light patterns beneath the glass plate. 100 mm macro lens, f/11, controlled focus stacking across the swimmer, spoon and front citrus segments. Preserve rind pores, individual translucent juice vesicles, tiny droplets, silver hairline scratches and natural skin texture appropriate to the miniature scale. Blush pink, warm ivory and one sharp red accent. Photographic physical miniature aesthetic, not a cartoon or a 3D character render. NO text, NO typography, NO logos, NO watermark, NO border, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-01-slot-09-surreal-scale-editorial-photography-/source.png",
+    "final_image": "factory/runs/2027-01-01-slot-09-surreal-scale-editorial-photography-/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-09-surreal-scale-editorial-photography-.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-09-surreal-scale-editorial-photography-.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Концептуальный AI-арт и постеры",
+    "target_url": "https://musya.app/p/2027-01-01-slot-09-surreal-scale-editorial-photography-?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=concept_art&utm_content=2027-01-01-slot-09-surreal-scale-editorial-photography-",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T20:35:04.955Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T20:35:04.955Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-01",
+    "slot_index": 9,
+    "planned_at_local": "2027-01-01T18:45:00",
+    "pillar": "Сюрреализм",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-03-ai-product-photography-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "AI product photography prompt",
+    "global_search_report": "factory/runs/2027-01-01-slot-09-surreal-scale-editorial-photography-/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShziM-pmcePfjF4xHwmm0pnowYDTwH-Ix2uF-pmtomVYm4F_YA/",
+        "image_url": "https://i.pinimg.com/474x/8c/e6/1f/8ce61f483ec8e0ef5f7ca9440b9291f8.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "8ce61f483ec8e0ef5f7ca9440b9291f8",
+        "notes": "Фото 1: повтор одного темного флакона в сетке усиливает разницу между световыми схемами. На белом фоне особенно четко читаются вертикальный силуэт и узкие блики на стекле."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwYvYkbtQH7pYehhrq7Tn8JZeeQGv9nOK9kt5JxTDV8APcA/",
+        "image_url": "https://i.pinimg.com/474x/09/42/b7/0942b70f8364995a7df6aad32dfb9147.jpg",
+        "search_rank": 11,
+        "public_saves": null,
+        "image_key": "0942b70f8364995a7df6aad32dfb9147",
+        "notes": "Фото 2: янтарный контровой свет очерчивает флакон на почти черном фоне. Гладкое прозрачное стекло контрастирует с шероховатыми темными камнями и каплями влаги."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwQjURC2lC6jE1EKNnQEZF2VosTxWVzwRTuKo9L4cd18ooLxA/",
+        "image_url": "https://i.pinimg.com/474x/de/7b/ae/de7baef9bc3acb72089f1e0a9e2678fe.jpg",
+        "search_rank": 12,
+        "public_saves": null,
+        "image_key": "de7baef9bc3acb72089f1e0a9e2678fe",
+        "notes": "Фото 3: мягкий боковой свет проходит через стеклянную посуду и цитрус. Передний план, центральный флакон и высокий графин создают глубину, а влажная поверхность связывает детали отражениями."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwQjURC2lC6jE1EKNnQEZF2VosTxWVzwRTuKo9L4cd18ooLxA/",
+      "image_url": "https://i.pinimg.com/474x/de/7b/ae/de7baef9bc3acb72089f1e0a9e2678fe.jpg",
+      "search_rank": 12,
+      "public_saves": null,
+      "image_key": "de7baef9bc3acb72089f1e0a9e2678fe"
+    },
+    "transferred_features": [
+      "Свет: мягкий теплый источник слева и немного сзади, проходящий через сок и рифленое стекло.",
+      "Композиция: низкая точка взгляда, крупный главный предмет между близким стеклянным краем и более высоким задним контуром.",
+      "Фактура: прозрачное рифленое стекло, влажная поверхность и полупрозрачные цитрусовые волокна."
+    ],
+    "deliberate_changes": [
+      "Вместо косметического натюрморта создан миниатюрный бассейн внутри половинки розового грейпфрута.",
+      "Крошечная пловчиха на серебряной ложке-трамплине задает невозможный масштаб.",
+      "Убраны флакон, графин, листва и вся графика; сюжет заполняет вертикальный кадр."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T20:30:05.283Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T20:34:17.980Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T20:34:50.788Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T20:35:03.362Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T20:35:04.850Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T20:35:04.955Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T20:35:04.955Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

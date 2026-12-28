@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2027-01-01-slot-08-stylized-3d-character-portrait-gloss",
+  "created_at": "2026-12-28T20:30:05.276Z",
+  "updated_at": "2026-12-28T20:34:16.907Z",
+  "status": "hosted",
+  "search": {
+    "query": "stylized 3D character portrait glossy",
+    "global_query": "stylized 3D character portrait glossy",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwMAOWYjGrealLecp5Wg9gpWMclKlkoKM2zd4C9-D0EDWRX/"
+    ],
+    "reference_fingerprints": [
+      "1d2b9ea36acdf6cb7f3262c47e01db5fbbb4a209a7ea4e0eced228410d524b3b"
+    ],
+    "pattern_summary": "Темный глянцевый профиль на кремовом фоне замыкается высокой полупрозрачной петлей. Крупный силуэт сочетается с мелкой тактильной фактурой."
+  },
+  "content": {
+    "prompt_ru": "Улитка с тяжелым веком носит янтарную раковину как скульптурный воротник. Стилизованный 3D-персонаж из сливового винила, профиль влево, высокая петля раковины у края. Формат 2:3, кадр от края до края без пустого верха. Мягкий свет сверху слева, оптика 85 мм; лак с микрорисками, пузырьки в смоле, кремовый фон. Без текста, логотипов и рамок.",
+    "title_ru": "3D-портрет виниловой улитки с янтарной петлей",
+    "description_ru": "Сливовая виниловая улитка смотрит влево из янтарной петли раковины. Мягкий боковой свет скользит по лаковому веку и пузырькам в смоле. Коллекционный 3D-персонаж на кремовом фоне для мудборда предметного дизайна и арт-игрушек.",
+    "keywords_ru": [
+      "стилизованный трехмерный персонаж",
+      "коллекционная виниловая игрушка",
+      "глянцевый портрет улитки",
+      "янтарная прозрачная смола",
+      "дизайн авторских арт-игрушек"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Прямая вспышка",
+        "append": "Замени мягкий свет прямой фронтальной вспышкой: компактные белые блики на лаке, четкая тень за раковиной, сохраненная микрофактура винила."
+      },
+      {
+        "slot": "palette",
+        "label": "Молоко и вишня",
+        "append": "Сделай виниловое тело молочно-белым, прозрачную раковину вишнево-красной, а фон светлым серо-розовым. Сохрани пузырьки и преломление света."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Перенеси характер профиля и выражение глаз с прикрепленного фото в лицо улитки, сохрани стилизованные пропорции, виниловый материал и янтарную раковину."
+      }
+    ],
+    "image_prompt_en": "Create a high-end editorial portrait of one original stylized 3D collectible vinyl snail character, not a human and not a robot. Vertical 2:3, tight full-bleed framing edge-to-edge. The oversized deep aubergine head faces left in strict profile, with one heavy sculpted eyelid, a tiny inset black eye, a gently protruding muzzle and two short rounded antennae. Its compact neck and torso continue beyond the bottom edge. Behind the head, an exaggerated translucent amber resin shell forms one tall open spiral, curving from the upper edge down the right side and returning beneath the chin. Make the shell read as a thick sculptural resin casting rather than hair. The head fills the left two-thirds; the shell nearly touches the right edge. Warm ivory background visible only in narrow gaps, including the spiral opening. Use an 85mm portrait lens, eye-level camera, f/8 equivalent. A large rectangular softbox above camera-left creates a broad clean reflection on the lacquer and gentle shading under the eyelid; a weak white bounce at camera-right preserves shadow detail. Preserve molded vinyl micrograin beneath the clear coat, sparse hairline scuffs, subtle casting seams, tiny trapped bubbles in the amber shell and physically plausible refraction. A restrained honey-colored caustic falls onto the lower neck. Intentional toy material, no simulated plastic human skin. Sophisticated aubergine, amber and ivory palette, tactile product realism with exaggerated character proportions. No text, no typography, no logos, no watermark, no borders, no empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-01-slot-08-stylized-3d-character-portrait-gloss/source.png",
+    "final_image": "factory/runs/2027-01-01-slot-08-stylized-3d-character-portrait-gloss/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-08-stylized-3d-character-portrait-gloss.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-08-stylized-3d-character-portrait-gloss.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "3D и Liquid Glass промпты",
+    "target_url": "https://musya.app/p/2027-01-01-slot-08-stylized-3d-character-portrait-gloss?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2027-01-01-slot-08-stylized-3d-character-portrait-gloss",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T20:34:16.907Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T20:34:16.907Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-01",
+    "slot_index": 8,
+    "planned_at_local": "2027-01-01T17:05:00",
+    "pillar": "3D и материалы",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-01-avant-garde-beauty-photography-edito",
+    "source": "Pinterest public global search",
+    "global_query": "avant garde beauty photography editorial",
+    "global_search_report": "factory/runs/2027-01-01-slot-08-stylized-3d-character-portrait-gloss/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 23,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxG_MEHYA6X8sb8I1S-G2xphf8E-6WWj7YSs3i43EjVP3nZWQ/",
+        "image_url": "https://i.pinimg.com/474x/d2/54/a3/d254a3f9fccfdb8683cae6a37e0bfb9f.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "d254a3f9fccfdb8683cae6a37e0bfb9f",
+        "notes": "Фото 1: красные крапинки и золотой пигмент образуют широкую маску вокруг глаз. Светлые сухие ветки пересекают черный наряд по диагонали, а мелкие блики пайеток поддерживают зернистый рисунок макияжа."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwMAOWYjGrealLecp5Wg9gpWMclKlkoKM2zd4C9-D0EDWRX/",
+        "image_url": "https://i.pinimg.com/474x/46/9a/62/469a622adab1550d5f02c711eb34ecb3.jpg",
+        "search_rank": 13,
+        "public_saves": null,
+        "image_key": "469a622adab1550d5f02c711eb34ecb3",
+        "notes": "Фото 2: профиль направлен влево, а высокая петля косы замыкает силуэт справа. На светлом фоне хорошо читаются черные изгибы; мягкий боковой свет выявляет отдельные волоски и микрофактуру щеки."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwg0wI5OT3sivitPmMWSHbpm9ufCI3oGNVQAD54UY9XuNXH/",
+        "image_url": "https://i.pinimg.com/474x/04/35/51/0435519977099b1c98dffa8ff84a8c3e.jpg",
+        "search_rank": 15,
+        "public_saves": null,
+        "image_key": "0435519977099b1c98dffa8ff84a8c3e",
+        "notes": "Фото 3: два лица повернуты боком и расположены одно над другим почти без промежутка. Черный фон поглощает волосы, оставляя светлые овалы, розовый румянец и влажные черные губы."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwMAOWYjGrealLecp5Wg9gpWMclKlkoKM2zd4C9-D0EDWRX/",
+      "image_url": "https://i.pinimg.com/474x/46/9a/62/469a622adab1550d5f02c711eb34ecb3.jpg",
+      "search_rank": 13,
+      "public_saves": null,
+      "image_key": "469a622adab1550d5f02c711eb34ecb3"
+    },
+    "transferred_features": [
+      "Свет: мягкий направленный источник сверху слева, слабое заполнение справа и протяженные блики на темной поверхности.",
+      "Композиция: крупный профиль влево, высокая петля за головой и плотное заполнение вертикального кадра.",
+      "Фактура: контраст гладкой блестящей массы и тонкого поверхностного рельефа, перенесенный в лаковый винил и прозрачную смолу."
+    ],
+    "deliberate_changes": [
+      "Вместо человеческого бьюти-портрета создан стилизованный трехмерный персонаж - коллекционная виниловая улитка.",
+      "Петлю волос заменяет янтарная раковина с открытым центром; она повторяет принцип изгиба, но не прическу.",
+      "Макияж и украшения убраны. Главными деталями стали тяжелое веко, короткие рожки и пузырьки внутри смолы."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T20:30:05.276Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T20:33:25.809Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T20:33:52.891Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T20:34:15.507Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T20:34:16.829Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T20:34:16.907Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T20:34:16.907Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

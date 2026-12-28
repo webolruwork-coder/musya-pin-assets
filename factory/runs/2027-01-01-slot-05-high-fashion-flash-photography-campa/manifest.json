@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2027-01-01-slot-05-high-fashion-flash-photography-campa",
+  "created_at": "2026-12-28T20:30:05.264Z",
+  "updated_at": "2026-12-28T20:31:41.809Z",
+  "status": "hosted",
+  "search": {
+    "query": "high fashion flash photography campaign",
+    "global_query": "high fashion flash photography campaign",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwt98HuN7qUcT9l4AbrIQV-FVhVtDnJqkX_hsM9P3VQx9fk/"
+    ],
+    "reference_fingerprints": [
+      "6845878dc899a84bf9b03d83814af0d3d2002bd87df1fbd5040af82d0c14516b"
+    ],
+    "pattern_summary": "Жесткая вспышка, наклоненный кадр и столкновение кожи, кружева и металла превращают бытовую сцену в модную кампанию."
+  },
+  "content": {
+    "prompt_ru": "Девушка в кожаной накидке с гигантским бантом сидит на багажной ленте, словно забытый ночной багаж. Вишневая кожа, кремовые кружевные колготки, стальные пластины. Формат 2:3, плотный кадр без полей, наклон 12°. Вспышка в лоб, фон темнее на две ступени, оптика 35 мм; поры, зерно кожи, резкие блики. Без текста, логотипов, водяных знаков и рамок.",
+    "title_ru": "Fashion-кампания: кожаный бант на багажной ленте",
+    "description_ru": "Вишневый кожаный бант обрамляет лицо, кремовое кружево контрастирует со стальной багажной лентой. Прямая вспышка оставляет резкие блики, наклон камеры усиливает диагональ. Модная рекламная фотосессия для вдохновения и мудборда кампании.",
+    "keywords_ru": [
+      "модная фотосессия со вспышкой",
+      "кожаная накидка с бантом",
+      "кремовые кружевные колготки",
+      "модная кампания в аэропорту",
+      "диагональная композиция в фотографии"
+    ],
+    "recommended_model": "Flux 1.1 Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Вспышка сбоку",
+        "append": "Перенеси жесткую вспышку на 30 см левее камеры, сохрани темный фон и добавь четкую тень от кожаного банта на плечо."
+      },
+      {
+        "slot": "palette",
+        "label": "Ледяная кожа",
+        "append": "Замени вишневый цвет накидки, банта и юбки на ледяной голубой, сохрани кремовое кружево и холодный стальной фон."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность человека с прикрепленного фото: черты лица, оттенок кожи и прическу. Одежду, позу и окружение оставь по промпту."
+      }
+    ],
+    "image_prompt_en": "High-fashion flash campaign photograph of an adult woman sitting sideways on a stationary airport baggage carousel at night. She wears a deep cherry-red leather cape with an oversized sculptural leather bow at the neck, a matching short skirt, ivory floral lace tights and pointed oxblood pumps. The bow is made from thick folded leather with believable seams and weight, not inflated plastic. One hand rests on the scratched stainless-steel rim; her face turns toward the camera with a calm, direct gaze. Her bent legs follow the diagonal curve of the carousel. Close low viewpoint, 35mm full-frame lens, 12-degree Dutch angle. Vertical 2:3, tight full-bleed framing edge-to-edge: bow, figure and sweeping steel plates occupy the entire composition, no empty top margin. Direct hard on-camera flash freezes the subject; ambient terminal lighting is exposed two stops darker. Broad sharp-edged highlights on leather, tiny reflected flash points on brushed steel, readable lace threads, visible natural skin pores and subtle moisture, no skin smoothing. Cool gray surroundings balance cherry leather and warm ivory lace. Physically believable proportions and contact shadows. The background contains only dim architectural surfaces, no people, no signage, no advertisements. NO text, NO typography, NO logos, NO watermark, NO borders, NO neon effects.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-01-slot-05-high-fashion-flash-photography-campa/source.png",
+    "final_image": "factory/runs/2027-01-01-slot-05-high-fashion-flash-photography-campa/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-01-slot-05-high-fashion-flash-photography-campa.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-01-slot-05-high-fashion-flash-photography-campa.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Fashion и рекламные кампейны в ИИ",
+    "target_url": "https://musya.app/p/2027-01-01-slot-05-high-fashion-flash-photography-campa?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-01-slot-05-high-fashion-flash-photography-campa",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-28T20:31:41.809Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-28T20:31:41.809Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-01",
+    "slot_index": 5,
+    "planned_at_local": "2027-01-01T08:40:00",
+    "pillar": "Мода",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-02-high-fashion-flash-photography-campa",
+    "source": "Pinterest public global search",
+    "global_query": "high fashion flash photography campaign",
+    "global_search_report": "factory/runs/2027-01-01-slot-05-high-fashion-flash-photography-campa/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxcQTC8nSVSVEsSheNWslGDyJ_Sv_AXXL28lkHJO64DTErP3A/",
+        "image_url": "https://i.pinimg.com/474x/7d/1d/cc/7d1dccc782f427861b63aaf44b93311a.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "7d1dccc782f427861b63aaf44b93311a",
+        "notes": "Фото 1: прямая вспышка выделяет огненный мех на почти черном фоне. Белая дорожная полоса ведет взгляд к шагающей фигуре, а короткие световые следы усиливают движение."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwt98HuN7qUcT9l4AbrIQV-FVhVtDnJqkX_hsM9P3VQx9fk/",
+        "image_url": "https://i.pinimg.com/474x/1d/00/68/1d006869f3b09b5232877adc25bdda2e.jpg",
+        "search_rank": 14,
+        "public_saves": null,
+        "image_key": "1d006869f3b09b5232877adc25bdda2e",
+        "notes": "Фото 2: наклон камеры создает диагональную композицию. Жесткая вспышка дает широкие блики на черной коже, подсвечивает отдельные пряди и выявляет тонкий рисунок кружева."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxUC5Zb9AaVDKYKcwsY2FHtca0Ax_85w9pK1KD3gd10KXGz/",
+        "image_url": "https://i.pinimg.com/474x/5a/ed/c4/5aedc45bfa8ac4c56dbaeeb311f27c5f.jpg",
+        "search_rank": 15,
+        "public_saves": null,
+        "image_key": "5aedc45bfa8ac4c56dbaeeb311f27c5f",
+        "notes": "Фото 3: симметричные полосы красного и синего света сходятся за неподвижной фигурой. Гладкое темное платье контрастирует с размытым движением и мокрой зернистой дорогой."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwt98HuN7qUcT9l4AbrIQV-FVhVtDnJqkX_hsM9P3VQx9fk/",
+      "image_url": "https://i.pinimg.com/474x/1d/00/68/1d006869f3b09b5232877adc25bdda2e.jpg",
+      "search_rank": 14,
+      "public_saves": null,
+      "image_key": "1d006869f3b09b5232877adc25bdda2e"
+    },
+    "transferred_features": [
+      "Свет: прямая вспышка рядом с оптикой, резкие блики на коже, окружающее пространство темнее на две ступени.",
+      "Композиция: наклон камеры и близкая диагональ переднего плана создают ощущение случайно пойманного модного кадра.",
+      "Фактура: контраст плотной кожи с мелким кружевом, дополненный царапинами на настоящем металле."
+    ],
+    "deliberate_changes": [
+      "Вместо прогулки у каменного фасада - взрослая девушка сидит боком на неподвижной багажной ленте.",
+      "Черная куртка заменена вишневой кожаной накидкой с гигантским скульптурным бантом у шеи.",
+      "Темное кружево заменено кремовыми кружевными колготками; диагональ формирует стальной поворот конвейера."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-28T20:30:05.264Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-28T20:30:55.784Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-28T20:31:25.696Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-28T20:31:40.449Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-28T20:31:41.727Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-28T20:31:41.809Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-28T20:31:41.809Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}
