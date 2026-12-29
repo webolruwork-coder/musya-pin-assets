@@ -1,0 +1,195 @@
+{
+  "version": 2,
+  "id": "2027-01-03-slot-01-editorial-portrait-ai-prompt",
+  "created_at": "2026-12-29T04:30:04.542Z",
+  "updated_at": "2026-12-29T04:31:13.218Z",
+  "status": "hosted",
+  "search": {
+    "query": "editorial portrait AI prompt",
+    "global_query": "editorial portrait AI prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwzreJV7mGzZg39O9y2T6ePD_Jq-5F1YahGe35Bn3TIRw-IsQ/"
+    ],
+    "reference_fingerprints": [
+      "89cda4581605ee803e75abb075564538154380d8684ecc7fde17cd9b120d2902"
+    ],
+    "pattern_summary": "Неподвижный взгляд внутри вихря цвета: резкость лица и тактильная вязка становятся опорой среди смазанных линий."
+  },
+  "content": {
+    "prompt_ru": "Она смотрит прямо в камеру, пока красная карусель тает в полосах вокруг лимонного капора. Editorial-портрет по плечи, 2:3, кадр до краев, без пустого верха. Верхний дневной свет и слабая вспышка; оптика 50 мм, 1/8 с, легкий зум. Лицо резкое, фон смазан, видны поры, влажный блеск губ и петли шерсти. Без текста, рамок и логотипов.",
+    "title_ru": "Editorial-портрет в лимонном капоре на карусели",
+    "description_ru": "Лимонный вязаный капор обрамляет резкое лицо, а красные панели карусели растекаются полосами. Верхний дневной свет проявляет поры и волокна шерсти. Журнальный портрет для вдохновения модной фотосессией с движением.",
+    "keywords_ru": [
+      "журнальный портрет на карусели",
+      "портрет с размытием движения",
+      "лимонный вязаный капор",
+      "модная фотосессия крупным планом",
+      "портрет с естественной фактурой кожи"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Жесткая вспышка",
+        "append": "Усиль прямую вспышку в лоб: добавь четкие блики на губах и короткую тень под подбородком, сохрани смазанный фон."
+      },
+      {
+        "slot": "palette",
+        "label": "Лед и вишня",
+        "append": "Замени лимонный цвет капора на ледяной голубой, сохрани вишнево-красные полосы карусели."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани черты лица, тон кожи и цвет глаз человека с прикрепленного фото; оставь капор, ракурс и движение фона."
+      }
+    ],
+    "image_prompt_en": "Create a high-fashion editorial portrait of an adult woman riding a rotating vintage carousel, wearing a sculptural lemon-yellow knitted hood with thick, clearly separated wool loops framing her face. She looks directly into the camera with a calm, unsmiling expression, shoulders angled diagonally. Camera and subject move together on the carousel. Fill the background with deep cherry-red lacquered panels and narrow cream-colored structural ribs, transformed into sweeping motion streaks with a subtle radial zoom effect. No crowd, no industrial hall. Vertical 2:3, tight full-bleed framing edge-to-edge, close crop from the top of the hood to the upper chest; the hood touches the upper edge, shoulders extend beyond both side edges. Broad cool daylight filters through the translucent carousel canopy from above. Use a low-power neutral rear-curtain flash close to the camera axis to preserve crisp eyes and facial detail, without overpowering the overhead daylight. 50mm lens, f/5.6, 1/8 second, slight optical zoom during exposure. Keep the face sharply resolved and anatomically natural, with visible pores, tiny facial hairs and restrained moist highlights on the lower lip. Render individual wool fibers and minor pilling, not smooth synthetic fabric. Lemon yellow, cherry red, warm natural skin tones. NO text, NO typography, NO logos, NO watermark, NO border, NO empty top margin, no plastic skin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-03-slot-01-editorial-portrait-ai-prompt/source.png",
+    "final_image": "factory/runs/2027-01-03-slot-01-editorial-portrait-ai-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-03-slot-01-editorial-portrait-ai-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-03-slot-01-editorial-portrait-ai-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "ИИ-фотосессии и портреты",
+    "target_url": "https://musya.app/p/2027-01-03-slot-01-editorial-portrait-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-03-slot-01-editorial-portrait-ai-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-29T04:31:13.217Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-29T04:31:13.218Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-03",
+    "slot_index": 1,
+    "planned_at_local": "2027-01-03T10:15:00",
+    "pillar": "Портрет",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "source": "Pinterest public global search",
+    "global_query": "editorial portrait AI prompt",
+    "global_search_report": "factory/runs/2027-01-03-slot-01-editorial-portrait-ai-prompt/research.json",
+    "date_range": "2026-12-29",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwcY5bFe-vms2INAafAjftMHf-WgC_QzDlhnzqK5eIBCS3_Kg/",
+        "image_url": "https://i.pinimg.com/474x/4d/ba/76/4dba7611477b6c89324049c6219ca0d7.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "4dba7611477b6c89324049c6219ca0d7",
+        "notes": "Фото 1: боковой свет выделяет скулу и линию челюсти, а черный костюм почти сливается с тенями. Красный фон отделяет темный силуэт."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzx790e8pIcd4VNMW0G_dT-FdNBEQIbfZ5MeqQTX056ggdXMA/",
+        "image_url": "https://i.pinimg.com/474x/d3/10/65/d31065cadec9b6853a7e7b3571cdbd60.jpg",
+        "search_rank": 4,
+        "public_saves": null,
+        "image_key": "d31065cadec9b6853a7e7b3571cdbd60",
+        "notes": "Фото 2: поворот плеч создает диагональ под почти фронтальным лицом. Мягкий свет слева проявляет блеск волос и небольшой металлический акцент серьги."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwzreJV7mGzZg39O9y2T6ePD_Jq-5F1YahGe35Bn3TIRw-IsQ/",
+        "image_url": "https://i.pinimg.com/474x/fd/f2/f0/fdf2f024e2c4aa74bc2334c6e38c1a32.jpg",
+        "search_rank": 6,
+        "public_saves": null,
+        "image_key": "fdf2f024e2c4aa74bc2334c6e38c1a32",
+        "notes": "Фото 3: резкое лицо окружено радиально смазанным пространством. Светлая полоса крыши направляет взгляд к героине, а ворсистая ткань удерживает ощущение материальности."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwzreJV7mGzZg39O9y2T6ePD_Jq-5F1YahGe35Bn3TIRw-IsQ/",
+      "image_url": "https://i.pinimg.com/474x/fd/f2/f0/fdf2f024e2c4aa74bc2334c6e38c1a32.jpg",
+      "search_rank": 6,
+      "public_saves": null,
+      "image_key": "fdf2f024e2c4aa74bc2334c6e38c1a32"
+    },
+    "transferred_features": [
+      "Свет: широкий дневной источник сверху, мягкие тени под скулами.",
+      "Композиция: резкое лицо в центре сходящихся линий движения, плечи расположены по диагонали.",
+      "Фактура: отчетливые волокна одежды контрастируют с размытым окружением."
+    ],
+    "deliberate_changes": [
+      "Промышленный проход заменен вращающейся каруселью с красными лакированными панелями.",
+      "Свободная накидка заменена лимонным вязаным капором с крупными петлями.",
+      "Кадр приближен до лица и плеч, фон заполняет пространство до краев."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-29T04:30:04.542Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-29T04:30:12.389Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-29T04:30:43.693Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-29T04:31:11.642Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-29T04:31:13.068Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-29T04:31:13.218Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-29T04:31:13.218Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

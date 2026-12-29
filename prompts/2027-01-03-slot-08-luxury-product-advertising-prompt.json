@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-03-slot-08-luxury-product-advertising-prompt",
+  "title": "Предметный люкс: серебряный браслет на стеклянной волне",
+  "description": "Широкий серебряный браслет лежит на гребне янтарной стеклянной волны. Теплый контровой свет рисует каустику на черном лаке, белый блик проявляет микроцарапины металла. Предметная фотосессия для рекламы украшений и ювелирного мудборда.",
+  "promptTeaser": "Серебряный браслет застыл на гребне стеклянной волны, словно металл поймал последний луч меда. Предметный люкс...",
+  "hiddenCharsCount": 249,
+  "prompt": "Серебряный браслет застыл на гребне стеклянной волны, словно металл поймал последний луч меда. Предметный люкс, вертикаль 2:3, плотный кадр до краев, без пустого верха. Теплый свет сзади справа, узкий белый блик слева; макро 100 мм. Микроцарапины серебра, дымчато-янтарное стекло, резкая каустика на черном лаке. Без текста, рамок, логотипов и водяных знаков.",
+  "category": "product_ecom",
+  "categoryLabel": "Предметная фотосессия",
+  "model": "Nano Banana Pro",
+  "board": "Нейрофотосессия товаров · WB и Ozon",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-03-slot-08-luxury-product-advertising-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-03-slot-08-luxury-product-advertising-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "предметная фотосессия украшений",
+    "реклама серебряного браслета",
+    "ювелирный натюрморт",
+    "янтарное стекло и серебро",
+    "свет для предметной фотографии"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Холодный контровой",
+      "append": "Замени теплый контровой источник на нейтральный свет 5600 К, сохрани узкий белый блик слева и каустику под стеклом."
+    },
+    {
+      "slot": "palette",
+      "label": "Бутылочное стекло",
+      "append": "Замени дымчато-янтарный оттенок стеклянной волны на глубокий бутылочно-зеленый, сохрани серебро браслета и черный лак."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Используй браслет с прикрепленного фото, сохрани его форму, пропорции и материал. Размести его на гребне стеклянной волны без надписей и логотипов."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-03-slot-08-luxury-product-advertising-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2027-01-03-slot-08-luxury-product-advertising-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-03-slot-08-luxury-product-advertising-prompt.json",
+  "publishedAt": "2027-01-03T17:05:00"
+}

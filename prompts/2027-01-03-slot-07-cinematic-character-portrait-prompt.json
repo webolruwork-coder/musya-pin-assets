@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-03-slot-07-cinematic-character-portrait-prompt",
+  "title": "Кинопортрет ныряльщицы в мокром медном шлеме",
+  "description": "За круглым стеклом медного шлема виден настороженный взгляд ныряльщицы. Капли и зеленая патина ловят теплый боковой свет, половина лица тонет в тени. Кинематографичный портрет для визуальной истории персонажа и журнального мудборда.",
+  "promptTeaser": "Ныряльщица смотрит в темноту сквозь мокрое стекло медного шлема, словно услышала стук со дна. Кинопортрет 2:3...",
+  "hiddenCharsCount": 224,
+  "prompt": "Ныряльщица смотрит в темноту сквозь мокрое стекло медного шлема, словно услышала стук со дна. Кинопортрет 2:3, лицо и обод от края до края, без верхнего поля. Справа жесткий теплый свет 3200 K, слева глубокая тень; оптика 85 мм, f/2.8. Видны поры, капли, царапины меди и зеленая патина. Без рамок, текста, логотипов и водяных знаков.",
+  "category": "ai_portraits",
+  "categoryLabel": "Портрет",
+  "model": "Nano Banana Pro",
+  "board": "ИИ-фотосессии и портреты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-03-slot-07-cinematic-character-portrait-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-03-slot-07-cinematic-character-portrait-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "кинематографичный портрет",
+    "портрет ныряльщицы",
+    "медный водолазный шлем",
+    "драматичный боковой свет",
+    "журнальный портрет персонажа"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Холодный свет палубы",
+      "append": "Замени теплый источник справа на жесткий холодный свет 5600 K, сохрани глубокую тень слева и небольшие блики на каплях."
+    },
+    {
+      "slot": "palette",
+      "label": "Серебряный шлем",
+      "append": "Замени медь шлема на потертую луженую сталь с темными швами; сохрани мокрое стекло и теплый оттенок кожи."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани узнаваемые черты лица, возраст и тон кожи человека с прикрепленного фото; помести его в медный водолазный шлем."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-03-slot-07-cinematic-character-portrait-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-03-slot-07-cinematic-character-portrait-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-03-slot-07-cinematic-character-portrait-prompt.json",
+  "publishedAt": "2027-01-03T13:35:00"
+}

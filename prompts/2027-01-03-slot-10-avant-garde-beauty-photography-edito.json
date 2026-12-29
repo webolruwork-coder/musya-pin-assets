@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-03-slot-10-avant-garde-beauty-photography-edito",
+  "title": "Бьюти-портрет со стеклянной запятой у щеки",
+  "description": "Прозрачная стеклянная запятая увеличивает участок щеки, а мандариновый гель покрывает веки. Прямая вспышка проявляет поры и влажный блеск губ. Авангардный бьюти-портрет для вдохновения макияжем и журнальной фотосессией.",
+  "promptTeaser": "Стеклянная запятая у щеки преломляет мандариновый макияж, словно лицо попало внутрь леденца. Авангардный...",
+  "hiddenCharsCount": 242,
+  "prompt": "Стеклянная запятая у щеки преломляет мандариновый макияж, словно лицо попало внутрь леденца. Авангардный бьюти-портрет, блеск на губах, влажная кожа. Вертикаль 2:3, лицо от края до края без полей. Макро 100 мм, жесткая вспышка в лоб, узкий луч справа дает каустику; видны поры, густой гель на веках. Без текста, рамок, логотипов и водяных знаков.",
+  "category": "beauty_macro",
+  "categoryLabel": "Beauty",
+  "model": "Nano Banana Pro",
+  "board": "Beauty-макро и косметика в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-03-slot-10-avant-garde-beauty-photography-edito.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-03-slot-10-avant-garde-beauty-photography-edito.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "авангардный бьюти портрет",
+    "макияж с мандариновым гелем",
+    "стекло в бьюти фотографии",
+    "журнальная фотосессия крупным планом",
+    "влажная кожа и прямая вспышка"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Янтарная каустика",
+      "append": "Добавь теплый янтарный фильтр только на узкий правый источник света; фронтальную вспышку оставь нейтральной."
+    },
+    {
+      "slot": "palette",
+      "label": "Вишневый гель",
+      "append": "Замени мандариновый гель на веках прозрачным вишневым, сохрани бесцветное стекло и естественный тон кожи."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани черты лица, цвет глаз и тон кожи человека с прикрепленного фото; добавь стеклянную запятую и гелевый макияж."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-03-slot-10-avant-garde-beauty-photography-edito?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2027-01-03-slot-10-avant-garde-beauty-photography-edito",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-03-slot-10-avant-garde-beauty-photography-edito.json",
+  "publishedAt": "2027-01-03T22:15:00"
+}

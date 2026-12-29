@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-03-slot-04-skincare-texture-macro-prompt",
+  "title": "Бьюти-макро: коралловый гель под стальной лопаткой",
+  "description": "Стальная лопатка прижимает коралловый гель к полосе белого крема на мятной керамике. Боковая вспышка выделяет пузырьки и тонкие борозды. Бьюти-макро для визуальной концепции косметики и подборки текстур ухода за кожей.",
+  "promptTeaser": "Коралловый гель застывает волной под стальной лопаткой, пересекая борозды белого крема на мятной керамике. Края...",
+  "hiddenCharsCount": 252,
+  "prompt": "Коралловый гель застывает волной под стальной лопаткой, пересекая борозды белого крема на мятной керамике. Края свотча и лопатки уходят за границы. Бьюти-макро сверху, 2:3, плотно от края до края, без пустого верха. Жесткая вспышка слева под низким углом, оптика 100 мм, f/11; пузырьки, вязкий блеск, царапины стали. Без текста, рамок, логотипов и водяных знаков.",
+  "category": "beauty_macro",
+  "categoryLabel": "Beauty",
+  "model": "Nano Banana Pro",
+  "board": "Beauty-макро и косметика в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-03-slot-04-skincare-texture-macro-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-03-slot-04-skincare-texture-macro-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "макро текстуры косметики",
+    "густой гель и крем",
+    "предметная фотография косметики",
+    "бьюти натюрморт",
+    "текстуры ухода за кожей"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Свет справа",
+      "append": "Перенеси жесткую боковую вспышку вправо, сохрани низкий угол света и короткие четкие тени в бороздах крема."
+    },
+    {
+      "slot": "palette",
+      "label": "Медовый гель",
+      "append": "Замени коралловый оттенок прозрачного геля на медово-желтый, сохрани мятную керамику и белый крем."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Используй цвет и фактуру косметического средства с прикрепленного фото для главного свотча, сохрани диагональную композицию и стальную лопатку."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-03-slot-04-skincare-texture-macro-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2027-01-03-slot-04-skincare-texture-macro-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-03-slot-04-skincare-texture-macro-prompt.json",
+  "publishedAt": "2027-01-03T07:10:00"
+}

@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2027-01-03-slot-03-surreal-scale-editorial-photography-",
+  "created_at": "2026-12-29T04:30:04.583Z",
+  "updated_at": "2026-12-29T04:32:48.165Z",
+  "status": "hosted",
+  "search": {
+    "query": "surreal scale editorial photography prompt",
+    "global_query": "surreal scale editorial photography prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwYvYkbtQH7pYehhrq7Tn8JZeeQGv9nOK9kt5JxTDV8APcA/"
+    ],
+    "reference_fingerprints": [
+      "997afa04cdcc21532cdd574a900c60ad45c96a3aeb9c92d53377161c1f869b39"
+    ],
+    "pattern_summary": "Прозрачный бытовой предмет становится архитектурой благодаря крошечной фигуре; теплые края светятся на фоне мокрого черного камня."
+  },
+  "content": {
+    "prompt_ru": "Янтарная заколка стала павильоном: под ее зубцами стоит женщина ростом с рисовое зерно в серебряном платье. Черный мокрый базальт заполняет кадр 2:3 до краев, без пустого верха. Теплый свет сзади справа, слабая вспышка в лоб, макро 100 мм: каустика смолы, капли воды, грубый камень. Без рамок, текста, логотипов и водяных знаков.",
+    "title_ru": "Сюрреалистичный editorial: павильон из заколки",
+    "description_ru": "Янтарная заколка возвышается над крошечной женщиной в серебряном платье. На мокром черном базальте лежат золотистые полосы света. Сюрреалистичная предметная фотография с игрой масштаба для модной кампании.",
+    "keywords_ru": [
+      "сюрреалистичная предметная фотография",
+      "игра масштаба в фотографии",
+      "янтарная заколка на камне",
+      "миниатюрная фигура в макро",
+      "креативная реклама аксессуаров"
+    ],
+    "recommended_model": "Midjourney v7",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Холодный контровой",
+        "append": "Замени теплый источник сзади справа на холодный белый свет; сохрани янтарный цвет смолы и слабую фронтальную вспышку."
+      },
+      {
+        "slot": "palette",
+        "label": "Вишневая смола",
+        "append": "Замени янтарную смолу заколки на прозрачную вишнево-красную; сохрани серебряное платье, черный базальт и световые каустики."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Используй форму и материал заколки с прикрепленного фото; сохрани гигантский масштаб относительно миниатюрной женщины и убери все надписи."
+      }
+    ],
+    "image_prompt_en": "Surreal-scale luxury editorial photograph, vertical 2:3, tight full-bleed framing edge-to-edge. An oversized translucent amber resin claw hair clip, 18 cm long, rests naturally on wet black basalt. A physically realistic miniature adult woman only 6 mm tall stands beneath the curved teeth like a visitor inside an architectural pavilion. She wears a sculptural silver lame evening dress with crisp folds and tiny black shoes. Make the scale mismatch unmistakable: each tooth towers above her. The clip has a believable metal spring hinge, two interlocking curved jaws, polished resin edges, faint manufacturing marks and sparse water droplets. Its curved upper shell fills the top edge; dark textured basalt fills the bottom, no blank backdrop area. Low camera at the miniature woman's eye level, 100 mm macro lens, focus-stacked detail on the woman and nearest teeth, gently softened distant stone. A hard warm light behind and to camera-right transmits through the amber resin, creating orange edge highlights and optical caustics across the wet basalt. Weak direct frontal flash preserves silver fabric detail without flattening the shadows. Deep charcoal shadows, honey amber, cool silver accents. Photographic practical-miniature realism, not a cartoon or stylized 3D render. No glowing ring, no bottle. NO text, NO typography, NO labels, NO logos, NO watermark, NO borders, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-03-slot-03-surreal-scale-editorial-photography-/source.png",
+    "final_image": "factory/runs/2027-01-03-slot-03-surreal-scale-editorial-photography-/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-03-slot-03-surreal-scale-editorial-photography-.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-03-slot-03-surreal-scale-editorial-photography-.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Концептуальный AI-арт и постеры",
+    "target_url": "https://musya.app/p/2027-01-03-slot-03-surreal-scale-editorial-photography-?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=concept_art&utm_content=2027-01-03-slot-03-surreal-scale-editorial-photography-",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-29T04:32:48.165Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-29T04:32:48.165Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-03",
+    "slot_index": 3,
+    "planned_at_local": "2027-01-03T20:25:00",
+    "pillar": "Сюрреализм",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-03-ai-product-photography-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "AI product photography prompt",
+    "global_search_report": "factory/runs/2027-01-03-slot-03-surreal-scale-editorial-photography-/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShziM-pmcePfjF4xHwmm0pnowYDTwH-Ix2uF-pmtomVYm4F_YA/",
+        "image_url": "https://i.pinimg.com/474x/8c/e6/1f/8ce61f483ec8e0ef5f7ca9440b9291f8.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "8ce61f483ec8e0ef5f7ca9440b9291f8",
+        "notes": "Фото 1: повтор одного темного флакона в регулярной сетке позволяет сравнить световые решения. На светлых миниатюрах мягкие тени под предметом сохраняют ощущение реальной поверхности."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwYvYkbtQH7pYehhrq7Tn8JZeeQGv9nOK9kt5JxTDV8APcA/",
+        "image_url": "https://i.pinimg.com/474x/09/42/b7/0942b70f8364995a7df6aad32dfb9147.jpg",
+        "search_rank": 11,
+        "public_saves": null,
+        "image_key": "0942b70f8364995a7df6aad32dfb9147",
+        "notes": "Фото 2: теплый контровой свет проходит через янтарное стекло, выделяя края флакона. Капли и мокрые черные камни создают контраст гладких бликов и грубой фактуры."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShy-eAf6Vkrc0CNC5vKjBEgWVsY9Xm-kFAUnkYBBIIqnpUk2qQ/",
+        "image_url": "https://i.pinimg.com/474x/59/22/15/5922151a006a33c8967f4f8479be0680.jpg",
+        "search_rank": 14,
+        "public_saves": null,
+        "image_key": "5922151a006a33c8967f4f8479be0680",
+        "notes": "Фото 3: в коллаже чередуются низкая точка камеры, ракурс в три четверти и макро. Узкие блики на золотистой крышке отделяют темный силуэт от приглушенного фона."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwYvYkbtQH7pYehhrq7Tn8JZeeQGv9nOK9kt5JxTDV8APcA/",
+      "image_url": "https://i.pinimg.com/474x/09/42/b7/0942b70f8364995a7df6aad32dfb9147.jpg",
+      "search_rank": 11,
+      "public_saves": null,
+      "image_key": "0942b70f8364995a7df6aad32dfb9147"
+    },
+    "transferred_features": [
+      "Свет: янтарный контровой источник сзади справа и слабое фронтальное заполнение.",
+      "Композиция: крупный центральный предмет на низком каменном основании, плотное кадрирование.",
+      "Фактура: прозрачный янтарный материал, отдельные капли и шероховатый мокрый камень."
+    ],
+    "deliberate_changes": [
+      "Вместо флакона - янтарная заколка-краб, похожая на архитектурный павильон.",
+      "Под зубцами стоит миниатюрная женщина в серебряном платье, задавая невозможный масштаб.",
+      "Убраны световое кольцо и вся графика; верх кадра занимает изогнутый корпус заколки."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-29T04:30:04.583Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-29T04:31:58.001Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-29T04:32:25.076Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-29T04:32:46.789Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-29T04:32:48.058Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-29T04:32:48.165Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-29T04:32:48.165Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

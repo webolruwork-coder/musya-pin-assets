@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-03-slot-05-avant-garde-fashion-prompt",
+  "title": "Fashion-портрет в лаковом тренче с острыми лацканами",
+  "description": "Лимонные лацканы режут диагональ кадра на фоне бордовой стены. Хромированный табурет ловит блик, на лаковой коже видны швы и заломы. Жесткая вспышка сохраняет поры. Авангардный fashion editorial для мудборда модной кампании.",
+  "promptTeaser": "Лимонный тренч раскрывает острые лацканы до краев кадра, словно бумажная скульптура ожила. Девушка сидит боком...",
+  "hiddenCharsCount": 242,
+  "prompt": "Лимонный тренч раскрывает острые лацканы до краев кадра, словно бумажная скульптура ожила. Девушка сидит боком на хромированном табурете, плечи по диагонали, лицо к камере. Бордовая стена, лаковая кожа со швами и заломами. Жесткая вспышка в лоб, оптика 50 мм, f/8, поры и влажные блики. Вертикаль 2:3, плотный кадр без полей, рамок, текста и логотипов.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-03-slot-05-avant-garde-fashion-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-03-slot-05-avant-garde-fashion-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "авангардная мода",
+    "модный портрет со вспышкой",
+    "лимонный лаковый тренч",
+    "скульптурные лацканы",
+    "идеи для модной фотосессии"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Боковая вспышка",
+      "append": "Перенеси жесткую вспышку на 30 градусов влево от камеры, сохрани четкую тень на стене и узкие блики на лаковой коже."
+    },
+    {
+      "slot": "palette",
+      "label": "Ледяной голубой",
+      "append": "Замени лимонный цвет тренча на ледяной голубой, сохрани бордовую стену и серебристый хром табурета."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность человека с прикрепленного фото, оставь лимонный тренч, диагональную посадку и жесткую вспышку."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-03-slot-05-avant-garde-fashion-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-03-slot-05-avant-garde-fashion-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-03-slot-05-avant-garde-fashion-prompt.json",
+  "publishedAt": "2027-01-03T08:40:00"
+}

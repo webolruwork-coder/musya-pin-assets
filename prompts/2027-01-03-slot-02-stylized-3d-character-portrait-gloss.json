@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-03-slot-02-stylized-3d-character-portrait-gloss",
+  "title": "3D-портрет: виниловая жаба в прозрачном капоре",
+  "description": "Абрикосовая жаба щурится из прозрачного капора. Бирюзовые веки и вишневый горловой мешок блестят под прямой вспышкой, складки пленки ловят белые полосы света. Стилизованный 3D-портрет для мудборда коллекционных игрушек.",
+  "promptTeaser": "Виниловая жаба прячет надутые щеки в прозрачный капор, будто капля дождя стала ее личным дворцом. Стилизованный...",
+  "hiddenCharsCount": 236,
+  "prompt": "Виниловая жаба прячет надутые щеки в прозрачный капор, будто капля дождя стала ее личным дворцом. Стилизованный 3D-портрет: абрикосовая мордочка, бирюзовые веки, вишневый горловой мешок. Формат 2:3, тесный кроп до краев. Прямая вспышка, оптика 90 мм, зерно винила, складки пленки и резкие блики. Без текста, рамок, логотипов и пустого поля сверху.",
+  "category": "3d_liquid_glass",
+  "categoryLabel": "3D и материалы",
+  "model": "Nano Banana Pro",
+  "board": "3D и Liquid Glass промпты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-03-slot-02-stylized-3d-character-portrait-gloss.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-03-slot-02-stylized-3d-character-portrait-gloss.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "стилизованный 3д персонаж",
+    "портрет виниловой игрушки",
+    "жаба в прозрачном капоре",
+    "глянцевые материалы в 3д",
+    "дизайн коллекционных игрушек"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Блики по контуру",
+      "append": "Добавь узкий белый контровой свет справа, чтобы подчеркнуть край прозрачного капора; сохрани прямую вспышку на мордочке."
+    },
+    {
+      "slot": "palette",
+      "label": "Фисташка и малина",
+      "append": "Сделай винил фисташковым, веки сливовыми, а горловой мешок малиновым; капор оставь бесцветным."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Перенеси характер глаз и выражение лица с прикрепленного фото на виниловую жабу, сохрани ее стилизованную анатомию и прозрачный капор."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-03-slot-02-stylized-3d-character-portrait-gloss?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2027-01-03-slot-02-stylized-3d-character-portrait-gloss",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-03-slot-02-stylized-3d-character-portrait-gloss.json",
+  "publishedAt": "2027-01-03T15:20:00"
+}

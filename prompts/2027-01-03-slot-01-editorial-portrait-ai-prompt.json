@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-03-slot-01-editorial-portrait-ai-prompt",
+  "title": "Editorial-портрет в лимонном капоре на карусели",
+  "description": "Лимонный вязаный капор обрамляет резкое лицо, а красные панели карусели растекаются полосами. Верхний дневной свет проявляет поры и волокна шерсти. Журнальный портрет для вдохновения модной фотосессией с движением.",
+  "promptTeaser": "Она смотрит прямо в камеру, пока красная карусель тает в полосах вокруг лимонного капора. Editorial-портрет по...",
+  "hiddenCharsCount": 220,
+  "prompt": "Она смотрит прямо в камеру, пока красная карусель тает в полосах вокруг лимонного капора. Editorial-портрет по плечи, 2:3, кадр до краев, без пустого верха. Верхний дневной свет и слабая вспышка; оптика 50 мм, 1/8 с, легкий зум. Лицо резкое, фон смазан, видны поры, влажный блеск губ и петли шерсти. Без текста, рамок и логотипов.",
+  "category": "ai_portraits",
+  "categoryLabel": "Портрет",
+  "model": "Nano Banana Pro",
+  "board": "ИИ-фотосессии и портреты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-03-slot-01-editorial-portrait-ai-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-03-slot-01-editorial-portrait-ai-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "журнальный портрет на карусели",
+    "портрет с размытием движения",
+    "лимонный вязаный капор",
+    "модная фотосессия крупным планом",
+    "портрет с естественной фактурой кожи"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Жесткая вспышка",
+      "append": "Усиль прямую вспышку в лоб: добавь четкие блики на губах и короткую тень под подбородком, сохрани смазанный фон."
+    },
+    {
+      "slot": "palette",
+      "label": "Лед и вишня",
+      "append": "Замени лимонный цвет капора на ледяной голубой, сохрани вишнево-красные полосы карусели."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани черты лица, тон кожи и цвет глаз человека с прикрепленного фото; оставь капор, ракурс и движение фона."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-03-slot-01-editorial-portrait-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-03-slot-01-editorial-portrait-ai-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-03-slot-01-editorial-portrait-ai-prompt.json",
+  "publishedAt": "2027-01-03T10:15:00"
+}

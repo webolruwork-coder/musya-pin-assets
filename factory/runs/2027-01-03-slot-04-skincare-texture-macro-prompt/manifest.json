@@ -1,0 +1,196 @@
+{
+  "version": 2,
+  "id": "2027-01-03-slot-04-skincare-texture-macro-prompt",
+  "created_at": "2026-12-29T04:30:04.587Z",
+  "updated_at": "2026-12-29T04:33:33.336Z",
+  "status": "hosted",
+  "search": {
+    "query": "skincare texture macro prompt",
+    "global_query": "skincare texture macro prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwnhCj_mZ3VtGvnUYMR-mnZvmi5XHsrNyXPqbkxzDmmoRoc/"
+    ],
+    "reference_fingerprints": [
+      "49d6d746be9aad1837f8844059f7415851a42f8753ca8abba16ab9d390ef7410"
+    ],
+    "pattern_summary": "Верхний макроракурс и боковой свет превращают след косметической лопатки в тактильный рельеф: матовые борозды крема соседствуют с прозрачным валиком геля."
+  },
+  "content": {
+    "prompt_ru": "Коралловый гель застывает волной под стальной лопаткой, пересекая борозды белого крема на мятной керамике. Края свотча и лопатки уходят за границы. Бьюти-макро сверху, 2:3, плотно от края до края, без пустого верха. Жесткая вспышка слева под низким углом, оптика 100 мм, f/11; пузырьки, вязкий блеск, царапины стали. Без текста, рамок, логотипов и водяных знаков.",
+    "title_ru": "Бьюти-макро: коралловый гель под стальной лопаткой",
+    "description_ru": "Стальная лопатка прижимает коралловый гель к полосе белого крема на мятной керамике. Боковая вспышка выделяет пузырьки и тонкие борозды. Бьюти-макро для визуальной концепции косметики и подборки текстур ухода за кожей.",
+    "keywords_ru": [
+      "макро текстуры косметики",
+      "густой гель и крем",
+      "предметная фотография косметики",
+      "бьюти натюрморт",
+      "текстуры ухода за кожей"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Свет справа",
+        "append": "Перенеси жесткую боковую вспышку вправо, сохрани низкий угол света и короткие четкие тени в бороздах крема."
+      },
+      {
+        "slot": "palette",
+        "label": "Медовый гель",
+        "append": "Замени коралловый оттенок прозрачного геля на медово-желтый, сохрани мятную керамику и белый крем."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Используй цвет и фактуру косметического средства с прикрепленного фото для главного свотча, сохрани диагональную композицию и стальную лопатку."
+      }
+    ],
+    "image_prompt_en": "Luxury skincare texture macro editorial, vertical 2:3, tight full-bleed framing edge-to-edge. Extreme overhead close-up of a wide ivory moisturizer swatch crossing pale mint glazed ceramic diagonally from lower left to upper right, continuing beyond both edges. Fine parallel spatula grooves remain visible in the opaque cream. A brushed stainless-steel cosmetic spatula enters from the right edge, its rounded tip pressing a thick coral-tinted transparent skincare gel against the cream. The gel bulges into a glossy curved ridge along the blade, with a few tiny trapped air bubbles and realistic surface tension. Keep the cream and gel visually distinct, not blended. One small hard studio flash from upper left at a low grazing angle, faint frontal white-card fill, short crisp shadows in the grooves, narrow specular highlights on the gel, subtle coral light transmitted onto the adjacent ceramic. 100mm macro lens, f/11, focus on the contact edge and nearby cream ridges. Honest microscopic steel scratches, delicate ceramic glaze, no glitter. Materials dominate the entire frame, no reserved negative space. NO text, NO typography, NO logos, NO watermark, NO border, NO empty top margin, no packaging, no hands.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-03-slot-04-skincare-texture-macro-prompt/source.png",
+    "final_image": "factory/runs/2027-01-03-slot-04-skincare-texture-macro-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-03-slot-04-skincare-texture-macro-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-03-slot-04-skincare-texture-macro-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Beauty-макро и косметика в ИИ",
+    "target_url": "https://musya.app/p/2027-01-03-slot-04-skincare-texture-macro-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2027-01-03-slot-04-skincare-texture-macro-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-29T04:33:33.336Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-29T04:33:33.336Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-03",
+    "slot_index": 4,
+    "planned_at_local": "2027-01-03T07:10:00",
+    "pillar": "Beauty",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-30-slot-04-skincare-texture-macro-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "skincare texture macro prompt",
+    "global_search_report": "factory/runs/2027-01-03-slot-04-skincare-texture-macro-prompt/research.json",
+    "date_range": "2026-12-28",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxfKp5EWgwXSO8i02OjQ5dwu-En5UwHtW_-fAnPpKSvGC1ebQ/",
+        "image_url": "https://i.pinimg.com/474x/93/cb/46/93cb46c8943fb7fd95299d24928e3e56.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "93cb46c8943fb7fd95299d24928e3e56",
+        "notes": "Фото 1: полупрозрачный розоватый гель образует изогнутую петлю. Длинные белые блики подчеркивают толщину края, а пузырьки внутри делают вязкую фактуру осязаемой."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwnhCj_mZ3VtGvnUYMR-mnZvmi5XHsrNyXPqbkxzDmmoRoc/",
+        "image_url": "https://i.pinimg.com/474x/93/53/81/935381b15828b20a91733646c56dab8b.jpg",
+        "search_rank": 5,
+        "public_saves": null,
+        "image_key": "935381b15828b20a91733646c56dab8b",
+        "notes": "Фото 2: четыре свотча расположены вертикальным рядом на бежевой поверхности. Боковой свет проявляет тонкие борозды крема, зернистые включения и прозрачность нижнего гелевого слоя."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShz7lXJWqOHoWIUqD9LbxzQyGFrLEwnFXiafv-SRMUnG6Ryq1w/",
+        "image_url": "https://i.pinimg.com/474x/36/09/72/360972d180778b7f6e276db441313acd.jpg",
+        "search_rank": 6,
+        "public_saves": null,
+        "image_key": "360972d180778b7f6e276db441313acd",
+        "notes": "Фото 3: низкий ракурс приближает кремовый пик к зрителю. Светлый фон и мягкие боковые блики отделяют гладкую массу от прозрачного стеклянного края банки."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwnhCj_mZ3VtGvnUYMR-mnZvmi5XHsrNyXPqbkxzDmmoRoc/",
+      "image_url": "https://i.pinimg.com/474x/93/53/81/935381b15828b20a91733646c56dab8b.jpg",
+      "search_rank": 5,
+      "public_saves": null,
+      "image_key": "935381b15828b20a91733646c56dab8b"
+    },
+    "transferred_features": [
+      "Свет: направленный боковой источник проявляет рельеф короткими тенями и яркими бликами.",
+      "Композиция: близкий верхний ракурс позволяет читать форму и толщину каждого свотча.",
+      "Фактура: контраст непрозрачного крема с тонкими бороздами и прозрачного геля с пузырьками."
+    ],
+    "deliberate_changes": [
+      "Вместо каталожного ряда показан один момент давления стальной косметической лопатки на густой гель.",
+      "Бежевая поверхность заменена холодной мятной керамикой, а гель получил коралловый оттенок.",
+      "Диагональная полоса крема пересекает весь кадр; края лопатки и свотча уходят за границы."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-29T04:30:04.587Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-29T04:32:49.667Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-29T04:33:11.734Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-29T04:33:31.835Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-29T04:33:33.237Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-29T04:33:33.336Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-29T04:33:33.336Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

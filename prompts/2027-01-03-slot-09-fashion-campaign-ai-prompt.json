@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-03-slot-09-fashion-campaign-ai-prompt",
+  "title": "Fashion-кампания: коралловый шелк среди простыней",
+  "description": "Коралловый шелковый костюм и сливовые перчатки выделяются среди белых простыней, смазанных движением. Мягкий верхний свет проявляет складки ткани и блики хромированного табурета. Модная кампания для вдохновения стилиста и рекламного мудборда.",
+  "promptTeaser": "Коралловый костюм застыл среди летящих простыней - мода в ночной прачечной. Женщина на хромированном табурете...",
+  "hiddenCharsCount": 246,
+  "prompt": "Коралловый костюм застыл среди летящих простыней - мода в ночной прачечной. Женщина на хромированном табурете тянет манжету кожаной перчаткой. Позади белые простыни на конвейере смазаны по горизонтали. Мягкий верхний свет, 50 мм, 1/10 с; зерно шелка, поры кожи, блики хрома. Кадр 2:3 до краев, без пустого верха, рамок, текста, логотипов и водяных знаков.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-03-slot-09-fashion-campaign-ai-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-03-slot-09-fashion-campaign-ai-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "модная кампания в прачечной",
+    "коралловый шелковый костюм",
+    "модная фотосессия с движением",
+    "мягкий свет в модной фотографии",
+    "рекламный мудборд одежды"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Прямая вспышка",
+      "append": "Замени мягкий верхний свет прямой фронтальной вспышкой; сохрани горизонтальное размытие простыней и натуральную фактуру кожи."
+    },
+    {
+      "slot": "palette",
+      "label": "Фисташковый шелк",
+      "append": "Замени коралловый цвет костюма на светлый фисташковый; сохрани сливовые перчатки, белые простыни и холодный хром."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность человека с прикрепленного фото, включая черты лица, тон кожи и прическу; оставь костюм, позу и сцену прачечной."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-03-slot-09-fashion-campaign-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-03-slot-09-fashion-campaign-ai-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-03-slot-09-fashion-campaign-ai-prompt.json",
+  "publishedAt": "2027-01-03T18:45:00"
+}

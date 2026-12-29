@@ -1,0 +1,196 @@
+{
+  "version": 2,
+  "id": "2027-01-03-slot-07-cinematic-character-portrait-prompt",
+  "created_at": "2026-12-29T04:30:04.605Z",
+  "updated_at": "2026-12-29T04:35:59.763Z",
+  "status": "hosted",
+  "search": {
+    "query": "cinematic character portrait prompt",
+    "global_query": "cinematic character portrait prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShxRjUMN3euu6uJVWzmjrFVRotBjYbKf5Cy1KWCGMvqjuCbo/"
+    ],
+    "reference_fingerprints": [
+      "abe9b0a5030903c9b58f980e1c5a9b4d1cd96776323df3547a677ca78033a2aa"
+    ],
+    "pattern_summary": "Теплый боковой свет вырезает лицо из глубокой тени; мокрый медный обод на переднем плане создает глубину и усиливает ощущение физического присутствия."
+  },
+  "content": {
+    "prompt_ru": "Ныряльщица смотрит в темноту сквозь мокрое стекло медного шлема, словно услышала стук со дна. Кинопортрет 2:3, лицо и обод от края до края, без верхнего поля. Справа жесткий теплый свет 3200 K, слева глубокая тень; оптика 85 мм, f/2.8. Видны поры, капли, царапины меди и зеленая патина. Без рамок, текста, логотипов и водяных знаков.",
+    "title_ru": "Кинопортрет ныряльщицы в мокром медном шлеме",
+    "description_ru": "За круглым стеклом медного шлема виден настороженный взгляд ныряльщицы. Капли и зеленая патина ловят теплый боковой свет, половина лица тонет в тени. Кинематографичный портрет для визуальной истории персонажа и журнального мудборда.",
+    "keywords_ru": [
+      "кинематографичный портрет",
+      "портрет ныряльщицы",
+      "медный водолазный шлем",
+      "драматичный боковой свет",
+      "журнальный портрет персонажа"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Холодный свет палубы",
+        "append": "Замени теплый источник справа на жесткий холодный свет 5600 K, сохрани глубокую тень слева и небольшие блики на каплях."
+      },
+      {
+        "slot": "palette",
+        "label": "Серебряный шлем",
+        "append": "Замени медь шлема на потертую луженую сталь с темными швами; сохрани мокрое стекло и теплый оттенок кожи."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани узнаваемые черты лица, возраст и тон кожи человека с прикрепленного фото; помести его в медный водолазный шлем."
+      }
+    ],
+    "image_prompt_en": "Create a cinematic luxury editorial character portrait of an adult female salvage diver immediately after surfacing, wearing a physically credible antique copper diving helmet. Her face is visible through the clear circular front glass, with sparse water droplets concentrated around its perimeter. She turns her eyes slightly toward frame right, lips parted as if listening to an unexpected sound. Vertical 2:3, tight full-bleed framing edge-to-edge: helmet crown cropped by the top edge, copper shoulders cut by the lower and side edges, no empty top margin. A hard 3200 K dock spotlight positioned 60 degrees camera-right passes through the helmet's side window, illuminating her right cheek, eye and mouth; black negative fill camera-left preserves a deep facial shadow. Restrained warm highlights against a nearly black sea-green background. Real skin pores, damp baby hairs, slight salt residue, scratches and hammer marks in copper, green patina inside seams, small wet specular highlights on metal fasteners. The lower near-side copper rim is softly out of focus, creating foreground depth without hiding the face. Use an 85 mm portrait lens at f/2.8, focus precisely on the illuminated eye, subtle film grain, realistic optical reflections with no glare covering the eyes. One person, one continuous photographic frame, no collage. NO text, NO typography, NO logo, NO watermark, NO border, NO beauty smoothing, NO neon, NO plastic skin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-03-slot-07-cinematic-character-portrait-prompt/source.png",
+    "final_image": "factory/runs/2027-01-03-slot-07-cinematic-character-portrait-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-03-slot-07-cinematic-character-portrait-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-03-slot-07-cinematic-character-portrait-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "ИИ-фотосессии и портреты",
+    "target_url": "https://musya.app/p/2027-01-03-slot-07-cinematic-character-portrait-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-03-slot-07-cinematic-character-portrait-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-29T04:35:59.763Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-29T04:35:59.763Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-03",
+    "slot_index": 7,
+    "planned_at_local": "2027-01-03T13:35:00",
+    "pillar": "Портрет",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2027-01-01-slot-01-cinematic-character-portrait-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "cinematic character portrait prompt",
+    "global_search_report": "factory/runs/2027-01-03-slot-07-cinematic-character-portrait-prompt/research.json",
+    "date_range": "2026-12-27",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxUk8E0EvAQ4eiTahnkyAcjOx0s4LrcdgkFEpKzSFlviwg9YA/",
+        "image_url": "https://i.pinimg.com/474x/1e/9b/c2/1e9bc2d3b569fee53c90991bb8c87beb.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "1e9bc2d3b569fee53c90991bb8c87beb",
+        "notes": "Фото 1: повторение персонажа в разных ракурсах помогает читать силуэт; мягкий ровный свет отделяет черную ткань и темные волосы от светлого фона."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzw5PipbhYDGsqnIR5jz2zU3U22HgX1326MdyIuzQChGfX8/",
+        "image_url": "https://i.pinimg.com/474x/e5/84/8a/e5848ad4b581b889188d70bafb605a79.jpg",
+        "search_rank": 5,
+        "public_saves": null,
+        "image_key": "e5848ad4b581b889188d70bafb605a79",
+        "notes": "Фото 2: черная типографика собрана в плотный центральный блок на сером поле. Фотографической сцены нет; свет и фактуру кожи оценить нельзя. Текст не использую как инструкцию."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxRjUMN3euu6uJVWzmjrFVRotBjYbKf5Cy1KWCGMvqjuCbo/",
+        "image_url": "https://i.pinimg.com/474x/e2/92/d4/e292d40d8adedec48521b9602dc89734.jpg",
+        "search_rank": 8,
+        "public_saves": null,
+        "image_key": "e292d40d8adedec48521b9602dc89734",
+        "notes": "Фото 3: жесткий теплый боковой свет оставляет половину лица в глубокой тени; размытый передний план создает глубину, а вязка свитера удерживает тактильность кадра."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShxRjUMN3euu6uJVWzmjrFVRotBjYbKf5Cy1KWCGMvqjuCbo/",
+      "image_url": "https://i.pinimg.com/474x/e2/92/d4/e292d40d8adedec48521b9602dc89734.jpg",
+      "search_rank": 8,
+      "public_saves": null,
+      "image_key": "e292d40d8adedec48521b9602dc89734"
+    },
+    "transferred_features": [
+      "Свет: теплый направленный источник справа, глубокая тень слева и небольшие блики на влажной коже.",
+      "Композиция: один персонаж в тесном портретном кадре, взгляд за край изображения, мягко размытая деталь переднего плана.",
+      "Фактура: контраст резкой микрофактуры лица и мягкого фона; вместо трикотажа использованы мокрая медь, стекло и патина."
+    ],
+    "deliberate_changes": [
+      "Вместо мужчины в очках - взрослая ныряльщица в тяжелом медном водолазном шлеме.",
+      "Вместо бытового интерьера - темная палуба после погружения, почти полностью скрытая тесным кадрированием.",
+      "Очки и свитер заменены круглым стеклом шлема, каплями воды и потертой металлической горловиной."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-29T04:30:04.605Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-29T04:35:08.382Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-29T04:35:36.982Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-29T04:35:58.330Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-29T04:35:59.660Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-29T04:35:59.763Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-29T04:35:59.763Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

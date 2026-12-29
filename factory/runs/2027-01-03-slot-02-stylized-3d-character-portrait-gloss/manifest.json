@@ -1,0 +1,191 @@
+{
+  "version": 2,
+  "id": "2027-01-03-slot-02-stylized-3d-character-portrait-gloss",
+  "created_at": "2026-12-29T04:30:04.576Z",
+  "updated_at": "2026-12-29T04:31:56.324Z",
+  "status": "hosted",
+  "search": {
+    "query": "stylized 3D character portrait glossy",
+    "global_query": "stylized 3D character portrait glossy",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShzS6AiiJ14y4eDp2Ru1NMYnGS2cRWIyhcei8aaX_9Qdpc67/"
+    ],
+    "reference_fingerprints": [
+      "b880c418ea9533e46e4ef175f53460edf5d20724f820504fc57064771f30f01c"
+    ],
+    "pattern_summary": "Тесный портрет через складки прозрачного капора: белые блики режут цветные лаковые поверхности, сохраняя видимым зерно винила."
+  },
+  "content": {
+    "prompt_ru": "Виниловая жаба прячет надутые щеки в прозрачный капор, будто капля дождя стала ее личным дворцом. Стилизованный 3D-портрет: абрикосовая мордочка, бирюзовые веки, вишневый горловой мешок. Формат 2:3, тесный кроп до краев. Прямая вспышка, оптика 90 мм, зерно винила, складки пленки и резкие блики. Без текста, рамок, логотипов и пустого поля сверху.",
+    "title_ru": "3D-портрет: виниловая жаба в прозрачном капоре",
+    "description_ru": "Абрикосовая жаба щурится из прозрачного капора. Бирюзовые веки и вишневый горловой мешок блестят под прямой вспышкой, складки пленки ловят белые полосы света. Стилизованный 3D-портрет для мудборда коллекционных игрушек.",
+    "keywords_ru": [
+      "стилизованный 3д персонаж",
+      "портрет виниловой игрушки",
+      "жаба в прозрачном капоре",
+      "глянцевые материалы в 3д",
+      "дизайн коллекционных игрушек"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Блики по контуру",
+        "append": "Добавь узкий белый контровой свет справа, чтобы подчеркнуть край прозрачного капора; сохрани прямую вспышку на мордочке."
+      },
+      {
+        "slot": "palette",
+        "label": "Фисташка и малина",
+        "append": "Сделай винил фисташковым, веки сливовыми, а горловой мешок малиновым; капор оставь бесцветным."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Перенеси характер глаз и выражение лица с прикрепленного фото на виниловую жабу, сохрани ее стилизованную анатомию и прозрачный капор."
+      }
+    ],
+    "image_prompt_en": "Create a premium collectible designer-vinyl character portrait, unmistakably stylized 3D rather than a human or a realistic animal. A sleepy, slightly offended apricot-colored toad has an oversized broad head, inflated cheeks, half-closed turquoise eyelids, tiny glossy black eyes and a cherry-red lacquered throat sac. Two tiny mitten-like forefeet pinch the lower corners of a transparent rain bonnet. The bonnet is made of thin clear TPU with a narrow heat-welded seam, angular folds and small trapped water droplets. Keep the central eyes and mouth clearly readable. Vertical 2:3, tight full-bleed framing edge-to-edge: bonnet touches the top edge, cheeks approach both side edges, forefeet are partially cropped at the bottom. A muted warm gray studio background is visible only in narrow gaps. Use a hard direct frontal flash just above the lens, weak neutral fill two stops below the key, crisp white specular streaks along the bonnet folds and compact shadows beneath the eyelids and chin. A 90 mm macro lens at f/11, sharp focus on the face and nearby transparent folds. Physically plausible refraction, fine molded vinyl grain, a subtle casting seam near one cheek, thick glossy lacquer on the throat sac, no human skin. Transfer only the close framing, material contrast and sharp transparent-surface highlights from the reference, not its subject or layout graphics. Single character, single frame, no collage. NO text, NO typography, NO logos, NO watermark, NO border, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-03-slot-02-stylized-3d-character-portrait-gloss/source.png",
+    "final_image": "factory/runs/2027-01-03-slot-02-stylized-3d-character-portrait-gloss/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-03-slot-02-stylized-3d-character-portrait-gloss.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-03-slot-02-stylized-3d-character-portrait-gloss.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "3D и Liquid Glass промпты",
+    "target_url": "https://musya.app/p/2027-01-03-slot-02-stylized-3d-character-portrait-gloss?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2027-01-03-slot-02-stylized-3d-character-portrait-gloss",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-29T04:31:56.324Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-29T04:31:56.324Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-03",
+    "slot_index": 2,
+    "planned_at_local": "2027-01-03T15:20:00",
+    "pillar": "3D и материалы",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-01-avant-garde-beauty-photography-edito",
+    "source": "Pinterest public global search",
+    "global_query": "avant garde beauty photography editorial",
+    "global_search_report": "factory/runs/2027-01-03-slot-02-stylized-3d-character-portrait-gloss/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 23,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxG_MEHYA6X8sb8I1S-G2xphf8E-6WWj7YSs3i43EjVP3nZWQ/",
+        "image_url": "https://i.pinimg.com/474x/d2/54/a3/d254a3f9fccfdb8683cae6a37e0bfb9f.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "d254a3f9fccfdb8683cae6a37e0bfb9f",
+        "notes": "Фото 1: мягкий боковой свет выделяет красно-золотую россыпь вокруг глаз; диагональ сухих веток связывает лицо, руку и черную ткань с пайетками."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwg0wI5OT3sivitPmMWSHbpm9ufCI3oGNVQAD54UY9XuNXH/",
+        "image_url": "https://i.pinimg.com/474x/04/35/51/0435519977099b1c98dffa8ff84a8c3e.jpg",
+        "search_rank": 15,
+        "public_saves": null,
+        "image_key": "0435519977099b1c98dffa8ff84a8c3e",
+        "notes": "Фото 2: два повернутых лица образуют парный ритм на черном фоне; темные губы и скульптурные завитки волос усиливают сходство фарфоровых масок."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzS6AiiJ14y4eDp2Ru1NMYnGS2cRWIyhcei8aaX_9Qdpc67/",
+        "image_url": "https://i.pinimg.com/474x/42/0b/df/420bdff49202ec07d84305d5f14855cd.jpg",
+        "search_rank": 18,
+        "public_saves": null,
+        "image_key": "420bdff49202ec07d84305d5f14855cd",
+        "notes": "Фото 3: экстремальный крупный план сталкивает пористую кожу, густой цвет и прозрачную пленку; ее складки пересекают лицо резкими белыми бликами."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShzS6AiiJ14y4eDp2Ru1NMYnGS2cRWIyhcei8aaX_9Qdpc67/",
+      "image_url": "https://i.pinimg.com/474x/42/0b/df/420bdff49202ec07d84305d5f14855cd.jpg",
+      "search_rank": 18,
+      "public_saves": null,
+      "image_key": "420bdff49202ec07d84305d5f14855cd"
+    },
+    "transferred_features": [
+      "Свет: прямой фронтальный импульс создает резкие белые блики на прозрачных складках и влажном лаке.",
+      "Композиция: лицо занимает почти весь вертикальный кадр, прозрачные диагонали проходят перед щеками.",
+      "Фактура: контраст мелкого зерна винила, густого глянцевого покрытия и тонкой складчатой пленки."
+    ],
+    "deliberate_changes": [
+      "Вместо человека создан стилизованный трехмерный персонаж - коллекционная виниловая жаба с огромной головой и маленькими лапами.",
+      "Косметические цветовые пятна стали бирюзовыми веками и вишневым горловым мешком; прозрачный материал превратился в дождевой капор."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-29T04:30:04.576Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-29T04:31:19.757Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-29T04:31:45.570Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-29T04:31:54.810Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-29T04:31:56.194Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-29T04:31:56.324Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-29T04:31:56.324Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2027-01-03-slot-08-luxury-product-advertising-prompt",
+  "created_at": "2026-12-29T04:30:04.611Z",
+  "updated_at": "2026-12-29T04:36:43.927Z",
+  "status": "hosted",
+  "search": {
+    "query": "luxury product advertising prompt",
+    "global_query": "luxury product advertising prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShy-eAf6Vkrc0CNC5vKjBEgWVsY9Xm-kFAUnkYBBIIqnpUk2qQ/"
+    ],
+    "reference_fingerprints": [
+      "d2e9d7a64b1b8ad376964ad7525165be906a13b840dd5e5ba8539d0f9c22dde0"
+    ],
+    "pattern_summary": "Темный предметный люкс: теплый свет проходит сквозь стекло, а холодный блик лепит серебряный силуэт."
+  },
+  "content": {
+    "prompt_ru": "Серебряный браслет застыл на гребне стеклянной волны, словно металл поймал последний луч меда. Предметный люкс, вертикаль 2:3, плотный кадр до краев, без пустого верха. Теплый свет сзади справа, узкий белый блик слева; макро 100 мм. Микроцарапины серебра, дымчато-янтарное стекло, резкая каустика на черном лаке. Без текста, рамок, логотипов и водяных знаков.",
+    "title_ru": "Предметный люкс: серебряный браслет на стеклянной волне",
+    "description_ru": "Широкий серебряный браслет лежит на гребне янтарной стеклянной волны. Теплый контровой свет рисует каустику на черном лаке, белый блик проявляет микроцарапины металла. Предметная фотосессия для рекламы украшений и ювелирного мудборда.",
+    "keywords_ru": [
+      "предметная фотосессия украшений",
+      "реклама серебряного браслета",
+      "ювелирный натюрморт",
+      "янтарное стекло и серебро",
+      "свет для предметной фотографии"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Холодный контровой",
+        "append": "Замени теплый контровой источник на нейтральный свет 5600 К, сохрани узкий белый блик слева и каустику под стеклом."
+      },
+      {
+        "slot": "palette",
+        "label": "Бутылочное стекло",
+        "append": "Замени дымчато-янтарный оттенок стеклянной волны на глубокий бутылочно-зеленый, сохрани серебро браслета и черный лак."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Используй браслет с прикрепленного фото, сохрани его форму, пропорции и материал. Размести его на гребне стеклянной волны без надписей и логотипов."
+      }
+    ],
+    "image_prompt_en": "Luxury jewelry advertising photograph, one oversized-in-frame polished silver open cuff bracelet balanced securely across the crest of a thick thermoformed smoky amber glass wave. The cuff is broad, sculptural, gently asymmetrical, with rounded edges and a clearly visible opening, entirely unbranded. Normal real-world scale. The glass wave sweeps diagonally through the frame, continuing beyond the side edges, on a black lacquer tabletop. Low camera angle, 100 mm macro lens, f/11, sharp bracelet edges and visible silver micro-scratches, subtle polishing grain, tiny imperfections within the thick glass. A tightly controlled 3200 K spotlight behind and to camera right shines through the amber glass, producing a concentrated honey-colored caustic on the lacquer. A narrow neutral-white stripbox on camera left creates one long clean highlight across the curved silver. Black flags control reflections and preserve deep shadows. A short physically accurate reflection anchors the cuff to the glossy surface. Deep espresso background, silver and amber palette, photographic material realism, no artificial glow. Vertical 2:3, tight full-bleed framing edge-to-edge; the bracelet dominates the central and upper frame and the glass reaches every surrounding edge, with no empty top margin or reserved text area. NO text, NO typography, NO logos, NO watermark, NO borders, no collage, no extra jewelry.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-03-slot-08-luxury-product-advertising-prompt/source.png",
+    "final_image": "factory/runs/2027-01-03-slot-08-luxury-product-advertising-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-03-slot-08-luxury-product-advertising-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-03-slot-08-luxury-product-advertising-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Нейрофотосессия товаров · WB и Ozon",
+    "target_url": "https://musya.app/p/2027-01-03-slot-08-luxury-product-advertising-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2027-01-03-slot-08-luxury-product-advertising-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-29T04:36:43.927Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-29T04:36:43.927Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-03",
+    "slot_index": 8,
+    "planned_at_local": "2027-01-03T17:05:00",
+    "pillar": "Предметная фотосессия",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-03-ai-product-photography-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "AI product photography prompt",
+    "global_search_report": "factory/runs/2027-01-03-slot-08-luxury-product-advertising-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShziM-pmcePfjF4xHwmm0pnowYDTwH-Ix2uF-pmtomVYm4F_YA/",
+        "image_url": "https://i.pinimg.com/474x/8c/e6/1f/8ce61f483ec8e0ef5f7ca9440b9291f8.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "8ce61f483ec8e0ef5f7ca9440b9291f8",
+        "notes": "Фото 1: сетка миниатюр показывает, как один темный флакон меняется при смене среды. В нижнем ряду жесткий солнечный свет выделяет контур стекла на фоне камней и зелени."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShy-eAf6Vkrc0CNC5vKjBEgWVsY9Xm-kFAUnkYBBIIqnpUk2qQ/",
+        "image_url": "https://i.pinimg.com/474x/59/22/15/5922151a006a33c8967f4f8479be0680.jpg",
+        "search_rank": 14,
+        "public_saves": null,
+        "image_key": "5922151a006a33c8967f4f8479be0680",
+        "notes": "Фото 2: в предметных кадрах теплый боковой и контровой свет отделяет янтарное стекло от почти черного фона. Низкий ракурс делает флакон монументальным, а отражение продолжает его вертикаль."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzVQvNwR9-BCYfeL2GhKhSg9oB8jQA5YPfkosdTXsdL2dAFxg/",
+        "image_url": "https://i.pinimg.com/474x/0e/43/3a/0e433a32eb746e54f3c890bd25cc9b2c.jpg",
+        "search_rank": 15,
+        "public_saves": null,
+        "image_key": "0e433a32eb746e54f3c890bd25cc9b2c",
+        "notes": "Фото 3: мягкий дневной свет связывает пастельную упаковку с пористым камнем, тканью и цветами. Разница гладких и шероховатых поверхностей создает тактильность без резких цветовых контрастов."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShy-eAf6Vkrc0CNC5vKjBEgWVsY9Xm-kFAUnkYBBIIqnpUk2qQ/",
+      "image_url": "https://i.pinimg.com/474x/59/22/15/5922151a006a33c8967f4f8479be0680.jpg",
+      "search_rank": 14,
+      "public_saves": null,
+      "image_key": "5922151a006a33c8967f4f8479be0680"
+    },
+    "transferred_features": [
+      "Свет: теплый контровой акцент на темной сцене и узкий нейтральный блик для читаемого контура металла.",
+      "Композиция: низкая точка камеры, крупный главный предмет и короткое отражение на глянцевой опоре.",
+      "Фактура: прозрачное янтарное стекло, полированное серебро с микроцарапинами и глубокий черный лак."
+    ],
+    "deliberate_changes": [
+      "Вместо парфюмерного флакона главным предметом стал широкий серебряный браслет с открытым разрезом.",
+      "Вместо ровного подиума использована толстая пластина дымчатого стекла, термически изогнутая в волну.",
+      "Коллаж заменен одним плотным рекламным кадром без графики и надписей."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-29T04:30:04.611Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-29T04:36:00.741Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-29T04:36:25.141Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-29T04:36:42.512Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-29T04:36:43.822Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-29T04:36:43.927Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-29T04:36:43.927Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}
