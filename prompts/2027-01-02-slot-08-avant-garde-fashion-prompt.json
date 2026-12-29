@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-02-slot-08-avant-garde-fashion-prompt",
+  "title": "Fashion-editorial: платье из атласных петель",
+  "description": "Молочные атласные петли окружают бедра, ладонь приподнимает одну ленту. Хромированный куб отражает винный войлок, прямая вспышка выявляет швы и рельеф ткани. Авангардная мода, fashion-editorial для мудборда кутюрной фотосессии.",
+  "promptTeaser": "Платье сплетено из гигантских атласных петель: девушка сидит боком на хромированном кубе и приподнимает одну...",
+  "hiddenCharsCount": 226,
+  "prompt": "Платье сплетено из гигантских атласных петель: девушка сидит боком на хромированном кубе и приподнимает одну ленту. Молочный атлас на винном войлоке, ноги по диагонали. Формат 2:3, плотный кадр до краев, без пустого верха, рамок, текста и логотипов. Прямая вспышка у камеры, 50 мм, f/8; резкие тени, видимые поры, швы и волокна ткани.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-08-avant-garde-fashion-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-08-avant-garde-fashion-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "авангардная мода",
+    "платье из атласных лент",
+    "модная фотосессия со вспышкой",
+    "скульптурный силуэт платья",
+    "кутюрная журнальная фотография"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Боковая вспышка",
+      "append": "Перенеси жесткую вспышку на 45 градусов влево от камеры, сохрани резкие тени и четкую фактуру атласа."
+    },
+    {
+      "slot": "palette",
+      "label": "Фисташковый атлас",
+      "append": "Замени молочный цвет атласных лент на бледный фисташковый, сохрани винный войлок и серебристый хром."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность человека с прикрепленного фото, оставь платье из атласных петель, позу и композицию сцены."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-02-slot-08-avant-garde-fashion-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-02-slot-08-avant-garde-fashion-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-02-slot-08-avant-garde-fashion-prompt.json",
+  "publishedAt": "2027-01-02T17:05:00"
+}

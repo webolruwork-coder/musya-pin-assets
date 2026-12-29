@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-02-slot-07-skincare-texture-macro-prompt",
+  "title": "Бьюти-макро: жемчужина крема в янтарном геле",
+  "description": "Янтарная спираль геля окружает белую жемчужину крема на холодной стали. Длинные мягкие блики проявляют пузырьки и влажные гребни, в просветах видна шлифовка. Бьюти-макро для мудборда косметической кампании и эстетики ухода за кожей.",
+  "promptTeaser": "Янтарный гель закручивается вокруг жемчужины крема, словно жидкая карамель на холодной стали. Витки уходят за...",
+  "hiddenCharsCount": 243,
+  "prompt": "Янтарный гель закручивается вокруг жемчужины крема, словно жидкая карамель на холодной стали. Витки уходят за края, центр спирали смещен вниз и вправо. Бьюти-макро 2:3, кадр заполнен целиком. Вид сверху, макрооптика 100 мм, f/11; мягкий стрипбокс слева рисует длинные блики. Видны пузырьки, борозды геля и шлифовка стали. Без текста, рамок и логотипов.",
+  "category": "beauty_macro",
+  "categoryLabel": "Beauty",
+  "model": "Nano Banana Pro",
+  "board": "Beauty-макро и косметика в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-07-skincare-texture-macro-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-07-skincare-texture-macro-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "макро текстуры косметики",
+    "янтарный гель и белый крем",
+    "предметная фотография ухода за кожей",
+    "косметические свотчи на металле",
+    "бьюти мудборд с текстурами"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Жесткая вспышка",
+      "append": "Замени мягкий стрипбокс прямой фронтальной вспышкой: компактные резкие блики на геле, четкие короткие тени, сохраненная фактура крема."
+    },
+    {
+      "slot": "palette",
+      "label": "Розовый гель",
+      "append": "Замени янтарный оттенок геля на прозрачный пыльно-розовый, сохрани холодную сталь и белую жемчужину крема."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Используй цвет и фактуру косметического средства с прикрепленного фото для спирали, сохрани макромасштаб, стальную основу и центральную каплю крема."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-02-slot-07-skincare-texture-macro-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2027-01-02-slot-07-skincare-texture-macro-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-02-slot-07-skincare-texture-macro-prompt.json",
+  "publishedAt": "2027-01-02T13:35:00"
+}

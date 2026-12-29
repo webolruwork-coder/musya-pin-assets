@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-02-slot-10-cinematic-character-portrait-prompt",
+  "title": "Кинопортрет хранительницы кино с серебряной бобиной",
+  "description": "Седая киномеханик держит у плеча потертую кинобобину. Мягкий боковой свет проявляет морщины, шерстяную вязку и царапины металла на фоне темного бархата. Монохромный кинопортрет для журнальной фотосессии и мудборда персонажа.",
+  "promptTeaser": "Хранительница старого кино прижимает к плечу серебряную кинобобину, словно щит из чужих воспоминаний...",
+  "hiddenCharsCount": 250,
+  "prompt": "Хранительница старого кино прижимает к плечу серебряную кинобобину, словно щит из чужих воспоминаний. Кинопортрет пожилой женщины, взгляд мимо камеры, короткие седые волосы. Монохром, свет через большой рассеиватель слева, оптика 85 мм; поры, морщины, шерстяная вязка, царапины металла. Формат 2:3, кадр до краев, без пустого верха, рамок и надписей.",
+  "category": "ai_portraits",
+  "categoryLabel": "Портрет",
+  "model": "Nano Banana Pro",
+  "board": "ИИ-фотосессии и портреты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-10-cinematic-character-portrait-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-10-cinematic-character-portrait-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "кинематографический портрет",
+    "черно-белый портрет женщины",
+    "портрет с кинобобиной",
+    "мягкий боковой свет",
+    "журнальная портретная фотосессия"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Прямая вспышка",
+      "append": "Замени мягкий боковой свет на жесткую прямую вспышку у камеры; сохрани поры кожи и добавь резкую тень от бобины на бархат."
+    },
+    {
+      "slot": "palette",
+      "label": "Бордовый бархат",
+      "append": "Переведи кадр в приглушенный цвет: фон из глубокого бордового бархата, графитовый свитер, холодное серебро бобины и естественный тон кожи."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани черты лица, возраст и прическу человека с прикрепленного фото; оставь кинобобину у плеча, диагональную позу руки и тесное кадрирование."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-02-slot-10-cinematic-character-portrait-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-02-slot-10-cinematic-character-portrait-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-02-slot-10-cinematic-character-portrait-prompt.json",
+  "publishedAt": "2027-01-02T22:15:00"
+}

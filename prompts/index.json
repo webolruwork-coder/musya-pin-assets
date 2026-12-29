@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "count": 111,
+  "count": 118,
   "items": [
+    {
+      "slug": "2027-01-02-slot-10-cinematic-character-portrait-prompt",
+      "title": "Кинопортрет хранительницы кино с серебряной бобиной",
+      "promptTeaser": "Хранительница старого кино прижимает к плечу серебряную кинобобину, словно щит из чужих воспоминаний...",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-10-cinematic-character-portrait-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-10-cinematic-character-portrait-prompt.png",
+      "publishedAt": "2027-01-02T22:15:00"
+    },
     {
       "slug": "2027-01-02-slot-03-ai-product-photography-prompt",
       "title": "Предметный люкс: хромированный краб в персике",
@@ -12,6 +23,28 @@
       "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-03-ai-product-photography-prompt.png",
       "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-03-ai-product-photography-prompt.png",
       "publishedAt": "2027-01-02T20:25:00"
+    },
+    {
+      "slug": "2027-01-02-slot-09-liquid-glass-3d-prompt",
+      "title": "3D-портрет: стеклянный заяц с вишневыми каплями",
+      "promptTeaser": "Стеклянный заяц обнимает черный шар, а в его ушах застыли вишневые капли. Стилизованный 3D-персонаж с крупной...",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-09-liquid-glass-3d-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-09-liquid-glass-3d-prompt.png",
+      "publishedAt": "2027-01-02T18:45:00"
+    },
+    {
+      "slug": "2027-01-02-slot-08-avant-garde-fashion-prompt",
+      "title": "Fashion-editorial: платье из атласных петель",
+      "promptTeaser": "Платье сплетено из гигантских атласных петель: девушка сидит боком на хромированном кубе и приподнимает одну...",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-08-avant-garde-fashion-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-08-avant-garde-fashion-prompt.png",
+      "publishedAt": "2027-01-02T17:05:00"
     },
     {
       "slug": "2027-01-02-slot-02-high-fashion-flash-photography-campa",
@@ -25,6 +58,28 @@
       "publishedAt": "2027-01-02T15:20:00"
     },
     {
+      "slug": "2027-01-02-slot-07-skincare-texture-macro-prompt",
+      "title": "Бьюти-макро: жемчужина крема в янтарном геле",
+      "promptTeaser": "Янтарный гель закручивается вокруг жемчужины крема, словно жидкая карамель на холодной стали. Витки уходят за...",
+      "category": "beauty_macro",
+      "categoryLabel": "Beauty",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-07-skincare-texture-macro-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-07-skincare-texture-macro-prompt.png",
+      "publishedAt": "2027-01-02T13:35:00"
+    },
+    {
+      "slug": "2027-01-02-slot-06-surreal-scale-editorial-photography-",
+      "title": "Сюрреалистичный editorial: лестница внутри круассана",
+      "promptTeaser": "Круассан стал золотой аркой: крошечная женщина в алом плаще поднимается по серебряной лестнице между его рогами...",
+      "category": "concept_art",
+      "categoryLabel": "Сюрреализм",
+      "model": "Midjourney v7",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-06-surreal-scale-editorial-photography-.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-06-surreal-scale-editorial-photography-.png",
+      "publishedAt": "2027-01-02T11:50:00"
+    },
+    {
       "slug": "2027-01-02-slot-01-avant-garde-beauty-photography-edito",
       "title": "Бьюти-портрет с серебряным веером у виска",
       "promptTeaser": "Серебряный веер у виска превращает лицо в живую брошь, а губы блестят сиреневым желе. Авангардный бьюти-портрет...",
@@ -34,6 +89,28 @@
       "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-01-avant-garde-beauty-photography-edito.png",
       "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-01-avant-garde-beauty-photography-edito.png",
       "publishedAt": "2027-01-02T10:15:00"
+    },
+    {
+      "slug": "2027-01-02-slot-05-stylized-3d-character-portrait-gloss",
+      "title": "3D-портрет: виниловый крот с хромированной сферой",
+      "promptTeaser": "Сонный виниловый крот прижимает к щеке хромированную сферу, где его нос становится смешной планетой...",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-05-stylized-3d-character-portrait-gloss.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-05-stylized-3d-character-portrait-gloss.png",
+      "publishedAt": "2027-01-02T08:40:00"
+    },
+    {
+      "slug": "2027-01-02-slot-04-editorial-portrait-ai-prompt",
+      "title": "Editorial-портрет в капоре из медной сетки",
+      "promptTeaser": "Медная сетка ловит солнце, словно волосы из металла: лицо в скульптурном капоре заполняет кадр. Бирюзовый фон...",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-04-editorial-portrait-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-04-editorial-portrait-ai-prompt.png",
+      "publishedAt": "2027-01-02T07:10:00"
     },
     {
       "slug": "2027-01-01-slot-10-skincare-texture-macro-prompt",

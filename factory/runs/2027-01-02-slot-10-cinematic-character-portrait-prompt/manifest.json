@@ -1,0 +1,196 @@
+{
+  "version": 2,
+  "id": "2027-01-02-slot-10-cinematic-character-portrait-prompt",
+  "created_at": "2026-12-29T00:30:04.920Z",
+  "updated_at": "2026-12-29T00:35:41.312Z",
+  "status": "hosted",
+  "search": {
+    "query": "cinematic character portrait prompt",
+    "global_query": "cinematic character portrait prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShzNuRbCDJHrjApQ-lymZl67juBW4OM_EoBcRZU1uQnRpY_7/"
+    ],
+    "reference_fingerprints": [
+      "2d4e470eeb3e0a56414316dc9733d3dbcc9a4e418ce0fbbb714a1c2c91428f1e"
+    ],
+    "pattern_summary": "Мягкий боковой свет и диагональная поза соединяют живое лицо, матовую шерсть и холодный металл в плотном монохромном кинопортрете."
+  },
+  "content": {
+    "prompt_ru": "Хранительница старого кино прижимает к плечу серебряную кинобобину, словно щит из чужих воспоминаний. Кинопортрет пожилой женщины, взгляд мимо камеры, короткие седые волосы. Монохром, свет через большой рассеиватель слева, оптика 85 мм; поры, морщины, шерстяная вязка, царапины металла. Формат 2:3, кадр до краев, без пустого верха, рамок и надписей.",
+    "title_ru": "Кинопортрет хранительницы кино с серебряной бобиной",
+    "description_ru": "Седая киномеханик держит у плеча потертую кинобобину. Мягкий боковой свет проявляет морщины, шерстяную вязку и царапины металла на фоне темного бархата. Монохромный кинопортрет для журнальной фотосессии и мудборда персонажа.",
+    "keywords_ru": [
+      "кинематографический портрет",
+      "черно-белый портрет женщины",
+      "портрет с кинобобиной",
+      "мягкий боковой свет",
+      "журнальная портретная фотосессия"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Прямая вспышка",
+        "append": "Замени мягкий боковой свет на жесткую прямую вспышку у камеры; сохрани поры кожи и добавь резкую тень от бобины на бархат."
+      },
+      {
+        "slot": "palette",
+        "label": "Бордовый бархат",
+        "append": "Переведи кадр в приглушенный цвет: фон из глубокого бордового бархата, графитовый свитер, холодное серебро бобины и естественный тон кожи."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани черты лица, возраст и прическу человека с прикрепленного фото; оставь кинобобину у плеча, диагональную позу руки и тесное кадрирование."
+      }
+    ],
+    "image_prompt_en": "Create a cinematic editorial character portrait of an elderly female film projectionist with cropped silver hair, fine wrinkles and an intent gaze directed just outside the frame to camera right. She wears a charcoal rib-knit wool sweater and holds a large, physically accurate vintage aluminum film reel upright against her left shoulder. The reel has circular cutouts, a central hub and tightly wound dark film; its outer edge is partly cropped. One forearm crosses the lower frame diagonally to support the reel. Her face remains completely unobstructed. Vertical 2:3, tight full-bleed framing edge-to-edge, hair touching the upper edge, shoulders and forearm cropped by the sides and bottom, no empty top margin. Deep charcoal velvet fills the background. Restrained black-and-white silver-gelatin photographic rendering. A large diffused rectangular light positioned 45 degrees to camera left and slightly above eye level creates a broad cheek highlight and a gradual shadow transition; black negative fill on camera right maintains depth. Narrow natural reflections on the worn metal, no artificial glow. 85mm portrait lens, f/5.6, sharp eyes and reel surface, subtly softened background. Visible skin pores, fine facial hair, wrinkles, individual silver strands, raised wool loops, brushed aluminum and hairline scratches. Quiet authority, intimate luxury magazine finish, subtle film grain, no skin smoothing. One person, one continuous photographic scene, no collage, no text, no typography, no lettering, no logos, no watermark, no border.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-02-slot-10-cinematic-character-portrait-prompt/source.png",
+    "final_image": "factory/runs/2027-01-02-slot-10-cinematic-character-portrait-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-10-cinematic-character-portrait-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-10-cinematic-character-portrait-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "ИИ-фотосессии и портреты",
+    "target_url": "https://musya.app/p/2027-01-02-slot-10-cinematic-character-portrait-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-02-slot-10-cinematic-character-portrait-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-29T00:35:41.311Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-29T00:35:41.312Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-02",
+    "slot_index": 10,
+    "planned_at_local": "2027-01-02T22:15:00",
+    "pillar": "Портрет",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2027-01-01-slot-01-cinematic-character-portrait-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "cinematic character portrait prompt",
+    "global_search_report": "factory/runs/2027-01-02-slot-10-cinematic-character-portrait-prompt/research.json",
+    "date_range": "2026-12-27",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxUk8E0EvAQ4eiTahnkyAcjOx0s4LrcdgkFEpKzSFlviwg9YA/",
+        "image_url": "https://i.pinimg.com/474x/1e/9b/c2/1e9bc2d3b569fee53c90991bb8c87beb.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "1e9bc2d3b569fee53c90991bb8c87beb",
+        "notes": "Фото 1: повторение одного персонажа в разных ракурсах создает ритм; ровный рассеянный свет отделяет черную одежду от светло-серого фона."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzw5PipbhYDGsqnIR5jz2zU3U22HgX1326MdyIuzQChGfX8/",
+        "image_url": "https://i.pinimg.com/474x/e5/84/8a/e5848ad4b581b889188d70bafb605a79.jpg",
+        "search_rank": 5,
+        "public_saves": null,
+        "image_key": "e5848ad4b581b889188d70bafb605a79",
+        "notes": "Фото 2: плотный черный текст собран в центральный блок на сером поле. Портретной сцены нет; видимый прием - контраст масштаба и насыщенности шрифта."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzNuRbCDJHrjApQ-lymZl67juBW4OM_EoBcRZU1uQnRpY_7/",
+        "image_url": "https://i.pinimg.com/474x/3e/a0/10/3ea0108e4a9a267ae43ade1c80a98aa4.jpg",
+        "search_rank": 7,
+        "public_saves": null,
+        "image_key": "3ea0108e4a9a267ae43ade1c80a98aa4",
+        "notes": "Фото 3: мягкий боковой свет выявляет рельеф лица и вязку свитера; поворот головы и диагонали предплечий делают спокойный монохромный портрет живым."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShzNuRbCDJHrjApQ-lymZl67juBW4OM_EoBcRZU1uQnRpY_7/",
+      "image_url": "https://i.pinimg.com/474x/3e/a0/10/3ea0108e4a9a267ae43ade1c80a98aa4.jpg",
+      "search_rank": 7,
+      "public_saves": null,
+      "image_key": "3ea0108e4a9a267ae43ade1c80a98aa4"
+    },
+    "transferred_features": [
+      "Свет: большой рассеянный источник слева, плавная тень справа и небольшие блики на коже.",
+      "Композиция: тесный портретный кадр, поворот головы в три четверти, диагональ руки в нижней части.",
+      "Фактура: различимая вязка темной шерсти, отдельные волоски и естественный рельеф кожи в монохроме."
+    ],
+    "deliberate_changes": [
+      "Новый персонаж - пожилая киномеханик с короткими серебряными волосами.",
+      "Вместо скрещенных рук - одна рука, удерживающая большую металлическую кинобобину у плеча.",
+      "Нейтральный студийный портрет превращен в кинематографический кадр о хранительнице старого кино; фон полностью закрыт темным бархатом."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-29T00:30:04.920Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-29T00:35:00.739Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-29T00:35:23.465Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-29T00:35:40.005Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-29T00:35:41.225Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-29T00:35:41.312Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-29T00:35:41.312Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

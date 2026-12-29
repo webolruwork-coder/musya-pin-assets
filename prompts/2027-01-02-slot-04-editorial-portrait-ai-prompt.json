@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-02-slot-04-editorial-portrait-ai-prompt",
+  "title": "Editorial-портрет в капоре из медной сетки",
+  "description": "Медный капор обрамляет лицо, тонкое плетение искрится в теплом контровом свете. Бирюзовый фон оттеняет влажные губы и естественную фактуру кожи. Журнальный fashion-портрет для мудборда авангардной моды и аксессуаров.",
+  "promptTeaser": "Медная сетка ловит солнце, словно волосы из металла: лицо в скульптурном капоре заполняет кадр. Бирюзовый фон...",
+  "hiddenCharsCount": 230,
+  "prompt": "Медная сетка ловит солнце, словно волосы из металла: лицо в скульптурном капоре заполняет кадр. Бирюзовый фон, влажные губы, прямой взгляд. Формат 2:3, края капора срезаны, без полей, рамок, текста и логотипов. Теплый контровой свет справа сзади, слабое заполнение спереди, оптика 85 мм; видны поры кожи, плетение проволоки и тонкие блики.",
+  "category": "ai_portraits",
+  "categoryLabel": "Портрет",
+  "model": "Nano Banana Pro",
+  "board": "ИИ-фотосессии и портреты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-04-editorial-portrait-ai-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-04-editorial-portrait-ai-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "журнальный портрет",
+    "авангардный головной убор",
+    "капор из медной сетки",
+    "портрет с контровым светом",
+    "фактурные модные аксессуары"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Прямая вспышка",
+      "append": "Замени контровой свет жесткой прямой вспышкой над оптикой: четкие блики на медной сетке, видимые поры кожи, плотная тень на фоне."
+    },
+    {
+      "slot": "palette",
+      "label": "Серебро и вишня",
+      "append": "Замени медную проволоку серебристой стальной сеткой, а бирюзовый фон - матовым темно-вишневым. Сохрани форму капора."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность человека с прикрепленного фото: черты лица, пропорции и оттенок кожи. Волосы спрячь под медным капором."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-02-slot-04-editorial-portrait-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-02-slot-04-editorial-portrait-ai-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-02-slot-04-editorial-portrait-ai-prompt.json",
+  "publishedAt": "2027-01-02T07:10:00"
+}

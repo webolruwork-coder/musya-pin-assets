@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2027-01-02-slot-08-avant-garde-fashion-prompt",
+  "created_at": "2026-12-29T00:30:04.910Z",
+  "updated_at": "2026-12-29T00:34:04.847Z",
+  "status": "hosted",
+  "search": {
+    "query": "avant garde fashion prompt",
+    "global_query": "avant garde fashion prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShzEdeOryBpgj9EhH6BDtcR7BkZzJ8ziOmIhfteNDRWqcp3I/"
+    ],
+    "reference_fingerprints": [
+      "70c5238f1fe52fc0a429a815f2af2be0021f09f51488fdaaf0ae64a747c050ac"
+    ],
+    "pattern_summary": "Прямая вспышка превращает переплетение ткани в рельеф, а тесный кадр и диагонали тела придают статичной позе динамику."
+  },
+  "content": {
+    "prompt_ru": "Платье сплетено из гигантских атласных петель: девушка сидит боком на хромированном кубе и приподнимает одну ленту. Молочный атлас на винном войлоке, ноги по диагонали. Формат 2:3, плотный кадр до краев, без пустого верха, рамок, текста и логотипов. Прямая вспышка у камеры, 50 мм, f/8; резкие тени, видимые поры, швы и волокна ткани.",
+    "title_ru": "Fashion-editorial: платье из атласных петель",
+    "description_ru": "Молочные атласные петли окружают бедра, ладонь приподнимает одну ленту. Хромированный куб отражает винный войлок, прямая вспышка выявляет швы и рельеф ткани. Авангардная мода, fashion-editorial для мудборда кутюрной фотосессии.",
+    "keywords_ru": [
+      "авангардная мода",
+      "платье из атласных лент",
+      "модная фотосессия со вспышкой",
+      "скульптурный силуэт платья",
+      "кутюрная журнальная фотография"
+    ],
+    "recommended_model": "Flux 1.1 Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Боковая вспышка",
+        "append": "Перенеси жесткую вспышку на 45 градусов влево от камеры, сохрани резкие тени и четкую фактуру атласа."
+      },
+      {
+        "slot": "palette",
+        "label": "Фисташковый атлас",
+        "append": "Замени молочный цвет атласных лент на бледный фисташковый, сохрани винный войлок и серебристый хром."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность человека с прикрепленного фото, оставь платье из атласных петель, позу и композицию сцены."
+      }
+    ],
+    "image_prompt_en": "Avant-garde fashion editorial photograph, vertical 2:3, tight full-bleed framing edge-to-edge. An adult woman sits sideways on a low mirror-polished chrome cube in a studio lined with deep wine-red felt across both wall and floor. She wears an extraordinary ivory satin mini dress constructed from wide interwoven padded ribbons, with stiffened oversized loops projecting around her hips like sculptural basketry. The garment is visibly sewn, with subtle seams and believable fabric tension. One hand lifts a single satin loop; her torso turns toward the camera while her bare legs extend along opposing diagonals, one silver slingback planted and the other heel raised. Crop slightly into her forehead, let the outer satin loops touch the lateral edges, and place the shoes close to the bottom edge. No vacant space above her head. Hard direct flash mounted just above the lens, crisp shadows falling behind her onto the felt, ambient exposure two stops below flash. 50mm lens, f/8, ISO 100, 1/160 second. Preserve skin pores, faint peach fuzz, realistic knee creases and restrained moist highlights. Satin weave, puckered stitching, directional highlights on folded ribbons, fine felt fibers and tiny scratches in the chrome are clearly visible. Ivory, oxblood and silver palette. Photographic material realism, no CGI appearance, no smoothed plastic skin. NO text, NO typography, NO logos, NO watermark, NO borders, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-02-slot-08-avant-garde-fashion-prompt/source.png",
+    "final_image": "factory/runs/2027-01-02-slot-08-avant-garde-fashion-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-08-avant-garde-fashion-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-08-avant-garde-fashion-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Fashion и рекламные кампейны в ИИ",
+    "target_url": "https://musya.app/p/2027-01-02-slot-08-avant-garde-fashion-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-02-slot-08-avant-garde-fashion-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-29T00:34:04.847Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-29T00:34:04.847Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-02",
+    "slot_index": 8,
+    "planned_at_local": "2027-01-02T17:05:00",
+    "pillar": "Мода",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-02-high-fashion-flash-photography-campa",
+    "source": "Pinterest public global search",
+    "global_query": "high fashion flash photography campaign",
+    "global_search_report": "factory/runs/2027-01-02-slot-08-avant-garde-fashion-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxcQTC8nSVSVEsSheNWslGDyJ_Sv_AXXL28lkHJO64DTErP3A/",
+        "image_url": "https://i.pinimg.com/474x/7d/1d/cc/7d1dccc782f427861b63aaf44b93311a.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "7d1dccc782f427861b63aaf44b93311a",
+        "notes": "Фото 1: прямая вспышка выделяет оранжевый ворс на почти черном фоне. Белая полоса дороги ведет к ногам, а короткие световые следы усиливают ощущение движения."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxUC5Zb9AaVDKYKcwsY2FHtca0Ax_85w9pK1KD3gd10KXGz/",
+        "image_url": "https://i.pinimg.com/474x/5a/ed/c4/5aedc45bfa8ac4c56dbaeeb311f27c5f.jpg",
+        "search_rank": 15,
+        "public_saves": null,
+        "image_key": "5aedc45bfa8ac4c56dbaeeb311f27c5f",
+        "notes": "Фото 2: красные и голубые световые полосы сходятся за центральной фигурой. Резкий силуэт в темном платье контрастирует с размазанным движением транспорта."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzEdeOryBpgj9EhH6BDtcR7BkZzJ8ziOmIhfteNDRWqcp3I/",
+        "image_url": "https://i.pinimg.com/474x/35/08/99/3508994de592b5f21c794333db226e6a.jpg",
+        "search_rank": 16,
+        "public_saves": null,
+        "image_key": "3508994de592b5f21c794333db226e6a",
+        "notes": "Фото 3: тесное кадрирование срезает верх лица, оставляя главным жест шага. Прямой свет дробится на переплетении темного атласа, коже и металлических деталях."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShzEdeOryBpgj9EhH6BDtcR7BkZzJ8ziOmIhfteNDRWqcp3I/",
+      "image_url": "https://i.pinimg.com/474x/35/08/99/3508994de592b5f21c794333db226e6a.jpg",
+      "search_rank": 16,
+      "public_saves": null,
+      "image_key": "3508994de592b5f21c794333db226e6a"
+    },
+    "transferred_features": [
+      "Свет: прямая вспышка возле оси камеры, резкие блики на атласе и глубокие тени за фигурой.",
+      "Композиция: тесный вертикальный кадр, частично срезанный лоб, диагонали ног и асимметричный жест руки.",
+      "Фактура: контраст переплетенных атласных лент, естественной кожи и зеркального металла."
+    ],
+    "deliberate_changes": [
+      "Уличный шаг заменен позой сидя боком на низком хромированном кубе.",
+      "Темное мини заменено скульптурным платьем из широких молочных атласных петель.",
+      "Автомобиль и фасад заменены стеной и полом из винного войлока."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-29T00:30:04.910Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-29T00:33:10.483Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-29T00:33:35.398Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-29T00:34:03.272Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-29T00:34:04.761Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-29T00:34:04.847Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-29T00:34:04.847Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

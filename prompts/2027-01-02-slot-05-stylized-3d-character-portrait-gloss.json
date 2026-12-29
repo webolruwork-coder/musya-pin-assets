@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-02-slot-05-stylized-3d-character-portrait-gloss",
+  "title": "3D-портрет: виниловый крот с хромированной сферой",
+  "description": "Сливовый виниловый крот обнимает хромированную сферу, в которой изгибается отражение его носа. Персиковые лапы и бархатный вихор оттеняют резкие блики вспышки. Коллекционный 3D-персонаж для мудборда предметного дизайна и арт-игрушек.",
+  "promptTeaser": "Сонный виниловый крот прижимает к щеке хромированную сферу, где его нос становится смешной планетой...",
+  "hiddenCharsCount": 246,
+  "prompt": "Сонный виниловый крот прижимает к щеке хромированную сферу, где его нос становится смешной планетой. Стилизованный 3D-портрет: сливовый лак, персиковые лапы, бархатный вихор. Вертикаль 2:3, вплотную к краям, без полей, рамок, логотипов и надписей. Прямая вспышка у оптики 85 мм, черный фон; резкие блики, микрориски винила, искаженное отражение.",
+  "category": "3d_liquid_glass",
+  "categoryLabel": "3D и материалы",
+  "model": "Nano Banana Pro",
+  "board": "3D и Liquid Glass промпты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-02-slot-05-stylized-3d-character-portrait-gloss.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-02-slot-05-stylized-3d-character-portrait-gloss.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "глянцевый трехмерный персонаж",
+    "коллекционная виниловая игрушка",
+    "стилизованный крот",
+    "хромированная сфера отражение",
+    "предметный портрет на черном фоне"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Мягкий боковой свет",
+      "append": "Замени прямую вспышку большим софтбоксом слева под углом 45 градусов; сохрани черный фон и четкое отражение персонажа в сфере."
+    },
+    {
+      "slot": "palette",
+      "label": "Вишневый лак",
+      "append": "Замени сливовый цвет винила на густой вишневый; сохрани персиковые лапы, черный бархатный вихор и серебристый хром."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Перенеси узнаваемые черты лица с прикрепленного фото в стилизованную мордочку винилового крота; сохрани игрушечные пропорции, лапы и хромированную сферу."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-02-slot-05-stylized-3d-character-portrait-gloss?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2027-01-02-slot-05-stylized-3d-character-portrait-gloss",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-02-slot-05-stylized-3d-character-portrait-gloss.json",
+  "publishedAt": "2027-01-02T08:40:00"
+}
