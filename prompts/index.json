@@ -1,7 +1,117 @@
 {
   "version": 2,
-  "count": 128,
+  "count": 138,
   "items": [
+    {
+      "slug": "2027-01-04-slot-10-editorial-portrait-ai-prompt",
+      "title": "Editorial-портрет с гигантскими боксерскими перчатками",
+      "promptTeaser": "Две гигантские боксерские перчатки держат лицо, как черный кожаный цветок. Журнальный портрет девушки на...",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-10-editorial-portrait-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-10-editorial-portrait-ai-prompt.png",
+      "publishedAt": "2027-01-04T22:15:00"
+    },
+    {
+      "slug": "2027-01-04-slot-03-liquid-glass-3d-prompt",
+      "title": "3D-портрет: стеклянная улитка на зеркале",
+      "promptTeaser": "Стеклянная улитка прижимает щеку к зеркалу, удваивая рубиновую каплю внутри своей спирали. Стилизованный...",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-03-liquid-glass-3d-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-03-liquid-glass-3d-prompt.png",
+      "publishedAt": "2027-01-04T20:25:00"
+    },
+    {
+      "slug": "2027-01-04-slot-09-ai-product-photography-prompt",
+      "title": "Предметный люкс: флакон в серебряном разломе",
+      "promptTeaser": "Флакон духов застрял в складке серебряной фольги, словно драгоценность в ледяном разломе. Гранатовая жидкость...",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная фотосессия",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-09-ai-product-photography-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-09-ai-product-photography-prompt.png",
+      "publishedAt": "2027-01-04T18:45:00"
+    },
+    {
+      "slug": "2027-01-04-slot-08-high-fashion-flash-photography-campa",
+      "title": "Fashion-кампания: сиреневый костюм среди тюльпанов",
+      "promptTeaser": "Сиреневый костюм из мятой тафты замирает среди алых тюльпанов в цветочном холодильнике. Помощники несут охапки...",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-08-high-fashion-flash-photography-campa.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-08-high-fashion-flash-photography-campa.png",
+      "publishedAt": "2027-01-04T17:05:00"
+    },
+    {
+      "slug": "2027-01-04-slot-02-avant-garde-fashion-prompt",
+      "title": "Fashion-editorial: пальто с рукавами-полумесяцами",
+      "promptTeaser": "Бордовое кожаное пальто с рукавами-полумесяцами превращает позу в живую скульптуру. Женщина опирается на шар из...",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-02-avant-garde-fashion-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-02-avant-garde-fashion-prompt.png",
+      "publishedAt": "2027-01-04T15:20:00"
+    },
+    {
+      "slug": "2027-01-04-slot-07-avant-garde-beauty-photography-edito",
+      "title": "Бьюти-портрет с серебряным веером и синим глянцем",
+      "promptTeaser": "Серебряный веер теснит лицо, а по виску стекает густая кобальтовая волна макияжа. Авангардный бьюти-портрет...",
+      "category": "beauty_macro",
+      "categoryLabel": "Beauty",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-07-avant-garde-beauty-photography-edito.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-07-avant-garde-beauty-photography-edito.png",
+      "publishedAt": "2027-01-04T13:35:00"
+    },
+    {
+      "slug": "2027-01-04-slot-06-fashion-campaign-ai-prompt",
+      "title": "Fashion-кампания: накидка из рафии на трамплине",
+      "promptTeaser": "Пустой бассейн стал подиумом: девушка в накидке из молочной рафии застыла на краю трамплина. Бордовые перчатки...",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-06-fashion-campaign-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-06-fashion-campaign-ai-prompt.png",
+      "publishedAt": "2027-01-04T11:50:00"
+    },
+    {
+      "slug": "2027-01-04-slot-01-skincare-texture-macro-prompt",
+      "title": "Бьюти-макро: ледяной гель на стальной сфере",
+      "promptTeaser": "Ледяная лента геля огибает стальную сферу, словно волна, застывшая перед падением. Бьюти-макро уходовой...",
+      "category": "beauty_macro",
+      "categoryLabel": "Beauty",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-01-skincare-texture-macro-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-01-skincare-texture-macro-prompt.png",
+      "publishedAt": "2027-01-04T10:15:00"
+    },
+    {
+      "slug": "2027-01-04-slot-05-luxury-product-advertising-prompt",
+      "title": "Предметный люкс: золотая булавка в вихре кожи",
+      "promptTeaser": "Золотая брошь-булавка стягивает черную кожу в тугой вихрь, словно застежка на тайном футляре. Предметный люкс...",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная фотосессия",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-05-luxury-product-advertising-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-05-luxury-product-advertising-prompt.png",
+      "publishedAt": "2027-01-04T08:40:00"
+    },
+    {
+      "slug": "2027-01-04-slot-04-cinematic-character-portrait-prompt",
+      "title": "Кинопортрет кондукторши с хромированными щипцами",
+      "promptTeaser": "Последний рейс: седая кондукторша держит билетные щипцы у щеки, словно фамильную драгоценность. Вишневая кожаная...",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-04-cinematic-character-portrait-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-04-cinematic-character-portrait-prompt.png",
+      "publishedAt": "2027-01-04T07:10:00"
+    },
     {
       "slug": "2027-01-03-slot-10-avant-garde-beauty-photography-edito",
       "title": "Бьюти-портрет со стеклянной запятой у щеки",

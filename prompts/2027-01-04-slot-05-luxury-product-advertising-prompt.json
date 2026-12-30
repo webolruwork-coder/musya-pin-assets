@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-04-slot-05-luxury-product-advertising-prompt",
+  "title": "Предметный люкс: золотая булавка в вихре кожи",
+  "description": "Массивная золотая брошь стягивает спираль черной кожи. Боковой свет скользит по металлу, проявляя микрориски и зернистые складки. Предметная фотосессия для рекламы украшений, идея ювелирного макрокадра в черно-золотой палитре.",
+  "promptTeaser": "Золотая брошь-булавка стягивает черную кожу в тугой вихрь, словно застежка на тайном футляре. Предметный люкс...",
+  "hiddenCharsCount": 242,
+  "prompt": "Золотая брошь-булавка стягивает черную кожу в тугой вихрь, словно застежка на тайном футляре. Предметный люкс, макро 100 мм, вертикаль 2:3; складки заполняют кадр до краев, без пустого верха. Жесткий свет слева под 45°, слабая вспышка в лоб; теплый блик на золоте, микрориски металла, зерно матовой кожи. Без рамок, текста, логотипов и водяных знаков.",
+  "category": "product_ecom",
+  "categoryLabel": "Предметная фотосессия",
+  "model": "Nano Banana Pro",
+  "board": "Нейрофотосессия товаров · WB и Ozon",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-05-luxury-product-advertising-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-05-luxury-product-advertising-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "предметная фотосессия украшений",
+    "рекламная фотография броши",
+    "золото на черной коже",
+    "макрофотография ювелирных изделий",
+    "люксовая предметная фотография"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Вспышка в лоб",
+      "append": "Сделай жесткую прямую вспышку главным источником света, сохрани глубокие тени внутри складок и четкие блики на металле."
+    },
+    {
+      "slot": "palette",
+      "label": "Бордовая кожа",
+      "append": "Замени черную кожу на глубокую бордовую, сохрани золотую брошь, матовое зерно и спиральную форму складок."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Замени брошь украшением с прикрепленного фото, сохрани его форму, пропорции и материал; расположи его по диагонали среди плотных складок кожи."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-04-slot-05-luxury-product-advertising-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2027-01-04-slot-05-luxury-product-advertising-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-04-slot-05-luxury-product-advertising-prompt.json",
+  "publishedAt": "2027-01-04T08:40:00"
+}

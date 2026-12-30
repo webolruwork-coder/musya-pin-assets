@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2027-01-04-slot-08-high-fashion-flash-photography-campa",
+  "created_at": "2026-12-30T00:30:04.696Z",
+  "updated_at": "2026-12-30T00:36:29.307Z",
+  "status": "hosted",
+  "search": {
+    "query": "high fashion flash photography campaign",
+    "global_query": "high fashion flash photography campaign",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShyt-x1Gd_37TT2d6LxdZsG0Da3Ex9A_cs_iO8bLn1zsgXDA/"
+    ],
+    "reference_fingerprints": [
+      "7ebbbae80d381d80a1155586dd018e0922ded389b24fd63764368320fdfc68ae"
+    ],
+    "pattern_summary": "Резкий центр среди движущихся краев: вспышка фиксирует взгляд и складки тафты, а проходящие цветы оставляют короткие цветные следы."
+  },
+  "content": {
+    "prompt_ru": "Сиреневый костюм из мятой тафты замирает среди алых тюльпанов в цветочном холодильнике. Помощники несут охапки перед камерой, героиня смотрит прямо. Вертикаль 2:3, плотный кадр без полей. Вспышка в лоб, 35 мм, 1/15 с: лицо резкое, цветы по краям смазаны. Поры кожи, хрустящие складки, капли на стали. Без текста, рамок, логотипов и водяных знаков.",
+    "title_ru": "Fashion-кампания: сиреневый костюм среди тюльпанов",
+    "description_ru": "Сиреневая тафта собирается в острые складки, алые тюльпаны смазываются по краям кадра. На стальных полках блестят капли. Прямая вспышка фиксирует взгляд героини. Модная рекламная фотосессия для референсов стиля и журнальной кампании.",
+    "keywords_ru": [
+      "модная фотосессия со вспышкой",
+      "сиреневый брючный костюм",
+      "рекламная кампания одежды",
+      "портрет с тюльпанами",
+      "журнальная фотография моды"
+    ],
+    "recommended_model": "Flux 1.1 Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Резче движение",
+        "append": "Установи выдержку 1/60 с вместо 1/15 с, сохрани прямую вспышку и сократи следы движения цветов."
+      },
+      {
+        "slot": "palette",
+        "label": "Лайм и бордо",
+        "append": "Замени сиреневый цвет костюма на лаймовый, а алые тюльпаны на темно-бордовые; сохрани холодный цвет стали."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность человека с прикрепленного фото, оставив костюм из тафты, центральную позу и движущиеся цветы."
+      }
+    ],
+    "image_prompt_en": "High-fashion flash campaign photograph in a working florist's refrigerated storage aisle. An adult woman stands motionless at the center, looking straight into the lens, wearing a lilac crumpled-taffeta trouser suit with exaggerated angular shoulders, a fitted waist and wide trousers. Both hands rest in her pockets. Assistants outside the frame carry dense bunches of scarlet tulips across both foreground edges; small portions of their black work gloves remain visible, clearly supporting the stems. The flowers never float. Stainless steel shelving with condensation fills the background. Vertical 2:3, tight full-bleed framing edge-to-edge, crop at mid-thigh, minimal headroom, shoulders and passing bouquets nearly touch the borders. Eye-level 35mm lens, f/5.6, 1/15 second, low ambient exposure and a short hard direct on-camera flash. Keep the central face and suit sharply resolved; moving foreground flowers have short lateral ambient trails and small flash-frozen details. Cool overhead fluorescent light provides a restrained greenish cast on steel, while flash keeps skin natural. Visible skin pores, slight moisture on the upper lip, crisp irregular taffeta creases, fine fabric weave, waxy tulip petals, wet stems and distinct condensation droplets. Lilac, scarlet and brushed steel palette. No beauty smoothing, no artificial glow, no text, no typography, no logos, no watermark, no border, no empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-04-slot-08-high-fashion-flash-photography-campa/source.png",
+    "final_image": "factory/runs/2027-01-04-slot-08-high-fashion-flash-photography-campa/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-08-high-fashion-flash-photography-campa.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-08-high-fashion-flash-photography-campa.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Fashion и рекламные кампейны в ИИ",
+    "target_url": "https://musya.app/p/2027-01-04-slot-08-high-fashion-flash-photography-campa?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-04-slot-08-high-fashion-flash-photography-campa",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-30T00:36:29.307Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-30T00:36:29.307Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-04",
+    "slot_index": 8,
+    "planned_at_local": "2027-01-04T17:05:00",
+    "pillar": "Мода",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-02-high-fashion-flash-photography-campa",
+    "source": "Pinterest public global search",
+    "global_query": "high fashion flash photography campaign",
+    "global_search_report": "factory/runs/2027-01-04-slot-08-high-fashion-flash-photography-campa/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxUC5Zb9AaVDKYKcwsY2FHtca0Ax_85w9pK1KD3gd10KXGz/",
+        "image_url": "https://i.pinimg.com/474x/5a/ed/c4/5aedc45bfa8ac4c56dbaeeb311f27c5f.jpg",
+        "search_rank": 15,
+        "public_saves": null,
+        "image_key": "5aedc45bfa8ac4c56dbaeeb311f27c5f",
+        "notes": "Фото 1: резкая фигура стоит на оси сходящихся световых полос; вытянутые следы движения усиливают неподвижность позы. Блики на темной ткани перекликаются с отражениями мокрого асфальта."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyZgfXsIJvEh_2W4t5_emlUB_oS574Nit_JhGOaVpLDVbtv/",
+        "image_url": "https://i.pinimg.com/474x/94/e2/18/94e21808d91f301f41d8acf861dcf93b.jpg",
+        "search_rank": 20,
+        "public_saves": null,
+        "image_key": "94e21808d91f301f41d8acf861dcf93b",
+        "notes": "Фото 2: верхний направленный свет очерчивает профиль и плечи, оставляя лицо в глубокой тени. Круг света на полу отделяет силуэт, а металлические детали одежды дают точечные блики."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyt-x1Gd_37TT2d6LxdZsG0Da3Ex9A_cs_iO8bLn1zsgXDA/",
+        "image_url": "https://i.pinimg.com/474x/21/50/cb/2150cb369836f6028e3f6c7a4ce73d16.jpg",
+        "search_rank": 21,
+        "public_saves": null,
+        "image_key": "2150cb369836f6028e3f6c7a4ce73d16",
+        "notes": "Фото 3: центральное лицо читается четко среди смазанных фигур по краям. Тесное кадрирование создает ощущение толпы, теплые отражения металла подчеркивают рельеф золотистой ткани."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShyt-x1Gd_37TT2d6LxdZsG0Da3Ex9A_cs_iO8bLn1zsgXDA/",
+      "image_url": "https://i.pinimg.com/474x/21/50/cb/2150cb369836f6028e3f6c7a4ce73d16.jpg",
+      "search_rank": 21,
+      "public_saves": null,
+      "image_key": "2150cb369836f6028e3f6c7a4ce73d16"
+    },
+    "transferred_features": [
+      "Свет: фронтальная вспышка фиксирует лицо, постоянный свет сохраняет следы движения вокруг.",
+      "Композиция: неподвижная героиня в центре, движущиеся элементы перекрывают края и создают тесный передний план.",
+      "Фактура: контраст рельефной ткани, живой кожи и отражающих поверхностей."
+    ],
+    "deliberate_changes": [
+      "Вместо вечеринки в лифте - проход цветочного холодильника со стальными стеллажами.",
+      "Вместо золотистого платья - сиреневый брючный костюм из мятой тафты с широкими плечами.",
+      "Вместо гостей с бокалами - охапки алых тюльпанов, которые помощники проносят перед камерой."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-30T00:30:04.696Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-30T00:35:44.280Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-30T00:36:17.705Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-30T00:36:27.862Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-30T00:36:29.199Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-30T00:36:29.307Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-30T00:36:29.307Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

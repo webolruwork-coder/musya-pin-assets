@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-04-slot-10-editorial-portrait-ai-prompt",
+  "title": "Editorial-портрет с гигантскими боксерскими перчатками",
+  "description": "Черные кожаные перчатки поддерживают подбородок, словно лепестки. На вишневом фоне боковой свет выделяет скулу, влажные губы и глубокие заломы кожи. Журнальный fashion-портрет для мудборда модной кампании.",
+  "promptTeaser": "Две гигантские боксерские перчатки держат лицо, как черный кожаный цветок. Журнальный портрет девушки на...",
+  "hiddenCharsCount": 231,
+  "prompt": "Две гигантские боксерские перчатки держат лицо, как черный кожаный цветок. Журнальный портрет девушки на вишневом фоне, подбородок между перчатками. Вертикаль 2:3, кадр до краев, без полей. Слева софтбокс под 45°, справа черный флаг, оптика 85 мм. Поры, влажные губы, заломы матовой кожи. Без текста, рамок, логотипов и водяных знаков.",
+  "category": "ai_portraits",
+  "categoryLabel": "Портрет",
+  "model": "Nano Banana Pro",
+  "board": "ИИ-фотосессии и портреты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-10-editorial-portrait-ai-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-10-editorial-portrait-ai-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "журнальный портрет девушки",
+    "портрет с боксерскими перчатками",
+    "модная фотосессия на вишневом фоне",
+    "боковой свет в портрете",
+    "кожаные аксессуары в модной фотографии"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Прямая вспышка",
+      "append": "Замени боковой софтбокс на жесткую прямую вспышку рядом с оптикой: четкие блики на перчатках, видимые поры и резкая тень на фоне."
+    },
+    {
+      "slot": "palette",
+      "label": "Молочный фон",
+      "append": "Замени вишневый фон на теплый молочный, сохрани черные перчатки и приглушенный вишневый блеск губ."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани черты лица, тон кожи и цвет глаз человека с прикрепленного фото; оставь позу и гигантские боксерские перчатки."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-04-slot-10-editorial-portrait-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-04-slot-10-editorial-portrait-ai-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-04-slot-10-editorial-portrait-ai-prompt.json",
+  "publishedAt": "2027-01-04T22:15:00"
+}

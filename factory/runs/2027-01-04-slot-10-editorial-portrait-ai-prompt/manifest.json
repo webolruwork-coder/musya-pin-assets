@@ -1,0 +1,196 @@
+{
+  "version": 2,
+  "id": "2027-01-04-slot-10-editorial-portrait-ai-prompt",
+  "created_at": "2026-12-30T00:30:04.708Z",
+  "updated_at": "2026-12-30T00:37:50.789Z",
+  "status": "hosted",
+  "search": {
+    "query": "editorial portrait AI prompt",
+    "global_query": "editorial portrait AI prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwcY5bFe-vms2INAafAjftMHf-WgC_QzDlhnzqK5eIBCS3_Kg/"
+    ],
+    "reference_fingerprints": [
+      "b5640b06e03de41618af3e8afa9c88758671be979f26ee578965ea2bd98b7202"
+    ],
+    "pattern_summary": "Светлое лицо над массивной темной формой, винный фон и боковой свет превращают спортивный аксессуар в портретную скульптуру."
+  },
+  "content": {
+    "prompt_ru": "Две гигантские боксерские перчатки держат лицо, как черный кожаный цветок. Журнальный портрет девушки на вишневом фоне, подбородок между перчатками. Вертикаль 2:3, кадр до краев, без полей. Слева софтбокс под 45°, справа черный флаг, оптика 85 мм. Поры, влажные губы, заломы матовой кожи. Без текста, рамок, логотипов и водяных знаков.",
+    "title_ru": "Editorial-портрет с гигантскими боксерскими перчатками",
+    "description_ru": "Черные кожаные перчатки поддерживают подбородок, словно лепестки. На вишневом фоне боковой свет выделяет скулу, влажные губы и глубокие заломы кожи. Журнальный fashion-портрет для мудборда модной кампании.",
+    "keywords_ru": [
+      "журнальный портрет девушки",
+      "портрет с боксерскими перчатками",
+      "модная фотосессия на вишневом фоне",
+      "боковой свет в портрете",
+      "кожаные аксессуары в модной фотографии"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Прямая вспышка",
+        "append": "Замени боковой софтбокс на жесткую прямую вспышку рядом с оптикой: четкие блики на перчатках, видимые поры и резкая тень на фоне."
+      },
+      {
+        "slot": "palette",
+        "label": "Молочный фон",
+        "append": "Замени вишневый фон на теплый молочный, сохрани черные перчатки и приглушенный вишневый блеск губ."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани черты лица, тон кожи и цвет глаз человека с прикрепленного фото; оставь позу и гигантские боксерские перчатки."
+      }
+    ],
+    "image_prompt_en": "Create a high-fashion editorial photographic portrait of an adult woman with short, damp, slicked-back hair. Two oversized bespoke black leather boxing gloves, worn on her raised hands, meet directly beneath her chin like the petals of a dark sculptural flower. Their padded knuckles gently support her jaw without hiding her mouth. Calm direct gaze, slightly raised chin, asymmetrical shoulders, muted cherry lip gloss. Deep cherry-red seamless studio background visible only in narrow areas around the silhouette. Vertical 2:3, tight full-bleed framing edge-to-edge: hair touches the upper edge, gloves extend beyond both lower corners, no empty top margin. Use an 85mm portrait lens at f/8. A vertical softbox at camera-left, 45 degrees from the face and slightly above eye level, creates a defined cheek highlight with a soft shadow transition; black negative fill at camera-right deepens the opposite cheek. Keep the backdrop a rich dark red. Preserve natural pores, fine facial hair, subtle skin moisture, dense lip gloss, leather grain, compressed padding, curved stitched seams and deep glove creases. No beauty smoothing, no plastic skin, no illustration. No text, no typography, no logos, no watermark, no borders.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-04-slot-10-editorial-portrait-ai-prompt/source.png",
+    "final_image": "factory/runs/2027-01-04-slot-10-editorial-portrait-ai-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-10-editorial-portrait-ai-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-10-editorial-portrait-ai-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "ИИ-фотосессии и портреты",
+    "target_url": "https://musya.app/p/2027-01-04-slot-10-editorial-portrait-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-04-slot-10-editorial-portrait-ai-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-30T00:37:50.789Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-30T00:37:50.789Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-04",
+    "slot_index": 10,
+    "planned_at_local": "2027-01-04T22:15:00",
+    "pillar": "Портрет",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2027-01-03-slot-01-editorial-portrait-ai-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "editorial portrait AI prompt",
+    "global_search_report": "factory/runs/2027-01-04-slot-10-editorial-portrait-ai-prompt/research.json",
+    "date_range": "2026-12-29",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwcY5bFe-vms2INAafAjftMHf-WgC_QzDlhnzqK5eIBCS3_Kg/",
+        "image_url": "https://i.pinimg.com/474x/4d/ba/76/4dba7611477b6c89324049c6219ca0d7.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "4dba7611477b6c89324049c6219ca0d7",
+        "notes": "Фото 1: боковой свет выделяет скулу и оставляет противоположную сторону лица в тени. Черный силуэт плеч почти сливается с одеждой, а винный фон усиливает контраст с кожей."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzx790e8pIcd4VNMW0G_dT-FdNBEQIbfZ5MeqQTX056ggdXMA/",
+        "image_url": "https://i.pinimg.com/474x/d3/10/65/d31065cadec9b6853a7e7b3571cdbd60.jpg",
+        "search_rank": 4,
+        "public_saves": null,
+        "image_key": "d31065cadec9b6853a7e7b3571cdbd60",
+        "notes": "Фото 2: длинные волосы образуют темные диагонали вокруг лица. Маленький блик на серьге служит точечным акцентом среди матовой ткани и гладких прядей."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzEpZhjMA2Eb3MYeyIIuOPUNeHZ5Gr-bZ4tYq8jGFFvuuuNTA/",
+        "image_url": "https://i.pinimg.com/474x/79/92/aa/7992aaae9129ad17c7b991e17e27282f.jpg",
+        "search_rank": 7,
+        "public_saves": null,
+        "image_key": "7992aaae9129ad17c7b991e17e27282f",
+        "notes": "Фото 3: складки черной ткани создают плотное обрамление лица. Светлая щека и влажный блеск губ контрастируют с глубокими тенями между складками."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwcY5bFe-vms2INAafAjftMHf-WgC_QzDlhnzqK5eIBCS3_Kg/",
+      "image_url": "https://i.pinimg.com/474x/4d/ba/76/4dba7611477b6c89324049c6219ca0d7.jpg",
+      "search_rank": 1,
+      "public_saves": null,
+      "image_key": "4dba7611477b6c89324049c6219ca0d7"
+    },
+    "transferred_features": [
+      "Свет: направленный мягкий источник слева, глубокая тень справа и небольшой влажный блик на коже.",
+      "Композиция: лицо в верхней части вертикали, слегка поднятый подбородок, темная масса вокруг шеи и плеч.",
+      "Фактура: контраст живой кожи, темного матового материала и насыщенного винного фона."
+    ],
+    "deliberate_changes": [
+      "Вместо мужчины в костюме - взрослая девушка с короткими влажными волосами.",
+      "Две огромные боксерские перчатки поддерживают подбородок, формируя скульптурный кожаный цветок.",
+      "Кадр стал тесным портретом до краев: перчатки уходят за нижнюю и боковые границы, свободного поля сверху нет."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-30T00:30:04.708Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-30T00:37:16.116Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-30T00:37:39.771Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-30T00:37:49.351Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-30T00:37:50.678Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-30T00:37:50.789Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-30T00:37:50.789Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

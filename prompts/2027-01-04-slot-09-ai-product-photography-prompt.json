@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-04-slot-09-ai-product-photography-prompt",
+  "title": "Предметный люкс: флакон в серебряном разломе",
+  "description": "Флакон с гранатовой жидкостью лежит по диагонали в глубокой складке серебряной фольги. Жесткий боковой свет подчеркивает заломы металла и прозрачные края стекла. Предметная фотосессия для рекламы парфюмерии и бьюти-кампании.",
+  "promptTeaser": "Флакон духов застрял в складке серебряной фольги, словно драгоценность в ледяном разломе. Гранатовая жидкость...",
+  "hiddenCharsCount": 232,
+  "prompt": "Флакон духов застрял в складке серебряной фольги, словно драгоценность в ледяном разломе. Гранатовая жидкость светится сквозь стекло. Вертикаль 2:3, плотный кадр от края до края, без пустого верха. Жесткий свет сверху слева, контровой справа, макро 100 мм; заломы алюминия, микроцарапины хрома. Без текста, рамок, логотипов и водяных знаков.",
+  "category": "product_ecom",
+  "categoryLabel": "Предметная фотосессия",
+  "model": "Nano Banana Pro",
+  "board": "Нейрофотосессия товаров · WB и Ozon",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-09-ai-product-photography-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-09-ai-product-photography-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "предметная фотосессия духов",
+    "рекламный кадр парфюмерии",
+    "флакон на металлическом фоне",
+    "люксовая предметная фотография",
+    "жесткий свет и стекло"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Свет через стекло",
+      "append": "Усиль узкий задний свет через жидкость, чтобы на соседней складке фольги появилась четкая гранатовая каустика; сохрани жесткий свет сверху слева."
+    },
+    {
+      "slot": "palette",
+      "label": "Медовый акцент",
+      "append": "Замени гранатовый цвет жидкости на медово-янтарный, а фон сделай почти черным шоколадным; сохрани холодное серебро фольги."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани форму, пропорции и колпачок флакона с прикрепленного фото, убери маркировку и помести его в диагональную складку алюминиевой фольги."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-04-slot-09-ai-product-photography-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2027-01-04-slot-09-ai-product-photography-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-04-slot-09-ai-product-photography-prompt.json",
+  "publishedAt": "2027-01-04T18:45:00"
+}

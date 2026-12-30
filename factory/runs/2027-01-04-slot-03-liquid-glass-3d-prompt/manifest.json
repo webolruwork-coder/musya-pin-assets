@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2027-01-04-slot-03-liquid-glass-3d-prompt",
+  "created_at": "2026-12-30T00:30:04.656Z",
+  "updated_at": "2026-12-30T00:32:36.627Z",
+  "status": "hosted",
+  "search": {
+    "query": "liquid glass 3D prompt",
+    "global_query": "liquid glass 3D prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShyDS0exBMXWg4sDj6EYmrF3qwRYtnOJ3y4LiHXlokLLs1iX/"
+    ],
+    "reference_fingerprints": [
+      "08580cc182185af35b47f70f5ccd124e3a2cc9ea8c93f0f3a1c9b4bae70c8d6e"
+    ],
+    "pattern_summary": "Персонаж касается зеркала по диагонали, а отражение удваивает рубиновый акцент внутри прозрачного стекла."
+  },
+  "content": {
+    "prompt_ru": "Стеклянная улитка прижимает щеку к зеркалу, удваивая рубиновую каплю внутри своей спирали. Стилизованный 3D-персонаж с короткими глазками, крупная раковина срезана краем. Формат 2:3, плотный кадр без полей. Мягкий свет спереди, узкий луч слева рисует каустику; оптика 90 мм, микропузырьки, вязкие края стекла. Без текста, рамок, логотипов и водяных знаков.",
+    "title_ru": "3D-портрет: стеклянная улитка на зеркале",
+    "description_ru": "Прозрачная улитка касается зеркала, а рубиновая капля внутри раковины повторяется в отражении. Мягкие блики и резкая каустика оживляют стекло на угольном фоне. Коллекционный 3D-персонаж для референсов предметного люкса и дизайна материалов.",
+    "keywords_ru": [
+      "персонаж из жидкого стекла",
+      "стеклянная улитка на зеркале",
+      "трехмерный коллекционный персонаж",
+      "каустика прозрачного стекла",
+      "предметный люкс с отражением"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Теплая каустика",
+        "append": "Сделай узкий боковой луч теплым янтарным, сохрани нейтральный мягкий свет спереди и четкую каустику на зеркале."
+      },
+      {
+        "slot": "palette",
+        "label": "Кобальтовая капля",
+        "append": "Замени рубиновую каплю внутри раковины на густую кобальтовую, сохрани бесцветное прозрачное стекло и угольный фон."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Используй форму предмета с прикрепленного фото для раковины улитки, сохрани стеклянный материал, короткие глазки и диагональное касание зеркала."
+      }
+    ],
+    "image_prompt_en": "Create a luxury editorial CGI portrait of one stylized three-dimensional collectible snail character made from clear liquid glass, not a realistic animal. Give it a squat rounded body, a disproportionately large single spiral shell, two short curved eye stalks with tiny opaque black bead eyes, and a subtly sleepy expression. One thick ruby-red droplet is suspended inside the shell. The snail rests its cheek and soft-looking glass foot against a pristine front-surface mirror, producing one physically accurate reflection directly below. Arrange the real character and reflection along a strong diagonal, nearly touching at the center. Vertical 2:3, tight full-bleed framing edge-to-edge: the spiral shell is slightly cropped at one side, eye stalks approach the upper edge, and the reflection fills the lower edge. Deep warm charcoal surroundings. Large soft frontal light above camera creates broad smooth highlights; a narrow hard white beam from rear left refracts through the shell and casts focused caustic ribbons across the mirror. Use a 90mm macro lens perspective, f/8, crisp focus on the eyes, suspended droplet and mirror contact. Physically plausible thick glass refraction, rounded meniscus edges, sparse trapped microbubbles and tiny polishing traces visible in highlights. Preserve transparency without milky plastic or luminous material. Ruby color appears only in the internal droplet and its reflection. No human face, no flowers, no jewelry, no extra characters, no neon, no text, no typography, no logos, no watermark, no border, no empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-04-slot-03-liquid-glass-3d-prompt/source.png",
+    "final_image": "factory/runs/2027-01-04-slot-03-liquid-glass-3d-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-03-liquid-glass-3d-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-03-liquid-glass-3d-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "3D и Liquid Glass промпты",
+    "target_url": "https://musya.app/p/2027-01-04-slot-03-liquid-glass-3d-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2027-01-04-slot-03-liquid-glass-3d-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-30T00:32:36.627Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-30T00:32:36.627Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-04",
+    "slot_index": 3,
+    "planned_at_local": "2027-01-04T20:25:00",
+    "pillar": "3D и материалы",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-01-avant-garde-beauty-photography-edito",
+    "source": "Pinterest public global search",
+    "global_query": "avant garde beauty photography editorial",
+    "global_search_report": "factory/runs/2027-01-04-slot-03-liquid-glass-3d-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 23,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxG_MEHYA6X8sb8I1S-G2xphf8E-6WWj7YSs3i43EjVP3nZWQ/",
+        "image_url": "https://i.pinimg.com/474x/d2/54/a3/d254a3f9fccfdb8683cae6a37e0bfb9f.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "d254a3f9fccfdb8683cae6a37e0bfb9f",
+        "notes": "Фото 1: красные крапинки и золотой блеск вокруг глаз контрастируют с матовыми сухими листьями. Диагональ букета пересекает плотный портрет, мягкий боковой свет выделяет скулу и плечо."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwg0wI5OT3sivitPmMWSHbpm9ufCI3oGNVQAD54UY9XuNXH/",
+        "image_url": "https://i.pinimg.com/474x/04/35/51/0435519977099b1c98dffa8ff84a8c3e.jpg",
+        "search_rank": 15,
+        "public_saves": null,
+        "image_key": "0435519977099b1c98dffa8ff84a8c3e",
+        "notes": "Фото 2: два повернутых лица образуют парный ритм на черном фоне. Светлая кожа, черные губы и графичные локоны создают контраст крупных пятен, желтые и розовые тени связывают лица по цвету."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyDS0exBMXWg4sDj6EYmrF3qwRYtnOJ3y4LiHXlokLLs1iX/",
+        "image_url": "https://i.pinimg.com/474x/f1/01/b1/f101b15b85358750b0b9733858141f84.jpg",
+        "search_rank": 21,
+        "public_saves": null,
+        "image_key": "f101b15b85358750b0b9733858141f84",
+        "notes": "Фото 3: лицо касается зеркальной плоскости, отражение продолжает диагональ и почти замыкает композицию. Мягкий свет сохраняет плавные переходы кожи, красные губы становятся двойным цветовым акцентом."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShyDS0exBMXWg4sDj6EYmrF3qwRYtnOJ3y4LiHXlokLLs1iX/",
+      "image_url": "https://i.pinimg.com/474x/f1/01/b1/f101b15b85358750b0b9733858141f84.jpg",
+      "search_rank": 21,
+      "public_saves": null,
+      "image_key": "f101b15b85358750b0b9733858141f84"
+    },
+    "transferred_features": [
+      "Свет: мягкий фронтальный источник для плавных переходов плюс узкий боковой луч для каустики стекла.",
+      "Композиция: диагональное касание зеркала, тесное соседство персонажа и его отражения, плотный кроп.",
+      "Фактура: контраст гладкой отражающей поверхности, прозрачного стекла и насыщенного красного акцента."
+    ],
+    "deliberate_changes": [
+      "Вместо человеческого портрета - стилизованный трехмерный персонаж, коллекционная улитка из жидкого стекла.",
+      "Красный акцент перенесен внутрь прозрачной спирали в виде одной густой рубиновой капли.",
+      "Черные волосы и украшения заменены стеклянными завитками, микропузырьками и зеркальным основанием."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-30T00:30:04.656Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-30T00:31:48.656Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-30T00:32:10.545Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-30T00:32:35.260Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-30T00:32:36.525Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-30T00:32:36.627Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-30T00:32:36.627Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

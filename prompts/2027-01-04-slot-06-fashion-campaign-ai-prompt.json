@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-04-slot-06-fashion-campaign-ai-prompt",
+  "title": "Fashion-кампания: накидка из рафии на трамплине",
+  "description": "Молочная рафия раскрывается вокруг плеч над пустым терракотовым бассейном. Бордовые перчатки контрастируют с сухими волокнами, а прямая вспышка оставляет резкие тени. Fashion editorial для мудборда модной кампании.",
+  "promptTeaser": "Пустой бассейн стал подиумом: девушка в накидке из молочной рафии застыла на краю трамплина. Бордовые перчатки...",
+  "hiddenCharsCount": 247,
+  "prompt": "Пустой бассейн стал подиумом: девушка в накидке из молочной рафии застыла на краю трамплина. Бордовые перчатки до плеч, терракотовая плитка. Вертикаль 2:3, плотный кадр до краев, без полей, рамок, текста, логотипов и водяных знаков. Вспышка в лоб, оптика 35 мм, низкая точка; трамплин ведет к лицу. Жесткие тени, сухие волокна, поры кожи, влажный блеск губ.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-06-fashion-campaign-ai-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-06-fashion-campaign-ai-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "модная кампания со вспышкой",
+    "накидка из рафии",
+    "модная фотосессия в бассейне",
+    "авангардная одежда",
+    "бордовые длинные перчатки"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Боковая вспышка",
+      "append": "Перенеси жесткую вспышку на 45 градусов влево от камеры, сохрани темный фон и подчеркни рельеф рафии боковыми тенями."
+    },
+    {
+      "slot": "palette",
+      "label": "Кобальтовая плитка",
+      "append": "Замени терракотовую плитку бассейна на темно-кобальтовую, сохрани молочную рафию и бордовые перчатки."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность человека с прикрепленного фото: черты лица, тон кожи и прическу. Одежду, позу и окружение оставь по промпту."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-04-slot-06-fashion-campaign-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-04-slot-06-fashion-campaign-ai-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-04-slot-06-fashion-campaign-ai-prompt.json",
+  "publishedAt": "2027-01-04T11:50:00"
+}

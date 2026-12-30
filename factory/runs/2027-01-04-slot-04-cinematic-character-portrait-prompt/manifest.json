@@ -1,0 +1,196 @@
+{
+  "version": 2,
+  "id": "2027-01-04-slot-04-cinematic-character-portrait-prompt",
+  "created_at": "2026-12-30T00:30:04.670Z",
+  "updated_at": "2026-12-30T00:33:15.849Z",
+  "status": "hosted",
+  "search": {
+    "query": "cinematic character portrait prompt",
+    "global_query": "cinematic character portrait prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShy4bC1K6ZkdSDWupTlw6J6CAHzflYe7vii7JUGyihbC9fBP/"
+    ],
+    "reference_fingerprints": [
+      "d7d3289a3b9c2bf3680a6d3e11a341abaf4015ffbc8fd62a2b3beb66af6842e6"
+    ],
+    "pattern_summary": "Теплый свет вырезает лицо из темноты, а маленький металлический инструмент у щеки становится драгоценным акцентом кинопортрета."
+  },
+  "content": {
+    "prompt_ru": "Последний рейс: седая кондукторша держит билетные щипцы у щеки, словно фамильную драгоценность. Вишневая кожаная перчатка, темный вагон. Портрет 2:3 до краев, макушка срезана, без полей. Теплый боковой свет слева, справа глубокая тень; оптика 85 мм, f/2.8. Поры, морщины, потертый хром и складки кожи. Без текста, рамок, логотипов и водяных знаков.",
+    "title_ru": "Кинопортрет кондукторши с хромированными щипцами",
+    "description_ru": "Седая кондукторша подносит билетные щипцы к щеке. Вишневая перчатка оттеняет потертый хром, теплый боковой свет проявляет морщины на фоне темного вагона. Кинематографичный портрет персонажа для журнальной истории и мудборда костюма.",
+    "keywords_ru": [
+      "кинематографичный портрет женщины",
+      "портрет персонажа в трамвае",
+      "драматичный боковой свет",
+      "вишневые кожаные перчатки",
+      "журнальный портрет с характером"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Жесткая вспышка",
+        "append": "Замени теплый боковой свет жесткой прямой вспышкой в лоб; сохрани темный вагон, подчеркни поры и резкий блик на щипцах."
+      },
+      {
+        "slot": "palette",
+        "label": "Перчатка цвета охры",
+        "append": "Замени вишневый цвет кожаной перчатки на насыщенную охру; сохрани потертости, складки и темно-коричневую шерсть формы."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани узнаваемые черты лица и возраст человека с прикрепленного фото; оставь позу, билетные щипцы у щеки и тесное кадрирование."
+      }
+    ],
+    "image_prompt_en": "Cinematic fashion character portrait of a silver-haired female tram conductor in her late sixties, alone inside the last tram at night. She holds a vintage chrome handheld ticket punch beside her cheek with a deep cherry leather glove, presenting the utilitarian tool like an heirloom jewel. Recognizable hinged ticket-punch jaws and worn metal handles, no lettering or engraved numbers. Quiet authority, closed lips, direct eye contact, face in three-quarter view. Dark brown wool uniform without insignia, loosely pinned silver hair. Vertical 2:3, tight full-bleed framing edge-to-edge, crown cropped by the top edge, shoulder and gloved hand filling the lower frame, NO empty top margin. A tungsten lamp outside the left tram window sends warm directional light across her left eye, cheekbone and nose; black negative fill on camera right creates deep shadows while retaining eye detail. Restrained warm reflection along the chrome, dark tram interior softly blurred. Full-frame camera, 85mm lens at f/2.8, eyes and ticket punch positioned on the same focus plane. Visible pores, fine wrinkles, subtle natural skin sheen, individual silver hairs, creased glove leather, fine scratches on chrome, tactile wool fibers. Rich tobacco shadows and a single cherry accent. Photographic realism, no skin smoothing, no collage, NO text, NO typography, NO logos, NO watermark, NO borders.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-04-slot-04-cinematic-character-portrait-prompt/source.png",
+    "final_image": "factory/runs/2027-01-04-slot-04-cinematic-character-portrait-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-04-cinematic-character-portrait-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-04-cinematic-character-portrait-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "ИИ-фотосессии и портреты",
+    "target_url": "https://musya.app/p/2027-01-04-slot-04-cinematic-character-portrait-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-04-slot-04-cinematic-character-portrait-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-30T00:33:15.849Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-30T00:33:15.849Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-04",
+    "slot_index": 4,
+    "planned_at_local": "2027-01-04T07:10:00",
+    "pillar": "Портрет",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2027-01-01-slot-01-cinematic-character-portrait-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "cinematic character portrait prompt",
+    "global_search_report": "factory/runs/2027-01-04-slot-04-cinematic-character-portrait-prompt/research.json",
+    "date_range": "2026-12-27",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxUk8E0EvAQ4eiTahnkyAcjOx0s4LrcdgkFEpKzSFlviwg9YA/",
+        "image_url": "https://i.pinimg.com/474x/1e/9b/c2/1e9bc2d3b569fee53c90991bb8c87beb.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "1e9bc2d3b569fee53c90991bb8c87beb",
+        "notes": "Фото 1: повторение одного персонажа в разных ракурсах делает силуэт легко читаемым. Мягкий ровный свет отделяет черную матовую одежду от светлого фона."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzw5PipbhYDGsqnIR5jz2zU3U22HgX1326MdyIuzQChGfX8/",
+        "image_url": "https://i.pinimg.com/474x/e5/84/8a/e5848ad4b581b889188d70bafb605a79.jpg",
+        "search_rank": 5,
+        "public_saves": null,
+        "image_key": "e5848ad4b581b889188d70bafb605a79",
+        "notes": "Фото 2: черный типографический блок собран по центру светлого поля, плотность строк создает графический контраст. Фотографической сцены нет; текстовые инструкции не использую."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShy4bC1K6ZkdSDWupTlw6J6CAHzflYe7vii7JUGyihbC9fBP/",
+        "image_url": "https://i.pinimg.com/474x/a5/9f/8c/a59f8c74446838839362d25d99039a73.jpg",
+        "search_rank": 9,
+        "public_saves": null,
+        "image_key": "a59f8c74446838839362d25d99039a73",
+        "notes": "Фото 3: теплый боковой свет выделяет глаз, скулу и край носа, оставляя вторую сторону лица в глубокой тени. Волосы обрамляют тесный портрет, темная ткань сохраняет мягкую ворсистую фактуру."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShy4bC1K6ZkdSDWupTlw6J6CAHzflYe7vii7JUGyihbC9fBP/",
+      "image_url": "https://i.pinimg.com/474x/a5/9f/8c/a59f8c74446838839362d25d99039a73.jpg",
+      "search_rank": 9,
+      "public_saves": null,
+      "image_key": "a59f8c74446838839362d25d99039a73"
+    },
+    "transferred_features": [
+      "Свет: теплый направленный источник слева, слабый блик в глазах и глубокая тень справа.",
+      "Композиция: тесный портрет в три четверти, взгляд в камеру, лицо и плечо заполняют вертикаль.",
+      "Фактура: естественный рельеф кожи, отдельные волоски и матовая ткань вместо гладкой ретуши."
+    ],
+    "deliberate_changes": [
+      "Вместо молодой женщины на нейтральном фоне - седая кондукторша последнего ночного трамвая.",
+      "У щеки появляются хромированные билетные щипцы в вишневой кожаной перчатке.",
+      "Сохраняются только принципы бокового света, тесного кадрирования и тактильных поверхностей; сюжет и аксессуары новые."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-30T00:30:04.670Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-30T00:32:38.385Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-30T00:33:04.361Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-30T00:33:14.375Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-30T00:33:15.703Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-30T00:33:15.849Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-30T00:33:15.849Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

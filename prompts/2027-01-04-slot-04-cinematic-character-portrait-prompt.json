@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-04-slot-04-cinematic-character-portrait-prompt",
+  "title": "Кинопортрет кондукторши с хромированными щипцами",
+  "description": "Седая кондукторша подносит билетные щипцы к щеке. Вишневая перчатка оттеняет потертый хром, теплый боковой свет проявляет морщины на фоне темного вагона. Кинематографичный портрет персонажа для журнальной истории и мудборда костюма.",
+  "promptTeaser": "Последний рейс: седая кондукторша держит билетные щипцы у щеки, словно фамильную драгоценность. Вишневая кожаная...",
+  "hiddenCharsCount": 236,
+  "prompt": "Последний рейс: седая кондукторша держит билетные щипцы у щеки, словно фамильную драгоценность. Вишневая кожаная перчатка, темный вагон. Портрет 2:3 до краев, макушка срезана, без полей. Теплый боковой свет слева, справа глубокая тень; оптика 85 мм, f/2.8. Поры, морщины, потертый хром и складки кожи. Без текста, рамок, логотипов и водяных знаков.",
+  "category": "ai_portraits",
+  "categoryLabel": "Портрет",
+  "model": "Nano Banana Pro",
+  "board": "ИИ-фотосессии и портреты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-04-cinematic-character-portrait-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-04-cinematic-character-portrait-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "кинематографичный портрет женщины",
+    "портрет персонажа в трамвае",
+    "драматичный боковой свет",
+    "вишневые кожаные перчатки",
+    "журнальный портрет с характером"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Жесткая вспышка",
+      "append": "Замени теплый боковой свет жесткой прямой вспышкой в лоб; сохрани темный вагон, подчеркни поры и резкий блик на щипцах."
+    },
+    {
+      "slot": "palette",
+      "label": "Перчатка цвета охры",
+      "append": "Замени вишневый цвет кожаной перчатки на насыщенную охру; сохрани потертости, складки и темно-коричневую шерсть формы."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани узнаваемые черты лица и возраст человека с прикрепленного фото; оставь позу, билетные щипцы у щеки и тесное кадрирование."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-04-slot-04-cinematic-character-portrait-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-04-slot-04-cinematic-character-portrait-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-04-slot-04-cinematic-character-portrait-prompt.json",
+  "publishedAt": "2027-01-04T07:10:00"
+}

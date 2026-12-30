@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2027-01-04-slot-09-ai-product-photography-prompt",
+  "created_at": "2026-12-30T00:30:04.701Z",
+  "updated_at": "2026-12-30T00:37:15.185Z",
+  "status": "hosted",
+  "search": {
+    "query": "AI product photography prompt",
+    "global_query": "AI product photography prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShx8EUHdeRWs2sOkz4k2wrEy8IWDjR_7kXs74U9g4NmXI2MsUg/"
+    ],
+    "reference_fingerprints": [
+      "8b47b1a8bd51ee58421e1b2564ac400930a8027b22c6489416ad0fa8f0830e52"
+    ],
+    "pattern_summary": "Диагональный предметный люкс: направленный свет вырезает стеклянный силуэт среди резких металлических складок."
+  },
+  "content": {
+    "prompt_ru": "Флакон духов застрял в складке серебряной фольги, словно драгоценность в ледяном разломе. Гранатовая жидкость светится сквозь стекло. Вертикаль 2:3, плотный кадр от края до края, без пустого верха. Жесткий свет сверху слева, контровой справа, макро 100 мм; заломы алюминия, микроцарапины хрома. Без текста, рамок, логотипов и водяных знаков.",
+    "title_ru": "Предметный люкс: флакон в серебряном разломе",
+    "description_ru": "Флакон с гранатовой жидкостью лежит по диагонали в глубокой складке серебряной фольги. Жесткий боковой свет подчеркивает заломы металла и прозрачные края стекла. Предметная фотосессия для рекламы парфюмерии и бьюти-кампании.",
+    "keywords_ru": [
+      "предметная фотосессия духов",
+      "рекламный кадр парфюмерии",
+      "флакон на металлическом фоне",
+      "люксовая предметная фотография",
+      "жесткий свет и стекло"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Свет через стекло",
+        "append": "Усиль узкий задний свет через жидкость, чтобы на соседней складке фольги появилась четкая гранатовая каустика; сохрани жесткий свет сверху слева."
+      },
+      {
+        "slot": "palette",
+        "label": "Медовый акцент",
+        "append": "Замени гранатовый цвет жидкости на медово-янтарный, а фон сделай почти черным шоколадным; сохрани холодное серебро фольги."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани форму, пропорции и колпачок флакона с прикрепленного фото, убери маркировку и помести его в диагональную складку алюминиевой фольги."
+      }
+    ],
+    "image_prompt_en": "Create a luxury fragrance editorial photograph, vertical 2:3, tight full-bleed framing edge-to-edge. A single unbranded flattened oval perfume bottle made of thick clear glass contains deep garnet-red liquid and has a polished chrome cylindrical cap. The bottle is physically cradled inside a deep fold of heavy crumpled aluminum foil, leaning diagonally from lower left to upper right. Its complete silhouette remains legible and occupies roughly two thirds of the image height. Dense silver folds extend beyond all four edges; narrow gaps reveal a nearly black burgundy backdrop. No floating objects. Use a small hard studio strobe above camera left at 45 degrees, a narrow flagged rim light behind the bottle on the right, and black negative fill to preserve deep shadow valleys. Create crisp metallic highlights without losing foil detail, realistic glass refraction, a visible liquid meniscus, and a subtle garnet caustic on the adjacent foil. Show fine crease lines, tiny dents in aluminum, and restrained hairline scratches on chrome. Photograph with a 100 mm macro lens at f/11, focus on the bottle and nearest folds, with the deepest creases gently receding out of focus. Rich silver, garnet and near-black palette. No rocks, dust explosion, ice or extra products. NO text, NO typography, NO labels, NO logos, NO watermark, NO border, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-04-slot-09-ai-product-photography-prompt/source.png",
+    "final_image": "factory/runs/2027-01-04-slot-09-ai-product-photography-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-09-ai-product-photography-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-09-ai-product-photography-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Нейрофотосессия товаров · WB и Ozon",
+    "target_url": "https://musya.app/p/2027-01-04-slot-09-ai-product-photography-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2027-01-04-slot-09-ai-product-photography-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-30T00:37:15.185Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-30T00:37:15.185Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-04",
+    "slot_index": 9,
+    "planned_at_local": "2027-01-04T18:45:00",
+    "pillar": "Предметная фотосессия",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-03-ai-product-photography-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "AI product photography prompt",
+    "global_search_report": "factory/runs/2027-01-04-slot-09-ai-product-photography-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShziM-pmcePfjF4xHwmm0pnowYDTwH-Ix2uF-pmtomVYm4F_YA/",
+        "image_url": "https://i.pinimg.com/474x/8c/e6/1f/8ce61f483ec8e0ef5f7ca9440b9291f8.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "8ce61f483ec8e0ef5f7ca9440b9291f8",
+        "notes": "Фото 1: повторение одного темного флакона в маленьких парных кадрах делает заметным влияние фона и света. На светлой поверхности предмет читается силуэтом, на темной его форму выделяют блики."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzVQvNwR9-BCYfeL2GhKhSg9oB8jQA5YPfkosdTXsdL2dAFxg/",
+        "image_url": "https://i.pinimg.com/474x/0e/43/3a/0e433a32eb746e54f3c890bd25cc9b2c.jpg",
+        "search_rank": 15,
+        "public_saves": null,
+        "image_key": "0e433a32eb746e54f3c890bd25cc9b2c",
+        "notes": "Фото 2: боковой дневной свет связывает три предметные сцены теплой кремовой палитрой. Шероховатый камень, матовые поверхности и тонкие тени растений создают тактильный контраст."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShx8EUHdeRWs2sOkz4k2wrEy8IWDjR_7kXs74U9g4NmXI2MsUg/",
+        "image_url": "https://i.pinimg.com/474x/62/0c/c5/620cc5e721fc8c2bf42e4a87fba2eb08.jpg",
+        "search_rank": 17,
+        "public_saves": null,
+        "image_key": "620cc5e721fc8c2bf42e4a87fba2eb08",
+        "notes": "Фото 3: направленный свет выделяет металлические часы на почти черном фоне. Диагональный разворот корпуса и разная резкость каменных осколков усиливают глубину, а подсвеченная пыль отделяет силуэт от фона."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShx8EUHdeRWs2sOkz4k2wrEy8IWDjR_7kXs74U9g4NmXI2MsUg/",
+      "image_url": "https://i.pinimg.com/474x/62/0c/c5/620cc5e721fc8c2bf42e4a87fba2eb08.jpg",
+      "search_rank": 17,
+      "public_saves": null,
+      "image_key": "620cc5e721fc8c2bf42e4a87fba2eb08"
+    },
+    "transferred_features": [
+      "Свет: жесткий источник сверху слева и узкий контровой справа выделяют стекло и металл на темном фоне.",
+      "Композиция: крупный предмет расположен по диагонали, окружающий материал заполняет кадр до краев.",
+      "Фактура: гладкое стекло и полированный хром контрастируют с острыми складками мятого алюминия."
+    ],
+    "deliberate_changes": [
+      "Вместо часов выбран плоский стеклянный флакон духов с гранатовой жидкостью и хромированным колпачком.",
+      "Камни и пыль заменены плотной алюминиевой фольгой, которая удерживает флакон в глубокой складке.",
+      "Вместо разрушения показано статичное равновесие: флакон выглядит драгоценной находкой внутри металлического разлома."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-30T00:30:04.701Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-30T00:36:30.258Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-30T00:36:56.768Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-30T00:37:13.681Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-30T00:37:15.059Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-30T00:37:15.185Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-30T00:37:15.185Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

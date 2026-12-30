@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T04:38:14.718Z",
+  "updated_at": "2026-12-30T00:37:50.791Z",
   "runs": [
     {
       "id": "2026-09-21-prompt-trends",
@@ -1193,6 +1193,86 @@
       "scheduled_at": null,
       "metricool_post_id": null,
       "updated_at": "2026-12-29T04:38:14.716Z"
+    },
+    {
+      "id": "2027-01-04-slot-01-skincare-texture-macro-prompt",
+      "manifest": "factory/runs/2027-01-04-slot-01-skincare-texture-macro-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-30T00:31:01.510Z"
+    },
+    {
+      "id": "2027-01-04-slot-02-avant-garde-fashion-prompt",
+      "manifest": "factory/runs/2027-01-04-slot-02-avant-garde-fashion-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-30T00:31:47.075Z"
+    },
+    {
+      "id": "2027-01-04-slot-03-liquid-glass-3d-prompt",
+      "manifest": "factory/runs/2027-01-04-slot-03-liquid-glass-3d-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-30T00:32:36.627Z"
+    },
+    {
+      "id": "2027-01-04-slot-04-cinematic-character-portrait-prompt",
+      "manifest": "factory/runs/2027-01-04-slot-04-cinematic-character-portrait-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-30T00:33:15.849Z"
+    },
+    {
+      "id": "2027-01-04-slot-05-luxury-product-advertising-prompt",
+      "manifest": "factory/runs/2027-01-04-slot-05-luxury-product-advertising-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-30T00:34:10.393Z"
+    },
+    {
+      "id": "2027-01-04-slot-06-fashion-campaign-ai-prompt",
+      "manifest": "factory/runs/2027-01-04-slot-06-fashion-campaign-ai-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-30T00:35:01.525Z"
+    },
+    {
+      "id": "2027-01-04-slot-07-avant-garde-beauty-photography-edito",
+      "manifest": "factory/runs/2027-01-04-slot-07-avant-garde-beauty-photography-edito/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-30T00:35:43.355Z"
+    },
+    {
+      "id": "2027-01-04-slot-08-high-fashion-flash-photography-campa",
+      "manifest": "factory/runs/2027-01-04-slot-08-high-fashion-flash-photography-campa/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-30T00:36:29.307Z"
+    },
+    {
+      "id": "2027-01-04-slot-09-ai-product-photography-prompt",
+      "manifest": "factory/runs/2027-01-04-slot-09-ai-product-photography-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-30T00:37:15.185Z"
+    },
+    {
+      "id": "2027-01-04-slot-10-editorial-portrait-ai-prompt",
+      "manifest": "factory/runs/2027-01-04-slot-10-editorial-portrait-ai-prompt/manifest.json",
+      "status": "hosted",
+      "scheduled_at": null,
+      "metricool_post_id": null,
+      "updated_at": "2026-12-30T00:37:50.789Z"
     }
   ],
   "publisher_check": {

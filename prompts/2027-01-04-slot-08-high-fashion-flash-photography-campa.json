@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-04-slot-08-high-fashion-flash-photography-campa",
+  "title": "Fashion-кампания: сиреневый костюм среди тюльпанов",
+  "description": "Сиреневая тафта собирается в острые складки, алые тюльпаны смазываются по краям кадра. На стальных полках блестят капли. Прямая вспышка фиксирует взгляд героини. Модная рекламная фотосессия для референсов стиля и журнальной кампании.",
+  "promptTeaser": "Сиреневый костюм из мятой тафты замирает среди алых тюльпанов в цветочном холодильнике. Помощники несут охапки...",
+  "hiddenCharsCount": 237,
+  "prompt": "Сиреневый костюм из мятой тафты замирает среди алых тюльпанов в цветочном холодильнике. Помощники несут охапки перед камерой, героиня смотрит прямо. Вертикаль 2:3, плотный кадр без полей. Вспышка в лоб, 35 мм, 1/15 с: лицо резкое, цветы по краям смазаны. Поры кожи, хрустящие складки, капли на стали. Без текста, рамок, логотипов и водяных знаков.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-08-high-fashion-flash-photography-campa.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-08-high-fashion-flash-photography-campa.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "модная фотосессия со вспышкой",
+    "сиреневый брючный костюм",
+    "рекламная кампания одежды",
+    "портрет с тюльпанами",
+    "журнальная фотография моды"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Резче движение",
+      "append": "Установи выдержку 1/60 с вместо 1/15 с, сохрани прямую вспышку и сократи следы движения цветов."
+    },
+    {
+      "slot": "palette",
+      "label": "Лайм и бордо",
+      "append": "Замени сиреневый цвет костюма на лаймовый, а алые тюльпаны на темно-бордовые; сохрани холодный цвет стали."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность человека с прикрепленного фото, оставив костюм из тафты, центральную позу и движущиеся цветы."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-04-slot-08-high-fashion-flash-photography-campa?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-04-slot-08-high-fashion-flash-photography-campa",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-04-slot-08-high-fashion-flash-photography-campa.json",
+  "publishedAt": "2027-01-04T17:05:00"
+}

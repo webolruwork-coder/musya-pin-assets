@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2027-01-04-slot-02-avant-garde-fashion-prompt",
+  "created_at": "2026-12-30T00:30:04.649Z",
+  "updated_at": "2026-12-30T00:31:47.075Z",
+  "status": "hosted",
+  "search": {
+    "query": "avant garde fashion prompt",
+    "global_query": "avant garde fashion prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShxoyYalsuZn11HUEG8EetcG1UN38S1e0Y51PPBi0j8I0XHG/"
+    ],
+    "reference_fingerprints": [
+      "5050e84e91bfb4d59038ed488a05c00a1e04e72c579f292bf9221b120ee5e81b"
+    ],
+    "pattern_summary": "Диагональная поза под верхним ракурсом, жесткие блики на коже и длинная тень превращают модный кадр в скульптурную композицию."
+  },
+  "content": {
+    "prompt_ru": "Бордовое кожаное пальто с рукавами-полумесяцами превращает позу в живую скульптуру. Женщина опирается на шар из известняка в охристой студии. Кадр 2:3, плотно от края до края, без полей, рамок и текста. Жесткая вспышка в лоб, свет сверху справа дает длинную тень; оптика 35 мм, верхний ракурс, зерно кожи, поры лица, сколы камня. Без логотипов.",
+    "title_ru": "Fashion-editorial: пальто с рукавами-полумесяцами",
+    "description_ru": "Бордовое кожаное пальто раскрывается рукавами-полумесяцами над шаром из известняка. На охристом полу лежит длинная диагональная тень, вспышка проявляет зерно кожи. Авангардный fashion editorial для мудборда модной кампании.",
+    "keywords_ru": [
+      "авангардная мода",
+      "скульптурное кожаное пальто",
+      "модная фотосессия со вспышкой",
+      "бордовый и охра",
+      "необычные рукава в моде"
+    ],
+    "recommended_model": "Flux 1.1 Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Резче тень",
+        "append": "Уменьши заполняющий свет и усили узкий источник сверху справа, сохрани прямую вспышку и четкую диагональную тень."
+      },
+      {
+        "slot": "palette",
+        "label": "Молочная кожа",
+        "append": "Замени бордовый цвет пальто и сапог на молочный, сохрани охристый фон и естественный цвет известняка."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность человека с прикрепленного фото: черты лица, цвет глаз, оттенок кожи и прическу. Оставь заданные пальто, позу и свет."
+      }
+    ],
+    "image_prompt_en": "Avant-garde fashion editorial photograph, vertical 2:3, tight full-bleed framing edge-to-edge. An adult woman wears a sculptural oxblood leather coat with rigid crescent-shaped sleeves, a sharply cinched waist and a knee-length asymmetric hem, paired with matte oxblood boots. She leans diagonally across the frame, one palm resting on a waist-high limestone sphere with a stable flattened base. Her feet remain planted, one leg extending toward the lower right corner. The set is a seamless ochre mineral-plaster floor and wall with visible coarse grain, not a street. Photograph from an elevated three-quarter angle with a 35mm lens, f/8; keep face and garment structure sharp. Hard on-axis direct flash creates crisp highlights on the leather folds and reveals natural facial pores. A stronger hard spotlight from upper camera-right casts a long defined diagonal shadow toward the lower left; keep ambient fill low. Show leather grain, stitched seams, slight creasing at the waist, powdery limestone pores and small stone chips. Restrained oxblood, ochre and chalk palette. Head close to the upper edge, boots close to the lower edge, sculptural sleeves filling the lateral edges. Anatomically credible hands and weight-bearing pose, realistic skin, no airbrushing. NO text, NO typography, NO logos, NO watermark, NO borders, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-04-slot-02-avant-garde-fashion-prompt/source.png",
+    "final_image": "factory/runs/2027-01-04-slot-02-avant-garde-fashion-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-02-avant-garde-fashion-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-02-avant-garde-fashion-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Fashion и рекламные кампейны в ИИ",
+    "target_url": "https://musya.app/p/2027-01-04-slot-02-avant-garde-fashion-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-04-slot-02-avant-garde-fashion-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-30T00:31:47.075Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-30T00:31:47.075Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-04",
+    "slot_index": 2,
+    "planned_at_local": "2027-01-04T15:20:00",
+    "pillar": "Мода",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-02-high-fashion-flash-photography-campa",
+    "source": "Pinterest public global search",
+    "global_query": "high fashion flash photography campaign",
+    "global_search_report": "factory/runs/2027-01-04-slot-02-avant-garde-fashion-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxcQTC8nSVSVEsSheNWslGDyJ_Sv_AXXL28lkHJO64DTErP3A/",
+        "image_url": "https://i.pinimg.com/474x/7d/1d/cc/7d1dccc782f427861b63aaf44b93311a.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "7d1dccc782f427861b63aaf44b93311a",
+        "notes": "Фото 1: прямая вспышка выделяет огненно-оранжевую ворсистую одежду на темной улице. Белая полоса асфальта ведет взгляд к ногам, а короткие световые следы усиливают ощущение движения."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxUC5Zb9AaVDKYKcwsY2FHtca0Ax_85w9pK1KD3gd10KXGz/",
+        "image_url": "https://i.pinimg.com/474x/5a/ed/c4/5aedc45bfa8ac4c56dbaeeb311f27c5f.jpg",
+        "search_rank": 15,
+        "public_saves": null,
+        "image_key": "5aedc45bfa8ac4c56dbaeeb311f27c5f",
+        "notes": "Фото 2: сходящиеся красные и голубые световые полосы обрамляют центральную фигуру. Гладкая темная ткань ловит вытянутые блики, мокрый асфальт повторяет цвет фона."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxoyYalsuZn11HUEG8EetcG1UN38S1e0Y51PPBi0j8I0XHG/",
+        "image_url": "https://i.pinimg.com/474x/78/e2/b5/78e2b502f055593cef01e0c861f1502c.jpg",
+        "search_rank": 19,
+        "public_saves": null,
+        "image_key": "78e2b502f055593cef01e0c861f1502c",
+        "notes": "Фото 3: верхний ракурс и наклон тела создают диагональную композицию. Свет резко выделяет лицо и складки черной кожи; длинные тени столбиков продолжают геометрию позы."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShxoyYalsuZn11HUEG8EetcG1UN38S1e0Y51PPBi0j8I0XHG/",
+      "image_url": "https://i.pinimg.com/474x/78/e2/b5/78e2b502f055593cef01e0c861f1502c.jpg",
+      "search_rank": 19,
+      "public_saves": null,
+      "image_key": "78e2b502f055593cef01e0c861f1502c"
+    },
+    "transferred_features": [
+      "Свет: жесткая вспышка в лоб для лица и бликов, отдельный направленный источник сверху справа для длинной диагональной тени.",
+      "Композиция: верхний ракурс, фигура по диагонали, рука на низкой опоре, плотное кадрирование без свободного верха.",
+      "Фактура: выраженное зерно кожи и резкие блики на сгибах в контрасте с матовым шероховатым окружением."
+    ],
+    "deliberate_changes": [
+      "Ночная улица заменена охристой студией с грубой минеральной штукатуркой.",
+      "Вместо дорожного столбика используется крупный шар из известняка со сколами.",
+      "Черный городской комплект заменен бордовым кожаным пальто с каркасными рукавами-полумесяцами."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-30T00:30:04.649Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-30T00:31:03.192Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-30T00:31:29.064Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-30T00:31:45.564Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-30T00:31:46.969Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-30T00:31:47.075Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-30T00:31:47.075Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

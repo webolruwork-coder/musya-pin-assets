@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-04-slot-07-avant-garde-beauty-photography-edito",
+  "title": "Бьюти-портрет с серебряным веером и синим глянцем",
+  "description": "Складчатый алюминиевый веер окружает лицо, на виске лежит густой кобальтовый блеск. Губы цвета черешни контрастируют с холодным металлом. Мягкий боковой свет проявляет поры и царапины. Авангардный бьюти-портрет для мудборда макияжа.",
+  "promptTeaser": "Серебряный веер теснит лицо, а по виску стекает густая кобальтовая волна макияжа. Авангардный бьюти-портрет...",
+  "hiddenCharsCount": 245,
+  "prompt": "Серебряный веер теснит лицо, а по виску стекает густая кобальтовая волна макияжа. Авангардный бьюти-портрет, губы цвета черешни, мокрые волосы. Кадр 2:3 от края до края, без полей, рамок, текста, логотипов и водяных знаков. Слева софтбокс под 45 градусов, справа черный флаг; оптика 85 мм, f/8. Видны поры, борозды блеска и тонкие царапины на алюминии.",
+  "category": "beauty_macro",
+  "categoryLabel": "Beauty",
+  "model": "Nano Banana Pro",
+  "board": "Beauty-макро и косметика в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-07-avant-garde-beauty-photography-edito.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-07-avant-garde-beauty-photography-edito.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "авангардный бьюти портрет",
+    "макияж с синим блеском",
+    "серебряный веер в кадре",
+    "журнальная бьюти фотография",
+    "креативный макияж крупным планом"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Жесткая вспышка",
+      "append": "Замени софтбокс прямой фронтальной вспышкой: четкие тени за складками веера, резкие блики на металле и влажной коже."
+    },
+    {
+      "slot": "palette",
+      "label": "Лаймовый глянец",
+      "append": "Замени кобальтовый свотч на густой лаймовый глянец, сохрани серебряный веер и губы цвета черешни."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани черты лица, тон кожи и цвет глаз человека с прикрепленного фото; перенеси макияж, серебряный веер и тесное кадрирование."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-04-slot-07-avant-garde-beauty-photography-edito?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2027-01-04-slot-07-avant-garde-beauty-photography-edito",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-04-slot-07-avant-garde-beauty-photography-edito.json",
+  "publishedAt": "2027-01-04T13:35:00"
+}

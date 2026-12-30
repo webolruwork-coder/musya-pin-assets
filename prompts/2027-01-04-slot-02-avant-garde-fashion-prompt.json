@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-04-slot-02-avant-garde-fashion-prompt",
+  "title": "Fashion-editorial: пальто с рукавами-полумесяцами",
+  "description": "Бордовое кожаное пальто раскрывается рукавами-полумесяцами над шаром из известняка. На охристом полу лежит длинная диагональная тень, вспышка проявляет зерно кожи. Авангардный fashion editorial для мудборда модной кампании.",
+  "promptTeaser": "Бордовое кожаное пальто с рукавами-полумесяцами превращает позу в живую скульптуру. Женщина опирается на шар из...",
+  "hiddenCharsCount": 233,
+  "prompt": "Бордовое кожаное пальто с рукавами-полумесяцами превращает позу в живую скульптуру. Женщина опирается на шар из известняка в охристой студии. Кадр 2:3, плотно от края до края, без полей, рамок и текста. Жесткая вспышка в лоб, свет сверху справа дает длинную тень; оптика 35 мм, верхний ракурс, зерно кожи, поры лица, сколы камня. Без логотипов.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-04-slot-02-avant-garde-fashion-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-04-slot-02-avant-garde-fashion-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "авангардная мода",
+    "скульптурное кожаное пальто",
+    "модная фотосессия со вспышкой",
+    "бордовый и охра",
+    "необычные рукава в моде"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Резче тень",
+      "append": "Уменьши заполняющий свет и усили узкий источник сверху справа, сохрани прямую вспышку и четкую диагональную тень."
+    },
+    {
+      "slot": "palette",
+      "label": "Молочная кожа",
+      "append": "Замени бордовый цвет пальто и сапог на молочный, сохрани охристый фон и естественный цвет известняка."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность человека с прикрепленного фото: черты лица, цвет глаз, оттенок кожи и прическу. Оставь заданные пальто, позу и свет."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-04-slot-02-avant-garde-fashion-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-04-slot-02-avant-garde-fashion-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-04-slot-02-avant-garde-fashion-prompt.json",
+  "publishedAt": "2027-01-04T15:20:00"
+}
