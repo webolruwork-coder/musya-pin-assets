@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-05-slot-10-skincare-texture-macro-prompt",
+  "title": "Бьюти-макро: янтарная капля в складках крема",
+  "description": "Две молочные складки крема удерживают янтарную каплю сыворотки с крошечным пузырьком. Мягкий боковой свет проявляет тонкие борозды и влажный блеск. Бьюти-макро для рекламы ухода за кожей и референсов косметических текстур.",
+  "promptTeaser": "Янтарная капля сыворотки застряла между складками крема, словно драгоценный камень в шелке. Бьюти-макро без...",
+  "hiddenCharsCount": 237,
+  "prompt": "Янтарная капля сыворотки застряла между складками крема, словно драгоценный камень в шелке. Бьюти-макро без упаковки: две диагональные гряды занимают весь кадр 2:3 до краев, без пустого верха. Мягкий скользящий свет слева, макрооптика 100 мм, f/11; молочный крем с тонкими бороздами, прозрачная капля с пузырьком. Без текста, логотипов и рамок.",
+  "category": "beauty_macro",
+  "categoryLabel": "Beauty",
+  "model": "Nano Banana Pro",
+  "board": "Beauty-макро и косметика в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-05-slot-10-skincare-texture-macro-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-05-slot-10-skincare-texture-macro-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "макро текстуры крема",
+    "сыворотка янтарная капля",
+    "рекламный кадр косметики",
+    "бьюти макро крем и сыворотка",
+    "фактура ухода за кожей"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Прямая вспышка",
+      "append": "Замени мягкий боковой свет на жесткую прямую вспышку у оси камеры: компактный блик на капле, четкие тени под гребнями крема."
+    },
+    {
+      "slot": "palette",
+      "label": "Розовая сыворотка",
+      "append": "Замени янтарный оттенок капли на прозрачный бледно-розовый, сохрани молочный цвет крема и воздушный пузырек."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Используй цвет и фактуру косметического средства с прикрепленного фото, сохрани две диагональные складки и одну каплю между ними; не переноси упаковку и надписи."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-05-slot-10-skincare-texture-macro-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2027-01-05-slot-10-skincare-texture-macro-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-05-slot-10-skincare-texture-macro-prompt.json",
+  "publishedAt": "2027-01-05T22:15:00"
+}

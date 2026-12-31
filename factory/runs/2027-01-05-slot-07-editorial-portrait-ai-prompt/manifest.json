@@ -1,0 +1,196 @@
+{
+  "version": 2,
+  "id": "2027-01-05-slot-07-editorial-portrait-ai-prompt",
+  "created_at": "2026-12-31T00:30:04.560Z",
+  "updated_at": "2026-12-31T00:35:49.557Z",
+  "status": "hosted",
+  "search": {
+    "query": "editorial portrait AI prompt",
+    "global_query": "editorial portrait AI prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShyOVWXdKseNIe6zd3Yoov0_K7LoKYo5ILF_1gXuumX9sHUw7Q/"
+    ],
+    "reference_fingerprints": [
+      "f83cd72d59cd28d45451cb8d8745bedaf9ac8269b4604ad1df11ae4aa0bd6d00"
+    ],
+    "pattern_summary": "Пастельный портрет с наклоном к камере: мягкий ворс окружает лицо, а прозрачный браслет добавляет гладкий световой акцент."
+  },
+  "content": {
+    "prompt_ru": "Она прячет подбородок в персиковом мохере, а браслет из зеленой смолы выглядит как леденец у щеки. Журнальный портрет, наклон к камере, рука у лица. Вертикаль 2:3, кадр до краев без пустого верха. Свет большого софтбокса сверху слева, белый фон, оптика 50 мм. Видны поры, пушистый ворс и блики смолы. Без текста, рамок, логотипов и водяных знаков.",
+    "title_ru": "Editorial-портрет в персиковом мохере",
+    "description_ru": "Подбородок утопает в персиковом мохере, у щеки блестит массивный браслет из зеленой смолы. Мягкий боковой свет сохраняет поры кожи и отдельные ворсинки. Журнальный fashion-портрет для вдохновения модной фотосессией и стилизацией аксессуаров.",
+    "keywords_ru": [
+      "журнальный портрет крупным планом",
+      "модная фотосессия в пастельных тонах",
+      "портрет в мохеровом воротнике",
+      "браслет из прозрачной смолы",
+      "мягкий свет для портрета"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Прямая вспышка",
+        "append": "Замени софтбокс прямой вспышкой рядом с оптикой: четкие блики на смоле, заметные поры и короткая тень за головой."
+      },
+      {
+        "slot": "palette",
+        "label": "Сирень и мед",
+        "append": "Сделай мохеровый воротник бледно-сиреневым, а прозрачный браслет медово-желтым; сохрани белый фон."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность человека с прикрепленного фото, включая черты лица, тон кожи и цвет волос; оставь наклон, мохер и браслет."
+      }
+    ],
+    "image_prompt_en": "Create a tactile luxury magazine editorial portrait of an adult woman leaning toward the camera, chin nestled into an oversized peach mohair cocoon collar. Her left palm rests lightly against her temple, fingers relaxed, with a thick sculptural translucent pistachio-green resin bangle around her wrist beside her cheek. The bangle has a rounded irregular profile, believable thickness, internal refraction and broad polished highlights. Loose brown hair tucked behind the ears, a few flyaways, direct eye contact, relaxed parted lips, minimal makeup. Vertical 2:3, tight full-bleed framing edge-to-edge: crop slightly into the crown, shoulders and mohair fill both lower corners, no empty top margin. Camera slightly above eye level, 50mm lens, f/5.6, eyes and the adjacent resin bracelet in sharp focus. Large rectangular softbox 45 degrees camera-left and slightly overhead, white bounce card camera-right, softly lit white seamless background visible only in narrow side wedges. Gentle shadow under the jaw, realistic skin pores, subtle moist cheek sheen, individual fuzzy mohair fibers and fine knit structure. Pastel peach and pistachio palette with natural skin color. No glasses, no business suit, no plastic skin, no excessive smoothing, no text, no typography, no logos, no watermark, no border.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-05-slot-07-editorial-portrait-ai-prompt/source.png",
+    "final_image": "factory/runs/2027-01-05-slot-07-editorial-portrait-ai-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-05-slot-07-editorial-portrait-ai-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-05-slot-07-editorial-portrait-ai-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "ИИ-фотосессии и портреты",
+    "target_url": "https://musya.app/p/2027-01-05-slot-07-editorial-portrait-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-05-slot-07-editorial-portrait-ai-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-31T00:35:49.557Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-31T00:35:49.557Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-05",
+    "slot_index": 7,
+    "planned_at_local": "2027-01-05T13:35:00",
+    "pillar": "Портрет",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2027-01-03-slot-01-editorial-portrait-ai-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "editorial portrait AI prompt",
+    "global_search_report": "factory/runs/2027-01-05-slot-07-editorial-portrait-ai-prompt/research.json",
+    "date_range": "2026-12-29",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzx790e8pIcd4VNMW0G_dT-FdNBEQIbfZ5MeqQTX056ggdXMA/",
+        "image_url": "https://i.pinimg.com/474x/d3/10/65/d31065cadec9b6853a7e7b3571cdbd60.jpg",
+        "search_rank": 4,
+        "public_saves": null,
+        "image_key": "d31065cadec9b6853a7e7b3571cdbd60",
+        "notes": "Фото 1: темные волосы и черный жакет формируют почти непрерывный силуэт на бордовом фоне. Боковой свет выделяет щеку и переносицу, оставляя противоположную сторону лица в тени."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzEpZhjMA2Eb3MYeyIIuOPUNeHZ5Gr-bZ4tYq8jGFFvuuuNTA/",
+        "image_url": "https://i.pinimg.com/474x/79/92/aa/7992aaae9129ad17c7b991e17e27282f.jpg",
+        "search_rank": 7,
+        "public_saves": null,
+        "image_key": "7992aaae9129ad17c7b991e17e27282f",
+        "notes": "Фото 2: черная ткань плотно обрамляет лицо, а складки под подбородком создают ритм. Светлые блики на щеках контрастируют с матовой тканью и насыщенным красным фоном."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyOVWXdKseNIe6zd3Yoov0_K7LoKYo5ILF_1gXuumX9sHUw7Q/",
+        "image_url": "https://i.pinimg.com/474x/ce/ae/fc/ceaefc29717c96bbf0f956f249ec1b48.jpg",
+        "search_rank": 10,
+        "public_saves": null,
+        "image_key": "ceaefc29717c96bbf0f956f249ec1b48",
+        "notes": "Фото 3: наклон к камере делает лицо главным центром внимания. Светлый фон и мягкие тени поддерживают пастельную палитру; прозрачная розовая оправа контрастирует с матовой тканью костюма."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShyOVWXdKseNIe6zd3Yoov0_K7LoKYo5ILF_1gXuumX9sHUw7Q/",
+      "image_url": "https://i.pinimg.com/474x/ce/ae/fc/ceaefc29717c96bbf0f956f249ec1b48.jpg",
+      "search_rank": 10,
+      "public_saves": null,
+      "image_key": "ceaefc29717c96bbf0f956f249ec1b48"
+    },
+    "transferred_features": [
+      "Свет: крупный софтбокс сверху слева и белый отражатель справа дают широкие блики и мягкую тень под подбородком.",
+      "Композиция: наклон к камере и слегка верхняя точка, но более тесный портретный кроп до краев вместо длинного плана.",
+      "Фактура: контраст матового и прозрачного перенесен в пушистый мохер и полированную полупрозрачную смолу."
+    ],
+    "deliberate_changes": [
+      "Вместо делового костюма и очков - персиковый мохеровый воротник-кокон и массивный браслет из зеленой смолы.",
+      "Ладонь касается виска, браслет оказывается рядом со щекой, а подбородок частично скрывается в ворсе.",
+      "Сохранены только принципы мягкого света, наклона к камере и контраста фактур, без повторения внешности и одежды."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-31T00:30:04.560Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-31T00:35:02.004Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-31T00:35:27.121Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-31T00:35:48.039Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-31T00:35:49.440Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-31T00:35:49.557Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-31T00:35:49.557Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

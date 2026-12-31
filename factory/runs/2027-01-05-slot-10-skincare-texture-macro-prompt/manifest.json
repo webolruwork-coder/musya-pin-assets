@@ -1,0 +1,196 @@
+{
+  "version": 2,
+  "id": "2027-01-05-slot-10-skincare-texture-macro-prompt",
+  "created_at": "2026-12-31T00:30:04.577Z",
+  "updated_at": "2026-12-31T00:38:19.478Z",
+  "status": "hosted",
+  "search": {
+    "query": "skincare texture macro prompt",
+    "global_query": "skincare texture macro prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShz0Dtd71qkZoMQwlUu8XQT6T2gjHuI6wWOzHoo-mC6Z6jpT/"
+    ],
+    "reference_fingerprints": [
+      "176cd3e7af2619e64912b947e2e76e33f305f3296d63c1d5c6ade90dc583e62a"
+    ],
+    "pattern_summary": "Монохромный рельеф крема работает как скульптурная сцена для одной прозрачной янтарной капли."
+  },
+  "content": {
+    "prompt_ru": "Янтарная капля сыворотки застряла между складками крема, словно драгоценный камень в шелке. Бьюти-макро без упаковки: две диагональные гряды занимают весь кадр 2:3 до краев, без пустого верха. Мягкий скользящий свет слева, макрооптика 100 мм, f/11; молочный крем с тонкими бороздами, прозрачная капля с пузырьком. Без текста, логотипов и рамок.",
+    "title_ru": "Бьюти-макро: янтарная капля в складках крема",
+    "description_ru": "Две молочные складки крема удерживают янтарную каплю сыворотки с крошечным пузырьком. Мягкий боковой свет проявляет тонкие борозды и влажный блеск. Бьюти-макро для рекламы ухода за кожей и референсов косметических текстур.",
+    "keywords_ru": [
+      "макро текстуры крема",
+      "сыворотка янтарная капля",
+      "рекламный кадр косметики",
+      "бьюти макро крем и сыворотка",
+      "фактура ухода за кожей"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Прямая вспышка",
+        "append": "Замени мягкий боковой свет на жесткую прямую вспышку у оси камеры: компактный блик на капле, четкие тени под гребнями крема."
+      },
+      {
+        "slot": "palette",
+        "label": "Розовая сыворотка",
+        "append": "Замени янтарный оттенок капли на прозрачный бледно-розовый, сохрани молочный цвет крема и воздушный пузырек."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Используй цвет и фактуру косметического средства с прикрепленного фото, сохрани две диагональные складки и одну каплю между ними; не переноси упаковку и надписи."
+      }
+    ],
+    "image_prompt_en": "Luxury skincare texture macro editorial, photorealistic physical cosmetic materials. Two thick ivory moisturizer folds run diagonally from the lower left to the upper right, forming a narrow trough. A single convex amber drop of viscous serum rests in the trough just below center, gently touching both cream walls. One tiny air bubble is suspended inside the serum. The transparent drop subtly distorts the cream ridge visible beneath it. Replace any circular swirl with two elongated sculptural folds. Fine spatula striations, rounded cream crests, satin valleys, restrained wet highlights; thick moisturizer, not whipped food. Vertical 2:3, tight full-bleed framing edge-to-edge, all folds cropped by the image boundaries, cream fills every corner, NO empty top margin. Large rectangular diffused softbox at upper left, grazing across the ridges at a low angle, weak white bounce from the right, soft directional shadows and a broad rectangular reflection on the serum. 100mm macro lens, f/11, close focus on the amber drop and adjacent ridge details, gentle focus falloff toward the far corners. Warm ivory and honey amber palette, no packaging, no face, no utensils, no decorative props. NO text, NO typography, NO logos, NO watermark, NO borders.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-05-slot-10-skincare-texture-macro-prompt/source.png",
+    "final_image": "factory/runs/2027-01-05-slot-10-skincare-texture-macro-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-05-slot-10-skincare-texture-macro-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-05-slot-10-skincare-texture-macro-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Beauty-макро и косметика в ИИ",
+    "target_url": "https://musya.app/p/2027-01-05-slot-10-skincare-texture-macro-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2027-01-05-slot-10-skincare-texture-macro-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-31T00:38:19.478Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-31T00:38:19.478Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-05",
+    "slot_index": 10,
+    "planned_at_local": "2027-01-05T22:15:00",
+    "pillar": "Beauty",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-30-slot-04-skincare-texture-macro-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "skincare texture macro prompt",
+    "global_search_report": "factory/runs/2027-01-05-slot-10-skincare-texture-macro-prompt/research.json",
+    "date_range": "2026-12-28",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShz7lXJWqOHoWIUqD9LbxzQyGFrLEwnFXiafv-SRMUnG6Ryq1w/",
+        "image_url": "https://i.pinimg.com/474x/36/09/72/360972d180778b7f6e276db441313acd.jpg",
+        "search_rank": 6,
+        "public_saves": null,
+        "image_key": "360972d180778b7f6e276db441313acd",
+        "notes": "Фото 1: кремовый пик поднят над краем банки и показан с низкой точки. Мягкий боковой свет выделяет изгиб кончика и густую глянцевую фактуру на холодном голубом фоне."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwCJOyJz8G1h6YRCdB2qXUogivn2v5E6QQhCEpzucz5IbxT/",
+        "image_url": "https://i.pinimg.com/474x/0b/88/3a/0b883aeed8a2b4ef58b0c1cbc46dcaa0.jpg",
+        "search_rank": 7,
+        "public_saves": null,
+        "image_key": "0b883aeed8a2b4ef58b0c1cbc46dcaa0",
+        "notes": "Фото 2: тесный кроп лица строится вокруг одного глаза. Теплые блики подчеркивают поры и веснушки, а мелкие пузырьки белой пены создают контраст с влажной кожей."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShz0Dtd71qkZoMQwlUu8XQT6T2gjHuI6wWOzHoo-mC6Z6jpT/",
+        "image_url": "https://i.pinimg.com/474x/ac/42/6c/ac426cab148f50497c71bc1b0699eda7.jpg",
+        "search_rank": 8,
+        "public_saves": null,
+        "image_key": "ac426cab148f50497c71bc1b0699eda7",
+        "notes": "Фото 3: крем заполняет весь кадр без видимой посуды. Дугообразные борозды ведут взгляд в глубину, широкие мягкие блики отделяют гладкие гребни от затененных впадин."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShz0Dtd71qkZoMQwlUu8XQT6T2gjHuI6wWOzHoo-mC6Z6jpT/",
+      "image_url": "https://i.pinimg.com/474x/ac/42/6c/ac426cab148f50497c71bc1b0699eda7.jpg",
+      "search_rank": 8,
+      "public_saves": null,
+      "image_key": "ac426cab148f50497c71bc1b0699eda7"
+    },
+    "transferred_features": [
+      "Свет: мягкий скользящий свет слева сверху, широкие блики на креме и деликатные тени внутри складок.",
+      "Композиция: предельно тесное макро от края до края, направляющий рельеф без видимого фона.",
+      "Фактура: плотный молочный крем с гладкими гребнями и тонкими следами косметического шпателя."
+    ],
+    "deliberate_changes": [
+      "Вместо кругового завитка созданы две диагональные складки крема с узкой ложбиной между ними.",
+      "В ложбину добавлена янтарная капля густой сыворотки с одним воздушным пузырьком; она становится единственным цветовым акцентом.",
+      "Банка, лицо и упаковка отсутствуют: сюжет строится только на контакте двух косметических текстур."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-31T00:30:04.577Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-31T00:37:37.182Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-31T00:38:00.266Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-31T00:38:18.004Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-31T00:38:19.363Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-31T00:38:19.478Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-31T00:38:19.478Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

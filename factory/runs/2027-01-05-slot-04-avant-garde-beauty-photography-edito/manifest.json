@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2027-01-05-slot-04-avant-garde-beauty-photography-edito",
+  "created_at": "2026-12-31T00:30:04.541Z",
+  "updated_at": "2026-12-31T00:33:26.618Z",
+  "status": "hosted",
+  "search": {
+    "query": "avant garde beauty photography editorial",
+    "global_query": "avant garde beauty photography editorial",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShxvMdJmXHEHFCmKW3z2Kj9xLx4sUSfwelbJCwAZqoz2e-G_/"
+    ],
+    "reference_fingerprints": [
+      "66cacff546ed449b72996878cbec5d394e435e2eaf09fd96cbb1188055d64c46"
+    ],
+    "pattern_summary": "Частичное перекрытие лица превращает один открытый глаз в центр кадра, а боковой свет сталкивает матовый рельеф с влажной кожей."
+  },
+  "content": {
+    "prompt_ru": "Восковое солнце прячет один глаз, а сиреневый блеск на губах выглядит как густой крем. Авангардный бьюти-портрет: пальцы держат рифленый желтый диск у щеки. Вертикаль 2:3, лицо от края до края, без полей. Большой софтбокс слева под 45°, оптика 100 мм, f/8; видны поры, влажная кожа, матовый воск. Без текста, рамок, логотипов и водяных знаков.",
+    "title_ru": "Бьюти-портрет с желтым восковым солнцем",
+    "description_ru": "Рифленый желтый диск скрывает один глаз, пальцы поддерживают его у щеки. На губах густой сиреневый глянец, боковой свет сохраняет поры кожи. Авангардная бьюти-фотография для мудборда макияжа и журнального editorial.",
+    "keywords_ru": [
+      "авангардный бьюти портрет",
+      "креативный макияж для фотосессии",
+      "сиреневый блеск для губ",
+      "желтый акцент в портрете",
+      "журнальная бьюти фотография"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Прямая вспышка",
+        "append": "Замени мягкий боковой свет прямой вспышкой рядом с оптикой: компактные блики на губах, четкие тени от пальцев, естественные поры кожи."
+      },
+      {
+        "slot": "palette",
+        "label": "Фисташка и вишня",
+        "append": "Сделай восковой диск светло-фисташковым, а густой блеск на губах темно-вишневым; сохрани теплый тон кожи."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность человека с прикрепленного фото: форму видимого глаза, носа, губ и естественный тон кожи; оставь восковой диск перед одним глазом."
+      }
+    ],
+    "image_prompt_en": "Avant-garde beauty editorial photograph, vertical 2:3, tight full-bleed framing edge-to-edge. Extreme close portrait of an adult woman with warm olive skin, looking directly into the camera with her visible eye. Two fingertips hold a 12 cm butter-yellow cosmetic wax disc immediately in front of the left half of her face, hiding one eye without touching the eyeball. The disc resembles a small sculpted sun: shallow concentric grooves, a softly irregular rim, tiny wax shavings and a subtle fingerprint near its lower edge. It is opaque, matte and physically handmade, not glowing. Her visible lips carry a thick lavender lip gloss with distinct application ridges and small wet highlights. Dark hair is brushed back and almost entirely cropped away. Crop through the forehead and below the chin; the face, wax disc and fingertips fill the frame, with only tiny slivers of warm gray background. Large diffused softbox camera-left at 45 degrees and slightly above eye level, white bounce card on the right two stops dimmer, no rim light. 100 mm macro lens, f/8, sharp visible iris, pores, fine facial hairs and wax grooves. Preserve natural skin texture and slight tonal variation, no smoothing or plastic finish. No flowers, jewelry or visible clothing. NO text, NO typography, NO logos, NO watermark, NO borders, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-05-slot-04-avant-garde-beauty-photography-edito/source.png",
+    "final_image": "factory/runs/2027-01-05-slot-04-avant-garde-beauty-photography-edito/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-05-slot-04-avant-garde-beauty-photography-edito.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-05-slot-04-avant-garde-beauty-photography-edito.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Beauty-макро и косметика в ИИ",
+    "target_url": "https://musya.app/p/2027-01-05-slot-04-avant-garde-beauty-photography-edito?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2027-01-05-slot-04-avant-garde-beauty-photography-edito",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-31T00:33:26.618Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-31T00:33:26.618Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-05",
+    "slot_index": 4,
+    "planned_at_local": "2027-01-05T07:10:00",
+    "pillar": "Beauty",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-01-avant-garde-beauty-photography-edito",
+    "source": "Pinterest public global search",
+    "global_query": "avant garde beauty photography editorial",
+    "global_search_report": "factory/runs/2027-01-05-slot-04-avant-garde-beauty-photography-edito/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 23,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxG_MEHYA6X8sb8I1S-G2xphf8E-6WWj7YSs3i43EjVP3nZWQ/",
+        "image_url": "https://i.pinimg.com/474x/d2/54/a3/d254a3f9fccfdb8683cae6a37e0bfb9f.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "d254a3f9fccfdb8683cae6a37e0bfb9f",
+        "notes": "Фото 1: красный пигмент рассыпан вокруг глаз поверх золотистого сияния. Диагональ сухих веток пересекает портрет, а матовые листья контрастируют с блестками черной ткани."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwg0wI5OT3sivitPmMWSHbpm9ufCI3oGNVQAD54UY9XuNXH/",
+        "image_url": "https://i.pinimg.com/474x/04/35/51/0435519977099b1c98dffa8ff84a8c3e.jpg",
+        "search_rank": 15,
+        "public_saves": null,
+        "image_key": "0435519977099b1c98dffa8ff84a8c3e",
+        "notes": "Фото 2: два повернутых лица плотно расположены на черном фоне. Повтор изгибов волос создает ритм, черный глянец губ усиливает контраст со светлой кожей и розовыми скулами."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxvMdJmXHEHFCmKW3z2Kj9xLx4sUSfwelbJCwAZqoz2e-G_/",
+        "image_url": "https://i.pinimg.com/474x/e0/32/11/e03211629df6679069cf86bf4cf51c97.jpg",
+        "search_rank": 23,
+        "public_saves": null,
+        "image_key": "e03211629df6679069cf86bf4cf51c97",
+        "notes": "Фото 3: крупный красный цветок перекрывает половину лица, оставляя один глаз главным акцентом. Мягкий боковой свет выявляет скулу, а складки лепестков контрастируют с гладкими волосами."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShxvMdJmXHEHFCmKW3z2Kj9xLx4sUSfwelbJCwAZqoz2e-G_/",
+      "image_url": "https://i.pinimg.com/474x/e0/32/11/e03211629df6679069cf86bf4cf51c97.jpg",
+      "search_rank": 23,
+      "public_saves": null,
+      "image_key": "e03211629df6679069cf86bf4cf51c97"
+    },
+    "transferred_features": [
+      "Мягкий боковой свет с плавным переходом от светлой скулы к теневой стороне лица.",
+      "Крупная форма на переднем плане перекрывает один глаз; второй глаз удерживает внимание.",
+      "Контраст рельефного матового материала, влажного блеска губ и естественной микрофактуры кожи."
+    ],
+    "deliberate_changes": [
+      "Вместо цветка используется круглый диск из желтого косметического воска с концентрическими бороздками.",
+      "Вместо красно-черной палитры введены сливочно-желтый цвет, сиреневый глянец и теплая оливковая кожа.",
+      "Портрет приближен до лица и кончиков пальцев; одежда, украшения и стебли исключены."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-31T00:30:04.541Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-31T00:32:39.162Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-31T00:33:07.449Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-31T00:33:25.040Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-31T00:33:26.484Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-31T00:33:26.618Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-31T00:33:26.618Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

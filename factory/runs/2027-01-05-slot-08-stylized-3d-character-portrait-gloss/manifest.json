@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2027-01-05-slot-08-stylized-3d-character-portrait-gloss",
+  "created_at": "2026-12-31T00:30:04.565Z",
+  "updated_at": "2026-12-31T00:36:45.564Z",
+  "status": "hosted",
+  "search": {
+    "query": "stylized 3D character portrait glossy",
+    "global_query": "stylized 3D character portrait glossy",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwY_AYKoDApEAnS21g9OLnXiHuzv1a8qlJ102SvdDkQdh9o/"
+    ],
+    "reference_fingerprints": [
+      "fa4ac3643a0c8291371fa7048d37a9a382e051d08aa80932fae30f3a35f48b75"
+    ],
+    "pattern_summary": "Тесный портрет с фронтальными бликами: темный глянцевый персонаж прижимается к холодному хрому, а матовые лапы подчеркивают разницу материалов."
+  },
+  "content": {
+    "prompt_ru": "Сонный крот из баклажанового винила прячет подбородок в воротнике из хрома, похожем на лужу металла. Стилизованный 3D-портрет, персиковый нос и лапы у щек. Вертикаль 2:3, кадр до краев, без пустоты сверху. Вспышка в лоб, оптика 85 мм, микрорельеф лака, тонкие риски на хроме, грушевый фон. Без рамок, текста, логотипов и водяных знаков.",
+    "title_ru": "3D-портрет крота в хромированном воротнике",
+    "description_ru": "Баклажановый виниловый крот прижимает персиковые лапы к щекам и утопает в зеркальном воротнике. Прямая вспышка оставляет острые блики на грушевом фоне. Стилизованный 3D-портрет для коллекционного дизайна и предметной рекламы.",
+    "keywords_ru": [
+      "стилизованный трехмерный персонаж",
+      "глянцевый виниловый крот",
+      "дизайнерская коллекционная фигурка",
+      "портрет персонажа с хромом",
+      "предметная реклама виниловой игрушки"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Мягкий студийный свет",
+        "append": "Замени прямую вспышку большим фронтальным софтбоксом слева от камеры: широкие блики на лаке, плавные тени, четкая микрофактура винила."
+      },
+      {
+        "slot": "palette",
+        "label": "Вишня и сливки",
+        "append": "Замени баклажановый лак на глубокий вишневый, а грушевый фон на сливочный. Сохрани персиковые лапы и серебристый хром."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Используй силуэт головы и характерные черты с прикрепленного фото для дизайна винилового персонажа. Сохрани стилизованные пропорции, хромированный воротник и тесное кадрирование."
+      }
+    ],
+    "image_prompt_en": "Create a luxury collectible vinyl character portrait, unmistakably stylized three-dimensional sculpture, not a human or a robot. A sleepy mole with a broad rounded head, tiny inset black eyes, barely visible ears and an oversized peach-colored nose nestles its chin inside a sculptural chrome collar shaped like a frozen puddle with thick rolled edges. Two small matte peach paws press against its cheeks, with three blunt sculpted digits on each paw. Deep aubergine lacquer over molded vinyl, subtle molded grain visible beneath the clear coat, a discreet manufacturing seam near one ear, crisp wet-looking specular highlights. The collar is solid polished metal, with fine directional hairline scratches and physically accurate reflections of the purple head and peach paws. Acid pear-green seamless background. Vertical 2:3, tight full-bleed framing edge-to-edge: head nearly fills the width, top of head slightly cropped, collar and shoulders cropped by the bottom and side edges, no empty top margin. Eye-level 85mm portrait lens, f/8, both eyes and nose sharp. Hard direct flash just above the lens, compact frontal highlights, small shadow beneath the nose, shadow falling behind the character, black side flags shaping dark reflections in the chrome. Premium tactile product editorial, restrained expression, realistic material response without realistic human anatomy. NO text, NO typography, NO logos, NO watermark, NO borders, NO layout panels.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-05-slot-08-stylized-3d-character-portrait-gloss/source.png",
+    "final_image": "factory/runs/2027-01-05-slot-08-stylized-3d-character-portrait-gloss/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-05-slot-08-stylized-3d-character-portrait-gloss.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-05-slot-08-stylized-3d-character-portrait-gloss.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "3D и Liquid Glass промпты",
+    "target_url": "https://musya.app/p/2027-01-05-slot-08-stylized-3d-character-portrait-gloss?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2027-01-05-slot-08-stylized-3d-character-portrait-gloss",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-31T00:36:45.564Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-31T00:36:45.564Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-05",
+    "slot_index": 8,
+    "planned_at_local": "2027-01-05T17:05:00",
+    "pillar": "3D и материалы",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-03-ai-product-photography-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "AI product photography prompt",
+    "global_search_report": "factory/runs/2027-01-05-slot-08-stylized-3d-character-portrait-gloss/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShziM-pmcePfjF4xHwmm0pnowYDTwH-Ix2uF-pmtomVYm4F_YA/",
+        "image_url": "https://i.pinimg.com/474x/8c/e6/1f/8ce61f483ec8e0ef5f7ca9440b9291f8.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "8ce61f483ec8e0ef5f7ca9440b9291f8",
+        "notes": "Фото 1: сетка миниатюр показывает, как темный флакон читается на светлом и почти черном фоне. Узкие светлые блики отделяют края упаковки от окружения."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwY_AYKoDApEAnS21g9OLnXiHuzv1a8qlJ102SvdDkQdh9o/",
+        "image_url": "https://i.pinimg.com/474x/e9/d7/71/e9d771e379407a2beabedcbdebdc335b.jpg",
+        "search_rank": 18,
+        "public_saves": null,
+        "image_key": "e9d771e379407a2beabedcbdebdc335b",
+        "notes": "Фото 2: тесный портрет связывает лицо и банку в единую композицию. Фронтальный свет проявляет влажный блеск губ, микрофактуру кожи и капли на металле."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyEAQXjoiVkgwmYZJPCmsSRpCx5YlCZ879k8axtOiCe5BYrww/",
+        "image_url": "https://i.pinimg.com/474x/d7/4a/c9/d74ac91d4af5a50ec73342be77db427f.jpg",
+        "search_rank": 20,
+        "public_saves": null,
+        "image_key": "d74ac91d4af5a50ec73342be77db427f",
+        "notes": "Фото 3: боковой солнечный свет рисует тени листвы на бежевой стене. Матовая упаковка, пористый камень и складки ткани создают контраст тактильных поверхностей."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwY_AYKoDApEAnS21g9OLnXiHuzv1a8qlJ102SvdDkQdh9o/",
+      "image_url": "https://i.pinimg.com/474x/e9/d7/71/e9d771e379407a2beabedcbdebdc335b.jpg",
+      "search_rank": 18,
+      "public_saves": null,
+      "image_key": "e9d771e379407a2beabedcbdebdc335b"
+    },
+    "transferred_features": [
+      "Свет: фронтальное направление и локальные влажные блики из фото 2, усиленные прямой вспышкой.",
+      "Композиция: тесный портрет, лицо занимает большую часть кадра, дополнительная форма касается нижней части лица.",
+      "Фактура: контраст глянца, мелкого рельефа и отражающего металла вместо однородной гладкости."
+    ],
+    "deliberate_changes": [
+      "Вместо человека создан стилизованный трехмерный крот из коллекционного винила.",
+      "Банку заменяет широкий хромированный воротник, похожий на застывшую металлическую лужу.",
+      "Добавлены баклажановый лак, персиковые лапы и грушевый фон; поза и мимика придуманы заново."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-31T00:30:04.565Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-31T00:35:51.730Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-31T00:36:21.273Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-31T00:36:44.073Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-31T00:36:45.443Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-31T00:36:45.564Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-31T00:36:45.564Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-05-slot-06-ai-product-photography-prompt",
+  "title": "Предметный люкс: алая сумка за мокрым стеклом",
+  "description": "Алая лаковая мини-сумка стоит на молочной ребристой керамике за стеклом с каплями. Петля ремня уходит за край, боковой свет рисует блики на хромированной застежке. Предметная фотосессия для рекламы аксессуаров и модного каталога.",
+  "promptTeaser": "Алая мини-сумка прячется за дождевым стеклом, словно редкий десерт в витрине. Ремень петлей уходит за край, под...",
+  "hiddenCharsCount": 231,
+  "prompt": "Алая мини-сумка прячется за дождевым стеклом, словно редкий десерт в витрине. Ремень петлей уходит за край, под сумкой молочная керамика. Вертикаль 2:3, кадр в край без пустого верха. Свет слева сзади через рассеиватель, черный флаг справа, оптика 85 мм. Видны капли, строчка кожи и блики хрома. Без рамок, текста, логотипов и водяных знаков.",
+  "category": "product_ecom",
+  "categoryLabel": "Предметная фотосессия",
+  "model": "Nano Banana Pro",
+  "board": "Нейрофотосессия товаров · WB и Ozon",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-05-slot-06-ai-product-photography-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-05-slot-06-ai-product-photography-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "предметная фотосессия сумки",
+    "рекламная фотография аксессуаров",
+    "алая лаковая мини сумка",
+    "капли на стекле в фотографии",
+    "люксовый предметный натюрморт"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Прямая вспышка",
+      "append": "Замени мягкий боковой свет на прямую фронтальную вспышку чуть выше камеры; сохрани резкие блики на каплях и темный контур сумки."
+    },
+    {
+      "slot": "palette",
+      "label": "Фисташковый лак",
+      "append": "Замени алый цвет лаковой кожи на светлый фисташковый; сохрани молочную керамику и серебристый хром."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Используй форму, пропорции, швы и фурнитуру сумки с прикрепленного фото; сохрани мокрое стекло, керамическую подставку и кадрирование. Удали надписи и логотипы."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-05-slot-06-ai-product-photography-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2027-01-05-slot-06-ai-product-photography-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-05-slot-06-ai-product-photography-prompt.json",
+  "publishedAt": "2027-01-05T11:50:00"
+}

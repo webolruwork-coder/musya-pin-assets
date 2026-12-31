@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-05-slot-03-fashion-campaign-ai-prompt",
+  "title": "Fashion-кампания: лимонная кожа на багажной ленте",
+  "description": "Девушка в лимонном кожаном костюме сидит на стальной багажной ленте, вытянув ноги в вишневых туфлях. Свет окна проявляет складки, фон тает в полосах движения. Модная рекламная фотосессия, идея для кампании одежды.",
+  "promptTeaser": "Девушка едет на багажной ленте, словно на подиуме: лимонная кожа в складках и вишневые туфли на стали. Модная...",
+  "hiddenCharsCount": 230,
+  "prompt": "Девушка едет на багажной ленте, словно на подиуме: лимонная кожа в складках и вишневые туфли на стали. Модная кампания, диагональ ног. Вертикаль 2:3, кадр до краев, без полей, рамок, текста, логотипов и водяных знаков. Свет окна слева, слабая прямая вспышка; 50 мм, 1/30 с, проводка: лицо резкое, фон смазан. Мятая кожа, поры, риски стали.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-05-slot-03-fashion-campaign-ai-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-05-slot-03-fashion-campaign-ai-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "модная рекламная фотосессия",
+    "лимонный кожаный костюм",
+    "фотосессия в аэропорту",
+    "модный кадр с проводкой",
+    "кожаная юбка и вишневые туфли"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Жесткая вспышка",
+      "append": "Сделай прямую вспышку главным светом, сохрани горизонтальное размытие фона и добавь четкие блики на складках кожи."
+    },
+    {
+      "slot": "palette",
+      "label": "Фисташка и слива",
+      "append": "Замени лимонный цвет костюма на фисташковый, а вишневый цвет туфель на глубокий сливовый; сталь оставь холодной."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность, черты лица и цвет волос человека с прикрепленного фото, оставь костюм, позу и сцену без изменений."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-05-slot-03-fashion-campaign-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-05-slot-03-fashion-campaign-ai-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-05-slot-03-fashion-campaign-ai-prompt.json",
+  "publishedAt": "2027-01-05T20:25:00"
+}

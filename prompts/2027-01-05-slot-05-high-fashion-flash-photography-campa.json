@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-05-slot-05-high-fashion-flash-photography-campa",
+  "title": "Fashion-кампания: алая перьевая юбка на хроме",
+  "description": "Героиня на корточках балансирует на хромированном табурете. Алая перьевая юбка контрастирует с кобальтовыми колготками, прямая вспышка рисует резкую тень на стене. Fashion editorial для мудборда модной рекламной кампании.",
+  "promptTeaser": "Девушка сидит на корточках на хромированном табурете: алая перьевая юбка вспыхивает над кобальтовыми колготками...",
+  "hiddenCharsCount": 221,
+  "prompt": "Девушка сидит на корточках на хромированном табурете: алая перьевая юбка вспыхивает над кобальтовыми колготками. Черный корсет, острые туфли, колени по диагонали. Кадр 2:3 от края до края, без полей, текста и логотипов. Вспышка в лоб, резкая тень на известковой стене, оптика 50 мм; видны бородки перьев, поры кожи и царапины хрома.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-05-slot-05-high-fashion-flash-photography-campa.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-05-slot-05-high-fashion-flash-photography-campa.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "модная фотосессия со вспышкой",
+    "алая юбка из перьев",
+    "кобальтовые колготки",
+    "рекламная кампания одежды",
+    "необычные позы для модной фотосессии"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Боковая вспышка",
+      "append": "Смести жесткую вспышку на 30 градусов влево от камеры, сохрани четкую тень на стене и блеск хрома."
+    },
+    {
+      "slot": "palette",
+      "label": "Лимон и вишня",
+      "append": "Замени алые перья на лимонные, а кобальтовые колготки на темно-вишневые; оставь корсет черным."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани черты лица и прическу человека с прикрепленного фото, оставь позу на табурете, одежду и свет."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-05-slot-05-high-fashion-flash-photography-campa?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-05-slot-05-high-fashion-flash-photography-campa",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-05-slot-05-high-fashion-flash-photography-campa.json",
+  "publishedAt": "2027-01-05T08:40:00"
+}

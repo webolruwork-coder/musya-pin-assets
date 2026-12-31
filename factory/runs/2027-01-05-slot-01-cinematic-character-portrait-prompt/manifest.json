@@ -1,0 +1,195 @@
+{
+  "version": 2,
+  "id": "2027-01-05-slot-01-cinematic-character-portrait-prompt",
+  "created_at": "2026-12-31T00:30:04.498Z",
+  "updated_at": "2026-12-31T00:30:59.577Z",
+  "status": "hosted",
+  "search": {
+    "query": "cinematic character portrait prompt",
+    "global_query": "cinematic character portrait prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShzHEDqBkdWY8zZf27tdQhMAD3yRuRPSrg5JmvFGGigyeuHn/"
+    ],
+    "reference_fingerprints": [
+      "bffc87d05a304dd902b24bf984c495fc72e31a0cc1d73e6a62ee05525ef580ff"
+    ],
+    "pattern_summary": "Темный фронтальный портрет с боковым моделирующим светом и тонким световым контуром. Белое оперение рядом с лицом усиливает контраст тактильных материалов."
+  },
+  "content": {
+    "prompt_ru": "Белый кречет заслоняет пол-лица сокольницы, но ее взгляд держит кадр сильнее хищника. Серебряные пряди, черная кожаная перчатка у подбородка. Портрет 2:3, в край, без полей. Оптика 85 мм, f/5.6; ключ слева под 45°, узкий контровой справа, темный фон. Видны поры, царапины кожи перчатки и бородки перьев. Без текста, рамок и логотипов.",
+    "title_ru": "Кинопортрет сокольницы с белым кречетом",
+    "description_ru": "Белый кречет прикрывает щеку сокольницы, серебряные пряди ловят тонкий контровой свет. Потертая черная перчатка поддерживает птицу у лица. Боковой свет проявляет поры и перья. Кинопортрет персонажа для мудборда фильма и журнальной фотосессии.",
+    "keywords_ru": [
+      "кинематографичный портрет женщины",
+      "портрет сокольницы с кречетом",
+      "драматический боковой свет",
+      "журнальный портрет с птицей",
+      "фактура кожи и белых перьев"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Жесткий боковой свет",
+        "append": "Замени мягкий ключ слева на жесткий свет рефлектора под 45°, сохрани тонкий контровой справа и детали белых перьев."
+      },
+      {
+        "slot": "palette",
+        "label": "Бордовая перчатка",
+        "append": "Сделай кожаную перчатку глубоко бордовой, сохрани потертости, белое оперение и почти черный фон."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность человека с прикрепленного фото: черты лица, возраст и цвет глаз. Оставь кречета, перчатку, свет и плотное кадрирование."
+      }
+    ],
+    "image_prompt_en": "Create a cinematic luxury editorial character portrait of a mature female falconer with silver-streaked hair pulled back, natural facial lines and an unwavering direct gaze. A white gyrfalcon perches on her raised black leather falconry glove beside her face, its closed wings and breast overlapping one cheek while both human eyes remain visible. The bird is in profile, looking out of frame. Show anatomically correct talons resting securely on the glove. Vertical 2:3, tight full-bleed framing edge-to-edge: crop the upper hair slightly, let the shoulders and glove continue beyond the side and bottom edges, no empty top margin. One continuous photograph, no panels. Nearly black studio background. Use an 85mm portrait lens at f/5.6, with the woman's eyes and the bird's eye on approximately the same focus plane. A gridded softbox 45 degrees camera-left and slightly above eye level provides a warm-neutral key; a narrow strip light behind camera-right creates a restrained cool rim on silver hair and white feather edges. Negative fill camera-right deepens the facial shadow. Preserve detail in white plumage without clipping. Visible skin pores, subtle moisture on the cheekbone, fine facial lines, individual feather barbs, worn leather grain and small glove scratches. Restrained charcoal, ivory and silver palette, fine photographic grain, no plastic skin, no fantasy glow. NO text, NO typography, NO logos, NO watermark, NO borders, NO inset images.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-05-slot-01-cinematic-character-portrait-prompt/source.png",
+    "final_image": "factory/runs/2027-01-05-slot-01-cinematic-character-portrait-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-05-slot-01-cinematic-character-portrait-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-05-slot-01-cinematic-character-portrait-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "ИИ-фотосессии и портреты",
+    "target_url": "https://musya.app/p/2027-01-05-slot-01-cinematic-character-portrait-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-05-slot-01-cinematic-character-portrait-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-31T00:30:59.577Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-31T00:30:59.577Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-05",
+    "slot_index": 1,
+    "planned_at_local": "2027-01-05T10:15:00",
+    "pillar": "Портрет",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "source": "Pinterest public global search",
+    "global_query": "cinematic character portrait prompt",
+    "global_search_report": "factory/runs/2027-01-05-slot-01-cinematic-character-portrait-prompt/research.json",
+    "date_range": "2026-12-31",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxUk8E0EvAQ4eiTahnkyAcjOx0s4LrcdgkFEpKzSFlviwg9YA/",
+        "image_url": "https://i.pinimg.com/474x/1e/9b/c2/1e9bc2d3b569fee53c90991bb8c87beb.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "1e9bc2d3b569fee53c90991bb8c87beb",
+        "notes": "Фото 1: одинаковый светлый фон и мягкое освещение связывают разные ракурсы персонажа. Темная одежда делает силуэт читаемым даже в небольших панелях."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzw5PipbhYDGsqnIR5jz2zU3U22HgX1326MdyIuzQChGfX8/",
+        "image_url": "https://i.pinimg.com/474x/e5/84/8a/e5848ad4b581b889188d70bafb605a79.jpg",
+        "search_rank": 3,
+        "public_saves": null,
+        "image_key": "e5848ad4b581b889188d70bafb605a79",
+        "notes": "Фото 2: черная типографика собрана в плотный центральный блок на сером поле. Фотографической сцены нет, прием строится на контрасте размеров и насыщенности букв."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzHEDqBkdWY8zZf27tdQhMAD3yRuRPSrg5JmvFGGigyeuHn/",
+        "image_url": "https://i.pinimg.com/474x/fb/89/9e/fb899e13a5cb14d4ff9f1f5a8e9d5dc3.jpg",
+        "search_rank": 4,
+        "public_saves": null,
+        "image_key": "fb899e13a5cb14d4ff9f1f5a8e9d5dc3",
+        "notes": "Фото 3: боковой ключ оставляет часть лица в тени, а контровой свет очерчивает волосы и плечи. Крупный фронтальный портрет удерживает внимание на взгляде и фактуре кожи."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShzHEDqBkdWY8zZf27tdQhMAD3yRuRPSrg5JmvFGGigyeuHn/",
+      "image_url": "https://i.pinimg.com/474x/fb/89/9e/fb899e13a5cb14d4ff9f1f5a8e9d5dc3.jpg",
+      "search_rank": 4,
+      "public_saves": null,
+      "image_key": "fb899e13a5cb14d4ff9f1f5a8e9d5dc3"
+    },
+    "transferred_features": [
+      "Свет: боковой ключ слева и узкий контровой справа отделяют лицо и волосы от почти черного фона.",
+      "Композиция: один крупный фронтальный портрет, прямой взгляд и плотное заполнение вертикального кадра.",
+      "Фактура: естественный рельеф кожи, отдельные волоски и матовая темная одежда вместо гладкой ретуши."
+    ],
+    "deliberate_changes": [
+      "Вместо молодого мужчины - зрелая сокольница с серебряными волосами и спокойным властным взглядом.",
+      "Белый кречет на поднятой кожаной перчатке закрывает часть щеки и создает светлый асимметричный передний план.",
+      "Убраны все надписи, дополнительные панели и графика; оставлен единый кинематографичный портрет."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-31T00:30:04.498Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-31T00:30:13.731Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-31T00:30:41.239Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-31T00:30:58.034Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-31T00:30:59.405Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-31T00:30:59.577Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-31T00:30:59.577Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

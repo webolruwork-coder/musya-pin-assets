@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2027-01-05-slot-06-ai-product-photography-prompt",
+  "created_at": "2026-12-31T00:30:04.553Z",
+  "updated_at": "2026-12-31T00:34:59.963Z",
+  "status": "hosted",
+  "search": {
+    "query": "AI product photography prompt",
+    "global_query": "AI product photography prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShzWgb60lUK0KekR7rbfMquzHDPs0sCD_4a2B6NiHvTKeczmsA/"
+    ],
+    "reference_fingerprints": [
+      "290c4576d1348dcd7eb0dcc28b6fe8ee3bb219a02816bea53cce54b2d0f99162"
+    ],
+    "pattern_summary": "Мокрое стекло работает как тактильная завеса: капли дробят боковой свет, а крупный цветной предмет сохраняет ясный силуэт."
+  },
+  "content": {
+    "prompt_ru": "Алая мини-сумка прячется за дождевым стеклом, словно редкий десерт в витрине. Ремень петлей уходит за край, под сумкой молочная керамика. Вертикаль 2:3, кадр в край без пустого верха. Свет слева сзади через рассеиватель, черный флаг справа, оптика 85 мм. Видны капли, строчка кожи и блики хрома. Без рамок, текста, логотипов и водяных знаков.",
+    "title_ru": "Предметный люкс: алая сумка за мокрым стеклом",
+    "description_ru": "Алая лаковая мини-сумка стоит на молочной ребристой керамике за стеклом с каплями. Петля ремня уходит за край, боковой свет рисует блики на хромированной застежке. Предметная фотосессия для рекламы аксессуаров и модного каталога.",
+    "keywords_ru": [
+      "предметная фотосессия сумки",
+      "рекламная фотография аксессуаров",
+      "алая лаковая мини сумка",
+      "капли на стекле в фотографии",
+      "люксовый предметный натюрморт"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Прямая вспышка",
+        "append": "Замени мягкий боковой свет на прямую фронтальную вспышку чуть выше камеры; сохрани резкие блики на каплях и темный контур сумки."
+      },
+      {
+        "slot": "palette",
+        "label": "Фисташковый лак",
+        "append": "Замени алый цвет лаковой кожи на светлый фисташковый; сохрани молочную керамику и серебристый хром."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Используй форму, пропорции, швы и фурнитуру сумки с прикрепленного фото; сохрани мокрое стекло, керамическую подставку и кадрирование. Удали надписи и логотипы."
+      }
+    ],
+    "image_prompt_en": "Luxury fashion accessory still life, vertical 2:3. A tiny scarlet patent-leather handbag with a clean unmarked chrome clasp stands on a low ivory ribbed ceramic plinth behind a rain-covered display pane. No person, no hands. The bag is the unmistakable hero, filling most of the width. Its matching narrow strap forms a tall asymmetric loop cropped by the upper edge; the ceramic base is cropped at the bottom. Tight full-bleed framing edge-to-edge, no empty top margin. Place the wet pane just in front of the bag, with irregular beads of water and a few gravity-driven trails; keep the central clasp legible through a relatively clear patch. Large diffused light source behind and to camera left, white bounce low in front, black negative-fill flag on the right. Physically plausible bright droplet rims, subtle refraction of the scarlet silhouette, long controlled reflections on lacquer and chrome. Visible leather stitching, slight creases near the strap anchors, fine ceramic glaze texture. Pale warm-gray background fully occupied by the product arrangement. 85mm lens, f/11, straight-on close camera position, crisp central product detail with natural depth falloff. Restrained editorial color grading, scarlet, ivory and silver. NO text, NO typography, NO logos, NO watermark, NO borders, NO collage.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-05-slot-06-ai-product-photography-prompt/source.png",
+    "final_image": "factory/runs/2027-01-05-slot-06-ai-product-photography-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-05-slot-06-ai-product-photography-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-05-slot-06-ai-product-photography-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Нейрофотосессия товаров · WB и Ozon",
+    "target_url": "https://musya.app/p/2027-01-05-slot-06-ai-product-photography-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2027-01-05-slot-06-ai-product-photography-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-31T00:34:59.963Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-31T00:34:59.963Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-05",
+    "slot_index": 6,
+    "planned_at_local": "2027-01-05T11:50:00",
+    "pillar": "Предметная фотосессия",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-03-ai-product-photography-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "AI product photography prompt",
+    "global_search_report": "factory/runs/2027-01-05-slot-06-ai-product-photography-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShziM-pmcePfjF4xHwmm0pnowYDTwH-Ix2uF-pmtomVYm4F_YA/",
+        "image_url": "https://i.pinimg.com/474x/8c/e6/1f/8ce61f483ec8e0ef5f7ca9440b9291f8.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "8ce61f483ec8e0ef5f7ca9440b9291f8",
+        "notes": "Фото 1: модульная сетка повторяет один темный флакон в разных сценах. Стабильный масштаб предмета помогает сравнивать свет, фон и отражения."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwY_AYKoDApEAnS21g9OLnXiHuzv1a8qlJ102SvdDkQdh9o/",
+        "image_url": "https://i.pinimg.com/474x/e9/d7/71/e9d771e379407a2beabedcbdebdc335b.jpg",
+        "search_rank": 18,
+        "public_saves": null,
+        "image_key": "e9d771e379407a2beabedcbdebdc335b",
+        "notes": "Фото 2: тесное кадрирование связывает лицо и банку в единый силуэт. Фронтальный свет проявляет влажный блеск губ, поры кожи и капли на зеленом металле."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzWgb60lUK0KekR7rbfMquzHDPs0sCD_4a2B6NiHvTKeczmsA/",
+        "image_url": "https://i.pinimg.com/474x/43/f6/c2/43f6c206819c4f97614ee1e11e3ab3c4.jpg",
+        "search_rank": 19,
+        "public_saves": null,
+        "image_key": "43f6c206819c4f97614ee1e11e3ab3c4",
+        "notes": "Фото 3: капли на переднем стекле создают второй план резкости перед флаконом. Светлый фон и яркий блик слева на металлическом колпачке контрастируют с темной правой стороной."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShzWgb60lUK0KekR7rbfMquzHDPs0sCD_4a2B6NiHvTKeczmsA/",
+      "image_url": "https://i.pinimg.com/474x/43/f6/c2/43f6c206819c4f97614ee1e11e3ab3c4.jpg",
+      "search_rank": 19,
+      "public_saves": null,
+      "image_key": "43f6c206819c4f97614ee1e11e3ab3c4"
+    },
+    "transferred_features": [
+      "Свет: большой рассеиватель слева и сзади дает светлый контур; черный флаг справа сохраняет глубокие тени.",
+      "Композиция: один крупный предмет за близким мокрым стеклом, плотное вертикальное кадрирование с перекрытием планов.",
+      "Фактура: резкие капли на стекле, слегка преломленный силуэт, контраст гладкого хрома и тактильного материала."
+    ],
+    "deliberate_changes": [
+      "Вместо косметического флакона в руке - алая мини-сумка из лаковой кожи на ребристой керамической подставке.",
+      "Ремень образует высокую петлю и пересекает верхний край кадра; людей и рук нет.",
+      "Нейтральная косметическая сцена превращена в предметную fashion-фотосессию с алым акцентом и молочной керамикой."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-31T00:30:04.553Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-31T00:34:16.516Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-31T00:34:45.759Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-31T00:34:58.380Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-31T00:34:59.812Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-31T00:34:59.963Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-31T00:34:59.963Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

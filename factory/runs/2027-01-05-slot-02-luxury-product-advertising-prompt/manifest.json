@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2027-01-05-slot-02-luxury-product-advertising-prompt",
+  "created_at": "2026-12-31T00:30:04.530Z",
+  "updated_at": "2026-12-31T00:31:50.842Z",
+  "status": "hosted",
+  "search": {
+    "query": "luxury product advertising prompt",
+    "global_query": "luxury product advertising prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShzVQvNwR9-BCYfeL2GhKhSg9oB8jQA5YPfkosdTXsdL2dAFxg/"
+    ],
+    "reference_fingerprints": [
+      "85b07c870a424b74158e00bf3b26e54791653e1039e953cba083f0478f2fb8e5"
+    ],
+    "pattern_summary": "Теплый боковой свет превращает бытовой материал в люксовую драпировку, а холодная сталь усиливает тактильный контраст."
+  },
+  "content": {
+    "prompt_ru": "Стальные часы лежат на ленте сливочного масла, словно на шелке дорогого ателье. Браслет оставляет в масле легкий след; внизу пористый травертин. Вертикаль 2:3, плотный кадр от края до края без пустого верха. Свет слева под 45°, белый отражатель справа, оптика 100 мм, f/8. Видны бороздки масла и риски стали. Без букв, логотипов, водяных знаков и рамок.",
+    "title_ru": "Предметный люкс: часы на ленте сливочного масла",
+    "description_ru": "Стальные часы утопают в складке сливочного масла на пористом травертине. Боковой дневной свет выделяет бороздки масла и серебристый браслет. Предметная фотосессия в кремовой палитре для люксовой рекламы часов.",
+    "keywords_ru": [
+      "предметная фотосессия часов",
+      "люксовая реклама часов",
+      "часы на сливочном масле",
+      "натюрморт с травертином",
+      "рекламная фотография украшений"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Прямая вспышка",
+        "append": "Замени дневной свет прямой фронтальной вспышкой: короткая тень за часами, четкие блики на стали, различимые бороздки масла."
+      },
+      {
+        "slot": "palette",
+        "label": "Фисташковый акцент",
+        "append": "Замени кремовый цвет циферблата на приглушенный фисташковый; сохрани серебристую сталь и теплый оттенок масла."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани форму корпуса, конструкцию браслета и цвет часов с прикрепленного фото; убери маркировку и расположи часы на ленте масла."
+      }
+    ],
+    "image_prompt_en": "Luxury watch advertising still life, vertical 2:3, tight full-bleed framing edge-to-edge. A single polished stainless-steel wristwatch rests diagonally across a broad ribbon of cool pale-yellow butter folded like couture satin on a low ivory travertine slab. Plain ivory dial with two slim steel hands, no numerals, no lettering, no branding. The articulated steel bracelet follows the butter fold and makes a shallow believable pressure imprint. The butter supports the watch physically, with no floating parts. Its edges show fine slicing ridges and a slight natural sheen, not melted liquid. Warm directional window daylight from upper left at 45 degrees, lightly diffused, with a white bounce card on the right. Controlled narrow highlights on polished steel, fine brushed grain on bracelet links, visible pores in the travertine, soft contact shadows. 100mm macro lens, f/8, close three-quarter overhead camera angle, crisp watch face and tactile foreground. Butter folds and stone continue beyond the top and side edges, filling the entire background. Restrained cream, butter-yellow and silver palette. Editorial luxury, physically realistic materials. NO text, NO typography, NO logos, NO watermark, NO borders, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-05-slot-02-luxury-product-advertising-prompt/source.png",
+    "final_image": "factory/runs/2027-01-05-slot-02-luxury-product-advertising-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-05-slot-02-luxury-product-advertising-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-05-slot-02-luxury-product-advertising-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Нейрофотосессия товаров · WB и Ozon",
+    "target_url": "https://musya.app/p/2027-01-05-slot-02-luxury-product-advertising-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2027-01-05-slot-02-luxury-product-advertising-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-31T00:31:50.842Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-31T00:31:50.842Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-05",
+    "slot_index": 2,
+    "planned_at_local": "2027-01-05T15:20:00",
+    "pillar": "Предметная фотосессия",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-03-ai-product-photography-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "AI product photography prompt",
+    "global_search_report": "factory/runs/2027-01-05-slot-02-luxury-product-advertising-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShziM-pmcePfjF4xHwmm0pnowYDTwH-Ix2uF-pmtomVYm4F_YA/",
+        "image_url": "https://i.pinimg.com/474x/8c/e6/1f/8ce61f483ec8e0ef5f7ca9440b9291f8.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "8ce61f483ec8e0ef5f7ca9440b9291f8",
+        "notes": "Фото 1: сетка сравнений показывает, как темный фон и узкие световые блики отделяют силуэт флакона; в отдельных миниатюрах отражение снизу усиливает предметный акцент."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzVQvNwR9-BCYfeL2GhKhSg9oB8jQA5YPfkosdTXsdL2dAFxg/",
+        "image_url": "https://i.pinimg.com/474x/0e/43/3a/0e433a32eb746e54f3c890bd25cc9b2c.jpg",
+        "search_rank": 15,
+        "public_saves": null,
+        "image_key": "0e433a32eb746e54f3c890bd25cc9b2c",
+        "notes": "Фото 2: боковой дневной свет проявляет поры камня и складки ткани; вертикальные предметы на низких подставках собраны в теплой кремовой палитре."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwY_AYKoDApEAnS21g9OLnXiHuzv1a8qlJ102SvdDkQdh9o/",
+        "image_url": "https://i.pinimg.com/474x/e9/d7/71/e9d771e379407a2beabedcbdebdc335b.jpg",
+        "search_rank": 18,
+        "public_saves": null,
+        "image_key": "e9d771e379407a2beabedcbdebdc335b",
+        "notes": "Фото 3: тесное портретное кадрирование сближает банку и лицо; фронтальный свет подчеркивает влажный блеск губ, капли на металле и живую фактуру кожи."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShzVQvNwR9-BCYfeL2GhKhSg9oB8jQA5YPfkosdTXsdL2dAFxg/",
+      "image_url": "https://i.pinimg.com/474x/0e/43/3a/0e433a32eb746e54f3c890bd25cc9b2c.jpg",
+      "search_rank": 15,
+      "public_saves": null,
+      "image_key": "0e433a32eb746e54f3c890bd25cc9b2c"
+    },
+    "transferred_features": [
+      "Направленный дневной свет слева с мягким заполнением теней справа.",
+      "Один главный предмет на низкой подставке, крупный масштаб и тесное кадрирование.",
+      "Контраст пористого камня, мягких складок и гладкой поверхности дорогого предмета."
+    ],
+    "deliberate_changes": [
+      "Вместо косметики и напитков - стальные наручные часы без маркировки.",
+      "Ткань заменена широкой лентой прохладного сливочного масла, сложенной как атлас.",
+      "Цветы и ягоды убраны; весь кадр занимает сочетание стали, масла и травертина."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-31T00:30:04.530Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-31T00:31:06.929Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-31T00:31:31.214Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-31T00:31:49.312Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-31T00:31:50.727Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-31T00:31:50.842Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-31T00:31:50.842Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

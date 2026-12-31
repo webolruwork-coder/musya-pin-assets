@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2027-01-05-slot-03-fashion-campaign-ai-prompt",
+  "created_at": "2026-12-31T00:30:04.537Z",
+  "updated_at": "2026-12-31T00:32:36.861Z",
+  "status": "hosted",
+  "search": {
+    "query": "fashion campaign AI prompt",
+    "global_query": "fashion campaign AI prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShzIm3fzpKq3BdC2gpGsSFw2s4nuGXZemR8BO3qkDBw7Mpz9/"
+    ],
+    "reference_fingerprints": [
+      "74aca4ef5471ce1343a5e322cfd79c04c5543199e3ee27485650f55462b2ba0d"
+    ],
+    "pattern_summary": "Резкая героиня внутри смазанного потока: боковой свет раскрывает складки кожи, а диагональ ног спорит с горизонталями фона."
+  },
+  "content": {
+    "prompt_ru": "Девушка едет на багажной ленте, словно на подиуме: лимонная кожа в складках и вишневые туфли на стали. Модная кампания, диагональ ног. Вертикаль 2:3, кадр до краев, без полей, рамок, текста, логотипов и водяных знаков. Свет окна слева, слабая прямая вспышка; 50 мм, 1/30 с, проводка: лицо резкое, фон смазан. Мятая кожа, поры, риски стали.",
+    "title_ru": "Fashion-кампания: лимонная кожа на багажной ленте",
+    "description_ru": "Девушка в лимонном кожаном костюме сидит на стальной багажной ленте, вытянув ноги в вишневых туфлях. Свет окна проявляет складки, фон тает в полосах движения. Модная рекламная фотосессия, идея для кампании одежды.",
+    "keywords_ru": [
+      "модная рекламная фотосессия",
+      "лимонный кожаный костюм",
+      "фотосессия в аэропорту",
+      "модный кадр с проводкой",
+      "кожаная юбка и вишневые туфли"
+    ],
+    "recommended_model": "Flux 1.1 Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Жесткая вспышка",
+        "append": "Сделай прямую вспышку главным светом, сохрани горизонтальное размытие фона и добавь четкие блики на складках кожи."
+      },
+      {
+        "slot": "palette",
+        "label": "Фисташка и слива",
+        "append": "Замени лимонный цвет костюма на фисташковый, а вишневый цвет туфель на глубокий сливовый; сталь оставь холодной."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность, черты лица и цвет волос человека с прикрепленного фото, оставь костюм, позу и сцену без изменений."
+      }
+    ],
+    "image_prompt_en": "High-fashion campaign photograph in a closed, staged airport baggage hall. An adult woman sits sideways on a slowly moving stainless-steel luggage carousel as though riding a private runway. She wears a butter-yellow crinkled lambskin cropped jacket and a generously folded matching midi skirt, with glossy oxblood pointed slingback heels. Her torso is upright, chin turned toward camera, one palm resting on the steel; her legs extend diagonally toward the lower right corner. No luggage or other people. Vertical 2:3, tight full-bleed framing edge-to-edge: her hair almost touches the top edge, the skirt fills the center, the nearest shoe is partially cropped at the lower right. Broad daylight from a large window camera-left grazes the leather creases; subtle on-axis fill flash freezes fine facial detail without flattening the side lighting. Shoot with a 50mm lens at 1/30 second, tracking the moving carousel so the face and outfit remain sharp while distant frosted-glass panels and metal rails smear horizontally. Visible natural skin pores, individual loose hairs, irregular leather grain, compressed folds at the waist, fine directional scratches and restrained reflections on brushed steel. Butter yellow, oxblood, cool silver, soft gray. Physically believable anatomy and garment construction, editorial realism, no plastic skin. NO text, NO typography, NO logos, NO watermark, NO borders, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-05-slot-03-fashion-campaign-ai-prompt/source.png",
+    "final_image": "factory/runs/2027-01-05-slot-03-fashion-campaign-ai-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-05-slot-03-fashion-campaign-ai-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-05-slot-03-fashion-campaign-ai-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Fashion и рекламные кампейны в ИИ",
+    "target_url": "https://musya.app/p/2027-01-05-slot-03-fashion-campaign-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-05-slot-03-fashion-campaign-ai-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-31T00:32:36.861Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-31T00:32:36.861Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-05",
+    "slot_index": 3,
+    "planned_at_local": "2027-01-05T20:25:00",
+    "pillar": "Мода",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-02-high-fashion-flash-photography-campa",
+    "source": "Pinterest public global search",
+    "global_query": "high fashion flash photography campaign",
+    "global_search_report": "factory/runs/2027-01-05-slot-03-fashion-campaign-ai-prompt/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxUC5Zb9AaVDKYKcwsY2FHtca0Ax_85w9pK1KD3gd10KXGz/",
+        "image_url": "https://i.pinimg.com/474x/5a/ed/c4/5aedc45bfa8ac4c56dbaeeb311f27c5f.jpg",
+        "search_rank": 15,
+        "public_saves": null,
+        "image_key": "5aedc45bfa8ac4c56dbaeeb311f27c5f",
+        "notes": "Фото 1: резкая фронтальная фигура стоит на фоне длинных световых полос, которые сходятся за плечами. Блики на темном платье и мокром асфальте усиливают контраст неподвижного силуэта и движения."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyZgfXsIJvEh_2W4t5_emlUB_oS574Nit_JhGOaVpLDVbtv/",
+        "image_url": "https://i.pinimg.com/474x/94/e2/18/94e21808d91f301f41d8acf861dcf93b.jpg",
+        "search_rank": 20,
+        "public_saves": null,
+        "image_key": "94e21808d91f301f41d8acf861dcf93b",
+        "notes": "Фото 2: верхний направленный свет выделяет профиль и край одежды, оставляя лицо почти черным. Световой круг на полу и длинная тень превращают фигуру в сценическую скульптуру."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzIm3fzpKq3BdC2gpGsSFw2s4nuGXZemR8BO3qkDBw7Mpz9/",
+        "image_url": "https://i.pinimg.com/474x/be/44/f5/be44f5e9cd8007f2999af601b30dc771.jpg",
+        "search_rank": 22,
+        "public_saves": null,
+        "image_key": "be44f5e9cd8007f2999af601b30dc771",
+        "notes": "Фото 3: проводка сохраняет лицо и зеленую кожаную куртку резкими, а фасад растягивает в горизонтальные полосы. Боковой дневной свет проявляет мелкие складки кожи, волосы продолжают направление движения."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShzIm3fzpKq3BdC2gpGsSFw2s4nuGXZemR8BO3qkDBw7Mpz9/",
+      "image_url": "https://i.pinimg.com/474x/be/44/f5/be44f5e9cd8007f2999af601b30dc771.jpg",
+      "search_rank": 22,
+      "public_saves": null,
+      "image_key": "be44f5e9cd8007f2999af601b30dc771"
+    },
+    "transferred_features": [
+      "Свет: широкий боковой дневной источник проявляет рельеф одежды без жестких провалов в тенях.",
+      "Композиция: резкая героиня на фоне горизонтального движения, плотный кроп и выразительная диагональ позы.",
+      "Фактура: неоднородная мятая кожа с мелкими заломами и мягкими локальными бликами."
+    ],
+    "deliberate_changes": [
+      "Уличный шаг заменен сидячей позой на движущейся багажной ленте в постановочной модной кампании.",
+      "Зеленая куртка и черные брюки заменены лимонным кожаным костюмом с широкой юбкой и вишневыми туфлями.",
+      "Каменный фасад заменен горизонталями стали и матового стекла; сумка и очки исключены."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-31T00:30:04.537Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-31T00:31:52.927Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-31T00:32:18.198Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-31T00:32:35.348Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-31T00:32:36.743Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-31T00:32:36.861Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-31T00:32:36.861Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

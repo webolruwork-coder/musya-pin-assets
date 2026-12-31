@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2027-01-05-slot-09-surreal-scale-editorial-photography-",
+  "created_at": "2026-12-31T00:30:04.570Z",
+  "updated_at": "2026-12-31T00:37:34.419Z",
+  "status": "hosted",
+  "search": {
+    "query": "surreal scale editorial photography prompt",
+    "global_query": "surreal scale editorial photography prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShyEAQXjoiVkgwmYZJPCmsSRpCx5YlCZ879k8axtOiCe5BYrww/"
+    ],
+    "reference_fingerprints": [
+      "459b6d8da264847a1912ac8a86871903e1f210ed21339af2e23ffd251ce91107"
+    ],
+    "pattern_summary": "Теплый предметный натюрморт становится сюрреалистичным fashion-кадром благодаря крошечной женщине внутри фисташки-шезлонга."
+  },
+  "content": {
+    "prompt_ru": "Фисташка стала шезлонгом: женщина ростом с ноготь лежит на зеленом ядре в бордовом шелке. Раскрытая скорлупа заполняет кадр, внизу пористый травертин. Теплый свет из окна слева, мягкий край тени справа; макро 100 мм, f/8, видны морщинки ядра и складки ткани. Вертикаль 2:3, кадр от края до края, без пустого верха, рамок, текста и логотипов.",
+    "title_ru": "Сюрреализм: миниатюрная женщина в фисташке-шезлонге",
+    "description_ru": "Крошечная женщина в бордовом шелке лежит на зеленом ядре фисташки. Свет слева проявляет бороздки скорлупы и поры травертина. Сюрреалистичная fashion-фотография с игрой масштаба для журнальной обложки и мудборда.",
+    "keywords_ru": [
+      "сюрреалистичная фотография",
+      "игра масштаба в фотографии",
+      "миниатюрная женщина в фисташке",
+      "модная журнальная фотосессия",
+      "предметная фотография с едой"
+    ],
+    "recommended_model": "Midjourney v7",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Прямая вспышка",
+        "append": "Замени оконный свет прямой фронтальной вспышкой: четкая тень за скорлупой, яркие блики на шелке, сохраненные поры камня."
+      },
+      {
+        "slot": "palette",
+        "label": "Кобальтовый шелк",
+        "append": "Замени бордовый цвет платья на насыщенный кобальтовый, сохрани зеленое ядро и теплую кремовую скорлупу."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность взрослого человека с прикрепленного фото, оставь миниатюрный масштаб, позу на ядре фисташки и шелковое платье."
+      }
+    ],
+    "image_prompt_en": "Photoreal surreal-scale fashion editorial, vertical 2:3, tight full-bleed framing edge-to-edge. A tiny adult woman, only 1 cm tall, reclines gracefully on the green kernel of a split 3 cm pistachio as though it were a luxurious chaise longue. She wears a fluid burgundy silk slip dress, with bare feet resting along the kernel. Anatomically natural human proportions, real skin texture, not a doll or a stylized 3D character. One pale shell half cradles the kernel; the second half stands behind her like a sculptural backrest. The pistachio rests on a porous warm ivory travertine slab. Very close, low three-quarter macro viewpoint: the shell rises into the upper edge, the slab crosses the lower edge, no distant empty backdrop. Warm directional window light from upper left, gently softened shadow edges falling right, faint ivory bounce from camera right. A soft diagonal leaf shadow crosses the stone without obscuring the woman. 100 mm macro lens, f/8, carefully focus-stacked subject detail. Show chalky shell ridges, fine shell cracks, wrinkled green kernel skin, a restrained natural oily sheen, irregular travertine pores, silk folds and realistic contact shadows beneath her body. Cream, pistachio green and one burgundy accent. Physically believable miniature photography with an unmistakable scale contrast. NO text, NO typography, NO logos, NO watermark, NO border, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-05-slot-09-surreal-scale-editorial-photography-/source.png",
+    "final_image": "factory/runs/2027-01-05-slot-09-surreal-scale-editorial-photography-/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-05-slot-09-surreal-scale-editorial-photography-.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-05-slot-09-surreal-scale-editorial-photography-.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Концептуальный AI-арт и постеры",
+    "target_url": "https://musya.app/p/2027-01-05-slot-09-surreal-scale-editorial-photography-?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=concept_art&utm_content=2027-01-05-slot-09-surreal-scale-editorial-photography-",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-31T00:37:34.419Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-31T00:37:34.419Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-05",
+    "slot_index": 9,
+    "planned_at_local": "2027-01-05T18:45:00",
+    "pillar": "Сюрреализм",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-03-ai-product-photography-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "AI product photography prompt",
+    "global_search_report": "factory/runs/2027-01-05-slot-09-surreal-scale-editorial-photography-/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShziM-pmcePfjF4xHwmm0pnowYDTwH-Ix2uF-pmtomVYm4F_YA/",
+        "image_url": "https://i.pinimg.com/474x/8c/e6/1f/8ce61f483ec8e0ef5f7ca9440b9291f8.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "8ce61f483ec8e0ef5f7ca9440b9291f8",
+        "notes": "Фото 1: повтор одного темного флакона в сетке миниатюр позволяет сравнить световые приемы; на светлом фоне силуэт читается за счет контраста и узких бликов по краям."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyEAQXjoiVkgwmYZJPCmsSRpCx5YlCZ879k8axtOiCe5BYrww/",
+        "image_url": "https://i.pinimg.com/474x/d7/4a/c9/d74ac91d4af5a50ec73342be77db427f.jpg",
+        "search_rank": 20,
+        "public_saves": null,
+        "image_key": "d74ac91d4af5a50ec73342be77db427f",
+        "notes": "Фото 2: теплый боковой свет выявляет поры травертинового постамента и складки матовой упаковки; диагональные тени растений оживляют спокойную центральную композицию."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwcIGpsSA-iGMkcuqwQ_kaCDXOBXfVZj9tGfMaHjf028IR14Q/",
+        "image_url": "https://i.pinimg.com/474x/46/e6/1a/46e61ade6c107feaca17234e8e938816.jpg",
+        "search_rank": 21,
+        "public_saves": null,
+        "image_key": "46e61ade6c107feaca17234e8e938816",
+        "notes": "Фото 3: флаконы стоят на камнях разной высоты, образуя треугольную группу; водная рябь дает световые узоры, а матовое стекло контрастирует с влажными листьями."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShyEAQXjoiVkgwmYZJPCmsSRpCx5YlCZ879k8axtOiCe5BYrww/",
+      "image_url": "https://i.pinimg.com/474x/d7/4a/c9/d74ac91d4af5a50ec73342be77db427f.jpg",
+      "search_rank": 20,
+      "public_saves": null,
+      "image_key": "d74ac91d4af5a50ec73342be77db427f"
+    },
+    "transferred_features": [
+      "Свет: теплый направленный свет слева, слегка смягченные края теней и слабое отраженное заполнение справа.",
+      "Композиция: центральный герой на пористом каменном основании, диагональ растительной тени; кадрирование гораздо плотнее референса.",
+      "Фактура: пористый травертин и матовая поверхность скорлупы в контрасте с маслянистым ядром и бордовым шелком."
+    ],
+    "deliberate_changes": [
+      "Вместо упаковки кофе показана раскрытая фисташка, превращенная игрой масштаба в шезлонг.",
+      "На зеленом ядре лежит миниатюрная женщина ростом один сантиметр в бордовом шелковом платье.",
+      "Убраны графические блоки и свободные поля; скорлупа и камень заполняют изображение до краев."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-31T00:30:04.570Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-31T00:36:47.729Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-31T00:37:17.576Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-31T00:37:32.938Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-31T00:37:34.295Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-31T00:37:34.419Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-31T00:37:34.419Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

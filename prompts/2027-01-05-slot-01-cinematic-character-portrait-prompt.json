@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-05-slot-01-cinematic-character-portrait-prompt",
+  "title": "Кинопортрет сокольницы с белым кречетом",
+  "description": "Белый кречет прикрывает щеку сокольницы, серебряные пряди ловят тонкий контровой свет. Потертая черная перчатка поддерживает птицу у лица. Боковой свет проявляет поры и перья. Кинопортрет персонажа для мудборда фильма и журнальной фотосессии.",
+  "promptTeaser": "Белый кречет заслоняет пол-лица сокольницы, но ее взгляд держит кадр сильнее хищника. Серебряные пряди, черная...",
+  "hiddenCharsCount": 224,
+  "prompt": "Белый кречет заслоняет пол-лица сокольницы, но ее взгляд держит кадр сильнее хищника. Серебряные пряди, черная кожаная перчатка у подбородка. Портрет 2:3, в край, без полей. Оптика 85 мм, f/5.6; ключ слева под 45°, узкий контровой справа, темный фон. Видны поры, царапины кожи перчатки и бородки перьев. Без текста, рамок и логотипов.",
+  "category": "ai_portraits",
+  "categoryLabel": "Портрет",
+  "model": "Nano Banana Pro",
+  "board": "ИИ-фотосессии и портреты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-05-slot-01-cinematic-character-portrait-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-05-slot-01-cinematic-character-portrait-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "кинематографичный портрет женщины",
+    "портрет сокольницы с кречетом",
+    "драматический боковой свет",
+    "журнальный портрет с птицей",
+    "фактура кожи и белых перьев"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Жесткий боковой свет",
+      "append": "Замени мягкий ключ слева на жесткий свет рефлектора под 45°, сохрани тонкий контровой справа и детали белых перьев."
+    },
+    {
+      "slot": "palette",
+      "label": "Бордовая перчатка",
+      "append": "Сделай кожаную перчатку глубоко бордовой, сохрани потертости, белое оперение и почти черный фон."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность человека с прикрепленного фото: черты лица, возраст и цвет глаз. Оставь кречета, перчатку, свет и плотное кадрирование."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-05-slot-01-cinematic-character-portrait-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-05-slot-01-cinematic-character-portrait-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-05-slot-01-cinematic-character-portrait-prompt.json",
+  "publishedAt": "2027-01-05T10:15:00"
+}

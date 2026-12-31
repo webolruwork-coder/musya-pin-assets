@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "2027-01-05-slot-05-high-fashion-flash-photography-campa",
+  "created_at": "2026-12-31T00:30:04.547Z",
+  "updated_at": "2026-12-31T00:34:14.820Z",
+  "status": "hosted",
+  "search": {
+    "query": "high fashion flash photography campaign",
+    "global_query": "high fashion flash photography campaign",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShzWOnZUHY2ZMGmmj5wiChFSQH-9Q9oKjxPcR3EAgQ_Pk6I6/"
+    ],
+    "reference_fingerprints": [
+      "838397e52d94b883707b6e2d4f44e5471ad43b566f8eb15f92931fe8c2fe7023"
+    ],
+    "pattern_summary": "Прямая вспышка превращает компактную позу в графический силуэт, а резкая тень и контраст перьев, кожи и хрома делают кадр тактильным."
+  },
+  "content": {
+    "prompt_ru": "Девушка сидит на корточках на хромированном табурете: алая перьевая юбка вспыхивает над кобальтовыми колготками. Черный корсет, острые туфли, колени по диагонали. Кадр 2:3 от края до края, без полей, текста и логотипов. Вспышка в лоб, резкая тень на известковой стене, оптика 50 мм; видны бородки перьев, поры кожи и царапины хрома.",
+    "title_ru": "Fashion-кампания: алая перьевая юбка на хроме",
+    "description_ru": "Героиня на корточках балансирует на хромированном табурете. Алая перьевая юбка контрастирует с кобальтовыми колготками, прямая вспышка рисует резкую тень на стене. Fashion editorial для мудборда модной рекламной кампании.",
+    "keywords_ru": [
+      "модная фотосессия со вспышкой",
+      "алая юбка из перьев",
+      "кобальтовые колготки",
+      "рекламная кампания одежды",
+      "необычные позы для модной фотосессии"
+    ],
+    "recommended_model": "Flux 1.1 Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Боковая вспышка",
+        "append": "Смести жесткую вспышку на 30 градусов влево от камеры, сохрани четкую тень на стене и блеск хрома."
+      },
+      {
+        "slot": "palette",
+        "label": "Лимон и вишня",
+        "append": "Замени алые перья на лимонные, а кобальтовые колготки на темно-вишневые; оставь корсет черным."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани черты лица и прическу человека с прикрепленного фото, оставь позу на табурете, одежду и свет."
+      }
+    ],
+    "image_prompt_en": "High-fashion flash campaign photograph, vertical 2:3, tight full-bleed framing edge-to-edge. An adult woman crouches with both feet securely planted on the seat of a low, broad chrome stool, her knees forming a strong diagonal toward the right edge. She wears a fitted black satin corset, a dense scarlet feather mini skirt, opaque cobalt-blue tights and black pointed patent pumps. One hand grips the front edge of the stool for balance, the other rests on her knee. Her face turns directly toward the camera with a composed expression. A pale warm limewashed wall stands close behind her, with a narrow strip of dark stone floor beneath the stool. Crop slightly into the crown of her head; retain the stool feet at the bottom edge, no unused headroom. Camera at stool-seat height, 50mm full-frame lens, f/8, 1/200 second, ISO 100. Hard direct flash just above the lens, ambient exposure two stops under, crisp shadow falling behind and slightly downward. Resolve individual feather barbs, satin weave, natural skin pores, a slight moist sheen on cheekbones, fine scratches and physically coherent flash reflections on chrome. Saturated scarlet and cobalt against warm ivory and black. Luxurious, tense, physically plausible fashion photography, no skin smoothing, no CGI appearance. NO text, NO typography, NO logos, NO watermark, NO borders, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-05-slot-05-high-fashion-flash-photography-campa/source.png",
+    "final_image": "factory/runs/2027-01-05-slot-05-high-fashion-flash-photography-campa/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-05-slot-05-high-fashion-flash-photography-campa.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-05-slot-05-high-fashion-flash-photography-campa.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Fashion и рекламные кампейны в ИИ",
+    "target_url": "https://musya.app/p/2027-01-05-slot-05-high-fashion-flash-photography-campa?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-05-slot-05-high-fashion-flash-photography-campa",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-12-31T00:34:14.820Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2026-12-31T00:34:14.820Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-05",
+    "slot_index": 5,
+    "planned_at_local": "2027-01-05T08:40:00",
+    "pillar": "Мода",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-02-high-fashion-flash-photography-campa",
+    "source": "Pinterest public global search",
+    "global_query": "high fashion flash photography campaign",
+    "global_search_report": "factory/runs/2027-01-05-slot-05-high-fashion-flash-photography-campa/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxUC5Zb9AaVDKYKcwsY2FHtca0Ax_85w9pK1KD3gd10KXGz/",
+        "image_url": "https://i.pinimg.com/474x/5a/ed/c4/5aedc45bfa8ac4c56dbaeeb311f27c5f.jpg",
+        "search_rank": 15,
+        "public_saves": null,
+        "image_key": "5aedc45bfa8ac4c56dbaeeb311f27c5f",
+        "notes": "Фото 1: резкая центральная фигура контрастирует с длинными световыми следами транспорта. Сходящиеся диагонали ведут к лицу, мокрый асфальт усиливает красные и синие отражения."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyZgfXsIJvEh_2W4t5_emlUB_oS574Nit_JhGOaVpLDVbtv/",
+        "image_url": "https://i.pinimg.com/474x/94/e2/18/94e21808d91f301f41d8acf861dcf93b.jpg",
+        "search_rank": 20,
+        "public_saves": null,
+        "image_key": "94e21808d91f301f41d8acf861dcf93b",
+        "notes": "Фото 2: верхний направленный свет оставляет профиль почти черным, а круг света под ногами отделяет фигуру от темного фона. Редкие блики проявляют металлический декор ткани."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzWOnZUHY2ZMGmmj5wiChFSQH-9Q9oKjxPcR3EAgQ_Pk6I6/",
+        "image_url": "https://i.pinimg.com/474x/10/25/92/102592931a0983ce0cd0b27dad0da1fe.jpg",
+        "search_rank": 23,
+        "public_saves": null,
+        "image_key": "102592931a0983ce0cd0b27dad0da1fe",
+        "notes": "Фото 3: прямая вспышка дает резкую тень на каменной стене. Кадр без головы концентрирует внимание на диагонали ног, сборках бордового платья и контрасте золотой сумки с черными туфлями."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShzWOnZUHY2ZMGmmj5wiChFSQH-9Q9oKjxPcR3EAgQ_Pk6I6/",
+      "image_url": "https://i.pinimg.com/474x/10/25/92/102592931a0983ce0cd0b27dad0da1fe.jpg",
+      "search_rank": 23,
+      "public_saves": null,
+      "image_key": "102592931a0983ce0cd0b27dad0da1fe"
+    },
+    "transferred_features": [
+      "Свет: жесткая прямая вспышка рядом с оптической осью, четкая падающая тень на близкой стене.",
+      "Композиция: плотный вертикальный кроп, диагонали согнутых ног и минимум свободного фона.",
+      "Фактура: контраст мелкого блеска одежды, гладких аксессуаров и матовой минеральной стены."
+    ],
+    "deliberate_changes": [
+      "Вместо шага вдоль стены героиня сидит на корточках на низком хромированном табурете.",
+      "Бордовое платье и золотая сумка заменены алой перьевой юбкой, черным корсетом и кобальтовыми колготками.",
+      "Лицо включено в кадр, а отражения на табурете добавляют холодный металлический акцент."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2026-12-31T00:30:04.547Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2026-12-31T00:33:28.705Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2026-12-31T00:33:54.630Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2026-12-31T00:34:13.202Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-31T00:34:14.694Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2026-12-31T00:34:14.820Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2026-12-31T00:34:14.820Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

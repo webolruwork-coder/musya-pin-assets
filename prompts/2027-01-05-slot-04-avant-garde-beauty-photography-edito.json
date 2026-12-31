@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-05-slot-04-avant-garde-beauty-photography-edito",
+  "title": "Бьюти-портрет с желтым восковым солнцем",
+  "description": "Рифленый желтый диск скрывает один глаз, пальцы поддерживают его у щеки. На губах густой сиреневый глянец, боковой свет сохраняет поры кожи. Авангардная бьюти-фотография для мудборда макияжа и журнального editorial.",
+  "promptTeaser": "Восковое солнце прячет один глаз, а сиреневый блеск на губах выглядит как густой крем. Авангардный...",
+  "hiddenCharsCount": 245,
+  "prompt": "Восковое солнце прячет один глаз, а сиреневый блеск на губах выглядит как густой крем. Авангардный бьюти-портрет: пальцы держат рифленый желтый диск у щеки. Вертикаль 2:3, лицо от края до края, без полей. Большой софтбокс слева под 45°, оптика 100 мм, f/8; видны поры, влажная кожа, матовый воск. Без текста, рамок, логотипов и водяных знаков.",
+  "category": "beauty_macro",
+  "categoryLabel": "Beauty",
+  "model": "Nano Banana Pro",
+  "board": "Beauty-макро и косметика в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-05-slot-04-avant-garde-beauty-photography-edito.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-05-slot-04-avant-garde-beauty-photography-edito.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "авангардный бьюти портрет",
+    "креативный макияж для фотосессии",
+    "сиреневый блеск для губ",
+    "желтый акцент в портрете",
+    "журнальная бьюти фотография"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Прямая вспышка",
+      "append": "Замени мягкий боковой свет прямой вспышкой рядом с оптикой: компактные блики на губах, четкие тени от пальцев, естественные поры кожи."
+    },
+    {
+      "slot": "palette",
+      "label": "Фисташка и вишня",
+      "append": "Сделай восковой диск светло-фисташковым, а густой блеск на губах темно-вишневым; сохрани теплый тон кожи."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность человека с прикрепленного фото: форму видимого глаза, носа, губ и естественный тон кожи; оставь восковой диск перед одним глазом."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-05-slot-04-avant-garde-beauty-photography-edito?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2027-01-05-slot-04-avant-garde-beauty-photography-edito",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-05-slot-04-avant-garde-beauty-photography-edito.json",
+  "publishedAt": "2027-01-05T07:10:00"
+}

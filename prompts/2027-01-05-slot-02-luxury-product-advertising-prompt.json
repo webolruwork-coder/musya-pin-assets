@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-05-slot-02-luxury-product-advertising-prompt",
+  "title": "Предметный люкс: часы на ленте сливочного масла",
+  "description": "Стальные часы утопают в складке сливочного масла на пористом травертине. Боковой дневной свет выделяет бороздки масла и серебристый браслет. Предметная фотосессия в кремовой палитре для люксовой рекламы часов.",
+  "promptTeaser": "Стальные часы лежат на ленте сливочного масла, словно на шелке дорогого ателье. Браслет оставляет в масле легкий...",
+  "hiddenCharsCount": 241,
+  "prompt": "Стальные часы лежат на ленте сливочного масла, словно на шелке дорогого ателье. Браслет оставляет в масле легкий след; внизу пористый травертин. Вертикаль 2:3, плотный кадр от края до края без пустого верха. Свет слева под 45°, белый отражатель справа, оптика 100 мм, f/8. Видны бороздки масла и риски стали. Без букв, логотипов, водяных знаков и рамок.",
+  "category": "product_ecom",
+  "categoryLabel": "Предметная фотосессия",
+  "model": "Nano Banana Pro",
+  "board": "Нейрофотосессия товаров · WB и Ozon",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-05-slot-02-luxury-product-advertising-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-05-slot-02-luxury-product-advertising-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "предметная фотосессия часов",
+    "люксовая реклама часов",
+    "часы на сливочном масле",
+    "натюрморт с травертином",
+    "рекламная фотография украшений"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Прямая вспышка",
+      "append": "Замени дневной свет прямой фронтальной вспышкой: короткая тень за часами, четкие блики на стали, различимые бороздки масла."
+    },
+    {
+      "slot": "palette",
+      "label": "Фисташковый акцент",
+      "append": "Замени кремовый цвет циферблата на приглушенный фисташковый; сохрани серебристую сталь и теплый оттенок масла."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани форму корпуса, конструкцию браслета и цвет часов с прикрепленного фото; убери маркировку и расположи часы на ленте масла."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-05-slot-02-luxury-product-advertising-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2027-01-05-slot-02-luxury-product-advertising-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-05-slot-02-luxury-product-advertising-prompt.json",
+  "publishedAt": "2027-01-05T15:20:00"
+}

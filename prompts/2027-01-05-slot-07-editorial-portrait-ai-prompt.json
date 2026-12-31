@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-05-slot-07-editorial-portrait-ai-prompt",
+  "title": "Editorial-портрет в персиковом мохере",
+  "description": "Подбородок утопает в персиковом мохере, у щеки блестит массивный браслет из зеленой смолы. Мягкий боковой свет сохраняет поры кожи и отдельные ворсинки. Журнальный fashion-портрет для вдохновения модной фотосессией и стилизацией аксессуаров.",
+  "promptTeaser": "Она прячет подбородок в персиковом мохере, а браслет из зеленой смолы выглядит как леденец у щеки. Журнальный...",
+  "hiddenCharsCount": 238,
+  "prompt": "Она прячет подбородок в персиковом мохере, а браслет из зеленой смолы выглядит как леденец у щеки. Журнальный портрет, наклон к камере, рука у лица. Вертикаль 2:3, кадр до краев без пустого верха. Свет большого софтбокса сверху слева, белый фон, оптика 50 мм. Видны поры, пушистый ворс и блики смолы. Без текста, рамок, логотипов и водяных знаков.",
+  "category": "ai_portraits",
+  "categoryLabel": "Портрет",
+  "model": "Nano Banana Pro",
+  "board": "ИИ-фотосессии и портреты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-05-slot-07-editorial-portrait-ai-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-05-slot-07-editorial-portrait-ai-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "журнальный портрет крупным планом",
+    "модная фотосессия в пастельных тонах",
+    "портрет в мохеровом воротнике",
+    "браслет из прозрачной смолы",
+    "мягкий свет для портрета"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Прямая вспышка",
+      "append": "Замени софтбокс прямой вспышкой рядом с оптикой: четкие блики на смоле, заметные поры и короткая тень за головой."
+    },
+    {
+      "slot": "palette",
+      "label": "Сирень и мед",
+      "append": "Сделай мохеровый воротник бледно-сиреневым, а прозрачный браслет медово-желтым; сохрани белый фон."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность человека с прикрепленного фото, включая черты лица, тон кожи и цвет волос; оставь наклон, мохер и браслет."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-05-slot-07-editorial-portrait-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-05-slot-07-editorial-portrait-ai-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-05-slot-07-editorial-portrait-ai-prompt.json",
+  "publishedAt": "2027-01-05T13:35:00"
+}
