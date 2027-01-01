@@ -1,0 +1,194 @@
+{
+  "version": 2,
+  "id": "2027-01-06-slot-05-stylized-3d-character-portrait-gloss",
+  "created_at": "2027-01-01T00:30:04.993Z",
+  "updated_at": "2027-01-01T00:33:41.029Z",
+  "status": "hosted",
+  "search": {
+    "query": "stylized 3D character portrait glossy",
+    "global_query": "stylized 3D character portrait glossy",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShzMyEdHxSBJP4KL2e4v4L9mhs08eiIgVLNKLQd4iqfmG0lurQ/"
+    ],
+    "reference_fingerprints": [
+      "b10b414d124ddd06dd562502cb1bcd743c2f94475d39bdf55d6e936d4b7a20f3"
+    ],
+    "pattern_summary": "Выбеленный фон, жесткая фронтальная вспышка, строгая симметрия и плоские блоки цвета на лице, перенесенные на глянцевого виниловой 3D-персонажа"
+  },
+  "content": {
+    "prompt_ru": "Виниловая девочка спит с лаковым кобальтовым ртом, как игрушка для коллекционеров. Стилизованный 3D-персонаж строго по центру, лицо опущено, веки лаймовые, щеки мандариновые, пучок из черной смолы с глянцевыми пиками. Жесткая вспышка в лоб, выбеленный фон, острые блики на носу и губах, винильная микрофактура с порами, кадр от края до края.",
+    "title_ru": "3D-портрет виниловой девочки с кобальтовым глянцем",
+    "description_ru": "Виниловая кукла с закрытыми глазами на белом фоне: лаймовые веки, мандариновые щеки, лаковые кобальтовые губы и пучок из черной смолы. Жесткая вспышка дает острые блики. Стилизованный 3D-портрет, дизайнерская игрушка, бьюти-референс.",
+    "keywords_ru": [
+      "стилизованный 3D портрет",
+      "виниловая кукла глянец",
+      "дизайнерская игрушка арт",
+      "бьюти 3D персонаж",
+      "musya gpt"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Мягкий свет софтбокса",
+        "append": "Замени жесткую вспышку на большой мягкий софтбокс спереди, тени под подбородком сделай нежными, блики на глянце оставь чистыми."
+      },
+      {
+        "slot": "palette",
+        "label": "Другой акцент цвета",
+        "append": "Замени лайм, мандарин и кобальт на бледно-розовые веки, алые щеки и глубокие бордовые лаковые губы."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани черты лица и форму прически с прикрепленного фото, но переведи их в стилизованного виниловый 3D-персонаж."
+      }
+    ],
+    "image_prompt_en": "Stylized 3D character portrait of a collectible designer vinyl doll girl, perfectly centered and symmetrical, face tilted down, eyes closed, glossy cobalt blue lips like wet lacquer, lime chartreuse eyelids applied as flat graphic color blocks, tangerine orange cheeks, porcelain matte white vinyl skin with subtle micro pores and faint seam lines, hair as a sculpted top knot of glossy black resin with sharp spiky tips and a few thin resin strands falling over the face and shoulders. Hard direct on-camera flash straight into the face, blown-out pure white seamless background, short soft shadow under the chin, crisp specular highlights on the nose bridge, lips and knot, subtle subsurface glow on the cheeks. 85mm lens look, shallow sharp focus on the face, high-end beauty campaign meets premium designer toy render, tight full-bleed framing edge-to-edge, vertical 2:3, no empty top margin, NO text, NO typography, NO logos, NO watermark, NO frame.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-06-slot-05-stylized-3d-character-portrait-gloss/source.png",
+    "final_image": "factory/runs/2027-01-06-slot-05-stylized-3d-character-portrait-gloss/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-06-slot-05-stylized-3d-character-portrait-gloss.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-06-slot-05-stylized-3d-character-portrait-gloss.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "3D и Liquid Glass промпты",
+    "target_url": "https://musya.app/p/2027-01-06-slot-05-stylized-3d-character-portrait-gloss?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2027-01-06-slot-05-stylized-3d-character-portrait-gloss",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2027-01-01T00:33:41.029Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2027-01-01T00:33:41.029Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-06",
+    "slot_index": 5,
+    "planned_at_local": "2027-01-06T08:40:00",
+    "pillar": "3D и материалы",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2027-01-06-slot-01-avant-garde-beauty-photography-edito",
+    "source": "Pinterest public global search",
+    "global_query": "avant garde beauty photography editorial",
+    "global_search_report": "factory/runs/2027-01-06-slot-05-stylized-3d-character-portrait-gloss/research.json",
+    "date_range": "2027-01-01",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxG_MEHYA6X8sb8I1S-G2xphf8E-6WWj7YSs3i43EjVP3nZWQ/",
+        "image_url": "https://i.pinimg.com/474x/d2/54/a3/d254a3f9fccfdb8683cae6a37e0bfb9f.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "d254a3f9fccfdb8683cae6a37e0bfb9f",
+        "notes": "Фото 1: серый студийный фон, мягкий рассеянный свет и диагональ из сухих веток перед грудью. Цветной акцент собран в глитч-маске вокруг глаз и красных губах, пайетки дают россыпь мелких бликов."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxhnGSaTUPpTtQlllp9yXTe21fgGgdBTWwWeZQKn9ZlGQzc/",
+        "image_url": "https://i.pinimg.com/474x/1e/62/e3/1e62e370cdaa63b08d623a41aabbd5ff.jpg",
+        "search_rank": 4,
+        "public_saves": null,
+        "image_key": "1e62e370cdaa63b08d623a41aabbd5ff",
+        "notes": "Фото 2: почти черный фон и холодный скульптурный свет, лицо выступает из тьмы как фарфор. Глянцевая бордовая помада и металлические тени с желтыми бровями, тугая укладка блестит на свету."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzMyEdHxSBJP4KL2e4v4L9mhs08eiIgVLNKLQd4iqfmG0lurQ/",
+        "image_url": "https://i.pinimg.com/474x/a2/af/23/a2af239a36c8cf107d55c782cf891a07.jpg",
+        "search_rank": 8,
+        "public_saves": null,
+        "image_key": "a2af239a36c8cf107d55c782cf891a07",
+        "notes": "Фото 3: выбеленный фон и жесткая фронтальная вспышка, лицо строго по центру и чуть опущено. Черные волосы с растрепанными прядями дают силуэт, цвет собран в плоские графичные блоки: бирюзовые веки, розовые щеки, фиолетовые лаковые губы."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShzMyEdHxSBJP4KL2e4v4L9mhs08eiIgVLNKLQd4iqfmG0lurQ/",
+      "image_url": "https://i.pinimg.com/474x/a2/af/23/a2af239a36c8cf107d55c782cf891a07.jpg",
+      "search_rank": 8,
+      "public_saves": null,
+      "image_key": "a2af239a36c8cf107d55c782cf891a07"
+    },
+    "transferred_features": [
+      "Жесткая прямая вспышка в лоб, выбеленный фон без теней, короткая мягкая тень под подбородком и острые блики на глянце",
+      "Строгая центральная симметрия, опущенное лицо с закрытыми глазами, черный силуэт пучка и прядей сверху, плотное кадрирование без полей",
+      "Глянцевый лак на губах, матовая фарфоровая кожа, плоские блоки яркого цвета на веках и щеках, тонкие черные пряди на белом"
+    ],
+    "deliberate_changes": [
+      "Вместо живой модели стилизованный 3D-персонаж, виниловая коллекционная кукла с микропорами материала. Палитра другая: лайм, мандарин и кобальт вместо бирюзы, розового и фиолета. Волосы превращены в пучок из глянцевой черной смолы с острыми пиками."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2027-01-01T00:30:04.993Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2027-01-01T00:33:07.006Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2027-01-01T00:33:31.651Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2027-01-01T00:33:39.566Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2027-01-01T00:33:40.862Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2027-01-01T00:33:41.029Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2027-01-01T00:33:41.029Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "version": 2,
+  "id": "2027-01-06-slot-07-skincare-texture-macro-prompt",
+  "created_at": "2027-01-01T00:30:05.006Z",
+  "updated_at": "2027-01-01T00:35:22.618Z",
+  "status": "hosted",
+  "search": {
+    "query": "skincare texture macro prompt",
+    "global_query": "skincare texture macro prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwCJOyJz8G1h6YRCdB2qXUogivn2v5E6QQhCEpzucz5IbxT/"
+    ],
+    "reference_fingerprints": [
+      "dfddfc8e14132abad2c593e51fb3d608e9106eccf04cb53f0dd1d1b557c186c7"
+    ],
+    "pattern_summary": "Кожа без ретуши, заполняющая кадр, с выпуклыми влажными каплями и пузырьками как с линзами, в контрасте теплого и холодного тона."
+  },
+  "content": {
+    "prompt_ru": "Бирюзовые капли геля на веснушчатом плече, как линзы над пористым ландшафтом. Макро 100 мм, прямая вспышка в лоб, влажные блики на каждой поре, пузырьки воздуха внутри капель, преломление веснушек. Кожа заполняет кадр, холодный голубой отсвет в тенях, пушок и поры без ретуши.",
+    "title_ru": "Бьюти-макро: бирюзовые капли геля на веснушках",
+    "description_ru": "Прозрачные бирюзовые капли лежат на веснушчатой коже, как линзы, и увеличивают поры. Жесткая вспышка рисует влажный блеск, внутри пузырьки воздуха, в тенях холодный голубой. Beauty macro, уходовая косметика, текстура кожи.",
+    "keywords_ru": [
+      "макро текстура кожи",
+      "гелевые капли на коже",
+      "бьюти фотография крупным планом",
+      "веснушки и поры макро",
+      "musya gpt"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Мягкий свет окна",
+        "append": "Замени жесткую вспышку на мягкий боковой свет из большого окна, блики на каплях сделай округлыми и широкими."
+      },
+      {
+        "slot": "palette",
+        "label": "Розовый гель",
+        "append": "Замени бирюзовый цвет капель на прозрачный клубнично-розовый, а холодный отсвет в тенях оставь голубым."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани тон кожи, веснушки и форму плеча с прикрепленного фото, капли геля размести на этой коже."
+      }
+    ],
+    "image_prompt_en": "Extreme macro beauty photograph, vertical 2:3, full-bleed edge-to-edge tight framing. Freckled bare shoulder and collarbone of a woman fills the entire frame, with a cluster of translucent turquoise-mint gel droplets of varied sizes resting on the skin like glass lenses. Each droplet is a convex dome with tiny trapped air bubbles, sharp specular highlights, caustic light rings and magnified refracted pores and freckles inside. Lighting: hard direct on-camera flash from the front, crisp wet specular sheen on every pore, small crisp shadows under each droplet, cool pale icy-blue bounce in the shadows against warm peach skin. Lens: 100mm macro, f/4, razor focus on the largest droplet, shallow falloff to soft blur at the edges. Tactile detail: honest skin micro-texture, visible pores, peach fuzz, natural freckles, fine moisture beads, no retouching, no plastic smoothing. Premium skincare editorial, Vogue beauty level. NO text, NO typography, NO logo, NO watermark, NO frame, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-06-slot-07-skincare-texture-macro-prompt/source.png",
+    "final_image": "factory/runs/2027-01-06-slot-07-skincare-texture-macro-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-06-slot-07-skincare-texture-macro-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-06-slot-07-skincare-texture-macro-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Beauty-макро и косметика в ИИ",
+    "target_url": "https://musya.app/p/2027-01-06-slot-07-skincare-texture-macro-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2027-01-06-slot-07-skincare-texture-macro-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2027-01-01T00:35:22.618Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2027-01-01T00:35:22.618Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-06",
+    "slot_index": 7,
+    "planned_at_local": "2027-01-06T13:35:00",
+    "pillar": "Beauty",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-30-slot-04-skincare-texture-macro-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "skincare texture macro prompt",
+    "global_search_report": "factory/runs/2027-01-06-slot-07-skincare-texture-macro-prompt/research.json",
+    "date_range": "2026-12-28",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShz7lXJWqOHoWIUqD9LbxzQyGFrLEwnFXiafv-SRMUnG6Ryq1w/",
+        "image_url": "https://i.pinimg.com/474x/36/09/72/360972d180778b7f6e276db441313acd.jpg",
+        "search_rank": 6,
+        "public_saves": null,
+        "image_key": "360972d180778b7f6e276db441313acd",
+        "notes": "Фото 1: плотный макрокадр баночки с кремом под низким трехчетвертным ракурсом. Глянцевый белый пик взбитого крема с загнутым кончиком, мягкий блик по гребню, малая глубина резкости, холодный бледно-голубой фон против сливочного белого."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwCJOyJz8G1h6YRCdB2qXUogivn2v5E6QQhCEpzucz5IbxT/",
+        "image_url": "https://i.pinimg.com/474x/0b/88/3a/0b883aeed8a2b4ef58b0c1cbc46dcaa0.jpg",
+        "search_rank": 7,
+        "public_saves": null,
+        "image_key": "0b883aeed8a2b4ef58b0c1cbc46dcaa0",
+        "notes": "Фото 2: сверхкрупный бьюти-план без ретуши. Веснушки, поры и тонкий пушок видны отчетливо, на щеке и носу лежат хлопья пены с россыпью мелких пузырьков, свет мягкий студийный, глаз в резкости, края лица срезаны рамкой."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwBPyJL-zphyJQ3Lh_y52RxjKUTtI3cTyZQc7ICfvUMcLHU/",
+        "image_url": "https://i.pinimg.com/474x/a4/21/5c/a4215c421111f9851731d767d817046e.jpg",
+        "search_rank": 9,
+        "public_saves": null,
+        "image_key": "a4215c421111f9851731d767d817046e",
+        "notes": "Фото 3: янтарные и сливочные текстуры геля, крема и сыворотки в диагональных потоках. Теплый контровой свет собирает блики на каплях, внутри крупных капель видны линзовые отражения, по краям потоков тонкие каустические линии."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwCJOyJz8G1h6YRCdB2qXUogivn2v5E6QQhCEpzucz5IbxT/",
+      "image_url": "https://i.pinimg.com/474x/0b/88/3a/0b883aeed8a2b4ef58b0c1cbc46dcaa0.jpg",
+      "search_rank": 7,
+      "public_saves": null,
+      "image_key": "0b883aeed8a2b4ef58b0c1cbc46dcaa0"
+    },
+    "transferred_features": [
+      "Мягкий направленный студийный свет, влажные блики на поверхности кожи и пузырьков, холодная тень против теплого тона кожи",
+      "Экстремальный крупный план с обрезкой по краям, кожа заполняет весь кадр, резкий акцент в одной зоне и мягкое размытие вокруг",
+      "Честная микрофактура кожи с порами и веснушками, прозрачные выпуклые капли и пузырьки как линзы, глянцевый влажный блеск"
+    ],
+    "deliberate_changes": [
+      "Вместо лица с пеной: плечо с веснушками и бирюзовые гелевые капли как линзы. Свет заменен на жесткую прямую вспышку в лоб, палитра построена на контрасте теплой кожи и холодного мятно-голубого геля."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2027-01-01T00:30:05.006Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2027-01-01T00:34:33.612Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2027-01-01T00:35:03.666Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2027-01-01T00:35:21.100Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2027-01-01T00:35:22.487Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2027-01-01T00:35:22.618Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2027-01-01T00:35:22.618Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

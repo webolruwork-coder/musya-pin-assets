@@ -1,0 +1,194 @@
+{
+  "version": 2,
+  "id": "2027-01-06-slot-09-liquid-glass-3d-prompt",
+  "created_at": "2027-01-01T00:30:05.017Z",
+  "updated_at": "2027-01-01T00:36:47.660Z",
+  "status": "hosted",
+  "search": {
+    "query": "liquid glass 3D prompt",
+    "global_query": "liquid glass 3D prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShxhnGSaTUPpTtQlllp9yXTe21fgGgdBTWwWeZQKn9ZlGQzc/"
+    ],
+    "reference_fingerprints": [
+      "98fdf0bd2b1ccff4b1d05d45f518d83cf483289d25379b5894016ec9c51306cd"
+    ],
+    "pattern_summary": "Жесткая вспышка в лоб из черной пустоты и плотный крупный план, перенесенные на прозрачную 3D-фигурку из жидкого стекла с каустикой и хромом."
+  },
+  "content": {
+    "prompt_ru": "Стеклянный заяц, внутри которого плавится янтарь: 3D-винил в черной пустоте. Жесткая прямая вспышка в лоб, влажные блики на жидком стекле, каустика на щеках, хромированный ошейник, глянцевый черный нос, микроцарапины и пыль на поверхности. Плотный крупный план от края до края, 85 мм, формат 2:3, без текста.",
+    "title_ru": "3D-портрет стеклянного зайца с янтарной начинкой",
+    "description_ru": "Прозрачный 3D-заяц из жидкого стекла с янтарной начинкой смотрит из чернильной темноты. Жесткая вспышка рисует каустику на щеках, хромированный ошейник и глянцевый черный нос. Stylized 3D, предметный люкс для Pinterest.",
+    "keywords_ru": [
+      "жидкое стекло 3D",
+      "3D персонаж из стекла",
+      "коллекционная виниловая фигурка",
+      "каустика и хром рендер",
+      "musya gpt"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Холодный контровой свет",
+        "append": "Добавь холодный голубой контровой свет по краю ушей и оставь жесткую вспышку спереди."
+      },
+      {
+        "slot": "palette",
+        "label": "Другой цвет начинки",
+        "append": "Замени янтарную начинку на ядовито-зеленый гель с яркой каустикой."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани форму и черты персонажа или предмета с прикрепленного фото, превратив его в жидкое стекло."
+      }
+    ],
+    "image_prompt_en": "Stylized 3D collectible vinyl-toy portrait of a rabbit character made of translucent liquid glass, molten amber gel suspended inside the body and long ears, glossy ink-black nose, tiny polished chrome collar, wet glass highlights, soft refractive caustic patterns on the cheeks, faint micro scratches and dust specks on the surface. Pure black void background, hard direct on-camera flash from straight ahead, crisp specular hotspots, deep falloff into shadow, subtle cool rim edge. Extreme tight close-up of the head, centered, cropped at the ears and chest, 85mm lens, shallow depth of field, octane-like render with photographic realism. Vertical 2:3, full-bleed edge-to-edge framing, NO text, NO typography, NO logo, NO watermark, NO frame, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-06-slot-09-liquid-glass-3d-prompt/source.png",
+    "final_image": "factory/runs/2027-01-06-slot-09-liquid-glass-3d-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-06-slot-09-liquid-glass-3d-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-06-slot-09-liquid-glass-3d-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "3D и Liquid Glass промпты",
+    "target_url": "https://musya.app/p/2027-01-06-slot-09-liquid-glass-3d-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2027-01-06-slot-09-liquid-glass-3d-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2027-01-01T00:36:47.660Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2027-01-01T00:36:47.660Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-06",
+    "slot_index": 9,
+    "planned_at_local": "2027-01-06T18:45:00",
+    "pillar": "3D и материалы",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2027-01-06-slot-01-avant-garde-beauty-photography-edito",
+    "source": "Pinterest public global search",
+    "global_query": "avant garde beauty photography editorial",
+    "global_search_report": "factory/runs/2027-01-06-slot-09-liquid-glass-3d-prompt/research.json",
+    "date_range": "2027-01-01",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxG_MEHYA6X8sb8I1S-G2xphf8E-6WWj7YSs3i43EjVP3nZWQ/",
+        "image_url": "https://i.pinimg.com/474x/d2/54/a3/d254a3f9fccfdb8683cae6a37e0bfb9f.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "d254a3f9fccfdb8683cae6a37e0bfb9f",
+        "notes": "Фото 1: серый студийный фон, красно-золотые брызги глиттера маской на лице, матовые красные губы, черное платье с пайетками и сухие веточки у плеча. Мягкий боковой свет, точечный блик на плече, композиция по диагонали от лица к цветам."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxhnGSaTUPpTtQlllp9yXTe21fgGgdBTWwWeZQKn9ZlGQzc/",
+        "image_url": "https://i.pinimg.com/474x/1e/62/e3/1e62e370cdaa63b08d623a41aabbd5ff.jpg",
+        "search_rank": 4,
+        "public_saves": null,
+        "image_key": "1e62e370cdaa63b08d623a41aabbd5ff",
+        "notes": "Фото 2: абсолютно черная пустота и жесткая прямая вспышка в лоб. Фарфоровая кожа с влажными бликами, металлические тени с золотом и графитом, желтые брови, глянцевые бордовые губы, сатиновый воротник. Очень плотный кадр с обрезкой по краям."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwg0wI5OT3sivitPmMWSHbpm9ufCI3oGNVQAD54UY9XuNXH/",
+        "image_url": "https://i.pinimg.com/474x/04/35/51/0435519977099b1c98dffa8ff84a8c3e.jpg",
+        "search_rank": 16,
+        "public_saves": null,
+        "image_key": "0435519977099b1c98dffa8ff84a8c3e",
+        "notes": "Фото 3: два зеркальных лица, повернутых на бок, на черном фоне. Симметрия, розовый румянец, черные глянцевые губы, холодная мягкая заливка. Надпись в углу игнорируется, остается только прием зеркального повтора."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShxhnGSaTUPpTtQlllp9yXTe21fgGgdBTWwWeZQKn9ZlGQzc/",
+      "image_url": "https://i.pinimg.com/474x/1e/62/e3/1e62e370cdaa63b08d623a41aabbd5ff.jpg",
+      "search_rank": 4,
+      "public_saves": null,
+      "image_key": "1e62e370cdaa63b08d623a41aabbd5ff"
+    },
+    "transferred_features": [
+      "Жесткая прямая вспышка в лоб из абсолютно черной пустоты, влажные точечные блики на глянцевых поверхностях",
+      "Предельно плотный крупный план лица от края до края, центральная ось, обрезка по краям без воздуха",
+      "Глянцевая фарфоровая поверхность, металлические переливы, темный сатин и мокрые блики на губах"
+    ],
+    "deliberate_changes": [
+      "Вместо человека-модели стилизованный 3D-персонаж: коллекционный заяц из жидкого стекла с янтарной начинкой, хромированным ошейником и глянцевым черным носом. Принципы света и композиции сохранены, сюжет новый."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2027-01-01T00:30:05.017Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2027-01-01T00:36:14.964Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2027-01-01T00:36:36.462Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2027-01-01T00:36:46.401Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2027-01-01T00:36:47.538Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2027-01-01T00:36:47.660Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2027-01-01T00:36:47.660Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "version": 2,
+  "id": "2027-01-06-slot-02-high-fashion-flash-photography-campa",
+  "created_at": "2027-01-01T00:30:04.970Z",
+  "updated_at": "2027-01-01T00:31:39.315Z",
+  "status": "hosted",
+  "search": {
+    "query": "high fashion flash photography campaign",
+    "global_query": "high fashion flash photography campaign",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShyWHf3RcsrKrNzNkVOlaydVD3FuMnEgk8QaynDsiV9kacCf/"
+    ],
+    "reference_fingerprints": [
+      "7e0253152bd366c1d9cff9507dd72d5748060da859a6bc65a69d02cbadbf10f8"
+    ],
+    "pattern_summary": "Фронтальная вспышка превращает складки одежды в графичный рельеф, а низкая камера усиливает диагонали позы."
+  },
+  "content": {
+    "prompt_ru": "Кобальтовая кожа скользит по стальной спирали: модная героиня превращает горку в подиум. Она сидит боком, прижав колено к груди; желтые лодочки режут диагональ. Низкая камера, 35 мм, жесткая вспышка в лоб, фон темнее на полтора стопа. Видны поры, швы, заломы кожи и царапины стали. Вертикаль 2:3, кадр заполнен до краев, без пустого верха, рамок и надписей.",
+    "title_ru": "Fashion-кампания: кобальтовая кожа на стальной горке",
+    "description_ru": "Кобальтовый кожаный комбинезон собирается в складки на изгибе стальной горки. Желтые лодочки вытянуты по диагонали, прямая вспышка проявляет швы и царапины металла. Модная рекламная фотография для подборки смелых образов.",
+    "keywords_ru": [
+      "модная фотосессия со вспышкой",
+      "кобальтовый кожаный комбинезон",
+      "рекламная фотография одежды",
+      "желтые туфли лодочки",
+      "модный образ на стальной горке"
+    ],
+    "recommended_model": "Flux 1.1 Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Вспышка на закате",
+        "append": "Сохрани жесткую вспышку в лоб, добавь теплый закатный свет по краю волос и стали; фон оставь темнее героини."
+      },
+      {
+        "slot": "palette",
+        "label": "Вишневая кожа",
+        "append": "Замени кобальтовый цвет комбинезона на темно-вишневый, сохрани желтые лодочки и холодный серебристый металл."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность взрослого человека с прикрепленного фото, оставь позу на горке, кожаный комбинезон и низкую точку камеры."
+      }
+    ],
+    "image_prompt_en": "High-fashion campaign photograph of an adult woman sitting sideways on the lower exit curve of a real polished stainless-steel spiral slide in a bare concrete courtyard. She wears a cobalt-blue leather jumpsuit with exaggerated folded sleeves, a fitted waist and tapered trousers, paired with butter-yellow pointed pumps. One knee is drawn toward her chest, the other leg extends diagonally toward the lower corner; one hand grips the rolled steel rim. Direct, composed eye contact. The curved slide rises behind her shoulder and exits the top edge, creating a sweeping metallic arc without enclosing the image like a border. Low camera position, 35mm full-frame lens, f/8, sharp face, garment seams and shoes. Hard direct on-camera flash, ambient daylight underexposed by 1.5 stops, crisp shadows beneath the jaw and sleeves, bright localized flash reflections on steel with fine directional scratches. Real leather grain, compressed folds at elbows and hips, visible stitching, natural skin pores and a subtle moist sheen, no skin smoothing. Cobalt blue, butter yellow and cool brushed silver palette. Vertical 2:3, tight full-bleed framing edge-to-edge; figure and slide occupy the entire composition, no empty top margin. No text, no typography, no logos, no watermark, no borders, no neon, no futuristic scenery.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-06-slot-02-high-fashion-flash-photography-campa/source.png",
+    "final_image": "factory/runs/2027-01-06-slot-02-high-fashion-flash-photography-campa/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-06-slot-02-high-fashion-flash-photography-campa.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-06-slot-02-high-fashion-flash-photography-campa.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Fashion и рекламные кампейны в ИИ",
+    "target_url": "https://musya.app/p/2027-01-06-slot-02-high-fashion-flash-photography-campa?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-06-slot-02-high-fashion-flash-photography-campa",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2027-01-01T00:31:39.315Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2027-01-01T00:31:39.315Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-06",
+    "slot_index": 2,
+    "planned_at_local": "2027-01-06T15:20:00",
+    "pillar": "Мода",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "source": "Pinterest public global search",
+    "global_query": "high fashion flash photography campaign",
+    "global_search_report": "factory/runs/2027-01-06-slot-02-high-fashion-flash-photography-campa/research.json",
+    "date_range": "2027-01-01",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyWHf3RcsrKrNzNkVOlaydVD3FuMnEgk8QaynDsiV9kacCf/",
+        "image_url": "https://i.pinimg.com/474x/c3/b5/da/c3b5da0d07c3d97fd9c1c2fd6545121a.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "c3b5da0d07c3d97fd9c1c2fd6545121a",
+        "notes": "Фото 1: прямая вспышка выделяет лицо и складки коричневой кожи на более темном фоне улицы. Низкая точка камеры усиливает согнутую позу, красные туфли завершают композицию."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyLls0F8AGwA1bR8fVfe882bPUA3L0DF1ITX6M6zw6_6gLi/",
+        "image_url": "https://i.pinimg.com/474x/50/df/fa/50dffa92746c2566c80876c7b0109ee6.jpg",
+        "search_rank": 4,
+        "public_saves": null,
+        "image_key": "50dffa92746c2566c80876c7b0109ee6",
+        "notes": "Фото 2: вытянутая рука и согнутая нога создают ломаную диагональ внутри деревянного портала. Теплые лампы ведут взгляд в глубину, мелкие блики проявляют фактуру черного платья."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxUC5Zb9AaVDKYKcwsY2FHtca0Ax_85w9pK1KD3gd10KXGz/",
+        "image_url": "https://i.pinimg.com/474x/5a/ed/c4/5aedc45bfa8ac4c56dbaeeb311f27c5f.jpg",
+        "search_rank": 8,
+        "public_saves": null,
+        "image_key": "5aedc45bfa8ac4c56dbaeeb311f27c5f",
+        "notes": "Фото 3: резкая центральная фигура окружена расходящимися красными и белыми световыми полосами. Блики на темном платье и мокром асфальте связывают передний план с фоном."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShyWHf3RcsrKrNzNkVOlaydVD3FuMnEgk8QaynDsiV9kacCf/",
+      "image_url": "https://i.pinimg.com/474x/c3/b5/da/c3b5da0d07c3d97fd9c1c2fd6545121a.jpg",
+      "search_rank": 2,
+      "public_saves": null,
+      "image_key": "c3b5da0d07c3d97fd9c1c2fd6545121a"
+    },
+    "transferred_features": [
+      "Свет: жесткая фронтальная вспышка, яркий передний план и приглушенный фон.",
+      "Композиция: низкая камера, выразительные сгибы тела и плотное заполнение кадра.",
+      "Фактура: естественные заломы кожи, отчетливые швы и живая микрофактура лица."
+    ],
+    "deliberate_changes": [
+      "Городской тротуар заменен стальной винтовой горкой в бетонном дворе.",
+      "Вместо позы на корточках героиня сидит боком на нижнем изгибе желоба.",
+      "Коричневый жакет и красные туфли заменены кобальтовым кожаным комбинезоном и сливочно-желтыми лодочками."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2027-01-01T00:30:04.970Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2027-01-01T00:30:58.560Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2027-01-01T00:31:19.467Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2027-01-01T00:31:37.746Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2027-01-01T00:31:39.182Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2027-01-01T00:31:39.315Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2027-01-01T00:31:39.315Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

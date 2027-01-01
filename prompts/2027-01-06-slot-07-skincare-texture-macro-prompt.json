@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-06-slot-07-skincare-texture-macro-prompt",
+  "title": "Бьюти-макро: бирюзовые капли геля на веснушках",
+  "description": "Прозрачные бирюзовые капли лежат на веснушчатой коже, как линзы, и увеличивают поры. Жесткая вспышка рисует влажный блеск, внутри пузырьки воздуха, в тенях холодный голубой. Beauty macro, уходовая косметика, текстура кожи.",
+  "promptTeaser": "Бирюзовые капли геля на веснушчатом плече, как линзы над пористым ландшафтом. Макро 100 мм, прямая вспышка в...",
+  "hiddenCharsCount": 168,
+  "prompt": "Бирюзовые капли геля на веснушчатом плече, как линзы над пористым ландшафтом. Макро 100 мм, прямая вспышка в лоб, влажные блики на каждой поре, пузырьки воздуха внутри капель, преломление веснушек. Кожа заполняет кадр, холодный голубой отсвет в тенях, пушок и поры без ретуши.",
+  "category": "beauty_macro",
+  "categoryLabel": "Beauty",
+  "model": "Nano Banana Pro",
+  "board": "Beauty-макро и косметика в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-06-slot-07-skincare-texture-macro-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-06-slot-07-skincare-texture-macro-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "макро текстура кожи",
+    "гелевые капли на коже",
+    "бьюти фотография крупным планом",
+    "веснушки и поры макро",
+    "musya gpt"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Мягкий свет окна",
+      "append": "Замени жесткую вспышку на мягкий боковой свет из большого окна, блики на каплях сделай округлыми и широкими."
+    },
+    {
+      "slot": "palette",
+      "label": "Розовый гель",
+      "append": "Замени бирюзовый цвет капель на прозрачный клубнично-розовый, а холодный отсвет в тенях оставь голубым."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани тон кожи, веснушки и форму плеча с прикрепленного фото, капли геля размести на этой коже."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-06-slot-07-skincare-texture-macro-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2027-01-06-slot-07-skincare-texture-macro-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-06-slot-07-skincare-texture-macro-prompt.json",
+  "publishedAt": "2027-01-06T13:35:00"
+}

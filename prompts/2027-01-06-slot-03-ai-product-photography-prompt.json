@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-06-slot-03-ai-product-photography-prompt",
+  "title": "Предметный люкс: вишневый гребень на фарфоре",
+  "description": "Вишневый гребень пересекает складки молочного фарфора над мелкой водой. Теплый боковой свет оставляет красный отсвет и полосы каустики. Предметная фотосессия аксессуаров, идея для рекламного натюрморта и журнального кадра.",
+  "promptTeaser": "Вишневый гребень лежит мостом на фарфоровой гармошке, а вода рисует под зубцами дрожащие полосы. Предметный люкс...",
+  "hiddenCharsCount": 244,
+  "prompt": "Вишневый гребень лежит мостом на фарфоровой гармошке, а вода рисует под зубцами дрожащие полосы. Предметный люкс в молочно-красной гамме, складки уходят за края. Формат 2:3, плотный кадр без пустого верха. Жесткий теплый свет слева сверху, оптика 100 мм, f/11. Полупрозрачный ацетат, матовый фарфор, капли и водяная каустика. Без текста, рамок и логотипов.",
+  "category": "product_ecom",
+  "categoryLabel": "Предметная фотосессия",
+  "model": "Nano Banana Pro",
+  "board": "Нейрофотосессия товаров · WB и Ozon",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-06-slot-03-ai-product-photography-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-06-slot-03-ai-product-photography-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "предметная фотосессия аксессуаров",
+    "рекламный натюрморт с гребнем",
+    "водяная каустика в фотографии",
+    "красный ацетат и белый фарфор",
+    "люксовая фотография предметов"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Прямая вспышка",
+      "append": "Замени теплый боковой свет жесткой прямой вспышкой у камеры; сохрани четкие блики на каплях и короткую тень за гребнем."
+    },
+    {
+      "slot": "palette",
+      "label": "Медовый ацетат",
+      "append": "Замени вишневый цвет гребня на прозрачный медово-янтарный; сохрани молочный фарфор и натуральный цвет воды."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Замени гребень предметом с прикрепленного фото, сохрани его форму, пропорции и материал; расположи на фарфоровых складках без надписей и логотипов."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-06-slot-03-ai-product-photography-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2027-01-06-slot-03-ai-product-photography-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-06-slot-03-ai-product-photography-prompt.json",
+  "publishedAt": "2027-01-06T20:25:00"
+}

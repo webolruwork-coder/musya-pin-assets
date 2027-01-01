@@ -1,0 +1,194 @@
+{
+  "version": 2,
+  "id": "2027-01-06-slot-10-cinematic-character-portrait-prompt",
+  "created_at": "2027-01-01T00:30:05.022Z",
+  "updated_at": "2027-01-01T00:37:24.453Z",
+  "status": "hosted",
+  "search": {
+    "query": "cinematic character portrait prompt",
+    "global_query": "cinematic character portrait prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwC3ej8T3XV8v-nOkT0Yem_Qy0HubwqT31UPObCRa0btc2_aA/"
+    ],
+    "reference_fingerprints": [
+      "e838bdd0cbfdd67a9cf40260360a3871b9db8856c95f33645b99be4ae7247274"
+    ],
+    "pattern_summary": "Кинопортрет снизу на гладком одноцветном градиенте: жесткий боковой ключ, холодный контровой свет, честная микрофактура кожи и плотная обрезка без полей."
+  },
+  "content": {
+    "prompt_ru": "Она вернулась с шторма и молчит, а в глазах еще гуляет гроза. Кинопортрет капитанши в желтом дождевике, фотосессия снизу, лицо в каплях морской воды. Жесткий ключ слева, холодный контровой свет справа, фон - гладкий градиент от бирюзы к чернильной зелени. Поры, соль в морщинах, влажный блеск, 85 мм, плотный кадр.",
+    "title_ru": "Кинопортрет капитанши в желтом дождевике",
+    "description_ru": "Пожилая капитанша в глянцевом желтом дождевике смотрит сверху вниз на фоне бирюзово-зеленого градиента. Капли воды и соль в морщинах ловят жесткий свет слева. Cinematic character portrait, editorial для афиши и обложки.",
+    "keywords_ru": [
+      "кинематографичный портрет персонажа",
+      "портрет пожилой женщины капитана",
+      "желтый дождевик editorial",
+      "портрет с жесткой вспышкой и контровым светом",
+      "musya gpt"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Закатный контровой свет",
+        "append": "Замени холодный правый контровой свет на теплый закатный янтарный, оставь жесткий левый ключ и влажные блики на коже."
+      },
+      {
+        "slot": "palette",
+        "label": "Градиент в терракоту",
+        "append": "Замени бирюзово-зеленый фон на гладкий градиент от терракоты к темному шоколаду, дождевик оставь желтым."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани черты лица, тон кожи и прическу с прикрепленного фото, не сглаживай поры, перенеси образ в этот кадр."
+      }
+    ],
+    "image_prompt_en": "Cinematic character portrait of a weathered elderly sea captain woman in her late 60s, shot from a low angle, returning from a storm. She wears a glossy saturated yellow PVC oilskin raincoat with a high collar and wet hood pushed back, silver wind-blown hair plastered with seawater. Honest skin micro-texture: visible pores, deep crow's feet with dried salt crystals, fine wrinkles, wet specular sheen, beads of seawater running down her cheekbones and jaw. Steely squinting gaze slightly above the lens. Background: perfectly smooth seamless gradient from luminous turquoise at the top to deep ink-green at the bottom. Lighting: hard direct key light from camera-left with crisp shadow edges, thin cool cyan rim light from camera-right tracing the cheekbone and hood edge, subtle fill, glossy highlights on the wet raincoat. 85mm portrait lens at f/2.8, sharp eyes, shallow depth of field, fine film grain. Tight full-bleed crop from head to mid-chest, face fills two thirds of the frame, diagonal shoulders. Vertical 2:3, edge-to-edge framing. NO text, NO typography, NO logos, NO watermark, NO frame, NO empty top margin, no plastic smoothed skin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-06-slot-10-cinematic-character-portrait-prompt/source.png",
+    "final_image": "factory/runs/2027-01-06-slot-10-cinematic-character-portrait-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-06-slot-10-cinematic-character-portrait-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-06-slot-10-cinematic-character-portrait-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "ИИ-фотосессии и портреты",
+    "target_url": "https://musya.app/p/2027-01-06-slot-10-cinematic-character-portrait-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-06-slot-10-cinematic-character-portrait-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2027-01-01T00:37:24.453Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2027-01-01T00:37:24.453Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-06",
+    "slot_index": 10,
+    "planned_at_local": "2027-01-06T22:15:00",
+    "pillar": "Портрет",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2027-01-05-slot-01-cinematic-character-portrait-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "cinematic character portrait prompt",
+    "global_search_report": "factory/runs/2027-01-06-slot-10-cinematic-character-portrait-prompt/research.json",
+    "date_range": "2026-12-31",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxUk8E0EvAQ4eiTahnkyAcjOx0s4LrcdgkFEpKzSFlviwg9YA/",
+        "image_url": "https://i.pinimg.com/474x/1e/9b/c2/1e9bc2d3b569fee53c90991bb8c87beb.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "1e9bc2d3b569fee53c90991bb8c87beb",
+        "notes": "Фото 1: чистый character sheet на светлом фоне с ровным мягким светом, сетка из нескольких ракурсов и подписи. Это справочная раскладка без драматургии, кадр не годится для обложки пина."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzw5PipbhYDGsqnIR5jz2zU3U22HgX1326MdyIuzQChGfX8/",
+        "image_url": "https://i.pinimg.com/474x/e5/84/8a/e5848ad4b581b889188d70bafb605a79.jpg",
+        "search_rank": 3,
+        "public_saves": null,
+        "image_key": "e5848ad4b581b889188d70bafb605a79",
+        "notes": "Фото 2: текстовая карточка с длинным промптом на сером фоне. Визуального приема нет, только типографика, поэтому я его игнорирую."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwC3ej8T3XV8v-nOkT0Yem_Qy0HubwqT31UPObCRa0btc2_aA/",
+        "image_url": "https://i.pinimg.com/474x/88/b6/d1/88b6d14b86f4f081bd225096de7ad954.jpg",
+        "search_rank": 5,
+        "public_saves": null,
+        "image_key": "88b6d14b86f4f081bd225096de7ad954",
+        "notes": "Фото 3: крупный портрет снизу на гладком градиенте от оранжевого к красному. Жесткий левый ключ, тонкий контровой свет по скуле, честные поры и щетина, плотная обрезка по плечам, взгляд с прищуром."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwC3ej8T3XV8v-nOkT0Yem_Qy0HubwqT31UPObCRa0btc2_aA/",
+      "image_url": "https://i.pinimg.com/474x/88/b6/d1/88b6d14b86f4f081bd225096de7ad954.jpg",
+      "search_rank": 5,
+      "public_saves": null,
+      "image_key": "88b6d14b86f4f081bd225096de7ad954"
+    },
+    "transferred_features": [
+      "Жесткий боковой ключ слева и тонкий контровой свет справа на одноцветном градиентном фоне",
+      "Низкая точка фотосессии, плотный кадр от края до края, лицо занимает две трети высоты, диагональ плеч",
+      "Микрофактура кожи с порами, сухой матовый фон против влажного блеска лица и глянцевого материала одежды"
+    ],
+    "deliberate_changes": [
+      "Вместо лысого мужчины в поло: пожилая капитанша в глянцевом желтом дождевике после шторма. Оранжевый градиент заменен на бирюзово-чернильный, сухая кожа стала мокрой от морских капель и соли, сюжет стал кинематографичным."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2027-01-01T00:30:05.022Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2027-01-01T00:36:49.981Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2027-01-01T00:37:13.978Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2027-01-01T00:37:22.979Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2027-01-01T00:37:24.319Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2027-01-01T00:37:24.453Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2027-01-01T00:37:24.453Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

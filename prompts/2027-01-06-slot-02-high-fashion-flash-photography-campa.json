@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-06-slot-02-high-fashion-flash-photography-campa",
+  "title": "Fashion-кампания: кобальтовая кожа на стальной горке",
+  "description": "Кобальтовый кожаный комбинезон собирается в складки на изгибе стальной горки. Желтые лодочки вытянуты по диагонали, прямая вспышка проявляет швы и царапины металла. Модная рекламная фотография для подборки смелых образов.",
+  "promptTeaser": "Кобальтовая кожа скользит по стальной спирали: модная героиня превращает горку в подиум. Она сидит боком, прижав...",
+  "hiddenCharsCount": 245,
+  "prompt": "Кобальтовая кожа скользит по стальной спирали: модная героиня превращает горку в подиум. Она сидит боком, прижав колено к груди; желтые лодочки режут диагональ. Низкая камера, 35 мм, жесткая вспышка в лоб, фон темнее на полтора стопа. Видны поры, швы, заломы кожи и царапины стали. Вертикаль 2:3, кадр заполнен до краев, без пустого верха, рамок и надписей.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-06-slot-02-high-fashion-flash-photography-campa.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-06-slot-02-high-fashion-flash-photography-campa.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "модная фотосессия со вспышкой",
+    "кобальтовый кожаный комбинезон",
+    "рекламная фотография одежды",
+    "желтые туфли лодочки",
+    "модный образ на стальной горке"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Вспышка на закате",
+      "append": "Сохрани жесткую вспышку в лоб, добавь теплый закатный свет по краю волос и стали; фон оставь темнее героини."
+    },
+    {
+      "slot": "palette",
+      "label": "Вишневая кожа",
+      "append": "Замени кобальтовый цвет комбинезона на темно-вишневый, сохрани желтые лодочки и холодный серебристый металл."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность взрослого человека с прикрепленного фото, оставь позу на горке, кожаный комбинезон и низкую точку камеры."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-06-slot-02-high-fashion-flash-photography-campa?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-06-slot-02-high-fashion-flash-photography-campa",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-06-slot-02-high-fashion-flash-photography-campa.json",
+  "publishedAt": "2027-01-06T15:20:00"
+}

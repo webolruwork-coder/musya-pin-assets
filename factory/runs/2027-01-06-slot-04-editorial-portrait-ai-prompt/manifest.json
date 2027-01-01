@@ -1,0 +1,194 @@
+{
+  "version": 2,
+  "id": "2027-01-06-slot-04-editorial-portrait-ai-prompt",
+  "created_at": "2027-01-01T00:30:04.986Z",
+  "updated_at": "2027-01-01T00:33:06.051Z",
+  "status": "hosted",
+  "search": {
+    "query": "editorial portrait AI prompt",
+    "global_query": "editorial portrait AI prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShz1rsPC1jXGDboRnFnrKedTbxVcxOkyjzEpimuyr78ZvuAl7A/"
+    ],
+    "reference_fingerprints": [
+      "1537e6cf9b9c6467f0315cad6b1bb1c73ae520f3298948de93e3f7ad1ab0d93b"
+    ],
+    "pattern_summary": "Тональный монохром: черная фактурная оболочка вокруг лица на насыщенном бордовом фоне, диагональ плеч и наклон головы, плотное кадрирование от края до края, свет подчеркивает микрофактуру кожи."
+  },
+  "content": {
+    "prompt_ru": "Черный мех как живая тень вокруг лица на густо-бордовом фоне. Портрет, 85 мм, жесткая прямая вспышка чуть выше оси, резкая тень за плечом на лаковой стене. Честная кожа с порами и влажным блеском на скулах, веснушки, выбеленные брови, глянцевые губы цвета черной вишни, хромированная серьга-овал. Ворсинки меха с бликами на кончиках, кадр 2:3 впритык.",
+    "title_ru": "Fashion-портрет в капюшоне из черного меха",
+    "description_ru": "На густо-бордовой лаковой стене лицо в черном меховом капюшоне освещено прямой вспышкой: видны поры, влажный блеск скул, веснушки и хромированная серьга. Fashion editorial, бьюти-портрет для обложки и мудборда.",
+    "keywords_ru": [
+      "editorial портрет на бордовом фоне",
+      "fashion портрет с вспышкой",
+      "черный мех капюшон фотосессия",
+      "бьюти портрет текстура кожи",
+      "musya gpt"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Вечерний контровой свет",
+        "append": "Замени прямую вспышку на теплый вечерний контровой свет с янтарной каймой по ворсинкам меха и мягким заполнением спереди."
+      },
+      {
+        "slot": "palette",
+        "label": "Кобальтовый фон",
+        "append": "Замени бордовую стену на глянцевый кобальтово-синий фон, мех оставь черным, губы сделай темно-синими."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность и черты лица с прикрепленного фото, перенеси на нее меховой капюшон, свет и бордовый фон."
+      }
+    ],
+    "image_prompt_en": "Vertical 2:3 full-bleed editorial beauty portrait, tight crop edge to edge, no empty margins. A young woman with bleached eyebrows, natural freckles and honest skin micro-texture with visible pores and dewy wet sheen on cheekbones, wearing a sculptural hood of long-pile black Mongolian lamb fur that frames her face; glossy black-cherry lips with a thick gloss swatch, one oval chrome earring. Shoulders on a diagonal, head tilted slightly against it, direct gaze into lens. Deep oxblood burgundy lacquered wall behind her. Lighting: hard direct on-camera flash slightly above the lens axis, crisp small shadow of the shoulder on the glossy wall, specular highlights on forehead, nose and lips, individual fur strands catching bright rim glints at the tips, falloff to dark vignette at the corners. Shot on 85mm f/2.8, sharp focus on the eyes, subtle film grain, tonal black on red palette. Fashion magazine cover quality, no plastic skin smoothing. NO text, NO typography, NO logos, NO watermark, NO frame, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-06-slot-04-editorial-portrait-ai-prompt/source.png",
+    "final_image": "factory/runs/2027-01-06-slot-04-editorial-portrait-ai-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-06-slot-04-editorial-portrait-ai-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-06-slot-04-editorial-portrait-ai-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "ИИ-фотосессии и портреты",
+    "target_url": "https://musya.app/p/2027-01-06-slot-04-editorial-portrait-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-06-slot-04-editorial-portrait-ai-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2027-01-01T00:33:06.051Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2027-01-01T00:33:06.051Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-06",
+    "slot_index": 4,
+    "planned_at_local": "2027-01-06T07:10:00",
+    "pillar": "Портрет",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2027-01-03-slot-01-editorial-portrait-ai-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "editorial portrait AI prompt",
+    "global_search_report": "factory/runs/2027-01-06-slot-04-editorial-portrait-ai-prompt/research.json",
+    "date_range": "2026-12-29",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzx790e8pIcd4VNMW0G_dT-FdNBEQIbfZ5MeqQTX056ggdXMA/",
+        "image_url": "https://i.pinimg.com/474x/d3/10/65/d31065cadec9b6853a7e7b3571cdbd60.jpg",
+        "search_rank": 4,
+        "public_saves": null,
+        "image_key": "d31065cadec9b6853a7e7b3571cdbd60",
+        "notes": "Фото 1: низкий ключ, теплый боковой свет слева лепит скулу и нос, правая половина лица уходит в мягкую тень. Длинные темные волосы сливаются с черным жакетом, фон глубокого бордового цвета с виньеткой, голова повернута через плечо, в ухе маленькое серебряное кольцо как единственный холодный блик."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzEpZhjMA2Eb3MYeyIIuOPUNeHZ5Gr-bZ4tYq8jGFFvuuuNTA/",
+        "image_url": "https://i.pinimg.com/474x/79/92/aa/7992aaae9129ad17c7b991e17e27282f.jpg",
+        "search_rank": 7,
+        "public_saves": null,
+        "image_key": "7992aaae9129ad17c7b991e17e27282f",
+        "notes": "Фото 2: более ровный мягкий бьюти-свет спереди, на коже влажный блеск на щеках и носу, графичная стрелка и глянцевые розовые губы. Черный платок и жакет образуют плотный силуэт на бордовом градиенте, плечи идут диагональю, голова наклонена навстречу ей."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShz1rsPC1jXGDboRnFnrKedTbxVcxOkyjzEpimuyr78ZvuAl7A/",
+        "image_url": "https://i.pinimg.com/474x/b1/5f/bf/b15fbf239ca23e0f92dd67fa4a0da10d.jpg",
+        "search_rank": 11,
+        "public_saves": null,
+        "image_key": "b15fbf239ca23e0f92dd67fa4a0da10d",
+        "notes": "Фото 3: самое плотное кадрирование, черная драпировка платка занимает почти всю верхнюю половину кадра и держит тональный монохром на красном. Мягкий теплый фронтальный свет выявляет складки ткани и поры, диагональ плеч и наклон головы дают динамику, взгляд прямо в кадр."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShz1rsPC1jXGDboRnFnrKedTbxVcxOkyjzEpimuyr78ZvuAl7A/",
+      "image_url": "https://i.pinimg.com/474x/b1/5f/bf/b15fbf239ca23e0f92dd67fa4a0da10d.jpg",
+      "search_rank": 11,
+      "public_saves": null,
+      "image_key": "b15fbf239ca23e0f92dd67fa4a0da10d"
+    },
+    "transferred_features": [
+      "Свет: направленный теплый ключ с мягким спадом в тень, фон темнеет к краям виньеткой",
+      "Композиция: плотный вертикальный кадр, диагональ плеч против наклона головы, лицо в верхней трети, силуэт занимает почти весь кадр",
+      "Фактура: черная тактильная ткань против лакового насыщенного бордо, живая кожа с порами и глянцем на губах"
+    ],
+    "deliberate_changes": [
+      "Вместо платка и жакета взят капюшон из длинноворсового черного меха, вместо мягкого света жесткая прямая вспышка с резкой тенью на лаковой стене, добавлены веснушки, выбеленные брови, губы цвета черной вишни и хромированная серьга-овал. Сохранен только принцип: черный тон на густом бордо, диагональ плеч, плотный кадр."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2027-01-01T00:30:04.986Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2027-01-01T00:32:19.988Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2027-01-01T00:32:46.941Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2027-01-01T00:33:04.491Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2027-01-01T00:33:05.917Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2027-01-01T00:33:06.051Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2027-01-01T00:33:06.051Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

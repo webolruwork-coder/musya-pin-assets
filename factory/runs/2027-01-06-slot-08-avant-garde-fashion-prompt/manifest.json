@@ -1,0 +1,194 @@
+{
+  "version": 2,
+  "id": "2027-01-06-slot-08-avant-garde-fashion-prompt",
+  "created_at": "2027-01-01T00:30:05.011Z",
+  "updated_at": "2027-01-01T00:36:12.898Z",
+  "status": "hosted",
+  "search": {
+    "query": "avant garde fashion prompt",
+    "global_query": "avant garde fashion prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShyZgfXsIJvEh_2W4t5_emlUB_oS574Nit_JhGOaVpLDVbtv/"
+    ],
+    "reference_fingerprints": [
+      "a2555bab40242ee3e310fd3fe07bcf2b3b025f3d13cdbcba21e6ff899af7acab"
+    ],
+    "pattern_summary": "Профиль в одиноком верхнем луче в дыму, круг света на полу, а стеклянные линзы на латексе превращают луч в каустику."
+  },
+  "content": {
+    "prompt_ru": "Силуэт в луче, который дробится о тысячи стеклянных капель. Авангардный fashion-кадр: женщина в профиль в плаще из черного латекса с вшитыми линзами-каплями, бритая голова. Один жесткий верхний прожектор, конус в густом зеленом дыму, на полу круг света с янтарной каустикой от линз. Блеск латекса, поры кожи, 85 мм, тугой полный кадр.",
+    "title_ru": "Avant-garde fashion: латексный плащ с линзами-каплями",
+    "description_ru": "В конусе верхнего прожектора темный профиль в латексном плаще, усыпанном стеклянными линзами. На полу в круге света дрожит янтарная каустика, воздух зеленоватый от дыма. Avant-garde fashion editorial, идея для журнальной фотосессии.",
+    "keywords_ru": [
+      "авангардная мода фото",
+      "fashion editorial в луче прожектора",
+      "латексный плащ стеклянные линзы",
+      "силуэт в профиль в дыму",
+      "musya gpt"
+    ],
+    "recommended_model": "Flux 1.1 Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Жесткая вспышка в лоб",
+        "append": "Замени верхний прожектор на жесткую прямую вспышку в лоб с резкой тенью на дымной стене, лицо в три четверти."
+      },
+      {
+        "slot": "palette",
+        "label": "Рубиновая каустика",
+        "append": "Замени янтарную каустику на глубокий рубиново-красный отблеск, дым сделай графитовым."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность и черты лица с прикрепленного фото, оставь профиль, плащ с линзами и луч света."
+      }
+    ],
+    "image_prompt_en": "Avant-garde fashion editorial, vertical 2:3, tight full-bleed framing edge to edge. A woman with a shaved head stands in strict profile, wearing a sculptural oversized black wet latex coat with hundreds of clear glass lens droplets sewn into the fabric. A single hard overhead spotlight cuts a visible cone through dense petrol-green haze. The cone pools into a bright circle on a pale floor, scattered with amber optical caustics refracted through the glass lenses. Deep near-black teal background falloff, crisp rim light on the latex, wet specular highlights, visible skin pores on the cheek and neck, subtle sweat sheen, fine dust particles in the beam. 85mm lens, f/2.8, low camera height, figure fills the frame from shoes to crown with no empty margins. Medium-format fashion campaign realism, natural skin, no plastic smoothing. NO text, NO typography, NO logo, NO watermark, NO frame, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-06-slot-08-avant-garde-fashion-prompt/source.png",
+    "final_image": "factory/runs/2027-01-06-slot-08-avant-garde-fashion-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-06-slot-08-avant-garde-fashion-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-06-slot-08-avant-garde-fashion-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Fashion и рекламные кампейны в ИИ",
+    "target_url": "https://musya.app/p/2027-01-06-slot-08-avant-garde-fashion-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-06-slot-08-avant-garde-fashion-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2027-01-01T00:36:12.898Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2027-01-01T00:36:12.898Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-06",
+    "slot_index": 8,
+    "planned_at_local": "2027-01-06T17:05:00",
+    "pillar": "Мода",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2027-01-06-slot-02-high-fashion-flash-photography-campa",
+    "source": "Pinterest public global search",
+    "global_query": "high fashion flash photography campaign",
+    "global_search_report": "factory/runs/2027-01-06-slot-08-avant-garde-fashion-prompt/research.json",
+    "date_range": "2027-01-01",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyLls0F8AGwA1bR8fVfe882bPUA3L0DF1ITX6M6zw6_6gLi/",
+        "image_url": "https://i.pinimg.com/474x/50/df/fa/50dffa92746c2566c80876c7b0109ee6.jpg",
+        "search_rank": 4,
+        "public_saves": null,
+        "image_key": "50dffa92746c2566c80876c7b0109ee6",
+        "notes": "Фото 1: низкая точка фотосессии и широкий угол вытягивают фигуру вдоль узкого коридора из темного дерева. Теплые бра и красная дорожка уводят перспективу вглубь, а блестки платья ловят точечные блики. Прием - глубина и теплый интерьерный свет, но свет мягкий и бытовой."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxUC5Zb9AaVDKYKcwsY2FHtca0Ax_85w9pK1KD3gd10KXGz/",
+        "image_url": "https://i.pinimg.com/474x/5a/ed/c4/5aedc45bfa8ac4c56dbaeeb311f27c5f.jpg",
+        "search_rank": 8,
+        "public_saves": null,
+        "image_key": "5aedc45bfa8ac4c56dbaeeb311f27c5f",
+        "notes": "Фото 2: четкая фигура в черной коже стоит на мокром асфальте, вокруг длинные красно-синие световые следы. Красные отражения в лужах и блеск кожи создают контраст, жест с перчаткой у глаза держит внимание. Прием - резкий силуэт на размытом движущемся фоне. Это близко к неоновому клише города."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyZgfXsIJvEh_2W4t5_emlUB_oS574Nit_JhGOaVpLDVbtv/",
+        "image_url": "https://i.pinimg.com/474x/94/e2/18/94e21808d91f301f41d8acf861dcf93b.jpg",
+        "search_rank": 12,
+        "public_saves": null,
+        "image_key": "94e21808d91f301f41d8acf861dcf93b",
+        "notes": "Фото 3: один жесткий верхний прожектор рисует в дымной темноте конус света. Фигура в профиль почти силуэт, внизу ровный светлый круг как сцена, вокруг глубокий зеленовато-черный фон. Прием - минимум элементов, вертикальный луч и графичный профиль. Надпись на кадре игнорирую."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShyZgfXsIJvEh_2W4t5_emlUB_oS574Nit_JhGOaVpLDVbtv/",
+      "image_url": "https://i.pinimg.com/474x/94/e2/18/94e21808d91f301f41d8acf861dcf93b.jpg",
+      "search_rank": 12,
+      "public_saves": null,
+      "image_key": "94e21808d91f301f41d8acf861dcf93b"
+    },
+    "transferred_features": [
+      "Свет: один жесткий верхний прожектор, конус в густом дыму, яркий круг на полу и глубокая тьма вокруг",
+      "Композиция: вертикальная фигура в профиль по центру, плотный полный кадр, свет падает строго сверху",
+      "Фактура: матовый дым, мокрый блеск латекса, стеклянные линзы и янтарная каустика на полу"
+    ],
+    "deliberate_changes": [
+      "Вместо темного силуэта с сумкой - женщина в профиль в латексном плаще с вшитыми стеклянными линзами-каплями. Луч дробится в них и бросает на пол янтарную каустику. Палитра: петрольный зеленый, черный и янтарь. Логотипов и надписей нет."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2027-01-01T00:30:05.011Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2027-01-01T00:35:26.617Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2027-01-01T00:35:54.373Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2027-01-01T00:36:11.307Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2027-01-01T00:36:12.755Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2027-01-01T00:36:12.898Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2027-01-01T00:36:12.898Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

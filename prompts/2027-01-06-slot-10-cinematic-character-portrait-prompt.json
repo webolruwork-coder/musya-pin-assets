@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-06-slot-10-cinematic-character-portrait-prompt",
+  "title": "Кинопортрет капитанши в желтом дождевике",
+  "description": "Пожилая капитанша в глянцевом желтом дождевике смотрит сверху вниз на фоне бирюзово-зеленого градиента. Капли воды и соль в морщинах ловят жесткий свет слева. Cinematic character portrait, editorial для афиши и обложки.",
+  "promptTeaser": "Она вернулась с шторма и молчит, а в глазах еще гуляет гроза. Кинопортрет капитанши в желтом дождевике...",
+  "hiddenCharsCount": 212,
+  "prompt": "Она вернулась с шторма и молчит, а в глазах еще гуляет гроза. Кинопортрет капитанши в желтом дождевике, фотосессия снизу, лицо в каплях морской воды. Жесткий ключ слева, холодный контровой свет справа, фон - гладкий градиент от бирюзы к чернильной зелени. Поры, соль в морщинах, влажный блеск, 85 мм, плотный кадр.",
+  "category": "ai_portraits",
+  "categoryLabel": "Портрет",
+  "model": "Nano Banana Pro",
+  "board": "ИИ-фотосессии и портреты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-06-slot-10-cinematic-character-portrait-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-06-slot-10-cinematic-character-portrait-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "кинематографичный портрет персонажа",
+    "портрет пожилой женщины капитана",
+    "желтый дождевик editorial",
+    "портрет с жесткой вспышкой и контровым светом",
+    "musya gpt"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Закатный контровой свет",
+      "append": "Замени холодный правый контровой свет на теплый закатный янтарный, оставь жесткий левый ключ и влажные блики на коже."
+    },
+    {
+      "slot": "palette",
+      "label": "Градиент в терракоту",
+      "append": "Замени бирюзово-зеленый фон на гладкий градиент от терракоты к темному шоколаду, дождевик оставь желтым."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани черты лица, тон кожи и прическу с прикрепленного фото, не сглаживай поры, перенеси образ в этот кадр."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-06-slot-10-cinematic-character-portrait-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-06-slot-10-cinematic-character-portrait-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-06-slot-10-cinematic-character-portrait-prompt.json",
+  "publishedAt": "2027-01-06T22:15:00"
+}

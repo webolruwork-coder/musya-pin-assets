@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-06-slot-08-avant-garde-fashion-prompt",
+  "title": "Avant-garde fashion: латексный плащ с линзами-каплями",
+  "description": "В конусе верхнего прожектора темный профиль в латексном плаще, усыпанном стеклянными линзами. На полу в круге света дрожит янтарная каустика, воздух зеленоватый от дыма. Avant-garde fashion editorial, идея для журнальной фотосессии.",
+  "promptTeaser": "Силуэт в луче, который дробится о тысячи стеклянных капель. Авангардный fashion-кадр: женщина в профиль в плаще...",
+  "hiddenCharsCount": 223,
+  "prompt": "Силуэт в луче, который дробится о тысячи стеклянных капель. Авангардный fashion-кадр: женщина в профиль в плаще из черного латекса с вшитыми линзами-каплями, бритая голова. Один жесткий верхний прожектор, конус в густом зеленом дыму, на полу круг света с янтарной каустикой от линз. Блеск латекса, поры кожи, 85 мм, тугой полный кадр.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-06-slot-08-avant-garde-fashion-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-06-slot-08-avant-garde-fashion-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "авангардная мода фото",
+    "fashion editorial в луче прожектора",
+    "латексный плащ стеклянные линзы",
+    "силуэт в профиль в дыму",
+    "musya gpt"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Жесткая вспышка в лоб",
+      "append": "Замени верхний прожектор на жесткую прямую вспышку в лоб с резкой тенью на дымной стене, лицо в три четверти."
+    },
+    {
+      "slot": "palette",
+      "label": "Рубиновая каустика",
+      "append": "Замени янтарную каустику на глубокий рубиново-красный отблеск, дым сделай графитовым."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность и черты лица с прикрепленного фото, оставь профиль, плащ с линзами и луч света."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-06-slot-08-avant-garde-fashion-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-06-slot-08-avant-garde-fashion-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-06-slot-08-avant-garde-fashion-prompt.json",
+  "publishedAt": "2027-01-06T17:05:00"
+}

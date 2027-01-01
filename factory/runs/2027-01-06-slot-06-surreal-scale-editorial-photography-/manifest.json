@@ -1,0 +1,190 @@
+{
+  "version": 2,
+  "id": "2027-01-06-slot-06-surreal-scale-editorial-photography-",
+  "created_at": "2027-01-01T00:30:04.998Z",
+  "updated_at": "2027-01-01T00:34:30.900Z",
+  "status": "hosted",
+  "search": {
+    "query": "surreal scale editorial photography prompt",
+    "global_query": "surreal scale editorial photography prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShzNECZv5gRrr91ZEUS4_WHV2CDUoCP9LOb6Dkx_T65Ly9Cy6A/"
+    ],
+    "reference_fingerprints": [
+      "b707264f69ab5cd63290c715cb6a12ff747e8fe9811bf50cb5503d59fb2aba9d"
+    ],
+    "pattern_summary": "Диагональный предмет, зажатый между острыми глыбами камня на холодном сером фоне, с мягким боковым светом. Крошечная человеческая фигурка дает сюрреалистичный масштаб."
+  },
+  "content": {
+    "prompt_ru": "Крошечная альпинистка в алом плаще штурмует жемчужину размером с валун. Жемчуг зажат по диагонали между четырьмя глыбами розовой каменной соли. Большой мягкий софтбокс слева, легкая прямая вспышка с камеры, влажный перламутровый блик, кристаллы соли с острыми гранями, холодный серый бесшовный фон, макро 85 мм, 2:3 от края до края.",
+    "title_ru": "Сюрреализм: альпинистка на жемчужине в соляных глыбах",
+    "description_ru": "Алая фигурка альпинистки карабкается по жемчужине-валуну, зажатой между розовых соляных глыб. Мягкий свет слева, влажный перламутровый блеск на холодном сером фоне. Surreal scale editorial, сюрреалистичная предметная фотография для рекламы и мудборда.",
+    "keywords_ru": [
+      "сюрреализм игра масштаба",
+      "жемчужина и соляные кристаллы",
+      "миниатюрная фигурка на предмете",
+      "editorial предметная фотография",
+      "musya gpt"
+    ],
+    "recommended_model": "Midjourney v7",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Жесткая вспышка в лоб",
+        "append": "Сделай основным светом жесткую прямую вспышку в лоб с резкими короткими тенями и влажным бликом на жемчужине, без софтбокса."
+      },
+      {
+        "slot": "palette",
+        "label": "Другой цвет плаща",
+        "append": "Замени алый плащ альпинистки на кислотно-лимонный, а соль оставь бледно-розовой."
+      },
+      {
+        "slot": "scale",
+        "label": "Другой предмет-гигант",
+        "append": "Замени жемчужину на гигантскую каплю жидкого стекла с оптической каустикой, остальную композицию сохрани."
+      }
+    ],
+    "image_prompt_en": "Surreal scale editorial still life, vertical 2:3, tight full-bleed framing edge to edge. A boulder-sized lustrous white-pink pearl wedged diagonally between four jagged blocks of raw pink rock salt that enter the frame from the four corners. On the pearl surface a tiny 1:20 scale woman figure in a glossy lacquered scarlet raincoat and hood climbs with a miniature ice axe and rope, her small shadow falling on the nacre. Lighting: one huge soft box key from upper left creating broad gradients on the pearl, plus a subtle on-camera direct flash fill that adds a crisp wet specular highlight and faint iridescent orchid and pale blue overtones. Tactile detail: pearl nacre micro-ripples with a thin wet sheen, salt crystals with sharp translucent facets and chalky grain, tiny salt dust on the climber's boots. Seamless cool light-gray gradient background, no horizon, no floor visible. 85mm macro lens, f/8, sharp focus across the pearl and the figure, true-to-life color, premium editorial retouching that keeps real micro texture. NO text, NO typography, NO logo, NO watermark, NO frame, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-06-slot-06-surreal-scale-editorial-photography-/source.png",
+    "final_image": "factory/runs/2027-01-06-slot-06-surreal-scale-editorial-photography-/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-06-slot-06-surreal-scale-editorial-photography-.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-06-slot-06-surreal-scale-editorial-photography-.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Концептуальный AI-арт и постеры",
+    "target_url": "https://musya.app/p/2027-01-06-slot-06-surreal-scale-editorial-photography-?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=concept_art&utm_content=2027-01-06-slot-06-surreal-scale-editorial-photography-",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2027-01-01T00:34:30.900Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2027-01-01T00:34:30.900Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-06",
+    "slot_index": 6,
+    "planned_at_local": "2027-01-06T11:50:00",
+    "pillar": "Сюрреализм",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-29-slot-03-ai-product-photography-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "AI product photography prompt",
+    "global_search_report": "factory/runs/2027-01-06-slot-06-surreal-scale-editorial-photography-/research.json",
+    "date_range": "2026-12-25",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShziM-pmcePfjF4xHwmm0pnowYDTwH-Ix2uF-pmtomVYm4F_YA/",
+        "image_url": "https://i.pinimg.com/474x/8c/e6/1f/8ce61f483ec8e0ef5f7ca9440b9291f8.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "8ce61f483ec8e0ef5f7ca9440b9291f8",
+        "notes": "Фото 1: инфографика-сетка из 20 мини-кадров до/после с одним темно-зеленым флаконом. Прием информационный, без единого сильного кадра: нет драматичного света и цельной композиции, переносить нечего."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShywJbgOv-bYzcfJMZ3Ktfqt1acHJx7Vims2u41_mhHweNAn/",
+        "image_url": "https://i.pinimg.com/474x/9f/35/6d/9f356dc97573b82c0f06de1942a1ff65.jpg",
+        "search_rank": 22,
+        "public_saves": null,
+        "image_key": "9f356dc97573b82c0f06de1942a1ff65",
+        "notes": "Фото 2: флакон во фростовом стекле парит по диагонали в облаке цитрусов и брызг на желтом градиенте. Приемы: эффект левитации, мягкий софтбокс, глянцевые блики на капле, монохромный теплый фон."
+      },
+      {
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzNECZv5gRrr91ZEUS4_WHV2CDUoCP9LOb6Dkx_T65Ly9Cy6A/",
+        "image_url": "https://i.pinimg.com/474x/ec/8f/aa/ec8faa904ffb5655b95d0fbf5a7a9254.jpg",
+        "search_rank": 23,
+        "public_saves": null,
+        "image_key": "ec8faa904ffb5655b95d0fbf5a7a9254",
+        "notes": "Фото 3: синий флакон наискось зажат между четырьмя острыми глыбами белого известняка на холодном сером градиенте. Приемы: диагональ, крупный мягкий боковой ключ слева, меловая микрофактура камня, один яркий цветовой акцент, предмет в центре без лишних деталей."
+      }
+    ],
+    "selected_reference": {
+      "url": "https://www.pinterest.com/pin/e1_AfqPShzNECZv5gRrr91ZEUS4_WHV2CDUoCP9LOb6Dkx_T65Ly9Cy6A/",
+      "image_url": "https://i.pinimg.com/474x/ec/8f/aa/ec8faa904ffb5655b95d0fbf5a7a9254.jpg",
+      "search_rank": 23,
+      "public_saves": null,
+      "image_key": "ec8faa904ffb5655b95d0fbf5a7a9254"
+    },
+    "transferred_features": [
+      "Крупный мягкий боковой ключ слева плюс слабая фронтальная подсветка, холодный серый бесшовный градиент без горизонта",
+      "Центральный предмет по диагонали, зажатый между четырьмя рваными глыбами по углам кадра, плотное полнокадровое кадрирование",
+      "Контраст гладкой глянцевой поверхности и шершавой кристаллической породы, один насыщенный цветовой акцент"
+    ],
+    "deliberate_changes": [
+      "Флакон заменен жемчужиной размером с валун, а известняк на глыбы розовой каменной соли. Добавлена крошечная альпинистка в алом плаще для игры масштаба. К мягкому ключу добавлена легкая прямая вспышка, чтобы на жемчуге вспыхнул влажный блик."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2027-01-01T00:30:04.998Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2027-01-01T00:33:42.045Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2027-01-01T00:34:08.964Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2027-01-01T00:34:29.388Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2027-01-01T00:34:30.769Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2027-01-01T00:34:30.900Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2027-01-01T00:34:30.900Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

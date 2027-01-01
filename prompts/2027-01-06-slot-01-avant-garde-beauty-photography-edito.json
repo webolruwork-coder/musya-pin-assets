@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-06-slot-01-avant-garde-beauty-photography-edito",
+  "title": "Бьюти-портрет с гребнями сиреневого крема",
+  "description": "Три гребня сиреневого крема огибают скулу, у виска блестит хромированная лопатка. Жесткий боковой свет проявляет поры и борозды на сливовом фоне. Авангардная бьюти-фотография для мудборда макияжа и журнального эдиториала.",
+  "promptTeaser": "Сиреневый крем застыл на скуле тремя гребнями, словно миниатюрная волна на теплой коже. Авангардный...",
+  "hiddenCharsCount": 239,
+  "prompt": "Сиреневый крем застыл на скуле тремя гребнями, словно миниатюрная волна на теплой коже. Авангардный бьюти-портрет: рука с хромированной лопаткой у виска, сливовый фон. Вертикаль 2:3, лицо заполняет кадр до краев, без полей. Жесткий свет сверху слева, 100 мм макро; поры, влажный блеск, густые борозды крема. Без текста, рамок и логотипов.",
+  "category": "beauty_macro",
+  "categoryLabel": "Beauty",
+  "model": "Nano Banana Pro",
+  "board": "Beauty-макро и косметика в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-06-slot-01-avant-garde-beauty-photography-edito.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-06-slot-01-avant-garde-beauty-photography-edito.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "авангардная бьюти фотография",
+    "скульптурный макияж кремом",
+    "сиреневый макияж крупным планом",
+    "журнальный портрет с жестким светом",
+    "текстура косметики на коже"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Прямая вспышка",
+      "append": "Замени верхний боковой свет жесткой прямой вспышкой в лоб, сохрани четкие блики на креме и видимые поры."
+    },
+    {
+      "slot": "palette",
+      "label": "Фисташковый крем",
+      "append": "Замени сиреневый крем на фисташковый, а сливовый фон на глубокий шоколадный; сохрани теплый тон кожи."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани черты лица, тон кожи и цвет глаз человека с прикрепленного фото; добавь три гребня крема на скуле и лопатку у виска."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-06-slot-01-avant-garde-beauty-photography-edito?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2027-01-06-slot-01-avant-garde-beauty-photography-edito",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-06-slot-01-avant-garde-beauty-photography-edito.json",
+  "publishedAt": "2027-01-06T10:15:00"
+}

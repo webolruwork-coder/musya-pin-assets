@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-06-slot-09-liquid-glass-3d-prompt",
+  "title": "3D-портрет стеклянного зайца с янтарной начинкой",
+  "description": "Прозрачный 3D-заяц из жидкого стекла с янтарной начинкой смотрит из чернильной темноты. Жесткая вспышка рисует каустику на щеках, хромированный ошейник и глянцевый черный нос. Stylized 3D, предметный люкс для Pinterest.",
+  "promptTeaser": "Стеклянный заяц, внутри которого плавится янтарь: 3D-винил в черной пустоте. Жесткая прямая вспышка в лоб...",
+  "hiddenCharsCount": 203,
+  "prompt": "Стеклянный заяц, внутри которого плавится янтарь: 3D-винил в черной пустоте. Жесткая прямая вспышка в лоб, влажные блики на жидком стекле, каустика на щеках, хромированный ошейник, глянцевый черный нос, микроцарапины и пыль на поверхности. Плотный крупный план от края до края, 85 мм, формат 2:3, без текста.",
+  "category": "3d_liquid_glass",
+  "categoryLabel": "3D и материалы",
+  "model": "Nano Banana Pro",
+  "board": "3D и Liquid Glass промпты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-06-slot-09-liquid-glass-3d-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-06-slot-09-liquid-glass-3d-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "жидкое стекло 3D",
+    "3D персонаж из стекла",
+    "коллекционная виниловая фигурка",
+    "каустика и хром рендер",
+    "musya gpt"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Холодный контровой свет",
+      "append": "Добавь холодный голубой контровой свет по краю ушей и оставь жесткую вспышку спереди."
+    },
+    {
+      "slot": "palette",
+      "label": "Другой цвет начинки",
+      "append": "Замени янтарную начинку на ядовито-зеленый гель с яркой каустикой."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани форму и черты персонажа или предмета с прикрепленного фото, превратив его в жидкое стекло."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-06-slot-09-liquid-glass-3d-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2027-01-06-slot-09-liquid-glass-3d-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-06-slot-09-liquid-glass-3d-prompt.json",
+  "publishedAt": "2027-01-06T18:45:00"
+}
