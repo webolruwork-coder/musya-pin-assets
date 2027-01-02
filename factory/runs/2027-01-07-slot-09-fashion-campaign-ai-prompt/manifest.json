@@ -1,0 +1,194 @@
+{
+  "version": 2,
+  "id": "2027-01-07-slot-09-fashion-campaign-ai-prompt",
+  "created_at": "2027-01-02T00:30:05.505Z",
+  "updated_at": "2027-01-02T12:31:48.156Z",
+  "status": "hosted",
+  "search": {
+    "query": "fashion campaign AI prompt",
+    "global_query": "fashion campaign AI prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwyl5HQMxLcd8dM6LdXN1YWvxi2JdNOcFa3rGepnSfec_4C/"
+    ],
+    "reference_fingerprints": [
+      "e2552184e3b9a0c8354e035e302f0fa4e062252f252a9ce8ec316cf6a25a85cf"
+    ],
+    "pattern_summary": "Drag shutter: резкая вспышка замораживает героиню, а длинная выдержка тянет за ней цветные призрачные шлейфы на фактурном металлическом фоне."
+  },
+  "content": {
+    "prompt_ru": "Она мчится на складской тележке и оставляет за собой шлейф из собственных теней. Жесткая прямая вспышка в лоб замораживает лицо с порами и влажным блеском, длинная выдержка 1/4 с тянет салатовые и белые полосы. Ржавая гофрированная сталь, пыль в воздухе, хромовые очки-щит, лакированный бомбер, широкоугольник 24 мм.",
+    "title_ru": "Fashion-кампания: салатовый бомбер и шлейф вспышки",
+    "description_ru": "Модель в салатовом лакированном бомбере проносится по ржавому гофрированному коридору, за ней тянется призрачный шлейф. Резкая вспышка, пыль в воздухе, хромовые очки. Fashion campaign, динамичный editorial для журнала и мудборда.",
+    "keywords_ru": [
+      "fashion кампания со вспышкой",
+      "эффект длинной выдержки в моде",
+      "салатовая лаковая куртка editorial",
+      "прямая вспышка и смаз движения",
+      "musya gpt"
+    ],
+    "recommended_model": "Flux 1.1 Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Холодная вспышка",
+        "append": "Сделай окружающий свет холодным сине-голубым, а вспышку оставь жесткой и белой, шлейфы станут голубыми."
+      },
+      {
+        "slot": "palette",
+        "label": "Акцент фуксия",
+        "append": "Замени салатовый цвет бомбера на насыщенную фуксию, а юбку оставь белой."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность и черты лица с прикрепленного фото, одежду и сюжет оставь прежними."
+      }
+    ],
+    "image_prompt_en": "Vertical 2:3 full-bleed fashion campaign photograph, tight edge-to-edge framing. A young woman crouches and rides a steel warehouse dolly at speed through a narrow rusted corrugated shipping container corridor. She wears a glossy chartreuse patent leather cropped bomber, a sheer white pleated skirt and chrome wraparound shield sunglasses. Hard direct on-camera flash frozen on her face and jacket, honest skin micro-texture with visible pores and a wet sheen on the lips and cheekbones, flash hotspot on the patent leather. Slow shutter drag about 1/4 s: ghosted chartreuse and white streaks of the skirt, arm and dolly trail behind her, warm sodium-orange ambient light smeared into horizontal lines on the rust-orange ribbed steel walls. Floating dust specks and fine scratches catch the flash. 24mm wide lens, low angle, diagonal composition, subject filling the frame with no empty margin. Gritty 35mm flash editorial look, Vogue and Jacquemus campaign energy. NO text, NO typography, NO logos, NO watermark, NO empty top margin, NO plastic airbrushed skin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-07-slot-09-fashion-campaign-ai-prompt/source.png",
+    "final_image": "factory/runs/2027-01-07-slot-09-fashion-campaign-ai-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-09-fashion-campaign-ai-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-09-fashion-campaign-ai-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Fashion и рекламные кампейны в ИИ",
+    "target_url": "https://musya.app/p/2027-01-07-slot-09-fashion-campaign-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-07-slot-09-fashion-campaign-ai-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2027-01-02T12:31:48.156Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2027-01-02T12:31:48.156Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-07",
+    "slot_index": 9,
+    "planned_at_local": "2027-01-07T18:45:00",
+    "pillar": "Мода",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2027-01-06-slot-02-high-fashion-flash-photography-campa",
+    "source": "Pinterest public global search",
+    "global_query": "high fashion flash photography campaign",
+    "global_search_report": "factory/runs/2027-01-07-slot-09-fashion-campaign-ai-prompt/research.json",
+    "date_range": "2027-01-01",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyLls0F8AGwA1bR8fVfe882bPUA3L0DF1ITX6M6zw6_6gLi/",
+        "image_url": "https://i.pinimg.com/474x/50/df/fa/50dffa92746c2566c80876c7b0109ee6.jpg",
+        "search_rank": 4,
+        "public_saves": null,
+        "image_key": "50dffa92746c2566c80876c7b0109ee6",
+        "notes": "Фото 1: модель в черном платье с пайетками стоит в центре глубокого коридора с панелями из красного дерева. Свет теплый и мягкий, от бра. Низкая точка фотосессии вытягивает ноги, красная дорожка ведет взгляд в глубину кадра. Прием: симметричная перспектива и низкий ракурс."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxFLYrGlZE2Wdp185smq8UDNiiZ1YVQSHcAeFPyfXwbRX6F/",
+        "image_url": "https://i.pinimg.com/474x/3c/ea/48/3cea483101b6667f7c9325d94b7fa3c0.jpg",
+        "search_rank": 16,
+        "public_saves": null,
+        "image_key": "3cea483101b6667f7c9325d94b7fa3c0",
+        "notes": "Фото 2: героиня сидит за хромированным столиком, позади нее смазанный пролетающий поезд. Приглушенный холодный свет, четкая фигура на фоне горизонтальных полос движения. Прием: резкий человек на размытом фоне, хромовые блики и серебряные туфли как акцент."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwyl5HQMxLcd8dM6LdXN1YWvxi2JdNOcFa3rGepnSfec_4C/",
+        "image_url": "https://i.pinimg.com/474x/ba/6b/3e/ba6b3e39e849223eaa5e2b1458f5e271.jpg",
+        "search_rank": 17,
+        "public_saves": null,
+        "image_key": "ba6b3e39e849223eaa5e2b1458f5e271",
+        "notes": "Фото 3: прямая вспышка замораживает лицо и куртку, а длинная выдержка тянет призрачные шлейфы рук и доски. Фон из синей гофрированной стали, в воздухе пыль и точки. Прием: drag shutter, то есть резкий кадр от вспышки плюс смаз окружающего света."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwyl5HQMxLcd8dM6LdXN1YWvxi2JdNOcFa3rGepnSfec_4C/",
+      "image_url": "https://i.pinimg.com/474x/ba/6b/3e/ba6b3e39e849223eaa5e2b1458f5e271.jpg",
+      "search_rank": 17,
+      "public_saves": null,
+      "image_key": "ba6b3e39e849223eaa5e2b1458f5e271"
+    },
+    "transferred_features": [
+      "Жесткая прямая вспышка в лоб плюс длинная выдержка с теплым и холодным окружающим светом, который оставляет цветные шлейфы вдоль движения",
+      "Диагональная динамика: фигура врезается в кадр снизу и сбоку, плотный полный кадр без пустых полей, широкий угол",
+      "Гофрированный металл, лаковая кожа, хромовая оптика, пыль и царапины на кадре, честная кожа с порами и влажным блеском"
+    ],
+    "deliberate_changes": [
+      "Вместо скейтера в синем тоннеле героиня в салатовом лаковом бомбере едет на складской тележке по ржавому гофрированному контейнеру. Палитра другая: теплая ржавчина против кислотного салатового и белого, вместо красного и синего."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2027-01-02T00:30:05.505Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2027-01-02T12:31:03.815Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2027-01-02T12:31:30.862Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2027-01-02T12:31:46.723Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2027-01-02T12:31:48.048Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2027-01-02T12:31:48.156Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2027-01-02T12:31:48.156Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

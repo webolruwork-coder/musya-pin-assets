@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-07-slot-02-stylized-3d-character-portrait-gloss",
+  "title": "3D-портрет мотылька: зеркальный дуэт на черном",
+  "description": "Две зеркальные виниловые головы на черном фоне: меловая кожа, лаймовые тени, лаковые бордовые губы и пушистые усики из флока. Прямая вспышка дает сочный блик. 3D-персонаж, глянцевый арт-портрет, коллекционная игрушка.",
+  "promptTeaser": "Две одинаковые виниловые головы лежат на боку в черной пустоте и смотрят друг на друга как отражение. Меловой...",
+  "hiddenCharsCount": 228,
+  "prompt": "Две одинаковые виниловые головы лежат на боку в черной пустоте и смотрят друг на друга как отражение. Меловой пудровый винил, лаковые губы цвета бычьей крови, лаймовые и мандариновые тени, усики мотылька из черного флока. Жесткая прямая вспышка в лоб, мягкий блик на скулах, 100 мм макро, полное кадрирование от края до края, без текста.",
+  "category": "3d_liquid_glass",
+  "categoryLabel": "3D и материалы",
+  "model": "Nano Banana Pro",
+  "board": "3D и Liquid Glass промпты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-02-stylized-3d-character-portrait-gloss.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-02-stylized-3d-character-portrait-gloss.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "3D портрет персонажа глянцевый",
+    "виниловая кукла арт",
+    "зеркальный бьюти портрет",
+    "лаковые губы черный фон",
+    "musya gpt"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Вечерний свет",
+      "append": "Замени прямую вспышку на теплый вечерний контровой свет с янтарным ободком на краях голов, фон оставь черным."
+    },
+    {
+      "slot": "palette",
+      "label": "Другой акцент цвета",
+      "append": "Замени лаймовые и мандариновые тени на холодный серебристо-сиреневый градиент, губы сделай глубокого бордового цвета."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани черты лица и форму головы с прикрепленного фото, превратив человека в виниловую 3D-куклу в той же зеркальной схеме."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-07-slot-02-stylized-3d-character-portrait-gloss?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2027-01-07-slot-02-stylized-3d-character-portrait-gloss",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-07-slot-02-stylized-3d-character-portrait-gloss.json",
+  "publishedAt": "2027-01-07T15:20:00"
+}

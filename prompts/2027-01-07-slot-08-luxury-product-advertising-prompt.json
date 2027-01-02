@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-07-slot-08-luxury-product-advertising-prompt",
+  "title": "Предметный люкс: мандариновый флакон в белом салоне",
+  "description": "Из овального окна салона тянется рука в мокрой черной перчатке к мандариновому флакону с хромовой крышкой. Белая лаковая кожа, искры сахарных кристаллов, жесткая вспышка и теплое боке. Предметная реклама парфюма, luxury product advertising.",
+  "promptTeaser": "Рука в мокрой черной перчатке тянется к мандариновому флакону из окна салона. Низкий ракурс 16 мм, жесткая...",
+  "hiddenCharsCount": 220,
+  "prompt": "Рука в мокрой черной перчатке тянется к мандариновому флакону из окна салона. Низкий ракурс 16 мм, жесткая вспышка в лоб, лаковая белая кожа сиденья, рассыпанные кристаллы сахара как битое стекло. Толстое стекло с хромовой крышкой в резком фокусе, рука размыта, теплое боке за окном. Капли конденсата на стекле, глубокие тени.",
+  "category": "product_ecom",
+  "categoryLabel": "Предметная фотосессия",
+  "model": "Nano Banana Pro",
+  "board": "Нейрофотосессия товаров · WB и Ozon",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-08-luxury-product-advertising-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-08-luxury-product-advertising-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "реклама парфюма фото",
+    "предметная фотосессия люкс",
+    "флакон духов низкий ракурс",
+    "luxury product advertising",
+    "musya gpt"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Вечерний свет",
+      "append": "Переведи освещение в теплый вечерний контровой свет из окна, вспышку оставь слабым заполняющим светом."
+    },
+    {
+      "slot": "palette",
+      "label": "Другой акцент цвета",
+      "append": "Замени мандариновый акцент на глубокий бордовый, кристаллы сделай прозрачными как лед."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани форму и пропорции предмета с прикрепленного фото и помести его на передний план вместо флакона."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-07-slot-08-luxury-product-advertising-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=product_ecom&utm_content=2027-01-07-slot-08-luxury-product-advertising-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-07-slot-08-luxury-product-advertising-prompt.json",
+  "publishedAt": "2027-01-07T17:05:00"
+}

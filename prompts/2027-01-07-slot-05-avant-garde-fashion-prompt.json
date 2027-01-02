@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-07-slot-05-avant-garde-fashion-prompt",
+  "title": "Avant-garde fashion: жакет из световозвращающей ленты",
+  "description": "На синем сумеречном шоссе скульптурный жакет из серебристой световозвращающей ленты вспыхивает белым от прямой вспышки, за спиной тянется резкая тень. Красные стопы размыты. Avant-garde fashion editorial, авангардная мода, кампания.",
+  "promptTeaser": "Куртка, которая вспыхивает ярче фар: авангардный жакет из световозвращающей ленты на сумеречной трассе. Прямая...",
+  "hiddenCharsCount": 206,
+  "prompt": "Куртка, которая вспыхивает ярче фар: авангардный жакет из световозвращающей ленты на сумеречной трассе. Прямая вспышка в лоб превращает серебро в белое пламя, позади длинная резкая тень на асфальте. Синий час, вытянутые красные стоп-сигналы, пористая кожа с влажным блеском, ветер в волосах, 35 мм, плотный кадр 2:3.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-05-avant-garde-fashion-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-05-avant-garde-fashion-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "авангардная мода фото",
+    "fashion фотосессия со вспышкой",
+    "световозвращающая ткань в моде",
+    "editorial синий час трасса",
+    "musya gpt"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Закатный контровой свет",
+      "append": "Добавь низкое оранжевое закатное солнце в контровой свет, а вспышку оставь заполняющей, с мягким ореолом на волосах."
+    },
+    {
+      "slot": "palette",
+      "label": "Кислотно-лаймовый акцент",
+      "append": "Замени оранжевые вставки жакета на кислотно-лаймовые, а серебряную ленту оставь, небо сделай чернильно-синим."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность и черты лица человека с прикрепленного фото, перенеси его в этот жакет и на эту трассу."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-07-slot-05-avant-garde-fashion-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-07-slot-05-avant-garde-fashion-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-07-slot-05-avant-garde-fashion-prompt.json",
+  "publishedAt": "2027-01-07T08:40:00"
+}

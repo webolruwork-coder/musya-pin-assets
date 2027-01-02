@@ -1,0 +1,194 @@
+{
+  "version": 2,
+  "id": "2027-01-07-slot-05-avant-garde-fashion-prompt",
+  "created_at": "2027-01-02T00:30:05.478Z",
+  "updated_at": "2027-01-02T00:33:59.942Z",
+  "status": "hosted",
+  "search": {
+    "query": "avant garde fashion prompt",
+    "global_query": "avant garde fashion prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwY_QjaW3-FLqDjItzij7g13MBhjWmLEbSKTJO-Xai1cuIwyw/"
+    ],
+    "reference_fingerprints": [
+      "70d846f870a589541e73d5e31202859fb5397bb39c1193965d6f25e85bae6705"
+    ],
+    "pattern_summary": "Прямая вспышка в лоб на синем сумеречном шоссе: световозвращающий материал загорается белым, позади длинная тень и размытые красные стоп-сигналы."
+  },
+  "content": {
+    "prompt_ru": "Куртка, которая вспыхивает ярче фар: авангардный жакет из световозвращающей ленты на сумеречной трассе. Прямая вспышка в лоб превращает серебро в белое пламя, позади длинная резкая тень на асфальте. Синий час, вытянутые красные стоп-сигналы, пористая кожа с влажным блеском, ветер в волосах, 35 мм, плотный кадр 2:3.",
+    "title_ru": "Avant-garde fashion: жакет из световозвращающей ленты",
+    "description_ru": "На синем сумеречном шоссе скульптурный жакет из серебристой световозвращающей ленты вспыхивает белым от прямой вспышки, за спиной тянется резкая тень. Красные стопы размыты. Avant-garde fashion editorial, авангардная мода, кампания.",
+    "keywords_ru": [
+      "авангардная мода фото",
+      "fashion фотосессия со вспышкой",
+      "световозвращающая ткань в моде",
+      "editorial синий час трасса",
+      "musya gpt"
+    ],
+    "recommended_model": "Flux 1.1 Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Закатный контровой свет",
+        "append": "Добавь низкое оранжевое закатное солнце в контровой свет, а вспышку оставь заполняющей, с мягким ореолом на волосах."
+      },
+      {
+        "slot": "palette",
+        "label": "Кислотно-лаймовый акцент",
+        "append": "Замени оранжевые вставки жакета на кислотно-лаймовые, а серебряную ленту оставь, небо сделай чернильно-синим."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность и черты лица человека с прикрепленного фото, перенеси его в этот жакет и на эту трассу."
+      }
+    ],
+    "image_prompt_en": "Vertical 2:3 full-bleed avant-garde fashion campaign photograph, tight waist-up framing edge to edge, slightly low angle. A woman with slicked dark hair whipped by wind, standing on the shoulder of a wet asphalt highway at deep blue hour, wearing a sculptural oversized jacket built from strips of silver retroreflective tape and pleated hi-vis orange panels with exaggerated architectural shoulders. Harsh direct on-camera flash straight at the face makes the retroreflective strips blaze white-silver, creating a hard-edged long shadow cast on the asphalt behind her. Cobalt dusk sky, a utility pole and road sign softly out of focus, red taillights of a passing car stretched into long streaks by slow shutter drag. Honest skin micro-texture with visible pores, slight wet sheen on lips and cheekbones, no plastic retouching, fine flyaway hair strands lit by flash. 35mm lens, f/4, Vogue editorial flash photography, subtle film grain, saturated cobalt and orange palette. NO text, NO typography, NO logo, NO watermark, NO frame, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-07-slot-05-avant-garde-fashion-prompt/source.png",
+    "final_image": "factory/runs/2027-01-07-slot-05-avant-garde-fashion-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-05-avant-garde-fashion-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-05-avant-garde-fashion-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Fashion и рекламные кампейны в ИИ",
+    "target_url": "https://musya.app/p/2027-01-07-slot-05-avant-garde-fashion-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-07-slot-05-avant-garde-fashion-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2027-01-02T00:33:59.941Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2027-01-02T00:33:59.941Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-07",
+    "slot_index": 5,
+    "planned_at_local": "2027-01-07T08:40:00",
+    "pillar": "Мода",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2027-01-06-slot-02-high-fashion-flash-photography-campa",
+    "source": "Pinterest public global search",
+    "global_query": "high fashion flash photography campaign",
+    "global_search_report": "factory/runs/2027-01-07-slot-05-avant-garde-fashion-prompt/research.json",
+    "date_range": "2027-01-01",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyLls0F8AGwA1bR8fVfe882bPUA3L0DF1ITX6M6zw6_6gLi/",
+        "image_url": "https://i.pinimg.com/474x/50/df/fa/50dffa92746c2566c80876c7b0109ee6.jpg",
+        "search_rank": 4,
+        "public_saves": null,
+        "image_key": "50dffa92746c2566c80876c7b0109ee6",
+        "notes": "Фото 1: низкий ракурс в коридоре с деревянными панелями. Теплые бра и красная дорожка дают золотой глубинный свет, вытянутая поза ломает вертикаль, а пайетки на черном платье ловят блики. Прием - глубина и диагональ тела в узком проеме."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwY_QjaW3-FLqDjItzij7g13MBhjWmLEbSKTJO-Xai1cuIwyw/",
+        "image_url": "https://i.pinimg.com/474x/e3/2e/13/e32e1368d845114dccf534dbfafe537b.jpg",
+        "search_rank": 14,
+        "public_saves": null,
+        "image_key": "e32e1368d845114dccf534dbfafe537b",
+        "notes": "Фото 2: синий час на пустой трассе. Жесткая прямая вспышка в лоб отрывает фигуру от сумеречного фона и бросает длинную тень на асфальт. Кожаная куртка дает влажный блеск, за спиной размыты красные стоп-сигналы. Прием - вспышка против синей темноты с живой случайностью в воздухе."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxFLYrGlZE2Wdp185smq8UDNiiZ1YVQSHcAeFPyfXwbRX6F/",
+        "image_url": "https://i.pinimg.com/474x/3c/ea/48/3cea483101b6667f7c9325d94b7fa3c0.jpg",
+        "search_rank": 16,
+        "public_saves": null,
+        "image_key": "3cea483101b6667f7c9325d94b7fa3c0",
+        "notes": "Фото 3: длинная выдержка размазывает проезжающий поезд в горизонтальные полосы, а героиня остается резкой. Хромированный столик и серебряные туфли повторяют блеск. Прием - статичная фигура на фоне скорости, холодная сдержанная палитра."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwY_QjaW3-FLqDjItzij7g13MBhjWmLEbSKTJO-Xai1cuIwyw/",
+      "image_url": "https://i.pinimg.com/474x/e3/2e/13/e32e1368d845114dccf534dbfafe537b.jpg",
+      "search_rank": 14,
+      "public_saves": null,
+      "image_key": "e32e1368d845114dccf534dbfafe537b"
+    },
+    "transferred_features": [
+      "Жесткая прямая вспышка в лоб на фоне синего сумеречного неба, длинная резкая тень на асфальте за фигурой, размытые красные стоп-сигналы как дальний акцент",
+      "Плотный вертикальный кадр по пояс с небольшим низким ракурсом, фигура по центру, линия шоссе и столб уходят в глубину, ветер в волосах",
+      "Блестящая кожа, влажный асфальт, фактурная ткань с зернистым блеском, честные поры кожи без глянцевой ретуши"
+    ],
+    "deliberate_changes": [
+      "Вместо кожаной куртки и шелковой блузки - авангардный скульптурный жакет из серебристой световозвращающей ленты с оранжевыми плиссированными вставками, который вспыхивает белым от вспышки. Героиня стоит на обочине мокрого шоссе в синий час, вместо логотипа и полей - плотный кадр от края до края."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2027-01-02T00:30:05.478Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2027-01-02T00:33:15.045Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2027-01-02T00:33:41.124Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2027-01-02T00:33:58.286Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2027-01-02T00:33:59.806Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2027-01-02T00:33:59.941Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2027-01-02T00:33:59.942Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

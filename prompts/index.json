@@ -1,7 +1,117 @@
 {
   "version": 2,
-  "count": 158,
+  "count": 168,
   "items": [
+    {
+      "slug": "2027-01-07-slot-10-avant-garde-beauty-photography-edito",
+      "title": "Бьюти-портрет с воротником из мандаринового геля",
+      "promptTeaser": "Воротник из застывшего мандаринового геля дрожит вокруг лица, как живая медуза. Фронтальная жесткая вспышка...",
+      "category": "beauty_macro",
+      "categoryLabel": "Beauty",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-10-avant-garde-beauty-photography-edito.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-10-avant-garde-beauty-photography-edito.png",
+      "publishedAt": "2027-01-07T22:15:00"
+    },
+    {
+      "slug": "2027-01-07-slot-03-surreal-scale-editorial-photography-",
+      "title": "Сюрреализм: изумрудное пальто на виниловом шоссе",
+      "promptTeaser": "Крошечная модель шагает по гигантской мокрой виниловой пластинке, как по ночному шоссе. Жесткая прямая вспышка в...",
+      "category": "concept_art",
+      "categoryLabel": "Сюрреализм",
+      "model": "Midjourney v7",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-03-surreal-scale-editorial-photography-.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-03-surreal-scale-editorial-photography-.png",
+      "publishedAt": "2027-01-07T20:25:00"
+    },
+    {
+      "slug": "2027-01-07-slot-09-fashion-campaign-ai-prompt",
+      "title": "Fashion-кампания: салатовый бомбер и шлейф вспышки",
+      "promptTeaser": "Она мчится на складской тележке и оставляет за собой шлейф из собственных теней. Жесткая прямая вспышка в лоб...",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-09-fashion-campaign-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-09-fashion-campaign-ai-prompt.png",
+      "publishedAt": "2027-01-07T18:45:00"
+    },
+    {
+      "slug": "2027-01-07-slot-08-luxury-product-advertising-prompt",
+      "title": "Предметный люкс: мандариновый флакон в белом салоне",
+      "promptTeaser": "Рука в мокрой черной перчатке тянется к мандариновому флакону из окна салона. Низкий ракурс 16 мм, жесткая...",
+      "category": "product_ecom",
+      "categoryLabel": "Предметная фотосессия",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-08-luxury-product-advertising-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-08-luxury-product-advertising-prompt.png",
+      "publishedAt": "2027-01-07T17:05:00"
+    },
+    {
+      "slug": "2027-01-07-slot-02-stylized-3d-character-portrait-gloss",
+      "title": "3D-портрет мотылька: зеркальный дуэт на черном",
+      "promptTeaser": "Две одинаковые виниловые головы лежат на боку в черной пустоте и смотрят друг на друга как отражение. Меловой...",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-02-stylized-3d-character-portrait-gloss.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-02-stylized-3d-character-portrait-gloss.png",
+      "publishedAt": "2027-01-07T15:20:00"
+    },
+    {
+      "slug": "2027-01-07-slot-07-cinematic-character-portrait-prompt",
+      "title": "Кинопортрет трюкачки в парящих кубиках стекла",
+      "promptTeaser": "Трюкачка застыла в облаке парящих кубиков лобового стекла, и в каждом осколке - ее другой взгляд. Жесткая прямая...",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-07-cinematic-character-portrait-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-07-cinematic-character-portrait-prompt.png",
+      "publishedAt": "2027-01-07T13:35:00"
+    },
+    {
+      "slug": "2027-01-07-slot-06-liquid-glass-3d-prompt",
+      "title": "3D-портрет стеклянного кота с хромовыми кольцами",
+      "promptTeaser": "Стеклянный кот с вишневыми тенями внутри стекла смотрит прямо в кадр. Стилизованный 3D-персонаж крупным планом...",
+      "category": "3d_liquid_glass",
+      "categoryLabel": "3D и материалы",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-06-liquid-glass-3d-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-06-liquid-glass-3d-prompt.png",
+      "publishedAt": "2027-01-07T11:50:00"
+    },
+    {
+      "slug": "2027-01-07-slot-01-editorial-portrait-ai-prompt",
+      "title": "Editorial-портрет с серебряным ежиком и солнечным клинком",
+      "promptTeaser": "Серебряный ежик и солнечный клинок на терракотовой стене: портрет женщины шестидесяти лет с гордо поднятым...",
+      "category": "ai_portraits",
+      "categoryLabel": "Портрет",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-01-editorial-portrait-ai-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-01-editorial-portrait-ai-prompt.png",
+      "publishedAt": "2027-01-07T10:15:00"
+    },
+    {
+      "slug": "2027-01-07-slot-05-avant-garde-fashion-prompt",
+      "title": "Avant-garde fashion: жакет из световозвращающей ленты",
+      "promptTeaser": "Куртка, которая вспыхивает ярче фар: авангардный жакет из световозвращающей ленты на сумеречной трассе. Прямая...",
+      "category": "fashion_editorial",
+      "categoryLabel": "Мода",
+      "model": "Flux 1.1 Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-05-avant-garde-fashion-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-05-avant-garde-fashion-prompt.png",
+      "publishedAt": "2027-01-07T08:40:00"
+    },
+    {
+      "slug": "2027-01-07-slot-04-skincare-texture-macro-prompt",
+      "title": "Бьюти-макро: гранатовый гель S-волной на плече",
+      "promptTeaser": "Гранатовая река на плече: прозрачный гель стекает диагональной S-волной по живой коже, а капли-линзы отбрасывают...",
+      "category": "beauty_macro",
+      "categoryLabel": "Beauty",
+      "model": "Nano Banana Pro",
+      "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-04-skincare-texture-macro-prompt.png",
+      "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-04-skincare-texture-macro-prompt.png",
+      "publishedAt": "2027-01-07T07:10:00"
+    },
     {
       "slug": "2027-01-06-slot-10-cinematic-character-portrait-prompt",
       "title": "Кинопортрет капитанши в желтом дождевике",

@@ -1,0 +1,194 @@
+{
+  "version": 2,
+  "id": "2027-01-07-slot-02-stylized-3d-character-portrait-gloss",
+  "created_at": "2027-01-02T00:30:05.459Z",
+  "updated_at": "2027-01-02T00:31:49.311Z",
+  "status": "hosted",
+  "search": {
+    "query": "stylized 3D character portrait glossy",
+    "global_query": "stylized 3D character portrait glossy",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShwg0wI5OT3sivitPmMWSHbpm9ufCI3oGNVQAD54UY9XuNXH/"
+    ],
+    "reference_fingerprints": [
+      "b24277f580e9ded06ce59b50ccccf621dee5c689cc1807041be09b66a92927ca"
+    ],
+    "pattern_summary": "Зеркальный дуэт лежащих голов на черной пустоте с жесткой вспышкой и лаковыми губами, перенесенный на стилизованного 3D-персонажа из глянцевого винила"
+  },
+  "content": {
+    "prompt_ru": "Две одинаковые виниловые головы лежат на боку в черной пустоте и смотрят друг на друга как отражение. Меловой пудровый винил, лаковые губы цвета бычьей крови, лаймовые и мандариновые тени, усики мотылька из черного флока. Жесткая прямая вспышка в лоб, мягкий блик на скулах, 100 мм макро, полное кадрирование от края до края, без текста.",
+    "title_ru": "3D-портрет мотылька: зеркальный дуэт на черном",
+    "description_ru": "Две зеркальные виниловые головы на черном фоне: меловая кожа, лаймовые тени, лаковые бордовые губы и пушистые усики из флока. Прямая вспышка дает сочный блик. 3D-персонаж, глянцевый арт-портрет, коллекционная игрушка.",
+    "keywords_ru": [
+      "3D портрет персонажа глянцевый",
+      "виниловая кукла арт",
+      "зеркальный бьюти портрет",
+      "лаковые губы черный фон",
+      "musya gpt"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Вечерний свет",
+        "append": "Замени прямую вспышку на теплый вечерний контровой свет с янтарным ободком на краях голов, фон оставь черным."
+      },
+      {
+        "slot": "palette",
+        "label": "Другой акцент цвета",
+        "append": "Замени лаймовые и мандариновые тени на холодный серебристо-сиреневый градиент, губы сделай глубокого бордового цвета."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани черты лица и форму головы с прикрепленного фото, превратив человека в виниловую 3D-куклу в той же зеркальной схеме."
+      }
+    ],
+    "image_prompt_en": "Stylized 3D collectible vinyl character portrait, a moth-girl designer toy, two identical heads stacked vertically, the lower one mirrored, both rotated 90 degrees lying on their sides, gazing at each other across a seamless pure black void. Chalky powdery matte vinyl skin with subtle mold seams, tiny pore-like micro-texture and soft blush on the cheekbones, acid lime and tangerine gradient eyeshadow, huge glossy lacquered oxblood lips with a wet specular highlight, long curled lashes, feathery antennae made of black flocked fibers. Hard direct on-camera flash straight at the face, crisp small specular highlights on lips and eyelids, background falls to total black, slight soft falloff on the edges of the heads. 100mm macro lens, shallow depth of field, tight full-bleed crop with the heads touching the frame edges, vertical 2:3, edge-to-edge. Premium designer-toy render, tactile, not plastic-smooth, no cyberpunk, no robots. NO text, NO typography, NO logo, NO watermark, NO frame, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-07-slot-02-stylized-3d-character-portrait-gloss/source.png",
+    "final_image": "factory/runs/2027-01-07-slot-02-stylized-3d-character-portrait-gloss/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-02-stylized-3d-character-portrait-gloss.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-02-stylized-3d-character-portrait-gloss.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "3D и Liquid Glass промпты",
+    "target_url": "https://musya.app/p/2027-01-07-slot-02-stylized-3d-character-portrait-gloss?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2027-01-07-slot-02-stylized-3d-character-portrait-gloss",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2027-01-02T00:31:49.311Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2027-01-02T00:31:49.311Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-07",
+    "slot_index": 2,
+    "planned_at_local": "2027-01-07T15:20:00",
+    "pillar": "3D и материалы",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2027-01-06-slot-01-avant-garde-beauty-photography-edito",
+    "source": "Pinterest public global search",
+    "global_query": "avant garde beauty photography editorial",
+    "global_search_report": "factory/runs/2027-01-07-slot-02-stylized-3d-character-portrait-gloss/research.json",
+    "date_range": "2027-01-01",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxG_MEHYA6X8sb8I1S-G2xphf8E-6WWj7YSs3i43EjVP3nZWQ/",
+        "image_url": "https://i.pinimg.com/474x/d2/54/a3/d254a3f9fccfdb8683cae6a37e0bfb9f.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "d254a3f9fccfdb8683cae6a37e0bfb9f",
+        "notes": "Фото 1: серый студийный фон, мягкий рассеянный свет сверху-спереди. Красно-золотой глиттер разбрызган маской по глазам, матовые алые губы, сухие бежевые веточки и черные пайетки дают контраст фактур. Поза классическая, в три четверти."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwg0wI5OT3sivitPmMWSHbpm9ufCI3oGNVQAD54UY9XuNXH/",
+        "image_url": "https://i.pinimg.com/474x/04/35/51/0435519977099b1c98dffa8ff84a8c3e.jpg",
+        "search_rank": 16,
+        "public_saves": null,
+        "image_key": "0435519977099b1c98dffa8ff84a8c3e",
+        "notes": "Фото 2: две зеркальные головы лежат на боку в абсолютно черной пустоте. Бледная фарфоровая кожа с розовыми скулами, зелено-желтые тени и лаковые черные губы. Свет жесткий и чистый, кожа светится из тьмы. Композиция строгая, симметричная, с плотной обрезкой по краям."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzCAsSqcP-4CHGgdV6jlMgNbJuTKofEhcY9tlrDFud0AUCh/",
+        "image_url": "https://i.pinimg.com/474x/a3/ff/4f/a3ff4f4f4367631bcd5d701418fde1b5.jpg",
+        "search_rank": 17,
+        "public_saves": null,
+        "image_key": "a3ff4f4f4367631bcd5d701418fde1b5",
+        "notes": "Фото 3: коллаж из бьюти-лиц с градиентными румянами, от пастельных до кислотных. Много крупных планов и цветовых пятен, но нет единого света и единой композиции. Прием - плотная мозаика из цвета."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShwg0wI5OT3sivitPmMWSHbpm9ufCI3oGNVQAD54UY9XuNXH/",
+      "image_url": "https://i.pinimg.com/474x/04/35/51/0435519977099b1c98dffa8ff84a8c3e.jpg",
+      "search_rank": 16,
+      "public_saves": null,
+      "image_key": "0435519977099b1c98dffa8ff84a8c3e"
+    },
+    "transferred_features": [
+      "Жесткий прямой свет из черной пустоты: кожа и лак светятся, фон полностью гаснет",
+      "Зеркальный дуэт: две одинаковые головы лежат на боку одна над другой, симметрия вдоль вертикали, обрезка по краям",
+      "Меловая фарфоровая поверхность, лаковые губы, цветные тени-градиенты и сухой ворс для контраста"
+    ],
+    "deliberate_changes": [
+      "Вместо живой модели - стилизованный 3D-персонаж, виниловая кукла-мотылек с усиками из черного флока, меловой кожей, лаймово-мандариновыми тенями и лаковыми губами цвета бычьей крови. Зеркальная схема сохранена, палитра другая."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2027-01-02T00:30:05.459Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2027-01-02T00:31:10.829Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2027-01-02T00:31:37.545Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2027-01-02T00:31:47.777Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2027-01-02T00:31:49.153Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2027-01-02T00:31:49.311Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2027-01-02T00:31:49.311Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

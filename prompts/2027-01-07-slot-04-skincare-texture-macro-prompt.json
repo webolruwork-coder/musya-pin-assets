@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-07-slot-04-skincare-texture-macro-prompt",
+  "title": "Бьюти-макро: гранатовый гель S-волной на плече",
+  "description": "Диагональная лента гранатового геля делит матовую персиковую кожу на две зоны. Капли-линзы дают резкие тени, в порах сидят микрокапли. Beauty editorial, макро ухода за кожей, референс для рекламы сыворотки.",
+  "promptTeaser": "Гранатовая река на плече: прозрачный гель стекает диагональной S-волной по живой коже, а капли-линзы отбрасывают...",
+  "hiddenCharsCount": 203,
+  "prompt": "Гранатовая река на плече: прозрачный гель стекает диагональной S-волной по живой коже, а капли-линзы отбрасывают острые тени. Макро сверху, 100 мм, жесткая прямая вспышка чуть сбоку, поры, пушок и влажный блеск видны честно, мелкие капли сидят в порах, фон кожи матовый персиковый, кадр от края до края, без текста.",
+  "category": "beauty_macro",
+  "categoryLabel": "Beauty",
+  "model": "Nano Banana Pro",
+  "board": "Beauty-макро и косметика в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-04-skincare-texture-macro-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-04-skincare-texture-macro-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "макро текстура геля на коже",
+    "бьюти фото сыворотки",
+    "капли геля макрофотосессия",
+    "skincare editorial референс",
+    "musya gpt"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Мягкое окно вместо вспышки",
+      "append": "Замени жесткую вспышку на большое мягкое окно сбоку: тени длинные и мягкие, блики на каплях вытянутые."
+    },
+    {
+      "slot": "palette",
+      "label": "Молочно-мятный гель",
+      "append": "Замени гранатовый гель на полупрозрачный молочно-мятный, кожу оставь персиковой."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани форму предмета или участок кожи с прикрепленного фото, нанеси на него S-ленту геля с каплями."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-07-slot-04-skincare-texture-macro-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2027-01-07-slot-04-skincare-texture-macro-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-07-slot-04-skincare-texture-macro-prompt.json",
+  "publishedAt": "2027-01-07T07:10:00"
+}

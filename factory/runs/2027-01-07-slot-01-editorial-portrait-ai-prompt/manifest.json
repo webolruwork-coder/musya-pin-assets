@@ -1,0 +1,193 @@
+{
+  "version": 2,
+  "id": "2027-01-07-slot-01-editorial-portrait-ai-prompt",
+  "created_at": "2027-01-02T00:30:05.409Z",
+  "updated_at": "2027-01-02T00:31:04.852Z",
+  "status": "hosted",
+  "search": {
+    "query": "editorial portrait AI prompt",
+    "global_query": "editorial portrait AI prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShxZxmc2TsdcmPAvHmMQuFLk4Lf227CUrJVc5HvuZpaq07Dg/"
+    ],
+    "reference_fingerprints": [
+      "4d60b2088d86bf7764672ce0b5f16c85b49216f808871a97ca262375df856093"
+    ],
+    "pattern_summary": "Косой клинок жесткого солнца на шероховатой стене, низкий ракурс с поднятым подбородком и честная микрофактура кожи рядом со складчатой тканью."
+  },
+  "content": {
+    "prompt_ru": "Серебряный ежик и солнечный клинок на терракотовой стене: портрет женщины шестидесяти лет с гордо поднятым подбородком. Низкий ракурс, 85 мм f/2, косая полоса жесткого солнца режет щеку и штукатурку, тени густые. Честная кожа с порами, морщинками и влажным блеском на губах, воротник из мятого серебристого шелка, кадр от края до края.",
+    "title_ru": "Editorial-портрет с серебряным ежиком и солнечным клинком",
+    "description_ru": "Женщина с серебряным ежиком смотрит снизу вверх, а по терракотовой стене и скуле проходит косая полоса жесткого солнца. Видны поры, морщинки и складки серебристого шелка. Editorial-портрет, бьюти и fashion-кампания для Pinterest.",
+    "keywords_ru": [
+      "editorial портрет",
+      "портрет с жестким солнечным светом",
+      "портрет женщины с серебряными волосами",
+      "терракотовая стена фотосессия",
+      "musya gpt"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Свет через жалюзи",
+        "append": "Замени одну полосу солнца на частые тени от жалюзи, которые ложатся на лицо и стену."
+      },
+      {
+        "slot": "palette",
+        "label": "Оливковая стена",
+        "append": "Замени терракотовую стену на глубокий оливковый цвет, оставив серебристый воротник без изменений."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность человека с прикрепленного фото, включая черты лица, возраст и прическу."
+      }
+    ],
+    "image_prompt_en": "Vertical 2:3 editorial portrait, tight full-bleed framing edge-to-edge, no empty margins. A woman in her sixties with a cropped silver buzz cut, strong jaw, chin lifted, shot from a low angle with an 85mm lens at f/2. She stands against a rough terracotta lime-plaster wall. A single hard diagonal blade of direct afternoon sun slices across the wall and her cheekbone and temple, with deep crisp shadow edges and a soft bounce fill from below. Honest skin with visible pores, laugh lines, fine facial hair, a wet sheen on her lips, a small gold stud earring. She wears a sculptural oversized collar of crumpled silver metallic silk that catches specular highlights. Fine film grain, natural color, warm terracotta and cool silver contrast. Magazine cover quality, Vogue-level retouching that keeps real skin texture. NO text, NO typography, NO logo, NO watermark, NO frame, NO empty top margin, no plastic skin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-07-slot-01-editorial-portrait-ai-prompt/source.png",
+    "final_image": "factory/runs/2027-01-07-slot-01-editorial-portrait-ai-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-01-editorial-portrait-ai-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-01-editorial-portrait-ai-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "ИИ-фотосессии и портреты",
+    "target_url": "https://musya.app/p/2027-01-07-slot-01-editorial-portrait-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-07-slot-01-editorial-portrait-ai-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2027-01-02T00:31:04.852Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2027-01-02T00:31:04.852Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-07",
+    "slot_index": 1,
+    "planned_at_local": "2027-01-07T10:15:00",
+    "pillar": "Портрет",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "source": "Pinterest public global search",
+    "global_query": "editorial portrait AI prompt",
+    "global_search_report": "factory/runs/2027-01-07-slot-01-editorial-portrait-ai-prompt/research.json",
+    "date_range": "2027-01-02",
+    "posts_analyzed": 24,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxZxmc2TsdcmPAvHmMQuFLk4Lf227CUrJVc5HvuZpaq07Dg/",
+        "image_url": "https://i.pinimg.com/474x/a6/73/97/a6739711264c54b705b7a3d3088e25dc.jpg",
+        "search_rank": 1,
+        "public_saves": null,
+        "image_key": "a6739711264c54b705b7a3d3088e25dc",
+        "notes": "Фото 1: черно-белый портрет на бетонной стене. Косая полоса жесткого окна-света идет по стене слева, лицо освещено мягко и направленно. Низкий ракурс, поднятый подбородок, видны веснушки и поры. Тугое кадрирование по плечи, массивный черный пиджак создает темное основание кадра."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxOFWHaNfeKfmc1iDizh4YBP9LIiPyXssOePebFcX_d6aji/",
+        "image_url": "https://i.pinimg.com/474x/d3/97/5a/d3975aae4f30574a03f3614450ad98f4.jpg",
+        "search_rank": 5,
+        "public_saves": null,
+        "image_key": "d3975aae4f30574a03f3614450ad98f4",
+        "notes": "Фото 2: насыщенная кобальтовая стена с четкой тенью оконной решетки от прямого солнца. Голова наклонена по диагонали, плечо выдвинуто к камере, волосы растрепаны. Желтый шелк дает контрастный цветовой блок, кожа с веснушками и бликами."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzx790e8pIcd4VNMW0G_dT-FdNBEQIbfZ5MeqQTX056ggdXMA/",
+        "image_url": "https://i.pinimg.com/474x/d3/10/65/d31065cadec9b6853a7e7b3571cdbd60.jpg",
+        "search_rank": 6,
+        "public_saves": null,
+        "image_key": "d31065cadec9b6853a7e7b3571cdbd60",
+        "notes": "Фото 3: низкий ключ на бордовом фоне, теплый приглушенный свет, мягкие тени. Голова слегка повернута, темный пиджак растворяется в тени, лицо выступает как единственное светлое пятно. Композиция симметричная и спокойная."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShxZxmc2TsdcmPAvHmMQuFLk4Lf227CUrJVc5HvuZpaq07Dg/",
+      "image_url": "https://i.pinimg.com/474x/a6/73/97/a6739711264c54b705b7a3d3088e25dc.jpg",
+      "search_rank": 1,
+      "public_saves": null,
+      "image_key": "a6739711264c54b705b7a3d3088e25dc"
+    },
+    "transferred_features": [
+      "Жесткая косая полоса солнца, режущая стену и лицо, при мягком заполнении в тенях",
+      "Низкий ракурс снизу вверх, поднятый подбородок, плотная обрезка по плечи от края до края",
+      "Шероховатая штукатурка рядом с честной кожей с порами и тяжелая складчатая ткань у кадра"
+    ],
+    "deliberate_changes": [
+      "Вместо ч/б бетона и пиджака: цветная терракотовая стена, женщина шестидесяти лет с серебряным ежиком и воротником из мятого серебристого шелка. Сохранены только косая полоса солнца, низкий ракурс и фактура стены с кожей."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2027-01-02T00:30:05.409Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2027-01-02T00:30:14.691Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2027-01-02T00:30:41.573Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2027-01-02T00:31:03.287Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2027-01-02T00:31:04.694Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2027-01-02T00:31:04.852Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2027-01-02T00:31:04.852Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

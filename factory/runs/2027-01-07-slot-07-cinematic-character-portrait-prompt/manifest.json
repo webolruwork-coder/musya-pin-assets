@@ -1,0 +1,194 @@
+{
+  "version": 2,
+  "id": "2027-01-07-slot-07-cinematic-character-portrait-prompt",
+  "created_at": "2027-01-02T00:30:05.494Z",
+  "updated_at": "2027-01-02T00:35:28.769Z",
+  "status": "hosted",
+  "search": {
+    "query": "cinematic character portrait prompt",
+    "global_query": "cinematic character portrait prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShyzIDMUdOd5mGWeggBKo2jbflqb--RFh5ue5Eo7eVfgwdI6gw/"
+    ],
+    "reference_fingerprints": [
+      "2ba33361ff915a99e101bd186633d8341d5cb5ceabf021758e771d714c989a98"
+    ],
+    "pattern_summary": "Low-key кинопортрет по центру с жестом у лица, вокруг парят отражающие фрагменты стекла с другими ракурсами героя, а цветной контровой свет обводит плечи и грани осколков."
+  },
+  "content": {
+    "prompt_ru": "Трюкачка застыла в облаке парящих кубиков лобового стекла, и в каждом осколке - ее другой взгляд. Жесткая прямая вспышка в лоб, мокрая кожа с порами и веснушками, капли на скулах. Янтарный контровой свет по плечам, бирюзово-черный фон, кожаный тренч, перчатка у подбородка, 85 мм f/1.4, плотный кадр от края до края.",
+    "title_ru": "Кинопортрет трюкачки в парящих кубиках стекла",
+    "description_ru": "На бирюзово-черном фоне женщина в кожаном тренче касается подбородка перчаткой, вокруг парят кубики лобового стекла с ее отражениями. Жесткая вспышка и янтарный контровой свет. Кинематографичный character portrait для постера.",
+    "keywords_ru": [
+      "кинематографичный портрет",
+      "портрет с осколками стекла",
+      "low-key портрет с контровым светом",
+      "портрет героини в кожаном плаще",
+      "musya gpt"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Красная кромка света",
+        "append": "Замени янтарный контровой свет на холодный красный, оставь жесткую вспышку в лоб и темный low-key фон."
+      },
+      {
+        "slot": "palette",
+        "label": "Фон глубокий бордо",
+        "append": "Замени бирюзово-черный фон на глубокий бордовый, а цвет тренча сделай угольно-черным с мокрым глянцем."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность и черты лица с прикрепленного фото, а отражения в кубиках стекла покажи с разных ракурсов."
+      }
+    ],
+    "image_prompt_en": "Cinematic character portrait of a woman stunt driver, late 30s, short silver-blonde cropped hair, a small healing cut through her left eyebrow, wet skin with visible pores, freckles and water droplets on cheekbones, steady direct gaze into the lens. She wears a black leather trench coat with a glossy wet sheen and a worn driving glove, her gloved hand resting against her chin. Around her head and shoulders float dozens of tempered windshield glass cubes of different sizes, with tiny frosted edges. Each cube reflects a different angle of her face and catches sharp specular highlights, and a few foreground cubes are softly out of focus. Lighting: hard direct on-camera flash straight at the face with crisp small shadow under the chin, plus a strong amber sodium rim light from back left tracing the shoulders and glass edges, deep teal-black background falling into darkness, low-key contrast. Shot on 85mm lens at f/1.4, shallow depth of field, fine film grain, tactile micro-texture of leather, wet skin and glass. Vertical 2:3, tight full-bleed framing edge-to-edge, face centered in the upper half, no empty top margin. NO text, NO typography, NO logo, NO watermark, NO frame, no plastic over-smoothed skin, no neon cyberpunk.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-07-slot-07-cinematic-character-portrait-prompt/source.png",
+    "final_image": "factory/runs/2027-01-07-slot-07-cinematic-character-portrait-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-07-cinematic-character-portrait-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-07-cinematic-character-portrait-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "ИИ-фотосессии и портреты",
+    "target_url": "https://musya.app/p/2027-01-07-slot-07-cinematic-character-portrait-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-07-slot-07-cinematic-character-portrait-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2027-01-02T00:35:28.769Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2027-01-02T00:35:28.769Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-07",
+    "slot_index": 7,
+    "planned_at_local": "2027-01-07T13:35:00",
+    "pillar": "Портрет",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2027-01-05-slot-01-cinematic-character-portrait-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "cinematic character portrait prompt",
+    "global_search_report": "factory/runs/2027-01-07-slot-07-cinematic-character-portrait-prompt/research.json",
+    "date_range": "2026-12-31",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxUk8E0EvAQ4eiTahnkyAcjOx0s4LrcdgkFEpKzSFlviwg9YA/",
+        "image_url": "https://i.pinimg.com/474x/1e/9b/c2/1e9bc2d3b569fee53c90991bb8c87beb.jpg",
+        "search_rank": 2,
+        "public_saves": null,
+        "image_key": "1e9bc2d3b569fee53c90991bb8c87beb",
+        "notes": "Фото 1: чистая сетка character sheet на светлом фоне. Один герой показан в анфас, профиль, со спины и в три четверти, ниже идут крупные планы головы. Ровный мягкий свет и табличные подписи дают документальную ясность, но драматургии нет."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShzw5PipbhYDGsqnIR5jz2zU3U22HgX1326MdyIuzQChGfX8/",
+        "image_url": "https://i.pinimg.com/474x/e5/84/8a/e5848ad4b581b889188d70bafb605a79.jpg",
+        "search_rank": 3,
+        "public_saves": null,
+        "image_key": "e5848ad4b581b889188d70bafb605a79",
+        "notes": "Фото 2: текстовая карточка с длинным описанием постера. Визуального приема в ней нет, только идея коллажа из нескольких поз с теплым оранжевым светом и дымом. Эти инструкции игнорирую."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyzIDMUdOd5mGWeggBKo2jbflqb--RFh5ue5Eo7eVfgwdI6gw/",
+        "image_url": "https://i.pinimg.com/474x/dc/4e/d1/dc4ed112e45e5f2013b193710efa8faa.jpg",
+        "search_rank": 8,
+        "public_saves": null,
+        "image_key": "dc4ed112e45e5f2013b193710efa8faa",
+        "notes": "Фото 3: low-key портрет мужчины в костюме, рука у подбородка. Вокруг лица парят осколки зеркала, и в каждом виден другой ракурс героя. Холодный черный фон, красная контровая кромка света, резкий фокус на глазах и часах, крупный план в центре кадра."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShyzIDMUdOd5mGWeggBKo2jbflqb--RFh5ue5Eo7eVfgwdI6gw/",
+      "image_url": "https://i.pinimg.com/474x/dc/4e/d1/dc4ed112e45e5f2013b193710efa8faa.jpg",
+      "search_rank": 8,
+      "public_saves": null,
+      "image_key": "dc4ed112e45e5f2013b193710efa8faa"
+    },
+    "transferred_features": [
+      "Свет: темный low-key, мягкий передний ключ на лице и цветная контровая кромка по плечам и краям осколков",
+      "Композиция: герой по центру с жестом руки у подбородка, вокруг него по кругу парят отражающие фрагменты разного размера, часть из них размыта на переднем плане",
+      "Фактура: жесткие грани стекла с яркими бликами, шерстяная ткань, металл часов, честная кожа с порами и щетиной"
+    ],
+    "deliberate_changes": [
+      "Герой теперь трюкачка в кожаном тренче, а вместо зеркальных осколков вокруг парят кубики закаленного лобового стекла с ее отражениями. Красный акцент заменен янтарным контровым светом на бирюзово-черном фоне, добавлены жесткая вспышка в лоб и мокрая кожа с каплями."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2027-01-02T00:30:05.494Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2027-01-02T00:34:49.209Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2027-01-02T00:35:16.744Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2027-01-02T00:35:27.124Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2027-01-02T00:35:28.613Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2027-01-02T00:35:28.769Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2027-01-02T00:35:28.769Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

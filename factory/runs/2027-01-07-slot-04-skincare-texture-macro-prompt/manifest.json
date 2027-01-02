@@ -1,0 +1,194 @@
+{
+  "version": 2,
+  "id": "2027-01-07-slot-04-skincare-texture-macro-prompt",
+  "created_at": "2027-01-02T00:30:05.472Z",
+  "updated_at": "2027-01-02T00:33:14.120Z",
+  "status": "hosted",
+  "search": {
+    "query": "skincare texture macro prompt",
+    "global_query": "skincare texture macro prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShxe58PBs_7_cplquy51f3N0Y4q3eH77RdCA9KmAAr5XQqrhJA/"
+    ],
+    "reference_fingerprints": [
+      "6be596ce80e203abd1574f2cb31a20d77fe718522a5795c98486eb9f429d1f25"
+    ],
+    "pattern_summary": "Вид сверху, диагональная S-лента прозрачного геля делит матовую поверхность на две зоны, капли работают как линзы и отбрасывают жесткие тени."
+  },
+  "content": {
+    "prompt_ru": "Гранатовая река на плече: прозрачный гель стекает диагональной S-волной по живой коже, а капли-линзы отбрасывают острые тени. Макро сверху, 100 мм, жесткая прямая вспышка чуть сбоку, поры, пушок и влажный блеск видны честно, мелкие капли сидят в порах, фон кожи матовый персиковый, кадр от края до края, без текста.",
+    "title_ru": "Бьюти-макро: гранатовый гель S-волной на плече",
+    "description_ru": "Диагональная лента гранатового геля делит матовую персиковую кожу на две зоны. Капли-линзы дают резкие тени, в порах сидят микрокапли. Beauty editorial, макро ухода за кожей, референс для рекламы сыворотки.",
+    "keywords_ru": [
+      "макро текстура геля на коже",
+      "бьюти фото сыворотки",
+      "капли геля макрофотосессия",
+      "skincare editorial референс",
+      "musya gpt"
+    ],
+    "recommended_model": "Nano Banana Pro",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Мягкое окно вместо вспышки",
+        "append": "Замени жесткую вспышку на большое мягкое окно сбоку: тени длинные и мягкие, блики на каплях вытянутые."
+      },
+      {
+        "slot": "palette",
+        "label": "Молочно-мятный гель",
+        "append": "Замени гранатовый гель на полупрозрачный молочно-мятный, кожу оставь персиковой."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани форму предмета или участок кожи с прикрепленного фото, нанеси на него S-ленту геля с каплями."
+      }
+    ],
+    "image_prompt_en": "Extreme macro top-down beauty photograph of a bare shoulder and collarbone, tight full-bleed crop edge to edge. A translucent pomegranate-red serum gel flows in a single diagonal S-curve across matte peach skin, dividing the frame into two zones. Large domed droplets act as glass lenses, each with a crisp window reflection and a hard short shadow, tiny satellite droplets sit inside individual pores. Honest skin microtexture: visible pores, fine vellus hair, faint moisture sheen, no retouching, no plastic smoothing. Lighting: hard direct flash from slightly above and to one side, specular highlights on the gel edges, deep clean shadows. 100mm macro lens, f/8, razor sharp focus on the biggest droplet, slight falloff at the corners. Palette: pomegranate red, peach, warm ivory. Vertical 2:3. NO text, NO typography, NO logo, NO watermark, NO frame, NO empty top margin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-07-slot-04-skincare-texture-macro-prompt/source.png",
+    "final_image": "factory/runs/2027-01-07-slot-04-skincare-texture-macro-prompt/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-04-skincare-texture-macro-prompt.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-04-skincare-texture-macro-prompt.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Beauty-макро и косметика в ИИ",
+    "target_url": "https://musya.app/p/2027-01-07-slot-04-skincare-texture-macro-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2027-01-07-slot-04-skincare-texture-macro-prompt",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2027-01-02T00:33:14.120Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2027-01-02T00:33:14.120Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-07",
+    "slot_index": 4,
+    "planned_at_local": "2027-01-07T07:10:00",
+    "pillar": "Beauty",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2026-12-30-slot-04-skincare-texture-macro-prompt",
+    "source": "Pinterest public global search",
+    "global_query": "skincare texture macro prompt",
+    "global_search_report": "factory/runs/2027-01-07-slot-04-skincare-texture-macro-prompt/research.json",
+    "date_range": "2026-12-28",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShz7lXJWqOHoWIUqD9LbxzQyGFrLEwnFXiafv-SRMUnG6Ryq1w/",
+        "image_url": "https://i.pinimg.com/474x/36/09/72/360972d180778b7f6e276db441313acd.jpg",
+        "search_rank": 6,
+        "public_saves": null,
+        "image_key": "360972d180778b7f6e276db441313acd",
+        "notes": "Фото 1: крем в банке снят макро с трех четвертей. Взбитый пик с загнутым кончиком стоит на бледно-голубом фоне, свет мягкий студийный, на гребне один блик, глубина резкости малая. Верх кадра занят плашкой с текстом, который я игнорирую."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwBPyJL-zphyJQ3Lh_y52RxjKUTtI3cTyZQc7ICfvUMcLHU/",
+        "image_url": "https://i.pinimg.com/474x/a4/21/5c/a4215c421111f9851731d767d817046e.jpg",
+        "search_rank": 9,
+        "public_saves": null,
+        "image_key": "a4215c421111f9851731d767d817046e",
+        "notes": "Фото 2: три потока (кремовый, золотистый гель и прозрачный) закручены диагональными волнами. Теплый контровой свет зажигает микропузырьки, по краям потоков идут световые каймы, кадр плотный, без горизонта."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxe58PBs_7_cplquy51f3N0Y4q3eH77RdCA9KmAAr5XQqrhJA/",
+        "image_url": "https://i.pinimg.com/474x/2f/9b/8a/2f9b8a522dd55f1591b85a9d7aa86c4f.jpg",
+        "search_rank": 10,
+        "public_saves": null,
+        "image_key": "2f9b8a522dd55f1591b85a9d7aa86c4f",
+        "notes": "Фото 3: вид строго сверху. Плавная S-кривая делит кадр на белую матовую зону и янтарный гель. Крупные капли работают как линзы с окнами отражений и отбрасывают жесткие тени, мелкие капли рассыпаны по краю. Кадр графичный, с большим масштабным контрастом капель."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShxe58PBs_7_cplquy51f3N0Y4q3eH77RdCA9KmAAr5XQqrhJA/",
+      "image_url": "https://i.pinimg.com/474x/2f/9b/8a/2f9b8a522dd55f1591b85a9d7aa86c4f.jpg",
+      "search_rank": 10,
+      "public_saves": null,
+      "image_key": "2f9b8a522dd55f1591b85a9d7aa86c4f"
+    },
+    "transferred_features": [
+      "Жесткий направленный свет с четкими короткими тенями от капель-линз и яркими окнами отражений",
+      "Вид строго сверху, диагональная S-кривая делит кадр на две зоны, крупные капли против россыпи мелких",
+      "Глянцевый прозрачный гель на матовой поверхности, выпуклые капли с преломлением"
+    ],
+    "deliberate_changes": [
+      "Матовую белую поверхность заменила живая кожа плеча с порами и пушком. Янтарь заменил гранатово-красный прозрачный гель. Сюжет теперь бьюти-макро сыворотки на теле, а не абстрактная текстура."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2027-01-02T00:30:05.472Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2027-01-02T00:32:39.138Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2027-01-02T00:33:03.890Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2027-01-02T00:33:12.576Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2027-01-02T00:33:13.982Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2027-01-02T00:33:14.120Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2027-01-02T00:33:14.120Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

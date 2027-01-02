@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-07-slot-10-avant-garde-beauty-photography-edito",
+  "title": "Бьюти-портрет с воротником из мандаринового геля",
+  "description": "На шалфейно-сером фоне бледное лицо с веснушками и шоколадными губами окружает воротник из мандаринового геля, внутри которого играет каустика. Вокруг глаз серебряные микрожемчужины. Avant-garde beauty editorial, обложка и бьюти-кампания.",
+  "promptTeaser": "Воротник из застывшего мандаринового геля дрожит вокруг лица, как живая медуза. Фронтальная жесткая вспышка...",
+  "hiddenCharsCount": 247,
+  "prompt": "Воротник из застывшего мандаринового геля дрожит вокруг лица, как живая медуза. Фронтальная жесткая вспышка, бледная кожа с порами и веснушками с влажным блеском, шоколадные матовые губы, брови обесцвечены. Вокруг глаз россыпь серебряных микрожемчужин. Фон плоский шалфейно-серый, кадр 85 мм, f/8, каустика просвечивает сквозь гель, кадр от края до края.",
+  "category": "beauty_macro",
+  "categoryLabel": "Beauty",
+  "model": "Nano Banana Pro",
+  "board": "Beauty-макро и косметика в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-10-avant-garde-beauty-photography-edito.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-10-avant-garde-beauty-photography-edito.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "авангардный бьюти-портрет",
+    "необычный макияж редакционный",
+    "воротник из геля",
+    "фронтальная вспышка портрет",
+    "musya gpt"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Мягкий контровой свет",
+      "append": "Замени жесткую вспышку на мягкий боковой контровой свет с тонким ободком на скуле и более глубокими тенями."
+    },
+    {
+      "slot": "palette",
+      "label": "Лавандовый гель",
+      "append": "Замени мандариновый цвет воротника на холодный лавандовый, фон сделай графитово-серым, губы оставь шоколадными."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность и черты лица с прикрепленного фото, перенеси на нее воротник из геля, макияж и свет."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-07-slot-10-avant-garde-beauty-photography-edito?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=beauty_macro&utm_content=2027-01-07-slot-10-avant-garde-beauty-photography-edito",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-07-slot-10-avant-garde-beauty-photography-edito.json",
+  "publishedAt": "2027-01-07T22:15:00"
+}

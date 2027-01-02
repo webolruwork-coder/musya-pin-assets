@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-07-slot-01-editorial-portrait-ai-prompt",
+  "title": "Editorial-портрет с серебряным ежиком и солнечным клинком",
+  "description": "Женщина с серебряным ежиком смотрит снизу вверх, а по терракотовой стене и скуле проходит косая полоса жесткого солнца. Видны поры, морщинки и складки серебристого шелка. Editorial-портрет, бьюти и fashion-кампания для Pinterest.",
+  "promptTeaser": "Серебряный ежик и солнечный клинок на терракотовой стене: портрет женщины шестидесяти лет с гордо поднятым...",
+  "hiddenCharsCount": 229,
+  "prompt": "Серебряный ежик и солнечный клинок на терракотовой стене: портрет женщины шестидесяти лет с гордо поднятым подбородком. Низкий ракурс, 85 мм f/2, косая полоса жесткого солнца режет щеку и штукатурку, тени густые. Честная кожа с порами, морщинками и влажным блеском на губах, воротник из мятого серебристого шелка, кадр от края до края.",
+  "category": "ai_portraits",
+  "categoryLabel": "Портрет",
+  "model": "Nano Banana Pro",
+  "board": "ИИ-фотосессии и портреты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-01-editorial-portrait-ai-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-01-editorial-portrait-ai-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "editorial портрет",
+    "портрет с жестким солнечным светом",
+    "портрет женщины с серебряными волосами",
+    "терракотовая стена фотосессия",
+    "musya gpt"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Свет через жалюзи",
+      "append": "Замени одну полосу солнца на частые тени от жалюзи, которые ложатся на лицо и стену."
+    },
+    {
+      "slot": "palette",
+      "label": "Оливковая стена",
+      "append": "Замени терракотовую стену на глубокий оливковый цвет, оставив серебристый воротник без изменений."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность человека с прикрепленного фото, включая черты лица, возраст и прическу."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-07-slot-01-editorial-portrait-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-07-slot-01-editorial-portrait-ai-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-07-slot-01-editorial-portrait-ai-prompt.json",
+  "publishedAt": "2027-01-07T10:15:00"
+}

@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-07-slot-06-liquid-glass-3d-prompt",
+  "title": "3D-портрет стеклянного кота с хромовыми кольцами",
+  "description": "Крупный фронтальный портрет стилизованного кота из жидкого стекла: вишневые облака вокруг глаз, лаковый нос, гигантские хромированные серьги. Прямая вспышка рисует каустику на щеках. 3D-арт, бьюти-эстетика, коллекционная фигурка.",
+  "promptTeaser": "Стеклянный кот с вишневыми тенями внутри стекла смотрит прямо в кадр. Стилизованный 3D-персонаж крупным планом...",
+  "hiddenCharsCount": 185,
+  "prompt": "Стеклянный кот с вишневыми тенями внутри стекла смотрит прямо в кадр. Стилизованный 3D-персонаж крупным планом, жидкое стекло с пузырьками, лаковый нос, огромные хромированные кольца-серьги. Жесткая вспышка в лоб, острые блики, каустика на щеках, мягкая сливочная заливка фона, 85 мм, рефракция.",
+  "category": "3d_liquid_glass",
+  "categoryLabel": "3D и материалы",
+  "model": "Nano Banana Pro",
+  "board": "3D и Liquid Glass промпты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-06-liquid-glass-3d-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-06-liquid-glass-3d-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "жидкое стекло 3D",
+    "стеклянный 3D персонаж",
+    "стилизованный 3D портрет",
+    "бьюти арт с хромом",
+    "musya gpt"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Вечерний свет",
+      "append": "Переведи освещение в теплый вечерний контровой свет с янтарной каустикой сквозь стекло."
+    },
+    {
+      "slot": "palette",
+      "label": "Другой акцент цвета",
+      "append": "Замени вишневый пигмент внутри стекла на ультрамарин, а лаковый нос сделай серебристо-синим."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани форму морды и характерные черты питомца с прикрепленного фото, превратив его в стеклянного 3D-персонажа."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-07-slot-06-liquid-glass-3d-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=3d_liquid_glass&utm_content=2027-01-07-slot-06-liquid-glass-3d-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-07-slot-06-liquid-glass-3d-prompt.json",
+  "publishedAt": "2027-01-07T11:50:00"
+}

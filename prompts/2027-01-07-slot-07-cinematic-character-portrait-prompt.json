@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-07-slot-07-cinematic-character-portrait-prompt",
+  "title": "Кинопортрет трюкачки в парящих кубиках стекла",
+  "description": "На бирюзово-черном фоне женщина в кожаном тренче касается подбородка перчаткой, вокруг парят кубики лобового стекла с ее отражениями. Жесткая вспышка и янтарный контровой свет. Кинематографичный character portrait для постера.",
+  "promptTeaser": "Трюкачка застыла в облаке парящих кубиков лобового стекла, и в каждом осколке - ее другой взгляд. Жесткая прямая...",
+  "hiddenCharsCount": 204,
+  "prompt": "Трюкачка застыла в облаке парящих кубиков лобового стекла, и в каждом осколке - ее другой взгляд. Жесткая прямая вспышка в лоб, мокрая кожа с порами и веснушками, капли на скулах. Янтарный контровой свет по плечам, бирюзово-черный фон, кожаный тренч, перчатка у подбородка, 85 мм f/1.4, плотный кадр от края до края.",
+  "category": "ai_portraits",
+  "categoryLabel": "Портрет",
+  "model": "Nano Banana Pro",
+  "board": "ИИ-фотосессии и портреты",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-07-cinematic-character-portrait-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-07-cinematic-character-portrait-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "кинематографичный портрет",
+    "портрет с осколками стекла",
+    "low-key портрет с контровым светом",
+    "портрет героини в кожаном плаще",
+    "musya gpt"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Красная кромка света",
+      "append": "Замени янтарный контровой свет на холодный красный, оставь жесткую вспышку в лоб и темный low-key фон."
+    },
+    {
+      "slot": "palette",
+      "label": "Фон глубокий бордо",
+      "append": "Замени бирюзово-черный фон на глубокий бордовый, а цвет тренча сделай угольно-черным с мокрым глянцем."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность и черты лица с прикрепленного фото, а отражения в кубиках стекла покажи с разных ракурсов."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-07-slot-07-cinematic-character-portrait-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=ai_portraits&utm_content=2027-01-07-slot-07-cinematic-character-portrait-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-07-slot-07-cinematic-character-portrait-prompt.json",
+  "publishedAt": "2027-01-07T13:35:00"
+}

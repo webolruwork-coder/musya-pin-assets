@@ -1,0 +1,194 @@
+{
+  "version": 2,
+  "id": "2027-01-07-slot-03-surreal-scale-editorial-photography-",
+  "created_at": "2027-01-02T00:30:05.467Z",
+  "updated_at": "2027-01-02T00:32:37.322Z",
+  "status": "hosted",
+  "search": {
+    "query": "surreal scale editorial photography prompt",
+    "global_query": "surreal scale editorial photography prompt",
+    "result_limit": 25,
+    "reference_urls": [
+      "https://www.pinterest.com/pin/e1_AfqPShxUC5Zb9AaVDKYKcwsY2FHtca0Ax_85w9pK1KD3gd10KXGz/"
+    ],
+    "reference_fingerprints": [
+      "a489dac97f6b9cee017178d6be22ad01b38ca5e2bd62f7da9eccd339d2d066c8"
+    ],
+    "pattern_summary": "Резкая фигура в глянцевой коже под прямой вспышкой на фоне длинной выдержки, полосы света и мокрая поверхность, перенесенные в микро-масштаб: модель идет по гигантской пластинке как по шоссе."
+  },
+  "content": {
+    "prompt_ru": "Крошечная модель шагает по гигантской мокрой виниловой пластинке, как по ночному шоссе. Жесткая прямая вспышка в лоб замораживает изумрудное кожаное пальто с разрезом, поры и влажный блеск кожи. Длинная выдержка тянет за спиной янтарные и красные полосы света. Низкая точка, широкий угол, канавки пластинки уходят в горизонт, капли воды как линзы.",
+    "title_ru": "Сюрреализм: изумрудное пальто на виниловом шоссе",
+    "description_ru": "Крошечная фигура в изумрудном кожаном пальто идет по мокрой виниловой пластинке, а за спиной тянутся янтарные и красные полосы света. Жесткая вспышка, влажный блеск, капли как линзы. Сюрреализм, fashion editorial, игра масштаба.",
+    "keywords_ru": [
+      "сюрреализм игра масштаба",
+      "fashion editorial со вспышкой",
+      "виниловая пластинка как дорога",
+      "изумрудное кожаное пальто",
+      "musya gpt"
+    ],
+    "recommended_model": "Midjourney v7",
+    "layout": "reference_v2",
+    "tweaks": [
+      {
+        "slot": "lighting",
+        "label": "Закатные полосы света",
+        "append": "Замени янтарные и красные полосы на длинные золотые и розовые полосы закатного света, вспышка в лоб остается жесткой."
+      },
+      {
+        "slot": "palette",
+        "label": "Акцент цвета: бордо",
+        "append": "Замени изумрудное пальто на глубокий бордовый лаковый плащ с разрезом, полосы света сделай медными."
+      },
+      {
+        "slot": "photo",
+        "label": "+ Со своим фото",
+        "append": "Сохрани внешность, прическу и черты лица с прикрепленного фото, сделай фигуру крошечной на пластинке."
+      }
+    ],
+    "image_prompt_en": "Vertical 2:3 full-bleed fashion editorial, surreal scale: a tiny fingertip-sized woman with a short dark crop walks toward camera across the surface of a gigantic wet black vinyl record, the concentric grooves read like asphalt lanes receding to the horizon. She wears a long emerald-green leather coat with a high thigh slit, black leather gloves, one gloved hand raised near her face, black pointed heels. Hard direct on-camera flash frozen on her: visible skin pores, damp sheen on cheekbones, crisp specular highlights on the glossy leather. Behind her, long-exposure dragging-shutter streaks of amber and red light sweep diagonally from both sides, as if from a blurred traffic lane, created by a distant glowing turntable lamp. Large water droplets on the vinyl act like glass lenses with tight caustics, reflecting red and amber. A chrome tonearm arcs overhead like a steel bridge, out of focus. Low camera angle, 24mm wide lens, shallow depth of field, deep black background, fine film grain, tactile macro materials, Vogue campaign look. Tight framing edge to edge, subject fills the lower two thirds, no empty top margin. NO text, NO typography, NO logo, NO watermark, NO frame, NO neon cyberpunk city, NO plastic over-smoothed skin.",
+    "site_pin_copy": true
+  },
+  "assets": {
+    "source_image": "factory/runs/2027-01-07-slot-03-surreal-scale-editorial-photography-/source.png",
+    "final_image": "factory/runs/2027-01-07-slot-03-surreal-scale-editorial-photography-/pin.png",
+    "media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-03-surreal-scale-editorial-photography-.png",
+    "raw_media_url": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-03-surreal-scale-editorial-photography-.png",
+    "prompt_page_json_url": ""
+  },
+  "publishing": {
+    "provider": "pinterest_api_v5",
+    "brand": "musya_gpt",
+    "blog_id": 6880455,
+    "timezone": "Europe/Moscow",
+    "board": "Концептуальный AI-арт и постеры",
+    "target_url": "https://musya.app/p/2027-01-07-slot-03-surreal-scale-editorial-photography-?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=concept_art&utm_content=2027-01-07-slot-03-surreal-scale-editorial-photography-",
+    "scheduled_at": null,
+    "metricool_post_id": null,
+    "pinterest_pin_id": null
+  },
+  "validation": {
+    "passed": true,
+    "checked_at": "2027-01-02T00:32:37.322Z",
+    "checks": {
+      "content": true,
+      "references": true,
+      "references_unique": true,
+      "research_evidence": true,
+      "final_image_exists": true,
+      "final_image_dimensions": true,
+      "final_image_detected": {
+        "width": 1000,
+        "height": 1500,
+        "format": "png"
+      },
+      "publishing_fields": true
+    },
+    "errors": []
+  },
+  "approval": {
+    "required": false,
+    "status": "approved",
+    "reviewed_by": "server-autopilot-v2",
+    "reviewed_at": "2027-01-02T00:32:37.322Z",
+    "notes": "Auto-approved by 24/7 server editorial pipeline per owner configuration"
+  },
+  "production": {
+    "target_date": "2027-01-07",
+    "slot_index": 3,
+    "planned_at_local": "2027-01-07T20:25:00",
+    "pillar": "Сюрреализм",
+    "layout": "reference_v2"
+  },
+  "research_evidence": {
+    "cached_from": "2027-01-06-slot-02-high-fashion-flash-photography-campa",
+    "source": "Pinterest public global search",
+    "global_query": "high fashion flash photography campaign",
+    "global_search_report": "factory/runs/2027-01-07-slot-03-surreal-scale-editorial-photography-/research.json",
+    "date_range": "2027-01-01",
+    "posts_analyzed": 25,
+    "reference_images_reviewed": 3,
+    "reviewed_reference_images": [
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShyLls0F8AGwA1bR8fVfe882bPUA3L0DF1ITX6M6zw6_6gLi/",
+        "image_url": "https://i.pinimg.com/474x/50/df/fa/50dffa92746c2566c80876c7b0109ee6.jpg",
+        "search_rank": 4,
+        "public_saves": null,
+        "image_key": "50dffa92746c2566c80876c7b0109ee6",
+        "notes": "Фото 1: низкий ракурс и широкий угол в коридоре с деревянными панелями. Красная ковровая дорожка и ряд теплых бра уводят линии к точке схода. Поднятая рука вытягивает фигуру по вертикали, платье с пайетками ловит точечные блики."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShxUC5Zb9AaVDKYKcwsY2FHtca0Ax_85w9pK1KD3gd10KXGz/",
+        "image_url": "https://i.pinimg.com/474x/5a/ed/c4/5aedc45bfa8ac4c56dbaeeb311f27c5f.jpg",
+        "search_rank": 8,
+        "public_saves": null,
+        "image_key": "5aedc45bfa8ac4c56dbaeeb311f27c5f",
+        "notes": "Фото 2: жесткая вспышка замораживает резкую фигуру в черной коже, а вокруг тянутся красные, оранжевые и голубые полосы света от длинной выдержки. Мокрый асфальт отражает красный. Блестящая кожа платья и перчатки передает влажную тактильность."
+      },
+      {
+        "title": "",
+        "url": "https://www.pinterest.com/pin/e1_AfqPShwY_QjaW3-FLqDjItzij7g13MBhjWmLEbSKTJO-Xai1cuIwyw/",
+        "image_url": "https://i.pinimg.com/474x/e3/2e/13/e32e1368d845114dccf534dbfafe537b.jpg",
+        "search_rank": 14,
+        "public_saves": null,
+        "image_key": "e32e1368d845114dccf534dbfafe537b",
+        "notes": "Фото 3: сумеречная трасса, вспышка в лоб на бледной коже, матовая кожаная куртка и мягкая шелковая блузка. Фон синий и зернистый, в кадре размытая машина. Дорога и пленочное зерно дают репортажную интонацию."
+      }
+    ],
+    "selected_reference": {
+      "title": "",
+      "url": "https://www.pinterest.com/pin/e1_AfqPShxUC5Zb9AaVDKYKcwsY2FHtca0Ax_85w9pK1KD3gd10KXGz/",
+      "image_url": "https://i.pinimg.com/474x/5a/ed/c4/5aedc45bfa8ac4c56dbaeeb311f27c5f.jpg",
+      "search_rank": 8,
+      "public_saves": null,
+      "image_key": "5aedc45bfa8ac4c56dbaeeb311f27c5f"
+    },
+    "transferred_features": [
+      "Жесткая вспышка в лоб на резкой фигуре плюс теплые и красные полосы длинной выдержки за ней, холодная темная база",
+      "Центральная вертикальная фигура в полный рост, линии движения сходятся к ней с двух сторон, мокрая поверхность уходит к горизонту",
+      "Глянцевая кожа с влажными бликами, мокрая дорога с отражениями, микрофактура кожи лица и перчаток"
+    ],
+    "deliberate_changes": [
+      "Ночное шоссе заменено гигантской мокрой виниловой пластинкой, по которой идет крошечная фигурка в изумрудном кожаном пальто. Полосы света идут от янтарных огней, канавки пластинки работают как полосы дороги, капли воды стали линзами. Добавлена игра масштаба вместо городского неона."
+    ]
+  },
+  "history": [
+    {
+      "status": "queued",
+      "at": "2027-01-02T00:30:05.467Z",
+      "note": "Run created"
+    },
+    {
+      "status": "research_ready",
+      "at": "2027-01-02T00:31:51.545Z",
+      "note": "Collected public Pinterest search results"
+    },
+    {
+      "status": "concept_ready",
+      "at": "2027-01-02T00:32:19.927Z",
+      "note": "Server autopilot authored editorial concept"
+    },
+    {
+      "status": "generated",
+      "at": "2027-01-02T00:32:35.763Z",
+      "note": "Generated 2:3 editorial source image via OpenRouter"
+    },
+    {
+      "status": "rendered",
+      "at": "2027-01-02T00:32:37.163Z",
+      "note": "Rendered 1000x1500 teaser pin card"
+    },
+    {
+      "status": "validated",
+      "at": "2027-01-02T00:32:37.322Z",
+      "note": "Passed automated server quality gates"
+    },
+    {
+      "status": "hosted",
+      "at": "2027-01-02T00:32:37.322Z",
+      "note": "Validated assets copied to the hosting directory"
+    }
+  ]
+}

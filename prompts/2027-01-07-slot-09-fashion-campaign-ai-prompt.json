@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "slug": "2027-01-07-slot-09-fashion-campaign-ai-prompt",
+  "title": "Fashion-кампания: салатовый бомбер и шлейф вспышки",
+  "description": "Модель в салатовом лакированном бомбере проносится по ржавому гофрированному коридору, за ней тянется призрачный шлейф. Резкая вспышка, пыль в воздухе, хромовые очки. Fashion campaign, динамичный editorial для журнала и мудборда.",
+  "promptTeaser": "Она мчится на складской тележке и оставляет за собой шлейф из собственных теней. Жесткая прямая вспышка в лоб...",
+  "hiddenCharsCount": 207,
+  "prompt": "Она мчится на складской тележке и оставляет за собой шлейф из собственных теней. Жесткая прямая вспышка в лоб замораживает лицо с порами и влажным блеском, длинная выдержка 1/4 с тянет салатовые и белые полосы. Ржавая гофрированная сталь, пыль в воздухе, хромовые очки-щит, лакированный бомбер, широкоугольник 24 мм.",
+  "category": "fashion_editorial",
+  "categoryLabel": "Мода",
+  "model": "Flux 1.1 Pro",
+  "board": "Fashion и рекламные кампейны в ИИ",
+  "pinImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/2027-01-07-slot-09-fashion-campaign-ai-prompt.png",
+  "cleanImageUrl": "https://webolruwork-coder.github.io/musya-pin-assets/pins/raw/2027-01-07-slot-09-fashion-campaign-ai-prompt.png",
+  "hasOverlayOnImage": false,
+  "width": 1000,
+  "height": 1500,
+  "tags": [
+    "fashion кампания со вспышкой",
+    "эффект длинной выдержки в моде",
+    "салатовая лаковая куртка editorial",
+    "прямая вспышка и смаз движения",
+    "musya gpt"
+  ],
+  "tweaks": [
+    {
+      "slot": "lighting",
+      "label": "Холодная вспышка",
+      "append": "Сделай окружающий свет холодным сине-голубым, а вспышку оставь жесткой и белой, шлейфы станут голубыми."
+    },
+    {
+      "slot": "palette",
+      "label": "Акцент фуксия",
+      "append": "Замени салатовый цвет бомбера на насыщенную фуксию, а юбку оставь белой."
+    },
+    {
+      "slot": "photo",
+      "label": "+ Со своим фото",
+      "append": "Сохрани внешность и черты лица с прикрепленного фото, одежду и сюжет оставь прежними."
+    }
+  ],
+  "targetUrl": "https://musya.app/p/2027-01-07-slot-09-fashion-campaign-ai-prompt?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=fashion_editorial&utm_content=2027-01-07-slot-09-fashion-campaign-ai-prompt",
+  "jsonUrl": "https://webolruwork-coder.github.io/musya-pin-assets/prompts/2027-01-07-slot-09-fashion-campaign-ai-prompt.json",
+  "publishedAt": "2027-01-07T18:45:00"
+}
